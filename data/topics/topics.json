@@ -57,7 +57,7 @@
   "priority_area": "Public services",
   "first_seen": "2026-12-05",
   "last_searched": "2026-12-05",
-  "paper_count": 10
+  "paper_count": 13
  },
  {
   "id": "crop-advisory",
@@ -67,7 +67,7 @@
   "priority_area": "Agriculture",
   "first_seen": "2026-12-05",
   "last_searched": "2026-12-05",
-  "paper_count": 10
+  "paper_count": 20
  },
  {
   "id": "indic-learning",
@@ -77,7 +77,7 @@
   "priority_area": "Education",
   "first_seen": "2026-12-05",
   "last_searched": "2026-12-05",
-  "paper_count": 10
+  "paper_count": 20
  },
  {
   "id": "sign-access",
@@ -87,7 +87,7 @@
   "priority_area": "Accessibility",
   "first_seen": "2026-12-05",
   "last_searched": "2026-12-05",
-  "paper_count": 10
+  "paper_count": 19
  },
  {
   "id": "phishing",
@@ -97,6 +97,6 @@
   "priority_area": "Digital safety",
   "first_seen": "2026-12-05",
   "last_searched": "2026-12-05",
-  "paper_count": 9
+  "paper_count": 17
  }
 ]

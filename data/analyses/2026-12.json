@@ -538,5 +538,545 @@
   "input_tokens": 485,
   "output_tokens": 2649,
   "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-a16429ed6795",
+  "paper_id": "PAP-a366b7b1724f",
+  "relevance": "medium",
+  "content_hash": "52d6ee22f0a6",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to outline a systematic review of publication practices for selecting, documenting, validating, and accessing tabular public-sector data.",
+    "quote": "This contribution proposes a systematic review of practices for selecting, documenting, validating, and providing access to tabular public-sector data."
+   },
+   "problem": {
+    "text": "Open government data portals lack clear publication guidance connecting tabular distributions, metadata, and evidence of reuse.",
+    "quote": "Open government data portals need publication guidance that connects tabular distributions, accompanying metadata, and evidence of reuse."
+   },
+   "methodology": [
+    {
+     "text": "Specifies a manual screening and data extraction workflow along with a faceted taxonomy separating artifact purpose, serialization, and metadata vocabulary.",
+     "quote": "It specifies a manual screening and extraction workflow and a faceted taxonomy that separates artifact purpose, serialization, and metadata vocabulary."
+    },
+    {
+     "text": "Combines taxonomy evaluation with comparative reuse tasks.",
+     "quote": "The proposed evaluation combines taxonomy assessment with comparative reuse tasks."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The project is currently only at the protocol stage, meaning no screening, synthesized findings, or measured improvements are available yet.",
+     "quote": "The work remains at the protocol stage; no completed screening, synthesized findings, or measured improvements are reported."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Link recommendations, explicit schemas, and identifiers to knowledge graph construction and future AI-assisted data workflows.",
+     "quote": "Explicit schemas, identifiers, and traceable recommendations connect the review to knowledge graph construction and future AI-assisted data workflows."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Knowledge graphs and AI-assisted data workflows.",
+     "quote": "knowledge graph construction and future AI-assisted data workflows."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:00:49Z",
+  "input_tokens": 245,
+  "output_tokens": 1582,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-cb8146f8866d",
+  "paper_id": "PAP-3b7f69eeddbe",
+  "relevance": "high",
+  "content_hash": "2daee4d8a0dc",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective of this paper is to introduce an AI framework combining deep-learning crop disease identification with automated treatment recommendations for lightweight deployment on mobile devices.",
+    "quote": "This paper presents an AI based framework that couples deep-learning disease detection from leaf images with a smart treatment recommendation system."
+   },
+   "problem": {
+    "text": "Identifying crop diseases accurately and in a timely manner is difficult because it relies heavily on scarce agricultural experts, putting crop yield and farmer income at risk.",
+    "quote": "Timely and accurate identification of crop diseases is essential for protecting yield and farmer income, yet it still depends on scarce expert scouting."
+   },
+   "methodology": [
+    {
+     "text": "A transfer-learned CNN model classifies crops and diseases, evaluates severity, and generates Grad-CAM heat maps for model interpretability.",
+     "quote": "A transfer learned convolutional neural network (CNN) classifies the crop and disease, estimates severity, and produces a Grad-CAM heat map so the decision can be inspected."
+    },
+    {
+     "text": "A rule-based knowledge base assigns organic, chemical, and preventive treatment recommendations based on the diagnosed disease and severity level.",
+     "quote": "The predicted disease and severity are then mapped by a rule based knowledge base to organic, chemical and preventive treatment advice."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The public PlantVillage dataset, which includes 38 crop–disease classes.",
+     "quote": "PlantVillage dataset of 38 crop–disease classes"
+    }
+   ],
+   "results": [
+    {
+     "text": "The framework achieved 98.9% accuracy and a 98.7% F1-score, surpassing ResNet-50 and MobileNetV2 baselines while remaining suitable for smartphone deployment.",
+     "quote": "The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Convolutional Neural Network (CNN)",
+     "quote": "convolutional neural network (CNN)"
+    },
+    {
+     "text": "Grad-CAM",
+     "quote": "Grad-CAM heat map"
+    },
+    {
+     "text": "Rule-based knowledge base",
+     "quote": "rule based knowledge base"
+    },
+    {
+     "text": "ResNet-50",
+     "quote": "ResNet-50"
+    },
+    {
+     "text": "MobileNetV2",
+     "quote": "MobileNetV2"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:01:12Z",
+  "input_tokens": 310,
+  "output_tokens": 1721,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-7b61ff2cc4ab",
+  "paper_id": "PAP-233f84566655",
+  "relevance": "low",
+  "content_hash": "a222b268fad5",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Examine the effectiveness of the Enhanced Reading Comprehension through Active Reading Strategy (ERCARS), focusing on its questioning dimension, to improve reading comprehension in Grade 10 students.",
+    "quote": "This study examined the effectiveness of the Enhanced Reading Comprehension through Active Reading Strategy (ERCARS), particularly its questioning dimension, in improving reading comprehension among Grade 10 students."
+   },
+   "problem": {
+    "text": "Struggling readers at the frustration level face challenges with reading comprehension.",
+    "quote": "ERCARS is a promising supplementary intervention for struggling readers."
+   },
+   "methodology": [
+    {
+     "text": "A one-group pretest-posttest study was conducted over 12 structured sessions involving teacher modeling, guided questioning, worksheets, and independent practice.",
+     "quote": "A one-group pretest–posttest design was employed involving 45 purposively selected frustration-level readers at Pagsabungan National High School, Mandaue City, Philippines, during School Year 2026–2027. The intervention consisted of 12 structured sessions incorporating teacher modeling, guided questioning, worksheets, and independent practice."
+    },
+    {
+     "text": "Data collected via reading inventories, worksheets, and surveys were analyzed using descriptive statistics, paired-samples t-tests, and thematic categorization.",
+     "quote": "Data were collected using the Philippine Informal Reading Inventory, ERCARS worksheets, and a student experience survey and analyzed through descriptive statistics, a paired-samples t-test, and thematic categorization."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Philippine Informal Reading Inventory",
+     "quote": "Philippine Informal Reading Inventory"
+    },
+    {
+     "text": "ERCARS worksheets",
+     "quote": "ERCARS worksheets"
+    },
+    {
+     "text": "Student experience survey",
+     "quote": "a student experience survey"
+    }
+   ],
+   "results": [
+    {
+     "text": "Mean reading comprehension scores increased significantly by 34 percentage points from 47% to 81%.",
+     "quote": "Results revealed that the mean reading comprehension score increased from 47% to 81%, representing a 34-percentage-point improvement."
+    },
+    {
+     "text": "Students reported positive overall experiences with guided instruction, comprehension, and questioning confidence.",
+     "quote": "Students reported positive experiences (M = 3.72), particularly regarding comprehension, guided instruction, and confidence in questioning."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Question formulation, vocabulary familiarity, and identification of key information remained challenging for students.",
+     "quote": "However, question formulation, identification of essential information, and unfamiliar vocabulary remained challenges."
+    },
+    {
+     "text": "The study design lacked a comparison group and had a limited sample size, restricting causality and generalizability.",
+     "quote": "The absence of a comparison group and the limited sample constrain causal attribution and generalizability."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Incorporate structured questioning techniques into general reading instruction with accessible resources and fading teacher prompts.",
+     "quote": "Integrating structured questioning into regular reading instruction, supported by accessible materials and gradually reduced teacher guidance, is recommended."
+    }
+   ],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:01:37Z",
+  "input_tokens": 491,
+  "output_tokens": 3086,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-55f26ff889ad",
+  "paper_id": "PAP-09de491f9a96",
+  "relevance": "high",
+  "content_hash": "e0bdba9e6846",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper proposes a review-oriented multi-modal framework for real-time continuous Indian Sign Language (ISL) recognition by integrating RGB video and human-pose features.",
+    "quote": "This paper presents a review-oriented multi-modal framework for real-time recognition of continuous ISL using complementary Red-Green-Blue (RGB) video and human-pose information."
+   },
+   "problem": {
+    "text": "Existing sign-language recognition methods often focus on isolated signs, whereas continuous signing involves fluid movements where meaning is dictated by sequence, timing, hand shape, body posture, and facial expressions.",
+    "quote": "recognising isolated signs is different from understanding continuous signing, where gestures flow naturally from one another and meaning depends on movement, timing, hand shape, facial expression, and body posture."
+   },
+   "methodology": [
+    {
+     "text": "The proposed framework utilizes a pipeline featuring video acquisition, frame processing, pose estimation, temporal feature extraction, sequence decoding, and text generation by combining RGB appearance details with body pose vectors.",
+     "quote": "The proposed approach discusses a pipeline involving video capture, frame preparation, pose estimation, temporal feature learning, sequence decoding, and readable text output."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The system faces practical constraints such as co-articulation, occlusion, variable lighting, camera quality, computational limits in real-time processing, annotation burden, dataset diversity, and inter-signer variability.",
+     "quote": "It also considers practical challenges including signer variation, co-articulation, occlusion, lighting, camera quality, dataset diversity, annotation effort, and real-time computational limits."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "The paper outlines an evaluation roadmap emphasizing sequence error, recognition quality, low latency, cross-signer robustness, and Deaf-community involvement.",
+     "quote": "The paper outlines an evaluation strategy based on recognition quality, sequence-level error, latency, and robustness across signers."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Red-Green-Blue (RGB) video processing and human-pose estimation.",
+     "quote": "complementary Red-Green-Blue (RGB) video and human-pose information."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:02:00Z",
+  "input_tokens": 423,
+  "output_tokens": 1774,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-cbe3d5f000b1",
+  "paper_id": "PAP-5d90c94c6d80",
+  "relevance": "medium",
+  "content_hash": "76296730e9d6",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Present an approach to phishing and smishing detection using text classification algorithms combined with TF-IDF and Gemini sentence embeddings.",
+    "quote": "This study presents an approach to phishing and smishing detection using text classification algorithms and two feature extraction techniques: term frequency–inverse document frequency (TF-IDF) and Gemini sentence embeddings."
+   },
+   "problem": {
+    "text": "Existing studies evaluate traditional features or semantic embeddings separately rather than providing a controlled comparison across feature representations, classifiers, and communication channels.",
+    "quote": "Unlike studies evaluating traditional features or semantic embeddings separately, this work provides a controlled comparison across feature representations, classifiers, and communication channels (email and SMS)."
+   },
+   "methodology": [
+    {
+     "text": "Comparison of text classification algorithms using TF-IDF and Gemini sentence embeddings on a dataset of 27,000 messages.",
+     "quote": "The research uses a curated, self-collected dataset of 27,000 messages, including 2,000 synthetic records to increase linguistic diversity."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A curated, self-collected dataset of 27,000 messages containing 2,000 synthetic records to enhance linguistic diversity.",
+     "quote": "curated, self-collected dataset of 27,000 messages, including 2,000 synthetic records to increase linguistic diversity"
+    }
+   ],
+   "results": [
+    {
+     "text": "Sentence embeddings outperformed TF-IDF overall, with SVC achieving 94.69% test accuracy, MLP achieving 92.70%, and KNN achieving 92.35%.",
+     "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
+    },
+    {
+     "text": "With TF-IDF, SVC achieved 97.85% training accuracy and 89.37% test accuracy, while MLP and SGD achieved 88.28% and 86.06% test accuracy respectively.",
+     "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap. Multilayer perceptron (MLP) and stochastic gradient descent classifiers achieved test accuracies of 88.28% and 86.06%, respectively."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "SVC with TF-IDF exhibited a generalization gap between training accuracy and test accuracy.",
+     "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap."
+    },
+    {
+     "text": "Decision tree classifier achieved lower performance, getting 78.04% test accuracy with TF-IDF and 64.04% with sentence embeddings.",
+     "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Term frequency–inverse document frequency (TF-IDF)",
+     "quote": "term frequency–inverse document frequency (TF-IDF)"
+    },
+    {
+     "text": "Gemini sentence embeddings",
+     "quote": "Gemini sentence embeddings"
+    },
+    {
+     "text": "Support Vector Classifier (SVC)",
+     "quote": "support vector classifier (SVC)"
+    },
+    {
+     "text": "Multilayer Perceptron (MLP)",
+     "quote": "Multilayer perceptron (MLP)"
+    },
+    {
+     "text": "Stochastic Gradient Descent (SGD)",
+     "quote": "stochastic gradient descent classifiers"
+    },
+    {
+     "text": "K-Nearest Neighbors (KNN)",
+     "quote": "K-nearest neighbors (KNN)"
+    },
+    {
+     "text": "Decision Tree Classifier",
+     "quote": "decision tree classifier"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:02:22Z",
+  "input_tokens": 443,
+  "output_tokens": 2494,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-8bc9a2796938",
+  "paper_id": "PAP-2661196f46de",
+  "relevance": "medium",
+  "content_hash": "833889ae4f92",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Categorize smishing messages correctly and deliver clear warnings to facilitate mobile cybersecurity decision-making.",
+    "quote": "The detection involves correctly categorizing the smishing message and delivering the warning clearly to facilitate mobile cybersecurity decision making."
+   },
+   "problem": {
+    "text": "Categorizing smishing messages and effectively delivering warnings to support user cybersecurity decisions.",
+    "quote": "The detection involves correctly categorizing the smishing message and delivering the warning clearly to facilitate mobile cybersecurity decision making."
+   },
+   "methodology": [
+    {
+     "text": "Evaluated an explainable machine-learning pipeline using multiple classifiers with word and character TF-IDF representations and structural attributes.",
+     "quote": "Multiple classifiers were used to assess word and character TF-IDF representations with structural attributes."
+    },
+    {
+     "text": "Cleaned the dataset by removing conflicting labels and repeated messages to obtain 5,797 training, validation, and test records.",
+     "quote": "After removing conflicting labels and repeated messages, the number of records to be used in the training, validation and test sets was 5,797."
+    },
+    {
+     "text": "Performed token-deletion analysis on 30 messages to assess explainability.",
+     "quote": "The mean maximum predicted-class probability reduction using token-deletion analysis for 30 messages was 0.0942, and four changes in classification occurred."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A public dataset of 5,971 legitimate, spam, and smishing messages.",
+     "quote": "a public dataset of 5,971 legitimate, spam and smishing messages."
+    }
+   ],
+   "results": [
+    {
+     "text": "The logistic regression model trained on text-only data achieved an accuracy of 97.36% and a macro average F1 score of 0.9156.",
+     "quote": "The logistic regression model trained with text-only data, selected by training cross-validation, had an accuracy of 97.36% and an F1 score of 0.9156 (macro average)."
+    },
+    {
+     "text": "With a warning threshold of 0.45, the smishing precision was 93.42% and recall was 89.87%.",
+     "quote": "When a warning threshold of 0.45 was used, precision and recall for smishing were 93.42% and 89.87% respectively."
+    },
+    {
+     "text": "Token-deletion analysis on 30 messages resulted in a mean maximum predicted-class probability reduction of 0.0942 and four classification changes.",
+     "quote": "The mean maximum predicted-class probability reduction using token-deletion analysis for 30 messages was 0.0942, and four changes in classification occurred."
+    },
+    {
+     "text": "The experimental setup yielded a median prediction latency of 1.22 milliseconds.",
+     "quote": "The experimental environment had a median prediction latency of 1.22 milliseconds."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Operational effectiveness and explanation usefulness require external validation, probability calibration, and SMS testing on smartphones.",
+     "quote": "for operational effectiveness and the usefulness of explanations, external validation, probability calibration, and SMS testing with smartphones are still required."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Perform external validation, probability calibration, and SMS testing with smartphones.",
+     "quote": "external validation, probability calibration, and SMS testing with smartphones are still required."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Logistic regression",
+     "quote": "logistic regression"
+    },
+    {
+     "text": "Word and character TF-IDF representations",
+     "quote": "word and character TF-IDF representations"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:02:51Z",
+  "input_tokens": 400,
+  "output_tokens": 3603,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-cb1a910dedc0",
+  "paper_id": "PAP-bab5290cfa36",
+  "relevance": "high",
+  "content_hash": "ec455cf795ae",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Develop a lightweight convolutional neural network (CNN) to classify potato leaves into healthy, early blight, and late blight categories.",
+    "quote": "This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight."
+   },
+   "problem": {
+    "text": "Potato production in Ethiopia is threatened by foliar diseases, specifically early blight and late blight.",
+    "quote": "Potato is an important food-security crop in Ethiopia, but its production is affected by foliar diseases, particularly early blight and late blight."
+   },
+   "methodology": [
+    {
+     "text": "Compared the proposed CNN with VGG16 and MobileNetV2 models regarding classification performance and computational efficiency.",
+     "quote": "The study also compares the proposed CNN with VGG16 and MobileNetV2 in terms of classification performance and computational efficiency."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "PlantVillage benchmark dataset comprising 2,215 images.",
+     "quote": "2,215 images from the PlantVillage dataset"
+    },
+    {
+     "text": "Independent field dataset of 247 images collected from potato farms in Banja, Awi Zone, Ethiopia.",
+     "quote": "independent field dataset containing 247 images collected from potato farms in Banja, Awi Zone, Ethiopia."
+    }
+   ],
+   "results": [
+    {
+     "text": "The model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy on PlantVillage, and 90.28% accuracy on the field dataset.",
+     "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+    },
+    {
+     "text": "The model consists of 446,787 trainable parameters, occupies 1.70 MB, and trains at an average of 5.58 seconds per epoch compared to 9.96s for VGG16 and 7.68s for MobileNetV2.",
+     "quote": "The proposed model contains 446,787 trainable parameters, occupies approximately 1.70 MB, and requires an average of 5.58 seconds per training epoch in the reported experimental setup, compared with 9.96 seconds for VGG16 and 7.68 seconds for MobileNetV2."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Convolutional Neural Network (CNN)",
+     "quote": "convolutional neural network (CNN)"
+    },
+    {
+     "text": "VGG16",
+     "quote": "VGG16"
+    },
+    {
+     "text": "MobileNetV2",
+     "quote": "MobileNetV2"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:03:35Z",
+  "input_tokens": 426,
+  "output_tokens": 2513,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-a12011dfabed",
+  "paper_id": "PAP-905ae84012b6",
+  "relevance": "low",
+  "content_hash": "003351806af8",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective is to enable stable, high-throughput serverless LLM inference by regulating request admission at the token level.",
+    "quote": "To address this, we propose Token Window Pacing (TWP), a closed-loop scheduling framework that leverages runtime feedback from ITL, queue depth, and workload characteristics to regulate request admission at the token level instead of the batch level."
+   },
+   "problem": {
+    "text": "Existing approaches optimize time to first token but overlook inter-token latency, leading to increased latency when new request prefills disrupt ongoing decode stages.",
+    "quote": "However, existing approaches primarily optimize time to first token (TTFT) while overlooking inter-token latency (ITL), a key determinant of user experience during response generation."
+   },
+   "methodology": [
+    {
+     "text": "Token Window Pacing (TWP) uses runtime feedback from ITL, queue depth, and workload characteristics to adjust a self-regulating token window and applies chunk-based prefill.",
+     "quote": "TWP dynamically adjusts a selfregulating token window and incorporates chunk-based prefill to minimize interference from incoming requests."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Realistic serverless workloads.",
+     "quote": "realistic serverless workloads"
+    }
+   ],
+   "results": [
+    {
+     "text": "TWP delivers stable TTFT, lowers P99 tail latency, minimizes ITL variation, and improves throughput by up to 45% compared to ServerlessLLM and 58% compared to conventional schedulers.",
+     "quote": "Experiments on realistic serverless workloads show that TWP delivers stable TTFT, significantly reduces latency spikes, lowers P99 tail latency, minimizes ITL variation, and improves throughput by up to 45% over ServerlessLLM and 58% over conventional schedulers."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Token Window Pacing (TWP)",
+     "quote": "Token Window Pacing (TWP)"
+    },
+    {
+     "text": "ServerlessLLM",
+     "quote": "ServerlessLLM"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:03:51Z",
+  "input_tokens": 387,
+  "output_tokens": 1842,
+  "first_seen": "2026-12-05"
  }
 ]

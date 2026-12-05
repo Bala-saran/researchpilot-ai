@@ -1,1 +1,147 @@
-[]
+[
+ {
+  "id": "crop-advisory",
+  "name": "Pest and disease triage for smallholder farms",
+  "papers_compared": [
+   "PAP-3b7f69eeddbe",
+   "PAP-a58182ad4291",
+   "PAP-bab5290cfa36"
+  ],
+  "recurring_limitations": [
+   {
+    "summary": "Heavy reliance on the PlantVillage dataset across studies, which does not reflect the operational challenges of real-world smallholder farm environments.",
+    "evidence": [
+     {
+      "paper_id": "PAP-3b7f69eeddbe",
+      "quote": "PlantVillage dataset of 38 crop–disease classes"
+     },
+     {
+      "paper_id": "PAP-a58182ad4291",
+      "quote": "PlantVillage"
+     },
+     {
+      "paper_id": "PAP-bab5290cfa36",
+      "quote": "2,215 images from the PlantVillage dataset"
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "Conflicting performance reports on the MobileNetV2 baseline when evaluated on the 38-class PlantVillage dataset.",
+    "evidence": [
+     {
+      "paper_id": "PAP-3b7f69eeddbe",
+      "quote": "The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference."
+     },
+     {
+      "paper_id": "PAP-a58182ad4291",
+      "quote": "A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes."
+     }
+    ]
+   }
+  ],
+  "dataset_coverage": {
+   "The public PlantVillage dataset, which includes 38 crop–disease classes.": [
+    "PAP-3b7f69eeddbe"
+   ],
+   "PlantVillage dataset": [
+    "PAP-a58182ad4291"
+   ],
+   "PlantVillage benchmark dataset comprising 2,215 images.": [
+    "PAP-bab5290cfa36"
+   ],
+   "Independent field dataset of 247 images collected from potato farms in Banja, Awi Zone, Ethiopia.": [
+    "PAP-bab5290cfa36"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:04:20Z"
+ },
+ {
+  "id": "phishing",
+  "name": "Scam message detection for first-time digital users",
+  "papers_compared": [
+   "PAP-39e8e4d87f5a",
+   "PAP-5d90c94c6d80",
+   "PAP-2661196f46de"
+  ],
+  "recurring_limitations": [
+   {
+    "summary": "Tree-based models consistently demonstrate reduced performance and stability compared to other classifiers across both TF-IDF and sentence embedding feature representations.",
+    "evidence": [
+     {
+      "paper_id": "PAP-39e8e4d87f5a",
+      "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+     },
+     {
+      "paper_id": "PAP-5d90c94c6d80",
+      "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "Discrepancy in reported accuracy metrics for K-Nearest Neighbors (KNN) when evaluated using sentence embeddings.",
+    "evidence": [
+     {
+      "paper_id": "PAP-39e8e4d87f5a",
+      "quote": "Sentence embeddings, which capture deeper semantic context and linguistic nuance, yielded consistently superior results across all classifiers, with the Support Vector Classifier achieving 94.69% test accuracy and the tuned Multilayer Perceptron reaching 92.70%. The K-Nearest Neighbors classifier followed closely at 90.27%."
+     },
+     {
+      "paper_id": "PAP-5d90c94c6d80",
+      "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
+     }
+    ]
+   },
+   {
+    "summary": "Conflicting reported test accuracies for Decision Tree classifiers across feature extraction methods.",
+    "evidence": [
+     {
+      "paper_id": "PAP-39e8e4d87f5a",
+      "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+     },
+     {
+      "paper_id": "PAP-5d90c94c6d80",
+      "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+     }
+    ]
+   }
+  ],
+  "dataset_coverage": {
+   "A dataset of 27,000 annotated messages from Indian cyber cell sources combined with 2,000 synthetically generated records.": [
+    "PAP-39e8e4d87f5a"
+   ],
+   "A curated, self-collected dataset of 27,000 messages containing 2,000 synthetic records to enhance linguistic diversity.": [
+    "PAP-5d90c94c6d80"
+   ],
+   "A public dataset of 5,971 legitimate, spam, and smishing messages.": [
+    "PAP-2661196f46de"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:04:44Z"
+ },
+ {
+  "id": "open-data-quality",
+  "name": "Quality problems in public open data",
+  "papers_compared": [
+   "PAP-f31f52b43e29",
+   "PAP-a366b7b1724f",
+   "PAP-d277cc6c4c29"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "Commissioned research projects retrieved from the Government Research Bulletin.": [
+    "PAP-f31f52b43e29"
+   ],
+   "Open Government Data quality ratings from Taiwan.": [
+    "PAP-f31f52b43e29"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T14:05:05Z"
+ }
+]

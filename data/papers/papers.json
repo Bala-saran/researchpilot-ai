@@ -36,7 +36,87 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:21:19Z"
+   "checked_at": "2026-12-05T13:59:29Z"
+  }
+ },
+ {
+  "title": "Best Practices for Publishing Tabular Open Government Data: A Systematic Review Protocol",
+  "authors": [
+   "Florian Hahn"
+  ],
+  "publication_date": "2026-11-30",
+  "abstract": "Open government data portals need publication guidance that connects tabular distributions, accompanying metadata, and evidence of reuse. This contribution proposes a systematic review of practices for selecting, documenting, validating, and providing access to tabular public-sector data. It specifies a manual screening and extraction workflow and a faceted taxonomy that separates artifact purpose, serialization, and metadata vocabulary. The proposed evaluation combines taxonomy assessment with comparative reuse tasks. Explicit schemas, identifiers, and traceable recommendations connect the review to knowledge graph construction and future AI-assisted data workflows. The work remains at the protocol stage; no completed screening, synthesized findings, or measured improvements are reported.",
+  "doi": "10.52825/ocp.v12i.3632",
+  "url": "https://doi.org/10.52825/ocp.v12i.3632",
+  "venue": "Open Conference Proceedings",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a366b7b1724f",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:40Z"
+  }
+ },
+ {
+  "title": "An AI-Based Framework for Crop Disease Detection and Smart Treatment Recommendation System",
+  "authors": [
+   "Rutuja sambhaji Pawar",
+   "Pratiksha Gaikwad",
+   "Mrs.Sapna Sharma Mam"
+  ],
+  "publication_date": "2026-11-27",
+  "abstract": "Timely and accurate identification of crop diseases is essential for protecting yield and farmer income, yet it still depends on scarce expert scouting. This paper presents an AI based framework that couples deep-learning disease detection from leaf images with a smart treatment recommendation system. A transfer learned convolutional neural network (CNN) classifies the crop and disease, estimates severity, and produces a Grad-CAM heat map so the decision can be inspected. The predicted disease and severity are then mapped by a rule based knowledge base to organic, chemical and preventive treatment advice. The system is trained and evaluated on the public PlantVillage dataset of 38 crop–disease classes and is designed for lightweight deployment on smartphones. The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference.",
+  "doi": "10.5281/zenodo.24587794",
+  "url": "https://doi.org/10.5281/zenodo.24587794",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3b7f69eeddbe",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an AI based framework that couples deep-learning disease detection from leaf images with a smart treatment recommendation system.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:58:49Z"
   }
  },
  {
@@ -124,6 +204,83 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "Effectiveness of Enhanced Reading Comprehension Through Active Reading Strategy (ERCARS) for Reading Comprehension among Grade 10 Students",
+  "authors": [
+   "Cheryl V. Denuro"
+  ],
+  "publication_date": "2026-11-25",
+  "abstract": "This study examined the effectiveness of the Enhanced Reading Comprehension through Active Reading Strategy (ERCARS), particularly its questioning dimension, in improving reading comprehension among Grade 10 students. A one-group pretest–posttest design was employed involving 45 purposively selected frustration-level readers at Pagsabungan National High School, Mandaue City, Philippines, during School Year 2026–2027. The intervention consisted of 12 structured sessions incorporating teacher modeling, guided questioning, worksheets, and independent practice. Data were collected using the Philippine Informal Reading Inventory, ERCARS worksheets, and a student experience survey and analyzed through descriptive statistics, a paired-samples t-test, and thematic categorization. Results revealed that the mean reading comprehension score increased from 47% to 81%, representing a 34-percentage-point improvement. The difference was statistically significant (t = 7.65, p < 0.001). Students reported positive experiences (M = 3.72), particularly regarding comprehension, guided instruction, and confidence in questioning. However, question formulation, identification of essential information, and unfamiliar vocabulary remained challenges. The study concludes that ERCARS is a promising supplementary intervention for struggling readers. Integrating structured questioning into regular reading instruction, supported by accessible materials and gradually reduced teacher guidance, is recommended. The absence of a comparison group and the limited sample constrain causal attribution and generalizability. The study provides an empirical basis for developing responsive reading instructional materials and strengthening school-based literacy interventions. It supports Sustainable Development Goal 4 (Quality Education), particularly Targets 4.1 and 4.6, and promotes educational sustainability through equitable literacy support, reusable instructional resources, and independent learning.",
+  "doi": "10.65339/ijggsd.v1.i1.122",
+  "url": "https://doi.org/10.65339/ijggsd.v1.i1.122",
+  "venue": "International Journal of Global Goals and Sustainable Development",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-233f84566655",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examined the effectiveness of the Enhanced Reading Comprehension through Active Reading Strategy (ERCARS), particularly its questioning dimension, in improving reading comprehension among Grade 10 students.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:10Z"
+  }
+ },
+ {
+  "title": "Toward Real-Time Recognition of Continuous Indian Sign Language: A Multi-Modal Approach Using RGB and Pose",
+  "authors": [
+   "Kakade Yashpal Jagannath, Prof. Y. G. Suryawanshi",
+   "Dr. H. B. Jadhav"
+  ],
+  "publication_date": "2026-11-22",
+  "abstract": "Indian Sign Language (ISL) is an important means of communication for many Deaf and hard-of-hearing people in India. Although sign-language recognition has advanced through computer vision and machine learning, recognising isolated signs is different from understanding continuous signing, where gestures flow naturally from one another and meaning depends on movement, timing, hand shape, facial expression, and body posture. This paper presents a review-oriented multi-modal framework for real-time recognition of continuous ISL using complementary Red-Green-Blue (RGB) video and human-pose information. RGB frames retain visual details such as hand appearance, clothing-independent context, and facial cues, while pose representations describe the movement and spatial relationships of the hands, arms, shoulders, and upper body. The proposed approach discusses a pipeline involving video capture, frame preparation, pose estimation, temporal feature learning, sequence decoding, and readable text output. It also considers practical challenges including signer variation, co-articulation, occlusion, lighting, camera quality, dataset diversity, annotation effort, and real-time computational limits. The central idea is that combining visual appearance with structured pose information may provide a more informative representation than relying on either modality alone. The paper outlines an evaluation strategy based on recognition quality, sequence-level error, latency, and robustness across signers. It emphasises that an accessible ISL recognition system should be developed with Deaf-community participation and should support communication rather than claim to replace interpreters or human interaction",
+  "doi": "10.48175/ijarsct-40973",
+  "url": "https://doi.org/10.48175/ijarsct-40973",
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-09de491f9a96",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a review-oriented multi-modal framework for real-time recognition of continuous ISL using complementary Red-Green-Blue (RGB) video and human-pose information.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:19Z"
   }
  },
  {
@@ -458,6 +615,45 @@
   }
  },
  {
+  "title": "Associations Among Reading-Log-Based Digital Reading Frequency, Academic Orientation, and EFL Students’ Reading Comprehension",
+  "authors": [
+   "Julia Wafiq Azizah",
+   "Munir Munir",
+   "Auliyanti Sahril Nurfadhilah"
+  ],
+  "publication_date": "2026-10-12",
+  "abstract": "Frequent access to digital texts does not reveal how often EFL students sustain English reading or whether their reading serves academic purposes. This study examined two reading-log indicators of Digital Reading Frequency (DRF) and Academic Digital Reading Orientation (ADRO) in relation to Reading Comprehension (RC) among EFL students. Using a quantitative correlational design, 116 of 122 initial participants were retained after recording at least three valid English digital reading sessions during a four-week self-reported log; a valid session lasted at least 10 minutes. ADRO was calculated as each student’s proportion of valid sessions classified as academically oriented based on text type, stated reading purpose, and title or brief description. RC was measured using a researcher-developed 30-item test that was pilot-tested with 37 students outside the main sample and showed high reliability (α = .923). Descriptive statistics, Spearman’s rho, and multiple linear regression were used. Students recorded a mean of 6.50 valid sessions over four weeks, while the mean student-level ADRO score was .3794. DRF (ρ = .455, p < .001) and ADRO (ρ = .377, p < .001) were both positively associated with RC. The regression model explained 35.4% of the observed variance (R² = .354), with both DRF (β = .430, p < .001) and ADRO (β = .392, p < .001) remaining independently significant. These relationships are associative rather than causal. The findings suggest that both regular English digital reading and academically purposeful text selection may deserve instructional attention, but neither should be interpreted as a tested intervention.",
+  "doi": "10.33394/jollt.v14i4.21602",
+  "url": "https://doi.org/10.33394/jollt.v14i4.21602",
+  "venue": "Journal of Languages and Language Teaching",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3842dc7275c9",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examined two reading-log indicators of Digital Reading Frequency (DRF) and Academic Digital Reading Orientation (ADRO) in relation to Reading Comprehension (RC) among EFL students.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:57Z"
+  }
+ },
+ {
   "title": "Assessing the Impact of Quality-by-Design on Knowledge Graph Construction from Open Government Data",
   "authors": [
    "Roxana Martínez"
@@ -491,7 +687,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:29Z"
+   "checked_at": "2026-12-05T13:59:31Z"
   }
  },
  {
@@ -615,7 +811,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:37Z"
+   "checked_at": "2026-12-05T13:59:32Z"
   }
  },
  {
@@ -785,6 +981,46 @@
   }
  },
  {
+  "title": "THE EFFECT OF A DRAMA-BASED READING SUPPORT PROGRAM ON THE READING COMPREHENSION, MOTIVATION, AND ATTITUDES OF STUDENTS WITH READING DIFFICULTIES",
+  "authors": [
+   "Burak Cesur",
+   "Zeki Özen"
+  ],
+  "publication_date": "2026-08-30",
+  "abstract": "Difficulties in reading present a multifaceted challenge that affects not only students’ achievement but also their affective growth. This research focuses on evaluating the effect of the Drama-Based Reading Support Program (DBRSP), which possesses a multicomponent structure and was developed for primary school students with reading difficulties. To assess the intervention, a quantitative research approach was utilized, specifically adopting a single-group pre-experimental design with pre- and post-test measures. The study group consists of 8 fourth-grade primary school students who do not have any intellectual disabilities or diagnoses but experience reading difficulties, determined by criterion sampling. The Informal Reading Inventory, Reading Motivation Scale, and Reading Attitude Scale were used for data collection. During the implementation process, a 32-hour (8-week) intervention program integrating drama techniques with reading strategies was applied. Data analysis was performed using the Wilcoxon Signed-Rank Test. The research findings revealed that the DBRSP implementation significantly increased the students’ reading comprehension skills and reading motivation levels. Conversely, it was determined that the program did not create a statistically significant difference in the students’ attitudes toward reading in the short term. Consequently, these preliminary findings suggest that drama-based activities may serve as a promising intervention tool supporting both the cognitive and motivational development of students with reading difficulties by transforming the reading process from a mechanical act into an experiential one; however, given the single-group design and limited sample size, these results should be interpreted as exploratory, and further research is needed before broader generalizability can be claimed. Keywords: creative drama, intervention program, reading comprehension, reading difficulty, reading motivation",
+  "doi": "10.33225/pec/26.84.565",
+  "url": "https://doi.org/10.33225/pec/26.84.565",
+  "venue": "Problems of Education in the 21st Century",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d681c6a8812d",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research focuses on evaluating the effect of the Drama-Based Reading Support Program (DBRSP), which possesses a multicomponent structure and was developed for primary school students with reading difficulties.",
+  "methodology": [],
+  "limitations": [
+   "Consequently, these preliminary findings suggest that drama-based activities may serve as a promising intervention tool supporting both the cognitive and motivational development of students with reading difficulties by transforming the reading process from a mechanical act into an experiential one; however, given the single-group design and limited sample size, these results should be interpreted as exploratory, and further research is needed before broader generalizability can be claimed."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:02Z"
+  }
+ },
+ {
   "title": "Characterizing Agentic Flooding of Government Services",
   "authors": [
    "Chris Schmitz",
@@ -930,7 +1166,8 @@
    "open-data-quality"
   ],
   "sources": [
-   "Crossref"
+   "Crossref",
+   "Semantic Scholar"
   ],
   "arxiv_id": "",
   "id": "PAP-efb674cb3fe2",
@@ -950,6 +1187,43 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:31Z"
+  }
+ },
+ {
+  "title": "Multilingual Smishing Detection for Indian Dialects",
+  "authors": [
+   "Rishikesh Dhanavde"
+  ],
+  "publication_date": "2026-07-02",
+  "abstract": "The rapid increase of using mobile phones for communication with people has led us to a rapidly growing threat from SMS phishing (smishing), but the current framework system for detecting these threats are mainly focused on English databases. This shows a very dangerous security gap in the Indian context, where a very huge diversity of languages and presence of code-mixed hybrid languages, like Hinglish, make it very unique technical problems for normal security frameworks. Most Indian languages go through a “serious resource poverty” for digital content and security-specific databases, leaving millions of users vulnerable to localized fraud. To face these challenges, this study proposes a robust multilingual smishing detection system targeting Indian languages. We used a crowdsourced SMS dataset, expanded to include regional dialect variations and malicious patterns often missing from standard systems. The methodology integrates advanced preprocessing techniques, such as unified transliteration and subword segmentation, to effectively handle romanised scripts and noisy, short-form wordings, which are typical for Indian mobile conversations.",
+  "doi": "10.5281/zenodo.21290646",
+  "url": "https://doi.org/10.5281/zenodo.21290646",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2125ac3497e1",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To face these challenges, this study proposes a robust multilingual smishing detection system targeting Indian languages.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:59:23Z"
   }
  },
  {
@@ -990,6 +1264,93 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Data Quality Assessment and Improvement Using KNN Imputation and Its Impact on Machine Learning Classification Performance",
+  "authors": [
+   "Bambang Widoyono",
+   "Ristu Saptono",
+   "Arif Rohmadi",
+   "A. Syaifuddin",
+   "Brilyan Hendrasuryawan"
+  ],
+  "publication_date": "2026-07-01",
+  "abstract": "The Air Pollution Standards Index (ISPU), published as Open Government Data (OGD) through satudata.jakarta.go.id, has been widely used in machine learning (ML) research. However, no previous research has quantitatively assessed its data quality or examined its impact on ML performance. Our research presents the first multidimensional Data Quality (DQ) report for the Jakarta ISPU dataset and proposes a Data Quality Assessment and Improvement (DQAI) workflow to evaluate completeness and consistency, compare KNN and mean imputation methods, and identify the most influential predictive features. Our assessment of 9,691 data sets from five Air Quality Monitoring Stations in Jakarta from 2019 to 2025 shows missing values in particulate matter parameters, with PM2.5 showing the highest missing rate at 24.32%, followed by PM10 at 6.24%. Consistency analysis reveals a high correlation between PM2.5 and MAX at 0.964. The KNN and Mean imputation methods removed all 3,053 missing rows, achieving 100% completeness. Our results with the KNN Imputation method significantly improved the performance of the Random Forest classifier, increasing F1-Macro by 13.05% from 0.8670 to 0.9971, as confirmed by the Wilcoxon test. Analysis with SHAP revealed that pollution_max (35.74%) was the most influential feature, followed by PM2.5 (18.73%) and pollution_mean (15.07%). This research supports SDG 3 by improving the reliability of air pollution data for health risk monitoring and SDG 11 by enabling data-driven urban air quality management.",
+  "doi": "10.1109/icera72709.2026.11666763",
+  "url": "https://www.semanticscholar.org/paper/b11a6dc1a90ffff84e12eedc2f3a612d49b1baa3",
+  "venue": "2026 5th International Conference on Electronics Representation and Algorithm (ICERA)",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b2e7bb48ece3",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research supports SDG 3 by improving the reliability of air pollution data for health risk monitoring and SDG 11 by enabling data-driven urban air quality management.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:41Z"
+  }
+ },
+ {
+  "title": "Deep Learning Driven Video-Based Recognition of Indian Sign Language for Assistive Communication",
+  "authors": [
+   "Soumya N G",
+   "Y Vidya",
+   "Anupama M",
+   "M L Vanishree",
+   "Savitha T",
+   "Meenakshi S J"
+  ],
+  "publication_date": "2026-07-01",
+  "abstract": "Sign language is the primary communication channel for a large share of the deaf and hard-of-hearing community, yet automatic recognition of Indian Sign Language (ISL) lags well behind its American counterpart, largely because public video corpora and video-native recognition models remain scarce. This paper addresses both gaps. We release VISL-PICT, a controlled multi-signer ISL video corpus of 42 word classes recorded from six volunteers across three camera viewpoints, and we build a recognition model on the Video Vision Transformer (ViViT), whose tubelet embeddings and multi-head self-attention reason jointly over space and time rather than frame by frame. Ground-truth labels are used only for evaluation. The tuned ten-layer, ten-head configuration reaches 96.69 percent top-1 and 99.55 percent top-5 validation accuracy, and it outperforms convolutional, recurrent, and detection-based baselines by at least 3.3 percentage points. Beyond headline accuracy we report Wilson confidence intervals, a McNemar significance test against the strongest baseline, per-class behaviour, and a full parameter, floating-point, and latency budget, and we state the generalization limits imposed by the corpus scale. The study offers both a reusable ISL benchmark and evidence that video-native transformers are a strong fit for dynamic sign recognition.",
+  "doi": "10.1109/icaims70921.2026.11766654",
+  "url": "https://doi.org/10.1109/icaims70921.2026.11766654",
+  "venue": "",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5cb7e9a04949",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper addresses both gaps.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:13Z"
   }
  },
  {
@@ -1108,7 +1469,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:27Z"
+   "checked_at": "2026-12-05T13:59:30Z"
   }
  },
  {
@@ -1257,7 +1618,8 @@
    "sign-access"
   ],
   "sources": [
-   "Crossref"
+   "Crossref",
+   "OpenAlex"
   ],
   "arxiv_id": "",
   "id": "PAP-9e9423b31bd5",
@@ -1280,6 +1642,89 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:46Z"
+  }
+ },
+ {
+  "title": "Investigating reading habits and their impact on reading performance among Indian undergraduate students",
+  "authors": [
+   "Komal Kumar Napa",
+   "Rajkumar Govindarajan",
+   "Sathya Subramanian",
+   "Senthil Murugan Janakiraman",
+   "Nageswari Devana",
+   "Billa Manindhar"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "This study investigates the reading habits, genre preferences, and reading behaviors of undergraduate students and examines how these factors influence their reading performance. A total of 342 responses were directly collected from students through a structured questionnaire. Descriptive statistics revealed strong inclinations toward analytical genres such as mystery/thriller, science fiction, and true crime, while newspaper reading frequency remained low. Hypothesis testing showed no significant differences in reading scores across gender or academic departments. A significant positive correlation emerged between daily reading duration and newspaper reading frequency. Most notably, students who preferred analytical genres demonstrated significantly higher reading scores (Cohen’s d=1.36). Regression analysis further confirmed genre preference as the strongest predictor of reading performance. These findings highlight the importance of genre engagement and daily reading routines in enhancing reading comprehension and literacy development. The study offers meaningful implications for educators, curriculum designers, and reading intervention programs.",
+  "doi": "10.11591/ijere.v15i3.38490",
+  "url": "https://doi.org/10.11591/ijere.v15i3.38490",
+  "venue": "International Journal of Evaluation and Research in Education (IJERE)",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ddb2f1daca88",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates the reading habits, genre preferences, and reading behaviors of undergraduate students and examines how these factors influence their reading performance.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:56Z"
+  }
+ },
+ {
+  "title": "Differences in EAP Versus EGP Reading Comprehension in ESP Students",
+  "authors": [
+   "Zaynitdinova Nafosat Abdunaimovna"
+  ],
+  "publication_date": "2026-05-31",
+  "abstract": "Language acquisition is an integral part of academic achievement, as it promotes communication, enhances content comprehensibility, and develops language skills. Throughout this academic process, students are required to be actively involved in language learning to meet the growing competencies of psychology and pedagogy education. Reading comprehension in academic reading and general reading is considered one of the essential factors for future progress in education. This paper focuses on how first-year psychology and pedagogy students acquire both academic and general reading comprehension through their learning stages. Several factors, such as student background knowledge, interests, and language skills, are related to the comprehension of the material they are encountering in academic studies. A study was conducted at Vatan University in Tashkent with first-year psychology and pedagogy students to identify the difficulties in reading comprehension, both in EAP (English for Academic Purposes) and EGP (English for General Purposes). Data was collected through a student survey, and the quantitative data were analysed using descriptive statistics. The data analysis revealed an engagement of reading comprehension skills, elevating the overall reading competency.",
+  "doi": "10.37547/ajsshr/volume06issue05-29",
+  "url": "https://doi.org/10.37547/ajsshr/volume06issue05-29",
+  "venue": "American Journal Of Social Sciences And Humanity Research",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1a1673eb50c7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper focuses on how first-year psychology and pedagogy students acquire both academic and general reading comprehension through their learning stages.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:03Z"
   }
  },
  {
@@ -1413,6 +1858,90 @@
   }
  },
  {
+  "title": "Air Quality Assessment and AQI Prediction Using Machine Learning: A Comparative Study of Major Indian Cities",
+  "authors": [
+   "Swati Joshi",
+   "K. Sapkal",
+   "Yogendra Wadkar",
+   "Rupesh Gosavi"
+  ],
+  "publication_date": "2026-04-27",
+  "abstract": "Abstract Air pollution remains one of the most critical environmental and public health challenges in India, particularly in rapidly urbanizing regions. This study presents a comprehensive assessment of air quality by integrating a machine learning–based prediction framework with a detailed one-year comparative analysis of four major metropolitan cities—Pune, Mumbai, Bengaluru, and Delhi—for the year 2024. Publicly available air quality data from the Government Open Data (OGD) platform were processed and transformed into a structured dataset. The Air Quality Index (AQI) was computed using the official Central Pollution Control Board (CPCB) National Air Quality Index (NAQI) methodology. Two supervised machine learning models, Linear Regression and Random Forest, were applied to predict AQI values and evaluate model performance. The results indicate that Random Forest significantly outperforms Linear Regression, demonstrating a stronger ability to capture nonlinear relationships among pollutants. Feature importance analysis highlights PM2.5, CO, and PM10 as the most influential contributors to AQI. In addition, city-level statistical analysis reveals substantial regional disparities, with Delhi consistently experiencing higher pollution levels, while Bengaluru maintains relatively stable air quality. Seasonal trend analysis further shows that AQI peaks during winter due to unfavourable meteorological conditions and decreases during the monsoon season due to natural atmospheric cleansing. Comparative analysis across cities emphasizes the role of geography, emission sources, and climate in shaping air quality patterns. Overall, this study demonstrates the effectiveness of combining open environmental data, standardized AQI computation, and machine learning techniques to support transparent air quality assessment and data-driven environmental decision-making in India. Keywords: Air Quality Index, Air Pollution Forecasting, Machine Learning, Predictive Modeling, Random Forest, Linear Regression.",
+  "doi": "10.55041/ijsrem61569",
+  "url": "https://www.semanticscholar.org/paper/18e9d611fd4e6ddeb8fa52b1efef522703267664",
+  "venue": "INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-aa3da3e7c4f5",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents a comprehensive assessment of air quality by integrating a machine learning–based prediction framework with a detailed one-year comparative analysis of four major metropolitan cities—Pune, Mumbai, Bengaluru, and Delhi—for the year 2024.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:41Z"
+  }
+ },
+ {
+  "title": "AGRIGUARD: A Mobile Application for AI-Powered Crop Disease Detection and Personalized Advisory",
+  "authors": [
+   "G. Sharmila",
+   "Gopika KD",
+   "Dhanapandi A",
+   "Dinesh Kumar S"
+  ],
+  "publication_date": "2026-04-24",
+  "abstract": "In Agriculture, crop diseases are the main reasons for reduced productivity and financial loss for farmers. Disease detection at early stage is important so that farmers can take proper actions to prevent it. In this project, we developed an AI-based mobile application called AgriGuard, to identify crop diseases automatically. Our system uses CNN model known as Convolutional Neural Network to analyze plant leaves images that are captured using a smartphone. This trained model predicts the type of diseases and provides suitable suggestions related to treatment to help farmers make quick decisions. This model is optimized to reduce time processing and improve performance. Our model allows farmers to get instant results directly in the field. This developed approach provides accurate predictions making it practical for real-time agricultural use.",
+  "doi": "10.64388/irev9i10-1716746",
+  "url": "https://doi.org/10.64388/irev9i10-1716746",
+  "venue": "Iconic Research and Engineering Journals",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7c4040b60314",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this project, we developed an AI-based mobile application called AgriGuard, to identify crop diseases automatically.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:48Z"
+  }
+ },
+ {
   "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
   "authors": [
    "Hidayatul Fadliah",
@@ -1455,6 +1984,45 @@
   }
  },
  {
+  "title": "ROLE OF METACOGNITIVE READING STRATEGIES IN ENHANCING THE READING COMPREHENSION OF STUDENTS AT TERTIARY LEVEL IN ESL CONTEXT",
+  "authors": [
+   "Sridhar Maisa Ananda K.D"
+  ],
+  "publication_date": "2026-04-21",
+  "abstract": "The systemic review of this research demonstrates that metacognitive reading strategies can enhance learning outcomes for ESL students. The systematic review identifies three types of metacognitive reading strategies: planning (previewing and setting goals), monitoring (self-checking and problem-solving) and evaluating (reflecting on and summarizing what was read). Although globally, ESL students have some moderate level of understanding and application of these strategies, it appears that the most commonly utilized strategies by these students are monitoring (self-checking) and problem-solving; these strategies have a variable correlation to reading comprehension achievement (average score). Of the Indian studies examined, there were gender differences and discipline-specifically gaps of use of metacognitive reading strategies, particularly for undergraduate Commerce (B.Com) students, indicating the need for explicit instruction of reading strategies. Monitoring was found to be the most significant predictor, followed by Planning and Evaluation as support strategies. Based on the findings of this systemic review, there is an urgent need to develop a metacognitive reading strategy curriculum and conduct more longitudinal, localized research in India to help the Indian ESL population become more independent readers.",
+  "doi": "10.5281/zenodo.19686083",
+  "url": "https://doi.org/10.5281/zenodo.19686083",
+  "venue": "Research",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8c7ea7006e89",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "The systemic review of this research demonstrates that metacognitive reading strategies can enhance learning outcomes for ESL students.",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:58:54Z"
+  }
+ },
+ {
   "title": "Open Government Data and Urban Air Quality: Evidence from the Staggered Rollout of Provincial and City Platforms in China",
   "authors": [
    "Yong Shi",
@@ -1493,6 +2061,85 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "The Effectiveness of Extensive Reading on Students' Reading Comprehension Achievement as Observed from Students' Motivation",
+  "authors": [
+   "Sarwo Edy"
+  ],
+  "publication_date": "2026-04-17",
+  "abstract": "The study investagates if the extensive reading activity is effective in improving students’ reading comprehension achievement and if there is any interaction between the extensive reading and the students’ reading motivation.This study employs a quasi-factorial design with a pretest and posttest non-equivalence group design. The subjects of the study were the second semester students of STAIN Curup, Bengkulu in academic year 2011-2012. Students’ reading comprehension achievement was measured by an objective test in the form of multiple choices; students’ reading motivation was profiled and classified by a reading motivation questionnaire. In analyzing the data collected, the re- search used Multivariate Analysis of Covariance. This research reveals the following findings. (1) The students taught by the extensive reading activity showed higher scores than those taught by conventional way. (2) There is no interaction between students’ motivation and extensive reading.",
+  "doi": "10.17977/2442-3890.1255",
+  "url": "https://doi.org/10.17977/2442-3890.1255",
+  "venue": "Jurnal Pendidikan Humaniora",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-411aaaf7a775",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "The study investagates if the extensive reading activity is effective in improving students’ reading comprehension achievement and if there is any interaction between the extensive reading and the students’ reading motivation.This study employs a quasi-factorial design with a pretest and posttest non-equivalence group design.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:09Z"
+  }
+ },
+ {
+  "title": "Improving Students Reading Comprehension Ability Through Integrated Thematic Learning With School Literacy Movement Support",
+  "authors": [
+   "Ryan Dwi Puspita",
+   "Dadang Sunendar",
+   "Bachrudin Musthafa",
+   "Rully Agung"
+  ],
+  "publication_date": "2026-04-16",
+  "abstract": "PISA's findings reported that Indonesian elementary school students (IESS) achieved their average reading comprehension ability which were below the standard set by OECD. This research proposed school literacy movement (SLM) as an apparatus to cultivate IESS reading and writing skill habit. This study applied quasi-experimental method with employed sample of 126 IESS of 5th and 4th graders and their teachers serving in four schools. This study showed that there was significant effect of ITL to improve IESS reading comprehension ability of 5th graders.",
+  "doi": "10.17977/2442-3890.1191",
+  "url": "https://doi.org/10.17977/2442-3890.1191",
+  "venue": "Jurnal Pendidikan Humaniora",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-998b3d7385e7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research proposed school literacy movement (SLM) as an apparatus to cultivate IESS reading and writing skill habit.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:11Z"
   }
  },
  {
@@ -1621,6 +2268,47 @@
   }
  },
  {
+  "title": "Image-Based Crop Disease Detection Using Machine Learning",
+  "authors": [
+   "Bhavesh N. Khairnar, Vaishnavi V. Chavhan, Kirti S. Sangle",
+   "S. P. Morade Himanshi P. Wathore"
+  ],
+  "publication_date": "2026-04-01",
+  "abstract": "Crop disease detection is critical for agricultural productivity and global food security. Traditional methods rely on labour-intensive field surveys prone to human error. This paper presents an image-based crop disease detection system using a hybrid Convolutional Neural Network (CNN) augmented with pre-trained AlexNet weights. The system captures leaf images, applies preprocessing (resizing, normalization, augmentation), and classifies diseases with high accuracy. A Flask-based web application enables real-time prediction accessible to farmers via smartphone. Trained on 2,000 field-collected images across potato, pepper, and tomato crops, the proposed model achieves approximately 97% classification accuracy, outperforming standalone classifiers including SVM, Logistic Regression, Decision Tree, and Naïve Bayes",
+  "doi": "10.48175/ijarsct-32302",
+  "url": "https://doi.org/10.48175/ijarsct-32302",
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7b078996c929",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an image-based crop disease detection system using a hybrid Convolutional Neural Network (CNN) augmented with pre-trained AlexNet weights.",
+  "methodology": [
+   "convolutional neural network",
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:44Z"
+  }
+ },
+ {
   "title": "Tailoring AI-Driven Reading Scaffolds to the Distinct Needs of Neurodiverse Learners",
   "authors": [
    "Soufiane Jhilal",
@@ -1661,6 +2349,87 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
+  "title": "A Comparative Analysis of Deep Learning Models for Smishing Detection in SMS Message",
+  "authors": [
+   "Aqsa Shaikh",
+   "Mariya Shaikh",
+   "Srivaramangai Ramanujam"
+  ],
+  "publication_date": "2026-03-30",
+  "abstract": "Smishing (SMS phishing) is a cyber threat that is growing rapidly, and its a tactic in which attackers use SMS messages to deceive users and trick them into revealing their private information or unintentionally installing harmful applications. As mobile devices are used everywhere, detecting smishing messages has become a very important yet difficult task in cybersecurity. In the present study, the authors conduct a comparative analysis of several deep learning models, namely, the Long Short-Term Memory (LSTM), Bidirectional LSTM (Bi LSTM), Convolutional Neural Network (CNN), and a combination of CNN-LSTM, for the detection of smishing. The experiments are conducted on publicly available SMS datasets, and performance is evaluated using accuracy, precision, recall, F1 Score, and a confusion matrix. The findings indicate that deep learning-based approaches yield significantly better results than traditional methods, with hybrid architectures leading in overall performance.",
+  "doi": "10.35940/ijrte.a8345.14060326",
+  "url": "https://doi.org/10.35940/ijrte.a8345.14060326",
+  "venue": "International Journal of Recent Technology and Engineering (IJRTE)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d26d9fe991cd",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "convolutional neural network",
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:29Z"
+  }
+ },
+ {
+  "title": "CROP DISEASE DETECTION SYSTEM",
+  "authors": [],
+  "publication_date": "2026-03-18",
+  "abstract": "Agriculture plays a vital role in the economy, yet crop diseases significantly reduce yield and quality, leading to financial losses for farmers. Traditional disease identification methods rely on manual inspection by experts, which can be time-consuming, costly, and inaccessible in rural areas. This paper proposes a crop disease detection system that utilizes deep learning techniques to identify plant diseases from leaf images. The system employs Convolutional Neural Networks (CNN) for accurate disease classification and integrates severity estimation to assess infection levels. Additionally, it generates a digital crop health report that farmers can present at Krushi Kendra (Agricultural Service Center) for expert consultation and treatment verification. The proposed system aims to provide early detection, improve decision-making, reduce crop losses, and support farmers through intelligent and practical technological assistance. The proposed model is trained on a dataset of labeled crop leaf images to recognize multiple plant diseases. Image preprocessing techniques are applied to improve the quality of input images and enhance model performance. The system is capable of accurately classifying diseased and healthy leaves and provides early detection to help farmers take preventive measures. Furthermore, the solution is integrated into a web-based platform that allows users to upload leaf images and instantly receive disease predictions along with recommended treatment suggestions. The system aims to provide an accessible and efficient technological solution that supports farmers in early disease detection and improved crop management.",
+  "doi": "10.56726/irjmets91283",
+  "url": "https://doi.org/10.56726/irjmets91283",
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b083f56c99f3",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a crop disease detection system that utilizes deep learning techniques to identify plant diseases from leaf images.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Missing authors"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:50Z"
   }
  },
  {
@@ -1752,6 +2521,46 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "Indian sign language recognition, to assist communication between the hearing impaired",
+  "authors": [
+   "Jyoti Madake",
+   "Aditya Kiran Kshirsagar",
+   "Devesh N. Kulkarni",
+   "Suyog S. Magdum"
+  ],
+  "publication_date": "2026-03-10",
+  "abstract": "Communication barriers between the hearing impaired and non-signers often lead to misunderstandings and difficulties in daily interactions. Indian Sign Language (ISL) serves as a vital means of communication for the deaf community in India, yet its comprehension is limited among non-signers. This paper proposes a novel approach for ISL recognition and translation to speech, aiming to bridge the communication gap between the hearing impaired and non-signers. Our system employs computer vision techniques for hand gesture recognition, followed by translation into spoken language using text-to-speech synthesis. Through the integration of advanced machine learning algorithms and linguistic processing, our system enables real-time interpretation of ISL gestures, facilitating seamless communication between individuals with hearing impairments and those unfamiliar with sign language.",
+  "doi": "10.1201/9781003650201-19",
+  "url": "https://doi.org/10.1201/9781003650201-19",
+  "venue": "CRC Press eBooks",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b3b67d66dc05",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a novel approach for ISL recognition and translation to speech, aiming to bridge the communication gap between the hearing impaired and non-signers.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:12Z"
   }
  },
  {
@@ -2138,7 +2947,91 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:41Z"
+   "checked_at": "2026-12-05T13:59:33Z"
+  }
+ },
+ {
+  "title": "MULTIMODAL CROP DISEASE DETECTION: A SYSTEMATIC REVIEW MULTIMODAL CROP DISEASE DETECTION: A SYSTEMATIC REVIEW",
+  "authors": [
+   "Ms Gana K V",
+   "Mrs. Hemalatha N"
+  ],
+  "publication_date": "2026-01-30",
+  "abstract": "Multimodal approaches for crop disease detection have gained significant attention due to their ability to integrate diverse data sources for improved accuracy. This review categorizes recent studies into five areas: multimodal deep learning and vision transformers, hyperspectral and remote sensing, thermal imaging and UAV applications, CNN–Transformer hybrids and ensemble methods, and comprehensive reviews. Results indicate that frameworks combining RGB, hyperspectral, and thermal imaging achieve accuracies up to 97.8%, while hybrid CNN–Transformer architectures reach 99.7% on benchmark datasets. Despite these advances, challenges remain in scalability, computational cost, and real-world deployment, highlighting the need for lightweight, explainable, and field-validated models.",
+  "doi": "10.70644/as.v14.i1.42",
+  "url": "https://doi.org/10.70644/as.v14.i1.42",
+  "venue": "Al-Shodhana",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bd8d656f5abc",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:50Z"
+  }
+ },
+ {
+  "title": "Students’ Views on the Use of Duolingo to Support Reading Comprehension",
+  "authors": [
+   "Tasa Salsabilah",
+   "Dzul Rachman",
+   "Yeni Rahmawati"
+  ],
+  "publication_date": "2026-01-30",
+  "abstract": "This study investigates students' perceptions of Duolingo as an ICT-based tool for supporting reading comprehension in English as a foreign Language (EFL) education. While prior research has extensively investigated mobile-assisted language learning, fewer studies have analytically explored how Duolingo shapes students' cognitive and affective engagement in reading-related activities within the context of Indonesian higher education. This study employed a mixed-methods methodology with 54 first-semester English Education students at Universitas Muhammadiyah Kalimantan Timur to address this gap. Data were collected through questionnaires and semi-structured interviews and analyzed employing descriptive and thematic techniques. The results indicate that students typically perceive Duolingo as accessible and interesting for reading practice, though its educational efficacy seems constrained by material simplicity and reliance on consistent internet connectivity. The study demonstrates that Duolingo can serve as a supplementary tool rather than a substitute for formal education, highlighting the complex role of gamified mobile platforms in encouraging reading engagement and supporting learner autonomy in EFL contexts",
+  "doi": "10.24903/bej.v8i1.2289",
+  "url": "https://doi.org/10.24903/bej.v8i1.2289",
+  "venue": "Borneo Educational Journal (Borju)",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bfe098945f0d",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates students' perceptions of Duolingo as an ICT-based tool for supporting reading comprehension in English as a foreign Language (EFL) education.",
+  "methodology": [
+   "questionnaire",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:08Z"
   }
  },
  {
@@ -2271,6 +3164,49 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Bridging Communication Gaps: A CNN-RNN Powered System for Real-Time Indian Sign Language Recognition and Full Sentence Translation",
+  "authors": [
+   "Spandana N M",
+   "Mrs. Sindhu Jain A M",
+   "P A s Preethu",
+   "Harsha S B",
+   "Jayanth N"
+  ],
+  "publication_date": "2026-01-05",
+  "abstract": "Sign language is essential for people who are deaf or have speech difficulties, yet the shortage of interpreters often leaves them isolated in education, work, and social life. This study introduces a fast, reliable deep-learning system for recognizing and translating Indian Sign Language (ISL) in real time. Using Google Mediapipe, we extract stable three-dimensional hand landmarks from video frames. The resulting sequences of keypoints are fed into a hybrid model that combines a Convolutional Neural Network (CNN) for spatial feature extraction with a Gated Recurrent Unit (GRU) for temporal dynamics. Our custom dataset contains 3000+ video clips of 65 ISL sentences spoken by 11 different signers. The network, with only 1.5 million parameters, reaches 93.64% accuracy while maintaining a low computational cost and real-time inference speed.",
+  "doi": "10.47392/irjaeh.2026.0005",
+  "url": "https://doi.org/10.47392/irjaeh.2026.0005",
+  "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5f0f052da549",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study introduces a fast, reliable deep-learning system for recognizing and translating Indian Sign Language (ISL) in real time.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:14Z"
   }
  },
  {
@@ -2522,6 +3458,219 @@
   }
  },
  {
+  "title": "AI-Powered Crop Disease Detection And Smart Recommendation Systems: A Review Of Deep Learning, Mobile Deployment And Decision Support For Farmers",
+  "authors": [
+   "Dhole Siddharth Dnyaneshwar",
+   "N. G. Rokade",
+   "M. C. Kolse",
+   "S. K. Said"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Plant diseases, unpredictable weather and soil problems cause major yield losses every year, and farmers in many \\\\nregions still depend on visual inspection or delayed expert visits to identify diseases. Late detection often leads to excessive use of \\\\nchemical sprays, which raises costs and harms the environment. This paper reviews AI-powered systems that detect crop diseases \\\\nearly from leaf images and provide smart recommendations for treatment and crop management. The review examines image \\\\ndatasets such as PlantVillage and PlantDoc, convolutional neural networks and transfer learning for disease classification, object\\\\ndetection models for locating lesions in field images, and lightweight networks for offline smartphone use. It also covers how \\\\ndetection results can be combined with weather, soil and crop-stage information to recommend targeted, dose-appropriate \\\\ninterventions and preventive practices. A five-layer architecture comprising data acquisition, preprocessing, a detection engine, a \\\\nrecommendation engine and a farmer-facing application is proposed. The paper identifies research gaps such as the drop in \\\\naccuracy from laboratory to field images, limited regional crop coverage and the lack of explainable advice, and it concludes that \\\\na multilingual, mobile-first assistant combining disease detection with context-aware recommendations can reduce losses and \\\\nchemical overuse.",
+  "doi": "10.5281/zenodo.24220234",
+  "url": "https://doi.org/10.5281/zenodo.24220234",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5df70982cf11",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper reviews AI-powered systems that detect crop diseases \\\\nearly from leaf images and provide smart recommendations for treatment and crop management.",
+  "methodology": [
+   "convolutional neural network",
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:58:47Z"
+  }
+ },
+ {
+  "title": "Implementing Effective Reading Strategies To Improve Reading Comprehension Among Minority Students",
+  "authors": [
+   "Mirlene Georges Moreau"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "This applied dissertation examined teachers' perceptions of instructional strategies used to support reading comprehension among minority middle school students. The purpose of the quantitative, non-experimental correlational study was to examine relationships among teacher-reported instructional strategies, differentiated instruction, culturally responsive teaching practices, and perceived student reading comprehension outcomes. Because the study relied on survey perception data rather than direct achievement data or experimental intervention, findings were interpreted as associations rather than causal evidence. Data were collected through a researcher-developed survey administered to middle school English Language Arts, ESOL, and reading teachers. Descriptive statistics (frequencies, percentages, means, and standard deviations) summarized demographics and responses, while Pearson correlation analysis examined relationships among variables. The results indicated that teachers frequently used structured, differentiated, and culturally responsive strategies and generally perceived them as beneficial. A significant positive correlation was found between perceptions of culturally responsive teaching and connecting reading to students’ real-life experiences, r(21) = .675, p < .001. Another significant correlation was found between connecting texts to real-life experiences and including culturally reflective texts, r(21) = .496, p = .016. However, the relationship between culturally relevant texts alone and perceived reading outcomes was not statistically significant, r(21) = .359, p = .093. The findings suggest culturally responsive practices are most effective when connected to students’ lived experiences. While culturally relevant texts alone may have limited impact, their effectiveness increases when paired with meaningful instructional connections. These results support continued use of structured, differentiated, and culturally responsive strategies, along with professional development to strengthen implementation and further research on effective practices for diverse learners.",
+  "doi": "",
+  "url": "https://nsuworks.nova.edu/fse_etd/1182",
+  "venue": "NSUWorks (Nova Southeastern University)",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5957b420bcce",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "The purpose of the quantitative, non-experimental correlational study was to examine relationships among teacher-reported instructional strategies, differentiated instruction, culturally responsive teaching practices, and perceived student reading comprehension outcomes.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:58:53Z"
+  }
+ },
+ {
+  "title": "Bridging Vision and Language: A Review of Context-Aware Indian Sign Language Recognition and Regional Language Integration",
+  "authors": [
+   "Akshaya N",
+   "Prakasam K"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The recognition of Indian Sign Language (ISL) has developed at a fast rate owing to the development of deep learning and computer vision. Nevertheless, the majority of modern systems are interested in individual gesture recognition and do not have contextual modelling to support inference at the sentential level. Moreover, there is a lack of integration between the ISL recognition and the multilingual translation into the South Indian regional languages like Tamil, Telugu, Kannada and Malayalam. This paper is a systematic review of the research on the topic of ISL and sign language recognition published from 2020 to 2026, which combines the approaches of bibliometric analysis and qualitative synthesis. Based on PRISMA standards, the screening and analysis of relevant studies were conducted to find out the methodological trends, the limitations of the datasets, and the gaps in contextual and multilingual modelling. Findings suggest that convolutional neural networks and spatio-temporal models prevail, new transformer-based systems are being developed, there is a lack of large-scale annotated corpora of ISL, and no work has been done so far on integrating Dravidian languages. On the basis of these results, an architectural framework that allows integrating context-sensitive multimodal feature extraction, transformer-based sequence modelling, and regional language translation is suggested. The research paper is a contribution to inclusive artificial intelligence and strategic directions of scalable, multilingual systems of ISL in South India.",
+  "doi": "10.1051/itmconf/20268503005",
+  "url": "https://doi.org/10.1051/itmconf/20268503005",
+  "venue": "ITM Web of Conferences",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a7b71acad0bc",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper is a systematic review of the research on the topic of ISL and sign language recognition published from 2020 to 2026, which combines the approaches of bibliometric analysis and qualitative synthesis.",
+  "methodology": [
+   "convolutional neural network",
+   "transformer",
+   "systematic review"
+  ],
+  "limitations": [
+   "Based on PRISMA standards, the screening and analysis of relevant studies were conducted to find out the methodological trends, the limitations of the datasets, and the gaps in contextual and multilingual modelling."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:16Z"
+  }
+ },
+ {
+  "title": "An Intelligent Mobile System for Smishing-Aware, Adaptive Cyber-Literacy",
+  "authors": [
+   "Raikhan Muratkhan",
+   "Yedige Radolda",
+   "Дина Сатыбалдина",
+   "Aigul Kayrulaevna Shaikhanova"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Smishing — phishing delivered over SMS and mobile push notifications — exploits the small screen and hidden URLs of mobile devices, the everyday IoT endpoints through which citizens bank, authenticate and transact. Defences for this channel remain English-centric and detection-focused, while users in Kazakhstan and Central Asia, especially Kazakh speakers, lack behavioural preparation. We present CyberQadam Mobile, an intelligent mobile system that makes the phone both the threat surface and the training surface. A trilingual (Kazakh, English, Russian) Flutter client delivers action-scored smishing-inbox simulations logging every decision (report, trust, delete or open) and its reaction time, while a server-side layer — safe multilingual generation, hybrid text-and-URL detection and an adaptive gamified roadmap driven by a per-user risk profile — personalizes the next exercise. Decisions are scored on a weighted three-tier scale rather than a binary, and weak results trigger targeted remediation; a three-layer safety architecture keeps generated content non-deployable. We describe the architecture, the interaction design and the safety model, and report an end-to-end production verification of the adaptive loop in a public deployment: a reproducible, Kazakh-inclusive blueprint for behaviour-based smishing defence.",
+  "doi": "10.1016/j.procs.2026.10.604",
+  "url": "https://doi.org/10.1016/j.procs.2026.10.604",
+  "venue": "Procedia Computer Science",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d708bdf8d934",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present CyberQadam Mobile, an intelligent mobile system that makes the phone both the threat surface and the training surface.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:27Z"
+  }
+ },
+ {
+  "title": "Indian Sign Language Recognition System",
+  "authors": [
+   "A. R. Pragna",
+   "Akki Likitha",
+   "Hema Sree",
+   "Kavya. K",
+   "Sheela. B. P; Dr. B. Sreepathi"
+  ],
+  "publication_date": "2025-12-23",
+  "abstract": "Communication barriers between the hearing-impaired, speech-impaired, and non-signers create persistent challenges in education, healthcare, and daily interactions. While Indian Sign Language (ISL) is widely used within the deaf community, the lack of public awareness significantly limits effective communication. This paper presents a real-time ISL Recognition System developed using deep learning and computer vision. The system captures hand gestures through a webcam, extracts 21 hand landmarks using Google Mediapipe, and classifies them using a trained Convolutional Neural Network (CNN). The recognized gestures are translated into text and speech for better accessibility. In addition to gesture recognition, the system provides speech-to-text functionality to enable two-way communication between hearing and non-hearing users. The proposed solution is lightweight, cost-effective, and easy to deploy, making it suitable for educational institutions, assistive technologies, and inclusive digital platforms. The results demonstrate high accuracy and robust performance, validating the effectiveness of the proposed framework.",
+  "doi": "10.64388/irev9i6-1712873",
+  "url": "https://doi.org/10.64388/irev9i6-1712873",
+  "venue": "Iconic Research and Engineering Journals",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-113dbb735349",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a real-time ISL Recognition System developed using deep learning and computer vision.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:15Z"
+  }
+ },
+ {
   "title": "Remoe: Towards Efficient and Low-Cost MoE Inference in Serverless Computing",
   "authors": [
    "Wentao Liu",
@@ -2564,6 +3713,169 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "A novel deep transformer based CvT model for sign language recognition in visual communication",
+  "authors": [
+   "Jing Hao",
+   "Hezhe Pan"
+  ],
+  "publication_date": "2025-12-21",
+  "abstract": "Abstract Sign language serves as a crucial mode of communication for the deaf and hard-of-hearing communities, enabling effective interaction in daily life. With the growing advancements in Artificial Intelligence (AI) and computer vision, there has been a significant shift toward automating SLR, making communication more accessible and inclusive. Traditional AI-based approaches, such as rule-based and statistical models, struggle to handle complex hand gestures, varying lighting conditions, and occlusions. Deep learning-based methods, particularly Convolutional Neural Networks (CNNs), have improved recognition capabilities, but they often fail to capture intricate spatial and temporal dependencies that are essential for accurate classification. To address these limitations, vision transformers (ViTs) have emerged as a breakthrough technology, offering superior feature extraction through self-attention mechanisms. Unlike conventional CNNs, ViTs efficiently model long-range dependencies, enabling robust sign recognition. This study proposes a Convolutional Vision Transformer (CvT)-based model that integrates hierarchical convolutional tokenization with transformer-based attention mechanisms, optimizing both local and global feature extraction. The proposed CvT model was evaluated on a publicly available sign language digits dataset, consisting of 1,712 images across 10 different classes along with alphabet and symbol dataset with 87,000 images of 29 classes. Empirical results indicate that with both datasets, the proposed model analysis CvT outperforms baseline models, achieving the highest accuracy of 99%, surpassing traditional CNN and transformer-based BeIT models. The findings demonstrate that CvT effectively reduces misclassifications, improves predictive confidence, and enhances generalization across training, validation, and test sets.",
+  "doi": "10.1038/s41598-025-31558-1",
+  "url": "https://doi.org/10.1038/s41598-025-31558-1",
+  "venue": "Scientific Reports",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-11753734dd00",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposes a Convolutional Vision Transformer (CvT)-based model that integrates hierarchical convolutional tokenization with transformer-based attention mechanisms, optimizing both local and global feature extraction.",
+  "methodology": [
+   "convolutional neural network",
+   "transformer"
+  ],
+  "limitations": [
+   "To address these limitations, vision transformers (ViTs) have emerged as a breakthrough technology, offering superior feature extraction through self-attention mechanisms."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:20Z"
+  }
+ },
+ {
+  "title": "Crop Disease Detection Using Deep Learning and Transfer Learning Techniques",
+  "authors": [
+   "Amrut Nikam"
+  ],
+  "publication_date": "2025-12-17",
+  "abstract": "It's hard for farmers to identify whether a crop is healthy or diseased at an early stage, as symptoms often appear subtle or look similar to nutritional deficiencies. The aim of the present research is to construct a computer-based system that will observe leaf images and classify disease types with high reliability. In this paper, authors employ the PlantVillage dataset and five deep learning architectures: CNN, ResNet50, VGG16, EfficientNet, and Vision Transformer (ViT). All these models have undergone identical trainings so that their strengths and weaknesses can be compared effectively. Images were first enhanced through the augmentation method to simulate varied lighting and background situations during the experiment. Later, each model was evaluated through accuracy, precision, recall, and F1 score. According to the results, ViT produced the strongest performance, followed closely by EfficientNet and ResNet50. CNN and VGG16 also provided meaningful outcomes but seemed to be affected more by the similarity among the disease classes. These observations indicate that transformer-based models handle fine-grained texture differences better than conventional CNN approaches. Overall, this study shows that deep learning tools can support agricultural monitoring systems and reduce dependence on expert field inspection. With minor enhancements and real-time integration, the proposed approach may support farmers in preventing large-scale losses and preserving crop quality.",
+  "doi": "10.36948/ijfmr.2025.v07i06.63503",
+  "url": "https://doi.org/10.36948/ijfmr.2025.v07i06.63503",
+  "venue": "International Journal For Multidisciplinary Research",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-01b337d2e078",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "The aim of the present research is to construct a computer-based system that will observe leaf images and classify disease types with high reliability.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:52Z"
+  }
+ },
+ {
+  "title": "Intelligent Smishing Detection Technique Towards Security of E-commerce Applications",
+  "authors": [
+   "Vipin Kumar",
+   "Kakali Chatterjee"
+  ],
+  "publication_date": "2025-12-17",
+  "abstract": "In today’s world, people frequently use smartphones and computers, which have made it easier to perform online activities such as purchasing, banking, and communication. Additionally, this simplicity makes one more susceptible to cybercrime. Smishing, or SMS-based phishing, is used more frequently by attackers to acquire sensitive information, such as passwords and banking details. To overcome these types of problems, a smishing detection model is employed that can rapidly categorize SMS messages into ham and spam phishing messages. This approach employs real-world data and utilizes preprocessing techniques. In the proposed approach, the performance of five classifiers: random forest(RF), support vector classifier (SVC), XGBoost (XGB), logistic regression (LR), and adaboost (ABD). In which the SVC achieved the best performance with 99.19% training and 99.45% testing accuracy, a false positive rate (FPR) of 0.0010, and an inference time (IT) of 0.0063 per second. Additionally, data balance and adversarial training have been evaluated to improve the models’ robustness. The proposed work enables users to automatically distinguish between legitimate (ham) and fraudulent (smishing) SMS messages, enhancing personal security and trust in mobile communication.",
+  "doi": "10.1109/ised67359.2025.11404950",
+  "url": "https://doi.org/10.1109/ised67359.2025.11404950",
+  "venue": "International Conference on Intelligent Systems and Embedded Design (ISED)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e84c1bc10ff3",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:27Z"
+  }
+ },
+ {
+  "title": "Phisblocker- Adaptive Smishing Detection Model",
+  "authors": [
+   "CHOUDHARY, ATUL",
+   "Vadhera, Renu"
+  ],
+  "publication_date": "2025-12-08",
+  "abstract": "PhishBlocker: Adaptive Smishing Detection Model is a machine learning-based system designed to detect and prevent SMS phishing (smishing) attacks. Smishing is a growing cybersecurity threat where attackers use deceptive text messages to trick users into revealing personal information or clicking malicious links. This project implements an adaptive detection pipeline that includes: Data preprocessing and text cleaning Feature extraction using natural language processing (NLP) Evaluation of multiple machine learning models including Logistic Regression, Random Forest, SVM, and Neural Networks The final model continuously adapts to new smishing patterns by learning from updated datasets, ensuring high detection accuracy and minimal false positives. PhishBlocker can be integrated into mobile security apps, telecom filtering systems, or enterprise security tools to protect users from SMS-based phishing attacks in real time. Key Features: Adaptive learning for evolving phishing patterns NLP-based text preprocessing and feature engineering Multi-model evaluation for optimal performance Practical deployment for real-world mobile security Repository: GitHub – PhishBlocker References:[1] Hosseinpour, M., & Das, A. (2025). Multi-signal smishing detection using contextual embeddings. IEEE Transactions on Information Forensics and Security.",
+  "doi": "10.5281/zenodo.17851975",
+  "url": "https://doi.org/10.5281/zenodo.17851975",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ccd38e088259",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:59:21Z"
   }
  },
  {
@@ -2643,7 +3955,93 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:59Z"
+   "checked_at": "2026-12-05T13:59:36Z"
+  }
+ },
+ {
+  "title": "AI and Big Data-Enabled Deep Reinforcement Learning Model for Mobile Smishing Threat Detection",
+  "authors": [
+   "Karthik Vanna",
+   "Mosiur Rahaman",
+   "Akshat Gaurav",
+   "Jinsong Wu",
+   "Brij B. Gupta",
+   "Kwok Tai Chui"
+  ],
+  "publication_date": "2025-12-01",
+  "abstract": "SMS phishing (smishing) is a form of SMS-based phishing scam that occurs when an attacker attempts to acquire a user’s sensitive data, leading to monetary damages for individuals. At present, smartphones are very flexible and are frequently used by users due to the extensive array of features they offer. Still, determining the legitimacy of mobile smishing attacks poses an individual issue compared to the computer phishing, in response to the differing structures of each platform. In addition, accurate detection of mobile smishing attacks is of major concern, as less work has been carried out in this domain. Multiple anti-phishing techniques for mobile devices have been presented a long way; yet, however, a comprehensive solution remains challenging. To address this issue, our research presents a hybrid deep reinforcement learning model that employs CNNLSTM trained on an SMS spam collecting dataset, integrated with Q-learning through hyperparameter tuning. The hybrid DRL model attains an accuracy of 98.1% without class weighting, and a remarkable 99% with class weighting.",
+  "doi": "10.1109/ceii67787.2025.00019",
+  "url": "https://doi.org/10.1109/ceii67787.2025.00019",
+  "venue": "Asia Conference on Cognitive Engineering and Intelligent Interaction (CEII)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-196e4ad9ddd6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:23Z"
+  }
+ },
+ {
+  "title": "Agroai: Leaf-Based Crop Disease Detection for Brgy. Lidong Farmers Using Convolutional Neural Networks, Computer Vision, and Data Analytics",
+  "authors": [
+   "Escarlet Cirujales Navales",
+   "Joshua Manaog",
+   "Xann Yvann S. Badajos",
+   "Adrian Cahilig"
+  ],
+  "publication_date": "2025-11-28",
+  "abstract": "The output of the study is an application called AgroAI: Leaf-Based Crop Disease Detection System. This web-based and mobile-enabled system is designed to assist farmers in detecting crop diseases early by providing a platform where users can upload images of crop leaves such as banana, corn, mango, potato, and tomato. The system automatically analyzes the images using a Convolutional Neural Network (CNN) model to identify possible diseases, provide treatment suggestions, and generate confidence scores. Farmers can also access their diagnostic history, view data analytics on crop health, and participate in community forums for agricultural knowledge sharing. For administrators and researchers, the system stores and organizes agricultural data, allowing better monitoring of disease trends and supporting decision-making for improved crop management. Once implemented, the system benefit farmers by giving them fast and reliable diagnoses without requiring expert consultation, while also aiding agricultural experts and researchers through data-driven insights. The system is built using the following development tools such as: Python with TensorFlow/Keras for building and training the CNN model, PHP and JavaScript for web development, CSS and Tailwind CSS for styling and responsive layout, and MySQL/MariaDB as the database management system. The frontend integrates Chart.js for visualizing disease frequency, confidence scores, and trend data. The mobile interface uses frameworks compatible with Android/iOS to ensure accessibility for rural farmers. To guarantee quality and effectiveness, the system is evaluated using the ISO/IEC 25010 software quality model, which measures functionality, usability, reliability, performance efficiency, and maintainability. This ensures that AgroAI is not only accurate and user-friendly but also reliable, efficient, and practical for addressing the real-world needs of farmers and agricultural communities. The study followed an applied research approach using the Iterative System Development Life Cycle (SDLC) model. The system is evaluated using the ISO/IEC 25010 Software Quality Model focusing on functionality, usability, reliability, performance efficiency, and maintainability. Fifty (50) respondents participated in the evaluation activities. Results showed that the system performed well across all quality characteristics, with both groups “Strongly Agreeing” that AgroAI is reliable, efficient, and user-friendly. The findings suggest that AgroAI is a practical, accurate, and effective solution for early crop disease detection. The researchers recommend future enhancements such as offline access, an expanded crop database, and integration of IoT devices for real-time monitoring.",
+  "doi": "10.51584/ijrias.2025.101100007",
+  "url": "https://doi.org/10.51584/ijrias.2025.101100007",
+  "venue": "International Journal of Research and Innovation in Applied Science",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d0abae91b249",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:51Z"
   }
  },
  {
@@ -2683,6 +4081,88 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "Detection and Control of Disease Affecting Cash Crops with YOLO model",
+  "authors": [
+   "Funebi Francis Ijebu"
+  ],
+  "publication_date": "2025-11-27",
+  "abstract": "Cash crops are vital for farmer livelihood and national economy, but are perpetually threatened by pathogens that can cause catastrophic yield losses. The works in this comparison leverage the real-time object detection capabilities of the YOLO (You Only Look Once) model to provide automated, rapid, and accurate identification of crop disease symptoms from visual crop data acquired with drones, robots, or smartphone imagery. The impact of deploying such technology is transformative, enabling early and precise disease detection that facilitates timely, targeted interventions. These efforts seek to move agricultural practice away from broad-spectrum pesticide application towards precision agriculture. They minimize chemical usage, reduce environmental impact, and protect crop yields. Advancing research in this direction ensures crops safety, which directly supports the economic stability of farmers and bolsters the resilience of the agricultural supply chain against biotic stresses.",
+  "doi": "10.48366/r1565806",
+  "url": "https://doi.org/10.48366/r1565806",
+  "venue": "Open Research Knowledge Graph (ORKG)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5d86c3582b9d",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "object detection",
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:58:46Z"
+  }
+ },
+ {
+  "title": "Multimodal Approach to Sign Language Recognition and Translation Across Indian Languages",
+  "authors": [
+   "Sree Vani"
+  ],
+  "publication_date": "2025-11-21",
+  "abstract": "In this paper, I would like to propose a Simple and how contextually multimodal deep learning for real-time sign language recognition and translation shall affect Indian regional languages, the challenges of linguistic diversity, and social inclusion. Engrained with Multimodal Integration Theory, Cognitive Linguistics, Universal Grammar, and Social Inclusion principles, the study integrates visual, kinematic, and linguistic cues within a deep neural network architecture to enhance recognition accuracy and translation efficacy. In this Paper, I have tried to reuse well-studied knowledge systems of sign languages, transfer learning, and cross-lingual mapping techniques in order to adjust to low-resource sign language variants such as Indian Sign Language (ISL), Tamil Sign Language (TSL), and Kannada Sign Language (KSL). A systematic literature review and bibliometric analysis reveal the evolution of sign language technologies, highlighting the shift from unimodal to multimodal approaches and the emergence of transformer-based models for capturing spatial-temporal dynamics. The proposed system is evaluated using key performance metrics, including accuracy, frame rate, latency, and translation fluency, to ensure real-world applicability and user-centric design. The study aims to bridge the communication gap for India's diverse deaf and hard-of-hearing community, promoting digital accessibility and social inclusion across linguistic and socio-economic boundaries. Future research directions emphasize the integration of edge computing, lightweight architectures, and open-access datasets to enable scalable, low-resource deployment and foster inclusive innovation in assistive technologies.",
+  "doi": "10.26562/irjcs.2025.v1209.18",
+  "url": "https://doi.org/10.26562/irjcs.2025.v1209.18",
+  "venue": "International Research Journal of Computer Science",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-325590fc08d3",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, I would like to propose a Simple and how contextually multimodal deep learning for real-time sign language recognition and translation shall affect Indian regional languages, the challenges of linguistic diversity, and social inclusion.",
+  "methodology": [
+   "transformer",
+   "transfer learning"
+  ],
+  "limitations": [
+   "Future research directions emphasize the integration of edge computing, lightweight architectures, and open-access datasets to enable scalable, low-resource deployment and foster inclusive innovation in assistive technologies."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:17Z"
   }
  },
  {
@@ -2786,7 +4266,8 @@
    "sign-access"
   ],
   "sources": [
-   "Crossref"
+   "Crossref",
+   "OpenAlex"
   ],
   "arxiv_id": "",
   "id": "PAP-a52b53aafa2c",
@@ -2848,6 +4329,44 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:44Z"
+  }
+ },
+ {
+  "title": "BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+  "authors": [
+   "Md. Farhan Shahriyar",
+   "Gazi Tanbhir"
+  ],
+  "publication_date": "2025-11-12",
+  "abstract": "The BangalaBarta dataset presents a comprehensive and linguistically diverse collection of 2,772 Bangla (Bengali-Bangladeshi) SMS messages designed for the detection and classification of spam and smishing (SMS-based phishing) communications. The dataset is categorized into three distinct classes—Smishing, Promotional, and Normal SMS—capturing the heterogeneity of text messages commonly exchanged across major Bangladeshi telecommunication networks including Grameenphone, Banglalink, and Robi. Each message in the dataset is meticulously annotated to reflect its communicative intent, providing a robust foundation for developing and evaluating machine learning and natural language processing (NLP) models in the domain of mobile security and spam filtering. The dataset is distributed in a structured format (CSV), facilitating reproducibility and ease of use in experimental research. BangalaBarta serves as a valuable resource for advancing research in Bangla language processing, spam and smishing detection, and telecommunication security. By offering a representative sample of real-world SMS content, this dataset aims to enhance automated systems capable of safeguarding users against fraudulent and unwanted messages in Bangla digital communication environments.",
+  "doi": "10.5281/zenodo.17590808",
+  "url": "https://doi.org/10.5281/zenodo.17590808",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-61ac8a408c38",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:59:24Z"
   }
  },
  {
@@ -3227,6 +4746,47 @@
   }
  },
  {
+  "title": "SMSHIELD: A Real-Time Smishing Detection in Mobile Messaging Systems using Deep Learning Approach",
+  "authors": [
+   "Annisa Rahmapuri",
+   "Rizka Wakhidatus Sholikah",
+   "Hafara Firdausi"
+  ],
+  "publication_date": "2025-10-08",
+  "abstract": "The advancement of information and communication technology has improved the efficiency of digital communication, but it has also created opportunities for cybercrimes, such as smishing (SMS phishing). While deep learning approaches have been employed to detect fraudulent messages, most research has been limited to the English language and binary classification (phishing vs. non-phishing). This study develops a phishing message detection system in Indonesian using a multiclass approach that categorizes messages as normal, promotional, or phishing. It employs Long Short-Term Memory (LSTM), Bidirectional LSTM (Bi-LSTM), and Recurrent Neural Network (RNN) models. The evaluation of the models was conducted using accuracy, precision, recall, and F1-score metrics, along with confusion matrix analysis. The results indicate that balanced data distribution significantly enhances model performance, particularly in classifying promotional messages. Among the models tested, Bi-LSTM consistently delivered the best performance, achieving accuracy of 0.968, precision of 0.980, recall of 0.970, and F1-score of 0.970. Additionally, this research produced a mobile application capable of detecting potential smishing messages in real-time and providing alerts to the user.",
+  "doi": "10.1109/itis67966.2025.11309139",
+  "url": "https://doi.org/10.1109/itis67966.2025.11309139",
+  "venue": "IEEE Information Technology International Seminar (ITIS)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-79947c5f254b",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study develops a phishing message detection system in Indonesian using a multiclass approach that categorizes messages as normal, promotional, or phishing.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:26Z"
+  }
+ },
+ {
   "title": "CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension",
   "authors": [
    "Rui Li",
@@ -3314,7 +4874,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:56Z"
+   "checked_at": "2026-12-05T13:59:33Z"
   }
  },
  {
@@ -3441,7 +5001,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:22:57Z"
+   "checked_at": "2026-12-05T13:59:35Z"
   }
  },
  {
@@ -4066,6 +5626,44 @@
   }
  },
  {
+  "title": "Indian sign language recognition system facilitating communication for individuals with special needs",
+  "authors": [
+   "S. G. Nishadha",
+   "R. Murugeswari"
+  ],
+  "publication_date": "2025-07-04",
+  "abstract": "In the realm of human interaction, deaf individuals often encounter difficulties communicating with the general population due to a lack of understanding of Indian Sign Language (ISL). Here we introduce a real-time method employing deep learning to translate Indian Sign Language (ISL codes). Its primary goal is to design a system capable of accurately identifying ISL alphabet representations. By capturing hand frames using a camera module and processing them through CNN and pattern recognition software, the system interprets hand gestures, including those performed with both the hands. By knowing the relevance of hand sign codes as a source for interaction, for people with special needs, the main objective is to develop a desktop application for seamlessly translating hand sign gestures into text in real time. Leveraging ISL datasets with 1500 training datasets and 500 test datasets, along with CNN classification, the research achieves high accuracy in gesture recognition, laying the groundwork for a comprehensive sign language translator. Implemented as a web application using Python Flask, the system ensures accessibility and usability for a broad audience, simplifying interaction between people with hearing impairments and those not familiar with hand sign language. Ultimately, this technology aims to facilitate easier communication between disabled individuals and those who do not understand sign language, marking an initial step towards creating a universally accessible translator which sustains quality of life of mute people.",
+  "doi": "10.1201/9781003675259-31",
+  "url": "https://doi.org/10.1201/9781003675259-31",
+  "venue": "CRC Press eBooks",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6e7bfc8a96bf",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "Here we introduce a real-time method employing deep learning to translate Indian Sign Language (ISL codes).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:59:13Z"
+  }
+ },
+ {
   "title": "Detecting Multiple Diseases in Multiple Crops Using Deep Learning",
   "authors": [
    "Vivek Yadav",
@@ -4103,6 +5701,47 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "Crop Disease Detection Using MobileNetV3-Small Convolutional Neural Networks (CNNs) to Support Armenian Agriculture",
+  "authors": [
+   "Hayk Asatryan"
+  ],
+  "publication_date": "2025-06-30",
+  "abstract": "The agricultural sector of Armenia faces many problems, such as low productivity, small landholdings, limited technological machinery, reliance on low-value crops, and inadequate expertise. This article uses Artificial Intelligence (AI), specifically Convolutional Neural Networks (CNNs) based on MobileNetV3-Small architecture, to improve crop disease detection. The model was trained and validated using fruit and berry colored leaf images from the PlantVillage dataset. The final model achieved an accuracy of 99.25% and a macro F1-score of 0.9891 across 13 plant disease and health categories, which indicates the model’s strong potential for accurate crop disease detection.",
+  "doi": "10.52276/25792822-2025.2-105",
+  "url": "https://doi.org/10.52276/25792822-2025.2-105",
+  "venue": "AgriScience and Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-939f24feeae0",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This article uses Artificial Intelligence (AI), specifically Convolutional Neural Networks (CNNs) based on MobileNetV3-Small architecture, to improve crop disease detection.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:58:53Z"
   }
  },
  {

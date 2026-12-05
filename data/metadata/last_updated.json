@@ -1,9 +1,9 @@
 {
- "last_status": "partial",
+ "last_status": "success",
  "totals": {
-  "papers": 99,
+  "papers": 139,
   "projects": 2,
-  "gaps": 20,
+  "gaps": 23,
   "topics": 10
  },
  "paper_shards": [
@@ -11,6 +11,7 @@
  ],
  "daily_reports": [
   "reports/daily/2026-12-05.md",
+  "reports/daily/2026-12-05-run3.md",
   "reports/daily/2026-12-05-run2.md"
  ],
  "weekly_reports": [],
@@ -19,16 +20,21 @@
   "literature-reviews/2026-12-05-web-a11y.md",
   "literature-reviews/2026-12-05-water-leak.md",
   "literature-reviews/2026-12-05-sign-access.md",
+  "literature-reviews/2026-12-05-sign-access-run2.md",
   "literature-reviews/2026-12-05-phishing.md",
+  "literature-reviews/2026-12-05-phishing-run2.md",
   "literature-reviews/2026-12-05-open-data-quality.md",
+  "literature-reviews/2026-12-05-open-data-quality-run2.md",
   "literature-reviews/2026-12-05-indic-learning.md",
+  "literature-reviews/2026-12-05-indic-learning-run2.md",
   "literature-reviews/2026-12-05-focus-privacy.md",
   "literature-reviews/2026-12-05-deep-compress.md",
   "literature-reviews/2026-12-05-crop-advisory.md",
+  "literature-reviews/2026-12-05-crop-advisory-run2.md",
   "literature-reviews/2026-12-05-cloud-cost.md"
  ],
- "last_attempt": "2026-12-05T13:24:02Z",
- "last_success": "2026-12-05T13:24:02Z",
+ "last_attempt": "2026-12-05T14:00:38Z",
+ "last_success": "2026-12-05T14:00:38Z",
  "analysis_shards": [
   "data/analyses/2026-12.json"
  ],
