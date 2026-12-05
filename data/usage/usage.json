@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "id": "2026-12-05:gemini-3.5-flash",
+  "date": "2026-12-05",
+  "model": "gemini-3.5-flash",
+  "requests": 9,
+  "input_tokens": 3393,
+  "output_tokens": 22127,
+  "cached": 0,
+  "failed": 2,
+  "estimated_list_price_usd": 0.204233,
+  "limit_status": "ok",
+  "updated_at": "2026-12-05T13:29:50Z"
+ }
+]

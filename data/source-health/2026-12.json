@@ -1,0 +1,54 @@
+[
+ {
+  "run_id": "RUN-2026-12-05T06:47:37Z-38a5d5",
+  "date": "2026-12-05",
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 1,
+    "failed": 4,
+    "last_error": "Semantic Scholar: unreachable"
+   }
+  }
+ },
+ {
+  "run_id": "RUN-2026-12-05T13:16:52Z-41287a",
+  "date": "2026-12-05",
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 3,
+    "failed": 2,
+    "last_error": "OpenAlex: unreachable or rate limited"
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  }
+ }
+]

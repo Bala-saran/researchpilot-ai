@@ -1031,5 +1031,1165 @@
   ],
   "first_seen": "2026-12-05",
   "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-e674d8c7db32",
+  "topic_id": "open-data-quality",
+  "aspect_id": "explain",
+  "domain": "Data Science",
+  "title": "Quality problems in public open data: limited attention to explanations and uncertainty shown to users",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-f31f52b43e29",
+    "title": "Data Quality Enhancement and Open Government Data Outcomes: Evidence from Commissioned Research and Open Data Practices in Taiwan",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-d277cc6c4c29",
+    "title": "Transparency Assessment Maturity in Open Government Data (TAM-OGD): a Hierarchical Decision Modeling Approach",
+    "statement": "To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability."
+   },
+   {
+    "paper_id": "PAP-cd70ece19f3b",
+    "title": "Assessing the Impact of Quality-by-Design on Knowledge Graph Construction from Open Government Data",
+    "statement": "This article investigates the impact of incorporating Quality by Design (QbD) principles during the construction of knowledge graphs from open government data."
+   },
+   {
+    "paper_id": "PAP-772ebb85ca36",
+    "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-efb674cb3fe2",
+    "title": "Beyond publication: addressing the usability gap in Italian open government data portals through metadata assessment and automated Support",
+    "statement": "This research empirically assesses the readiness of Italian OGD portals to support structural reusability and facilitate data linkage through quantitative analysis of metadata quality and usage trends.Adopting quantitative methodologies from Neumaier (2016) and Quarati (2023), we analyzed metadata quality across major Italian regional and municipal portals using DCAT-based metrics (Existence, Conformance, Openness)."
+   },
+   {
+    "paper_id": "PAP-dbb33f6b0032",
+    "title": "AI-Readiness Assessment Tool for Open Data Catalogues",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-c32568ee944e",
+    "quote": "Nevertheless, the optimization of OGD has not yet been fully achieved, as evidenced by limited data interoperability, inconsistent data updates, and low levels of public data utilization."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'open government data explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "open government data explainable",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 14,
+    "query": "open government data explainable",
+    "examples": [
+     {
+      "name": "martydom/open_gov_data_apis",
+      "url": "https://github.com/martydom/open_gov_data_apis",
+      "stars": 0
+     },
+     {
+      "name": "leodyversemilla07/zxbyd",
+      "url": "https://github.com/leodyversemilla07/zxbyd",
+      "stars": 0
+     },
+     {
+      "name": "Viraj-Vataria/sme-distress-app",
+      "url": "https://github.com/Viraj-Vataria/sme-distress-app",
+      "stars": 0
+     },
+     {
+      "name": "luisfelipesb9/raio-x-parlamentar-aberto",
+      "url": "https://github.com/luisfelipesb9/raio-x-parlamentar-aberto",
+      "stars": 0
+     },
+     {
+      "name": "Zosmano/federal-contract-change-orders",
+      "url": "https://github.com/Zosmano/federal-contract-change-orders",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 1390,
+    "query": "open AND government AND data",
+    "examples": [
+     {
+      "name": "Data Collection - Overturning in the Subpolar North Atlantic Program (OSNAP)",
+      "url": "https://zenodo.org/records/5512455"
+     },
+     {
+      "name": "LiDAR-derived forest structure data and predictions of the locations of old-growth forests for Central Finland.",
+      "url": "https://zenodo.org/records/163765"
+     },
+     {
+      "name": "Government of Canada open datasets used by the anthropogenic disturbance example: \"Wind Turbine Dataset\" and \"Boreal ecosystem anthropogenic disturbance vector data 2008-2010\" (mirror)",
+      "url": "https://zenodo.org/records/23659898"
+     },
+     {
+      "name": "Open surface water gauging stations, Queensland",
+      "url": "https://zenodo.org/records/23678875"
+     },
+     {
+      "name": "UNESCO–ISC CODATA Survey on the Implementation of the \"Data Policies for Times of Crisis Facilitated by Open Science\" (DPTC) Resources – anonymised public-release dataset",
+      "url": "https://zenodo.org/records/23157204"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:01Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-f31f52b43e29",
+   "PAP-d277cc6c4c29",
+   "PAP-cd70ece19f3b",
+   "PAP-772ebb85ca36",
+   "PAP-efb674cb3fe2",
+   "PAP-dbb33f6b0032"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-d5d606c95ffa",
+  "topic_id": "open-data-quality",
+  "aspect_id": "field",
+  "domain": "Data Science",
+  "title": "Quality problems in public open data: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-f31f52b43e29",
+    "title": "Data Quality Enhancement and Open Government Data Outcomes: Evidence from Commissioned Research and Open Data Practices in Taiwan",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-d277cc6c4c29",
+    "title": "Transparency Assessment Maturity in Open Government Data (TAM-OGD): a Hierarchical Decision Modeling Approach",
+    "statement": "To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability."
+   },
+   {
+    "paper_id": "PAP-cd70ece19f3b",
+    "title": "Assessing the Impact of Quality-by-Design on Knowledge Graph Construction from Open Government Data",
+    "statement": "This article investigates the impact of incorporating Quality by Design (QbD) principles during the construction of knowledge graphs from open government data."
+   },
+   {
+    "paper_id": "PAP-772ebb85ca36",
+    "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-efb674cb3fe2",
+    "title": "Beyond publication: addressing the usability gap in Italian open government data portals through metadata assessment and automated Support",
+    "statement": "This research empirically assesses the readiness of Italian OGD portals to support structural reusability and facilitate data linkage through quantitative analysis of metadata quality and usage trends.Adopting quantitative methodologies from Neumaier (2016) and Quarati (2023), we analyzed metadata quality across major Italian regional and municipal portals using DCAT-based metrics (Existence, Conformance, Openness)."
+   },
+   {
+    "paper_id": "PAP-dbb33f6b0032",
+    "title": "AI-Readiness Assessment Tool for Open Data Catalogues",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-c32568ee944e",
+    "quote": "Nevertheless, the optimization of OGD has not yet been fully achieved, as evidenced by limited data interoperability, inconsistent data updates, and low levels of public data utilization."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'open government data field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "open government data field study",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 0,
+    "query": "open government data field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 1390,
+    "query": "open AND government AND data",
+    "examples": [
+     {
+      "name": "Data Collection - Overturning in the Subpolar North Atlantic Program (OSNAP)",
+      "url": "https://zenodo.org/records/5512455"
+     },
+     {
+      "name": "LiDAR-derived forest structure data and predictions of the locations of old-growth forests for Central Finland.",
+      "url": "https://zenodo.org/records/163765"
+     },
+     {
+      "name": "Government of Canada open datasets used by the anthropogenic disturbance example: \"Wind Turbine Dataset\" and \"Boreal ecosystem anthropogenic disturbance vector data 2008-2010\" (mirror)",
+      "url": "https://zenodo.org/records/23659898"
+     },
+     {
+      "name": "Open surface water gauging stations, Queensland",
+      "url": "https://zenodo.org/records/23678875"
+     },
+     {
+      "name": "UNESCO–ISC CODATA Survey on the Implementation of the \"Data Policies for Times of Crisis Facilitated by Open Science\" (DPTC) Resources – anonymised public-release dataset",
+      "url": "https://zenodo.org/records/23157204"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:07Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-f31f52b43e29",
+   "PAP-d277cc6c4c29",
+   "PAP-cd70ece19f3b",
+   "PAP-772ebb85ca36",
+   "PAP-efb674cb3fe2",
+   "PAP-dbb33f6b0032"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-e1c25aea5cea",
+  "topic_id": "crop-advisory",
+  "aspect_id": "explain",
+  "domain": "AI/ML",
+  "title": "Pest and disease triage for smallholder farms: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-a58182ad4291",
+    "title": "FedXCrop: Privacy-Preserving Crop Disease Detection via Federated Learning with Post-Aggregation Explainability under Non-IID Farm Distributions",
+    "statement": "We present FedXCrop, a federated crop disease classification pipeline that quantitatively evaluates explanations of the aggregated global model."
+   },
+   {
+    "paper_id": "PAP-bab5290cfa36",
+    "title": "Detection of Potato Plant Leaf Diseases using Convolutional Neural Networks",
+    "statement": "This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight."
+   },
+   {
+    "paper_id": "PAP-471f1c8a5f39",
+    "title": "Crop Disease Detection Using AI",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-4dbc7f100576",
+    "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
+    "statement": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa."
+   },
+   {
+    "paper_id": "PAP-b6b2583560de",
+    "title": "AgriPath: A Systematic Exploration of Architectural Trade-offs for Crop Disease Classification",
+    "statement": "This work presents a systematic empirical comparison of three model paradigms for fine-grained crop disease classification: Convolutional Neural Networks (CNNs), contrastive Vision-Language Models (VLMs), and generative VLMs."
+   },
+   {
+    "paper_id": "PAP-624d7d9b4fbd",
+    "title": "AgriSentinel: Privacy-Enhanced Embedded-LLM Crop Disease Alerting System",
+    "statement": "To bridge these gaps, we propose AgriSentinel, the first Privacy-Enhanced Embedded-LLM Crop Disease Alerting System."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "1 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'crop disease detection explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 1,
+   "search_phrase": "crop disease detection explainable",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 112,
+    "query": "crop disease detection explainable",
+    "examples": [
+     {
+      "name": "MaybeAditya/Explainable-AI-based-Crop-Disease-Detection-System-using-Leaf-Image-Analysis",
+      "url": "https://github.com/MaybeAditya/Explainable-AI-based-Crop-Disease-Detection-System-using-Leaf-Image-Analysis",
+      "stars": 0
+     },
+     {
+      "name": "SalehAhmedShafin/XAI-and-Deep-Neural-Networks-for-Crop-Disease-Detection-and-Interpretability",
+      "url": "https://github.com/SalehAhmedShafin/XAI-and-Deep-Neural-Networks-for-Crop-Disease-Detection-and-Interpretability",
+      "stars": 12
+     },
+     {
+      "name": "AsishKethan2006/AI-based-plant-disease-detection-using-leaf-images",
+      "url": "https://github.com/AsishKethan2006/AI-based-plant-disease-detection-using-leaf-images",
+      "stars": 0
+     },
+     {
+      "name": "Jagadeeswar183/-Plant-Leaf-Disease-Detection-Using-Ensemble-Learning-and-explainable-ai-",
+      "url": "https://github.com/Jagadeeswar183/-Plant-Leaf-Disease-Detection-Using-Ensemble-Learning-and-explainable-ai-",
+      "stars": 3
+     },
+     {
+      "name": "shwetaSurwase/Crop-disease-detection-",
+      "url": "https://github.com/shwetaSurwase/Crop-disease-detection-",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 50,
+    "query": "crop AND disease AND detection",
+    "examples": [
+     {
+      "name": "Crop Health Monitoring Dataset: Disease Classification in Maize, Tea, Tomatoes, Apples, and Beans",
+      "url": "https://zenodo.org/records/10628735"
+     },
+     {
+      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+      "url": "https://zenodo.org/records/23941775"
+     },
+     {
+      "name": "Bacterial Grain Rot Dataset",
+      "url": "https://zenodo.org/records/10805462"
+     },
+     {
+      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
+      "url": "https://zenodo.org/records/24455348"
+     },
+     {
+      "name": "SegPPD-101",
+      "url": "https://zenodo.org/records/15114160"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:14Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-a58182ad4291",
+   "PAP-bab5290cfa36",
+   "PAP-471f1c8a5f39",
+   "PAP-4dbc7f100576",
+   "PAP-b6b2583560de",
+   "PAP-624d7d9b4fbd"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-ebc500e971bc",
+  "topic_id": "crop-advisory",
+  "aspect_id": "field",
+  "domain": "AI/ML",
+  "title": "Pest and disease triage for smallholder farms: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-a58182ad4291",
+    "title": "FedXCrop: Privacy-Preserving Crop Disease Detection via Federated Learning with Post-Aggregation Explainability under Non-IID Farm Distributions",
+    "statement": "We present FedXCrop, a federated crop disease classification pipeline that quantitatively evaluates explanations of the aggregated global model."
+   },
+   {
+    "paper_id": "PAP-bab5290cfa36",
+    "title": "Detection of Potato Plant Leaf Diseases using Convolutional Neural Networks",
+    "statement": "This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight."
+   },
+   {
+    "paper_id": "PAP-471f1c8a5f39",
+    "title": "Crop Disease Detection Using AI",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-4dbc7f100576",
+    "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
+    "statement": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa."
+   },
+   {
+    "paper_id": "PAP-b6b2583560de",
+    "title": "AgriPath: A Systematic Exploration of Architectural Trade-offs for Crop Disease Classification",
+    "statement": "This work presents a systematic empirical comparison of three model paradigms for fine-grained crop disease classification: Convolutional Neural Networks (CNNs), contrastive Vision-Language Models (VLMs), and generative VLMs."
+   },
+   {
+    "paper_id": "PAP-624d7d9b4fbd",
+    "title": "AgriSentinel: Privacy-Enhanced Embedded-LLM Crop Disease Alerting System",
+    "statement": "To bridge these gaps, we propose AgriSentinel, the first Privacy-Enhanced Embedded-LLM Crop Disease Alerting System."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "2 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'crop disease detection field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 2,
+   "search_phrase": "crop disease detection field study",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 3,
+    "query": "crop disease detection field study",
+    "examples": [
+     {
+      "name": "Yuvakrishna0/ComputerVisionforPestandDiseaseDetection",
+      "url": "https://github.com/Yuvakrishna0/ComputerVisionforPestandDiseaseDetection",
+      "stars": 0
+     },
+     {
+      "name": "sujitsaroj9519/Potato-leaf-disease-detection-using-machine-learning",
+      "url": "https://github.com/sujitsaroj9519/Potato-leaf-disease-detection-using-machine-learning",
+      "stars": 0
+     },
+     {
+      "name": "mostafi404/Real-Time-Plant-Disease-Detection-in-Smart-Agriculture-Using-a-YOLO11-Based-Deep-Learning-Model",
+      "url": "https://github.com/mostafi404/Real-Time-Plant-Disease-Detection-in-Smart-Agriculture-Using-a-YOLO11-Based-Deep-Learning-Model",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 50,
+    "query": "crop AND disease AND detection",
+    "examples": [
+     {
+      "name": "Crop Health Monitoring Dataset: Disease Classification in Maize, Tea, Tomatoes, Apples, and Beans",
+      "url": "https://zenodo.org/records/10628735"
+     },
+     {
+      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+      "url": "https://zenodo.org/records/23941775"
+     },
+     {
+      "name": "Bacterial Grain Rot Dataset",
+      "url": "https://zenodo.org/records/10805462"
+     },
+     {
+      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
+      "url": "https://zenodo.org/records/24455348"
+     },
+     {
+      "name": "SegPPD-101",
+      "url": "https://zenodo.org/records/15114160"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:21Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-a58182ad4291",
+   "PAP-bab5290cfa36",
+   "PAP-471f1c8a5f39",
+   "PAP-4dbc7f100576",
+   "PAP-b6b2583560de",
+   "PAP-624d7d9b4fbd"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-f13158cfd965",
+  "topic_id": "indic-learning",
+  "aspect_id": "explain",
+  "domain": "NLP",
+  "title": "Reading support in Indian languages: limited attention to explanations and uncertainty shown to users",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-15c8006b878c",
+    "title": "LEXIC: Lightweight On-Device Decoding of Reading Comprehension from Eye Movements",
+    "statement": "We present LEXIC, a compact recurrent model that predicts response correctness from fixation sequences, word frequency, and character length."
+   },
+   {
+    "paper_id": "PAP-1c689ce20ed7",
+    "title": "From Binary Groundedness to Support Relations: Towards a Reader-Centred Taxonomy for Comprehension of AI Output",
+    "statement": "We propose the development of a reader-centred taxonomy of grounding as a set of support relations between generated statements and source documents."
+   },
+   {
+    "paper_id": "PAP-76c199c84c5c",
+    "title": "Tailoring AI-Driven Reading Scaffolds to the Distinct Needs of Neurodiverse Learners",
+    "statement": "Grounded in the Construction-Integration model and a contingent scaffolding perspective, we examine how structural versus semantic scaffolds shape comprehension and reading experience in a supervised inclusive context."
+   },
+   {
+    "paper_id": "PAP-0822e310714b",
+    "title": "Beyond Facts: Benchmarking Distributional Reading Comprehension in Large Language Models",
+    "statement": "We introduce Text2DistBench, a reading comprehension benchmark for evaluating LLMs' ability to infer distributional knowledge from natural language."
+   },
+   {
+    "paper_id": "PAP-a80d1cdefba6",
+    "title": "How College Students Use AI to Navigate Course Readings: Evidence from an Eight-Week Study",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-9c86a4f78ef8",
+    "title": "The Impact of Reading Comprehension on Student's Academic Performance",
+    "statement": "This study investigated the relationship between reading comprehension and academic performance among General Academic Strand students at Buenavista Integrated School during the School Year 2024-2025."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-0822e310714b",
+    "quote": "These findings highlight both the capabilities and limitations of current LLMs in distributional reading comprehension and demonstrate the value of Text2DistBench as a practical and scalable testbed for future research."
+   },
+   {
+    "paper_id": "PAP-9c86a4f78ef8",
+    "quote": "Further research is recommended to identify key determinants of academic achievement, which could inform the development of more effective teaching strategies and educational interventions to enhance student learning and success."
+   },
+   {
+    "paper_id": "PAP-7f0bb3dce261",
+    "quote": "Implications and limitations are discussed."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'reading comprehension support explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "reading comprehension support explainable",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 1,
+    "query": "reading comprehension support explainable",
+    "examples": [
+     {
+      "name": "Eagle-Shri/LLM_for_reading_comprehension",
+      "url": "https://github.com/Eagle-Shri/LLM_for_reading_comprehension",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 46,
+    "query": "reading AND comprehension AND support",
+    "examples": [
+     {
+      "name": "FORMULATING PRIMARY LITERACY AND READING CULTURE IN PRIMARY SCHOOL STUDENTS: MODERN PEDAGOGICAL APPROACHES",
+      "url": "https://zenodo.org/records/22166121"
+     },
+     {
+      "name": "A METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' READING LITERACY BASED ON THE PIRLS INTERNATIONAL ASSESSMENT FRAMEWORK",
+      "url": "https://zenodo.org/records/24722473"
+     },
+     {
+      "name": "IDENTIFYING AND ELIMINATING PROBLEMS IN STUDENTS' READING LITERACY BASED ON THE EGRA PROGRAM",
+      "url": "https://zenodo.org/records/19366356"
+     },
+     {
+      "name": "READING FLUENCY AMONG ENGLISH LANGUAGE LEARNERS: COMPONENTS, ASSESSMENT, AND INSTRUCTIONAL IMPLICATIONS",
+      "url": "https://zenodo.org/records/24503832"
+     },
+     {
+      "name": "ENHANCING ADULT EFL LEARNERS' READING COMPREHENSION THROUGH DIGITAL READING TASKS: AN EXPERIMENTAL STUDY",
+      "url": "https://zenodo.org/records/19144913"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:28Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-15c8006b878c",
+   "PAP-1c689ce20ed7",
+   "PAP-76c199c84c5c",
+   "PAP-0822e310714b",
+   "PAP-a80d1cdefba6",
+   "PAP-9c86a4f78ef8"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-84c2b2632daf",
+  "topic_id": "indic-learning",
+  "aspect_id": "field",
+  "domain": "NLP",
+  "title": "Reading support in Indian languages: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-15c8006b878c",
+    "title": "LEXIC: Lightweight On-Device Decoding of Reading Comprehension from Eye Movements",
+    "statement": "We present LEXIC, a compact recurrent model that predicts response correctness from fixation sequences, word frequency, and character length."
+   },
+   {
+    "paper_id": "PAP-1c689ce20ed7",
+    "title": "From Binary Groundedness to Support Relations: Towards a Reader-Centred Taxonomy for Comprehension of AI Output",
+    "statement": "We propose the development of a reader-centred taxonomy of grounding as a set of support relations between generated statements and source documents."
+   },
+   {
+    "paper_id": "PAP-76c199c84c5c",
+    "title": "Tailoring AI-Driven Reading Scaffolds to the Distinct Needs of Neurodiverse Learners",
+    "statement": "Grounded in the Construction-Integration model and a contingent scaffolding perspective, we examine how structural versus semantic scaffolds shape comprehension and reading experience in a supervised inclusive context."
+   },
+   {
+    "paper_id": "PAP-0822e310714b",
+    "title": "Beyond Facts: Benchmarking Distributional Reading Comprehension in Large Language Models",
+    "statement": "We introduce Text2DistBench, a reading comprehension benchmark for evaluating LLMs' ability to infer distributional knowledge from natural language."
+   },
+   {
+    "paper_id": "PAP-a80d1cdefba6",
+    "title": "How College Students Use AI to Navigate Course Readings: Evidence from an Eight-Week Study",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-9c86a4f78ef8",
+    "title": "The Impact of Reading Comprehension on Student's Academic Performance",
+    "statement": "This study investigated the relationship between reading comprehension and academic performance among General Academic Strand students at Buenavista Integrated School during the School Year 2024-2025."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-0822e310714b",
+    "quote": "These findings highlight both the capabilities and limitations of current LLMs in distributional reading comprehension and demonstrate the value of Text2DistBench as a practical and scalable testbed for future research."
+   },
+   {
+    "paper_id": "PAP-9c86a4f78ef8",
+    "quote": "Further research is recommended to identify key determinants of academic achievement, which could inform the development of more effective teaching strategies and educational interventions to enhance student learning and success."
+   },
+   {
+    "paper_id": "PAP-7f0bb3dce261",
+    "quote": "Implications and limitations are discussed."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'reading comprehension support field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "reading comprehension support field study",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 0,
+    "query": "reading comprehension support field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 46,
+    "query": "reading AND comprehension AND support",
+    "examples": [
+     {
+      "name": "FORMULATING PRIMARY LITERACY AND READING CULTURE IN PRIMARY SCHOOL STUDENTS: MODERN PEDAGOGICAL APPROACHES",
+      "url": "https://zenodo.org/records/22166121"
+     },
+     {
+      "name": "A METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' READING LITERACY BASED ON THE PIRLS INTERNATIONAL ASSESSMENT FRAMEWORK",
+      "url": "https://zenodo.org/records/24722473"
+     },
+     {
+      "name": "IDENTIFYING AND ELIMINATING PROBLEMS IN STUDENTS' READING LITERACY BASED ON THE EGRA PROGRAM",
+      "url": "https://zenodo.org/records/19366356"
+     },
+     {
+      "name": "READING FLUENCY AMONG ENGLISH LANGUAGE LEARNERS: COMPONENTS, ASSESSMENT, AND INSTRUCTIONAL IMPLICATIONS",
+      "url": "https://zenodo.org/records/24503832"
+     },
+     {
+      "name": "ENHANCING ADULT EFL LEARNERS' READING COMPREHENSION THROUGH DIGITAL READING TASKS: AN EXPERIMENTAL STUDY",
+      "url": "https://zenodo.org/records/19144913"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:35Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-15c8006b878c",
+   "PAP-1c689ce20ed7",
+   "PAP-76c199c84c5c",
+   "PAP-0822e310714b",
+   "PAP-a80d1cdefba6",
+   "PAP-9c86a4f78ef8"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-ba6388f67839",
+  "topic_id": "sign-access",
+  "aspect_id": "explain",
+  "domain": "Accessibility Technology",
+  "title": "Service-counter communication for deaf users: limited attention to explanations and uncertainty shown to users",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-6545b34ff8db",
+    "title": "A Hybrid Kinematic GCN and Elastic Transformer for Efficient Indian Sign Language Recognition",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-77585a3f43c6",
+    "title": "Investigating Temporal Motion Features for Pose-to-Text Indian Sign Language Translation",
+    "statement": "We investigate the effect of pretrained T5 model scale and explicit motion features on pose-to-text Indian Sign Language Translation (SLT) for the WSLP 2026 Shared Task."
+   },
+   {
+    "paper_id": "PAP-f875429a17ca",
+    "title": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars",
+    "statement": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model."
+   },
+   {
+    "paper_id": "PAP-9e9423b31bd5",
+    "title": "Indian Sign Language Recognition and Translation System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-7332e508e8b9",
+    "title": "EfficientSign: An Attention-Enhanced Lightweight Architecture for Indian Sign Language Recognition",
+    "statement": "That question drove this work."
+   },
+   {
+    "paper_id": "PAP-1521296e2b48",
+    "title": "Multinational sign language recognition framework for inclusive multimedia communication",
+    "statement": "This article introduces an innovative approach to integrating language-based sign language recognition into multimedia applications, enabling automatic recognition of gestures across various nationalities in dynamic sign language environments (video)."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-f875429a17ca",
+    "quote": "We discuss the scope, limitations (small label set, isolated-word rather than continuous signing, single-signer style sensitivity, ambiguity of single-word machine translation), and directions for future work, including expanding to sentence-level generation and a larger vocabulary."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'Indian sign language explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "Indian sign language explainable",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 6,
+    "query": "Indian sign language explainable",
+    "examples": [
+     {
+      "name": "Abhishekkx/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
+      "url": "https://github.com/Abhishekkx/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
+      "stars": 3
+     },
+     {
+      "name": "Ankita7033/Indian-sign-language-",
+      "url": "https://github.com/Ankita7033/Indian-sign-language-",
+      "stars": 0
+     },
+     {
+      "name": "Rachit1910/Indian-Sign-language-Detection",
+      "url": "https://github.com/Rachit1910/Indian-Sign-language-Detection",
+      "stars": 0
+     },
+     {
+      "name": "Magenta91/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
+      "url": "https://github.com/Magenta91/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
+      "stars": 1
+     },
+     {
+      "name": "Nupur0504/LegalEase-AI-Generative-AI-for-Demystifying-Legal-Documents",
+      "url": "https://github.com/Nupur0504/LegalEase-AI-Generative-AI-for-Demystifying-Legal-Documents",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 9,
+    "query": "Indian AND sign AND language",
+    "examples": [
+     {
+      "name": "NITJ-ISLC-CB sign language character dataset",
+      "url": "https://zenodo.org/records/21713512"
+     },
+     {
+      "name": "OpenHands v1 : Raw SLR pose datasets",
+      "url": "https://zenodo.org/records/5558897"
+     },
+     {
+      "name": "CODE-SWITCHING AND CODE-MIXING IN INDIAN ENGLISH: LINGUISTIC PATTERNS, SOCIAL FUNCTIONS, AND ATTITUDES",
+      "url": "https://zenodo.org/records/24517454"
+     },
+     {
+      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "url": "https://zenodo.org/records/4010759"
+     },
+     {
+      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+      "url": "https://zenodo.org/records/23004815"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:42Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-6545b34ff8db",
+   "PAP-77585a3f43c6",
+   "PAP-f875429a17ca",
+   "PAP-9e9423b31bd5",
+   "PAP-7332e508e8b9",
+   "PAP-1521296e2b48"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-3aa597b0dcbe",
+  "topic_id": "sign-access",
+  "aspect_id": "field",
+  "domain": "Accessibility Technology",
+  "title": "Service-counter communication for deaf users: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-6545b34ff8db",
+    "title": "A Hybrid Kinematic GCN and Elastic Transformer for Efficient Indian Sign Language Recognition",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-77585a3f43c6",
+    "title": "Investigating Temporal Motion Features for Pose-to-Text Indian Sign Language Translation",
+    "statement": "We investigate the effect of pretrained T5 model scale and explicit motion features on pose-to-text Indian Sign Language Translation (SLT) for the WSLP 2026 Shared Task."
+   },
+   {
+    "paper_id": "PAP-f875429a17ca",
+    "title": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars",
+    "statement": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model."
+   },
+   {
+    "paper_id": "PAP-9e9423b31bd5",
+    "title": "Indian Sign Language Recognition and Translation System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-7332e508e8b9",
+    "title": "EfficientSign: An Attention-Enhanced Lightweight Architecture for Indian Sign Language Recognition",
+    "statement": "That question drove this work."
+   },
+   {
+    "paper_id": "PAP-1521296e2b48",
+    "title": "Multinational sign language recognition framework for inclusive multimedia communication",
+    "statement": "This article introduces an innovative approach to integrating language-based sign language recognition into multimedia applications, enabling automatic recognition of gestures across various nationalities in dynamic sign language environments (video)."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-f875429a17ca",
+    "quote": "We discuss the scope, limitations (small label set, isolated-word rather than continuous signing, single-signer style sensitivity, ambiguity of single-word machine translation), and directions for future work, including expanding to sentence-level generation and a larger vocabulary."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'Indian sign language field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "Indian sign language field study",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 0,
+    "query": "Indian sign language field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 9,
+    "query": "Indian AND sign AND language",
+    "examples": [
+     {
+      "name": "NITJ-ISLC-CB sign language character dataset",
+      "url": "https://zenodo.org/records/21713512"
+     },
+     {
+      "name": "OpenHands v1 : Raw SLR pose datasets",
+      "url": "https://zenodo.org/records/5558897"
+     },
+     {
+      "name": "CODE-SWITCHING AND CODE-MIXING IN INDIAN ENGLISH: LINGUISTIC PATTERNS, SOCIAL FUNCTIONS, AND ATTITUDES",
+      "url": "https://zenodo.org/records/24517454"
+     },
+     {
+      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "url": "https://zenodo.org/records/4010759"
+     },
+     {
+      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+      "url": "https://zenodo.org/records/23004815"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:48Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-6545b34ff8db",
+   "PAP-77585a3f43c6",
+   "PAP-f875429a17ca",
+   "PAP-9e9423b31bd5",
+   "PAP-7332e508e8b9",
+   "PAP-1521296e2b48"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-a301f6d52db6",
+  "topic_id": "phishing",
+  "aspect_id": "field",
+  "domain": "Cybersecurity",
+  "title": "Scam message detection for first-time digital users: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-39e8e4d87f5a",
+    "title": "A Comprehensive Evaluation of Text Classification Methods for Phishing and Smishing Detection Using TF–IDF and Semantic Sentence Embeddings",
+    "statement": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations."
+   },
+   {
+    "paper_id": "PAP-5d90c94c6d80",
+    "title": "Comparative Analysis of Text Classification Techniques for Phishing and Smishing Detection Using Term Frequency–Inverse Document Frequency and Gemini Sentence Embeddings",
+    "statement": "This study presents an approach to phishing and smishing detection using text classification algorithms and two feature extraction techniques: term frequency–inverse document frequency (TF-IDF) and Gemini sentence embeddings."
+   },
+   {
+    "paper_id": "PAP-2661196f46de",
+    "title": "Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
+    "statement": "In this study, an explainable machine-learning pipeline is evaluated on a public dataset of 5,971 legitimate, spam and smishing messages."
+   },
+   {
+    "paper_id": "PAP-a4cc2b53939e",
+    "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-5aca46581090",
+    "title": "A Synthetic Conversational Smishing Dataset for Social Engineering Detection",
+    "statement": "To address this gap, this paper presents a synthetically generated dataset of 3,201 labeled multi-round conversations designed to emulate realistic conversational smishing attacks."
+   },
+   {
+    "paper_id": "PAP-39f05e9417cd",
+    "title": "Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing",
+    "statement": "This work addresses that gap by evaluating traditional and machine-learning DGA detectors against Gravity Falls, a new dataset derived from smishing links delivered between 2022 and 2025."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-39e8e4d87f5a",
+    "quote": "The findings underscore the advantage of semantically enriched representations for identifying sophisticated social engineering threats and establish a benchmark for future research in NLP-based cybersecurity applications."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 9 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'phishing smishing detection field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 9,
+   "papers_mentioning": 0,
+   "search_phrase": "phishing smishing detection field study",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 0,
+    "query": "phishing smishing detection field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 3,
+    "query": "phishing AND smishing AND detection",
+    "examples": [
+     {
+      "name": "Roman Urdu Phishing SMS Dataset for Smishing Detection Research",
+      "url": "https://zenodo.org/records/21810885"
+     },
+     {
+      "name": "Data set for: Small language models on a commodity smartphone: an empirical study of on-device detection of hybrid cyber threats under tight resource constraints",
+      "url": "https://zenodo.org/records/24716224"
+     },
+     {
+      "name": "BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+      "url": "https://zenodo.org/records/17590809"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:23:55Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-39e8e4d87f5a",
+   "PAP-5d90c94c6d80",
+   "PAP-2661196f46de",
+   "PAP-a4cc2b53939e",
+   "PAP-5aca46581090",
+   "PAP-39f05e9417cd"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-5df735137e6b",
+  "topic_id": "phishing",
+  "aspect_id": "lowcost",
+  "domain": "Cybersecurity",
+  "title": "Scam message detection for first-time digital users: limited attention to low-cost or resource-constrained use",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-39e8e4d87f5a",
+    "title": "A Comprehensive Evaluation of Text Classification Methods for Phishing and Smishing Detection Using TF–IDF and Semantic Sentence Embeddings",
+    "statement": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations."
+   },
+   {
+    "paper_id": "PAP-5d90c94c6d80",
+    "title": "Comparative Analysis of Text Classification Techniques for Phishing and Smishing Detection Using Term Frequency–Inverse Document Frequency and Gemini Sentence Embeddings",
+    "statement": "This study presents an approach to phishing and smishing detection using text classification algorithms and two feature extraction techniques: term frequency–inverse document frequency (TF-IDF) and Gemini sentence embeddings."
+   },
+   {
+    "paper_id": "PAP-2661196f46de",
+    "title": "Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
+    "statement": "In this study, an explainable machine-learning pipeline is evaluated on a public dataset of 5,971 legitimate, spam and smishing messages."
+   },
+   {
+    "paper_id": "PAP-a4cc2b53939e",
+    "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-5aca46581090",
+    "title": "A Synthetic Conversational Smishing Dataset for Social Engineering Detection",
+    "statement": "To address this gap, this paper presents a synthetically generated dataset of 3,201 labeled multi-round conversations designed to emulate realistic conversational smishing attacks."
+   },
+   {
+    "paper_id": "PAP-39f05e9417cd",
+    "title": "Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing",
+    "statement": "This work addresses that gap by evaluating traditional and machine-learning DGA detectors against Gravity Falls, a new dataset derived from smishing links delivered between 2022 and 2025."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-39e8e4d87f5a",
+    "quote": "The findings underscore the advantage of semantically enriched representations for identifying sophisticated social engineering threats and establish a benchmark for future research in NLP-based cybersecurity applications."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 9 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'phishing smishing detection low-cost'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 9,
+   "papers_mentioning": 0,
+   "search_phrase": "phishing smishing detection low-cost",
+   "openalex_matches": null,
+   "repositories": {
+    "count": 0,
+    "query": "phishing smishing detection low-cost",
+    "examples": []
+   },
+   "datasets": {
+    "count": 3,
+    "query": "phishing AND smishing AND detection",
+    "examples": [
+     {
+      "name": "Roman Urdu Phishing SMS Dataset for Smishing Detection Research",
+      "url": "https://zenodo.org/records/21810885"
+     },
+     {
+      "name": "Data set for: Small language models on a commodity smartphone: an empirical study of on-device detection of hybrid cyber threats under tight resource constraints",
+      "url": "https://zenodo.org/records/24716224"
+     },
+     {
+      "name": "BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+      "url": "https://zenodo.org/records/17590809"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T13:24:02Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-39e8e4d87f5a",
+   "PAP-5d90c94c6d80",
+   "PAP-2661196f46de",
+   "PAP-a4cc2b53939e",
+   "PAP-5aca46581090",
+   "PAP-39f05e9417cd"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
  }
 ]

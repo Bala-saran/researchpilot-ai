@@ -1,5 +1,45 @@
 [
  {
+  "title": "Data Quality Enhancement and Open Government Data Outcomes: Evidence from Commissioned Research and Open Data Practices in Taiwan",
+  "authors": [
+   "Tzu-Yu Lin",
+   "Pei-Chun Lee"
+  ],
+  "publication_date": "2026-12-01",
+  "abstract": "Open Government Data (OGD) has emerged as a central pillar of contemporary governance, fostering transparency, civic participation, and policy innovation. Yet its substantive value depends not only on the volume of datasets released but also on the robustness of data quality (DQ) and governance frameworks that ensure reliability, usability, and accountability. In Taiwan, commissioned research projects documented in the Government Research Bulletin (GRB) provide a unique lens into governmental policy orientations. However, the linkages between these policy investments, DQ governance, and OGD outcomes remain underexplored. Using commissioned projects from the GRB, semantic embedding models classified project abstracts across 10 DQ dimensions. Standardized residuals were computed after controlling for project funding to capture ministries’ relative emphasis on each dimension. These measures were then linked to Taiwan’s OGD quality ratings, enabling direct assessment of how DQ investments shape open data quality. Findings show a moderate positive relationship between commissioned research volume and OGD production, but this association varies with each institution. Three governance patterns emerge: an internal transformation model (high DQ investment but limited openness due to data sensitivity), a regulation-driven model (openness sustained by legal mandates), and a dual-driver model (policy investment combined with regulatory accountability). Analysis of OGD quality further indicates that high-quality datasets are associated with greater emphasis on data relevancy, compliance, accuracy, and completeness, whereas low-quality datasets reflect shortcomings in accessibility and traceability. Overall, OGD performance is shaped not only by DQ governance efforts but also by ministerial missions, data characteristics, and regulatory constraints. Thus, while certain DQ dimensions demonstrably enhance OGD quality, these effects should be interpreted within the institutional limits of each ministry. Strengthening DQ governance, regulatory coherence, and inter-ministerial coordination remains essential for advancing a high-quality open data ecosystem.",
+  "doi": "10.6182/jlis.202612_24(2).071",
+  "url": "https://doaj.org/article/38906f61179d42b9a2f282403d5e193f",
+  "venue": "Túshū zīxùn xuékān",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f31f52b43e29",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:21:19Z"
+  }
+ },
+ {
   "title": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
   "authors": [
    "Yuxuan Zhao",
@@ -87,6 +127,166 @@
   }
  },
  {
+  "title": "A Comprehensive Evaluation of Text Classification Methods for Phishing and Smishing Detection Using TF–IDF and Semantic Sentence Embeddings",
+  "authors": [
+   "Annasaheb M.",
+   "Kavita S.",
+   "Rohit B.",
+   "Vishal T."
+  ],
+  "publication_date": "2026-11-10",
+  "abstract": "The increasing prevalence of phishing and smishing attacks demands robust automated detection systems capable of identifying malicious content across multiple communication channels. This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations. We constructed a novel dataset comprising 27,000 carefully annotated messages collected from cyber cell sources in India, supplemented with 2,000 synthetically generated records to enhance diversity and model generalization. A comprehensive set of eleven machine learning classifiers was evaluated under both feature extraction paradigms, with particular attention paid to generalization behavior, model stability, and the training-testing performance gap. Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization. The Multilayer Perceptron and Stochastic Gradient Descent classifiers achieved competitive test accuracies of 88.28% and 86.06% respectively. Sentence embeddings, which capture deeper semantic context and linguistic nuance, yielded consistently superior results across all classifiers, with the Support Vector Classifier achieving 94.69% test accuracy and the tuned Multilayer Perceptron reaching 92.70%. The K-Nearest Neighbors classifier followed closely at 90.27%. Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings. Unlike prior studies that examine traditional features or deep embeddings in isolation, this work provides a controlled, large-scale comparative framework that jointly considers feature paradigms, classifier families, and communication channels. The findings underscore the advantage of semantically enriched representations for identifying sophisticated social engineering threats and establish a benchmark for future research in NLP-based cybersecurity applications.",
+  "doi": "10.69626/cai.2026.0317",
+  "url": "https://doi.org/10.69626/cai.2026.0317",
+  "venue": "CompSci & AI Advances",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-39e8e4d87f5a",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations.",
+  "methodology": [],
+  "limitations": [
+   "The findings underscore the advantage of semantically enriched representations for identifying sophisticated social engineering threats and establish a benchmark for future research in NLP-based cybersecurity applications."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:48Z"
+  }
+ },
+ {
+  "title": "FedXCrop: Privacy-Preserving Crop Disease Detection via Federated Learning with Post-Aggregation Explainability under Non-IID Farm Distributions",
+  "authors": [
+   "Kriti Saini",
+   "Manikandan P"
+  ],
+  "publication_date": "2026-11-04",
+  "abstract": "Deep learning can classify crop diseases accurately from benchmark leaf images, but centralized training requires farms to share raw data, and predictions without explanations offer limited support for treatment decisions. We present FedXCrop, a federated crop disease classification pipeline that quantitatively evaluates explanations of the aggregated global model. A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes. Federated models initialized with ImageNet weights were trained for 30 rounds across five clients. FedAvg achieved 98.81% accuracy with identically distributed clients and 98.81%, 98.59%, and 97.78% under Dirichlet label skew (alpha = 1, 0.5, and 0.1, respectively). FedProx was not significantly different from FedAvg at any heterogeneity level (McNemar p > 0.3). Grad-CAM and SmoothGrad explanations were evaluated on 380 test images. Both attributed more energy to the leaf than chance (0.70-0.78 versus 0.60), while Grad-CAM maps from federated and centralized models showed Spearman correlations of 0.74-0.76. Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters. In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training. FedAvg largely preserved Grad-CAM behavior, while FedProx provided no measurable benefit.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.06221",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.06221",
+  "id": "PAP-a58182ad4291",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present FedXCrop, a federated crop disease classification pipeline that quantitatively evaluates explanations of the aggregated global model.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "Transparency Assessment Maturity in Open Government Data (TAM-OGD): a Hierarchical Decision Modeling Approach",
+  "authors": [
+   "Ratsuda Sakolkittinapakul",
+   "Sotarat Thammaboosadee"
+  ],
+  "publication_date": "2026-11-03",
+  "abstract": "Despite national governments investing in open government data (OGD) to defend against corruption, the growth of OGD and the Corruption Perception Index are currently countering the situation. The inconsistent trend hinders the government agencies' achievement of the transparency performance in OGD. To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability. Five maturity stages are represented by a desirability curve to determine the successful level. This model translates the theory of organizational transparency into practical implementation, serving as a tool for evaluating the public sector’s transparency level in OGD through three case studies in Thailand. The evaluated results advocate an evidence-based tool for public sector executives to diagnose transparency weaknesses and offer strategic investments by allocating the limited resources to maximize organizational capabilities.",
+  "doi": "10.29379/jedem.v18i2.1234",
+  "url": "https://doi.org/10.29379/jedem.v18i2.1234",
+  "venue": "JeDEM - eJournal of eDemocracy and Open Government",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d277cc6c4c29",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:30Z"
+  }
+ },
+ {
+  "title": "Comparative Analysis of Text Classification Techniques for Phishing and Smishing Detection Using Term Frequency–Inverse Document Frequency and Gemini Sentence Embeddings",
+  "authors": [
+   "Annasaheb M. Chougule",
+   "Kavita S. Oza",
+   "Rohit B. Diwane",
+   "Vishal T. Patil"
+  ],
+  "publication_date": "2026-11-03",
+  "abstract": "This study presents an approach to phishing and smishing detection using text classification algorithms and two feature extraction techniques: term frequency–inverse document frequency (TF-IDF) and Gemini sentence embeddings. The research uses a curated, self-collected dataset of 27,000 messages, including 2,000 synthetic records to increase linguistic diversity. With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap. Multilayer perceptron (MLP) and stochastic gradient descent classifiers achieved test accuracies of 88.28% and 86.06%, respectively. Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%. The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings. Overall, sentence embeddings outperformed TF-IDF in the evaluated experimental setting. Unlike studies evaluating traditional features or semantic embeddings separately, this work provides a controlled comparison across feature representations, classifiers, and communication channels (email and SMS). The study examines generalization behavior, model stability, and feature representation effects beyond peak accuracy, contributing a structured evaluation framework for natural language processing-based cybersecurity research.",
+  "doi": "10.5772/acrt.20250154",
+  "url": "https://doi.org/10.5772/acrt.20250154",
+  "venue": "AI, Computer Science and Robotics Technology",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5d90c94c6d80",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an approach to phishing and smishing detection using text classification algorithms and two feature extraction techniques: term frequency–inverse document frequency (TF-IDF) and Gemini sentence embeddings.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:49Z"
+  }
+ },
+ {
   "title": "Examining the digital divide for persons with aphasia: an evaluation of the accessibility of Australian health and government websites",
   "authors": [
    "Murray Mai",
@@ -125,6 +325,93 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:04Z"
+  }
+ },
+ {
+  "title": "Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
+  "authors": [
+   "N Suresh Rao",
+   "Dr. P Rajeshwari",
+   "Milind Nemade",
+   "Ajay Singh",
+   "Maitri Hingu"
+  ],
+  "publication_date": "2026-11-02",
+  "abstract": "The detection involves correctly categorizing the smishing message and delivering the warning clearly to facilitate mobile cybersecurity decision making. In this study, an explainable machine-learning pipeline is evaluated on a public dataset of 5,971 legitimate, spam and smishing messages. After removing conflicting labels and repeated messages, the number of records to be used in the training, validation and test sets was 5,797. Multiple classifiers were used to assess word and character TF-IDF representations with structural attributes. The logistic regression model trained with text-only data, selected by training cross-validation, had an accuracy of 97.36% and an F1 score of 0.9156 (macro average). When a warning threshold of 0.45 was used, precision and recall for smishing were 93.42% and 89.87% respectively. The mean maximum predicted-class probability reduction using token-deletion analysis for 30 messages was 0.0942, and four changes in classification occurred. The experimental environment had a median prediction latency of 1.22 milliseconds. The conclusions are relevant to efficient and inspectable SMS screening, and for operational effectiveness and the usefulness of explanations, external validation, probability calibration, and SMS testing with smartphones are still required.",
+  "doi": "10.1922/comdem.v3i6s.18892",
+  "url": "https://doi.org/10.1922/comdem.v3i6s.18892",
+  "venue": "Computer and Decision Making: An International Journal",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2661196f46de",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, an explainable machine-learning pipeline is evaluated on a public dataset of 5,971 legitimate, spam and smishing messages.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:50Z"
+  }
+ },
+ {
+  "title": "Detection of Potato Plant Leaf Diseases using Convolutional Neural Networks",
+  "authors": [
+   "Haimanot Bitew Alemayehu",
+   "Simachew Melaku Ayalew",
+   "Chilotie Desalew Mengesha",
+   "Ayisheshim Almaw Bogale",
+   "Anteneh Birhan Yenew",
+   "Abrham Tegegne Bogale"
+  ],
+  "publication_date": "2026-10-14",
+  "abstract": "Potato is an important food-security crop in Ethiopia, but its production is affected by foliar diseases, particularly early blight and late blight. This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight. The proposed model was trained using 2,215 images from the PlantVillage dataset and evaluated on an independent field dataset containing 247 images collected from potato farms in Banja, Awi Zone, Ethiopia. On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy. The study also compares the proposed CNN with VGG16 and MobileNetV2 in terms of classification performance and computational efficiency. The proposed model contains 446,787 trainable parameters, occupies approximately 1.70 MB, and requires an average of 5.58 seconds per training epoch in the reported experimental setup, compared with 9.96 seconds for VGG16 and 7.68 seconds for MobileNetV2. The results demonstrate the potential of a compact CNN for potato leaf disease classification and highlight the importance of independent field evaluation, where image conditions are more variable than in controlled benchmark datasets. The proposed approach may support preliminary disease identification for smallholder farmers in Ethiopia and similar agricultural settings.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2610.20544",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2610.20544",
+  "id": "PAP-bab5290cfa36",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
   }
  },
  {
@@ -168,6 +455,167 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "Assessing the Impact of Quality-by-Design on Knowledge Graph Construction from Open Government Data",
+  "authors": [
+   "Roxana Martínez"
+  ],
+  "publication_date": "2026-10-11",
+  "abstract": "Nowadays, the use of Open Government Data (OGD) has increased the availability of public information for reuse by both private companies and public entities, while also enhancing transparency and data-driven decisionmaking to derive value-added insights. However, transforming heterogeneous open datasets into reliable, reusable knowledge remains a significant challenge due to structural inconsistencies, formatting issues, incomplete metadata, semantic heterogeneity, and limited interoperability. Consequently, knowledge graphs warrant attention, as they offer a suitable representation for integrating heterogeneous sources and facilitating semantic access to organizational and public knowledge; nevertheless, their effectiveness depends on the quality of the underlying data and the semantic models employed. This article investigates the impact of incorporating Quality by Design (QbD) principles during the construction of knowledge graphs from open government data. Unlike other approaches that assess quality only after data publication or graph construction, this work aims to identify the quality requirements necessary during the initial stages of semantic modeling and data transformation. Furthermore, the research adopts an experimental approach comparing knowledge graphs built with and without explicit quality requirements, evaluating aspects such as semantic consistency, completeness, interoperability, query correctness, and knowledge reusability. This study uses open government data as a case study to analyze whether quality requirements incorporated during knowledge construction contribute to generating more reliable and reusable knowledge assets. The contribution of this work lies in an empirical evaluation of the relationship between QbD and knowledge graph quality, as well as a quality-oriented approach to facilitating the transformation of open government data into reusable semantic knowledge.",
+  "doi": "",
+  "url": "https://ceur-ws.org/Vol-4290/icaiw_wkmit_2.pdf",
+  "venue": "CEUR Workshop Proceedings",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-cd70ece19f3b",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This article investigates the impact of incorporating Quality by Design (QbD) principles during the construction of knowledge graphs from open government data.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:22:29Z"
+  }
+ },
+ {
+  "title": "A Hybrid Kinematic GCN and Elastic Transformer for Efficient Indian Sign Language Recognition",
+  "authors": [
+   "Pushp Garg",
+   "Himangshu Sarma",
+   "Mrinmoy Ghorai"
+  ],
+  "publication_date": "2026-10-10",
+  "abstract": "Sign Language Recognition (SLR) presents complex challenges due to variable signing speeds and spatial intricacies. Specifically, Indian Sign Language (ISL) requires precise modeling of its inherently bimanual nature and is bottlenecked by the scarcity of large-vocabulary benchmarks and the inability of standard models to handle irregular signing velocities. To address this, a structurally-aware hybrid framework for efficient, gloss ISL recognition is proposed. To minimize computational redundancy, an entropy-driven SVD sampler that dynamically extracts informative keyframes is used. Because this subsampling creates irregular physical time gaps, the proposed architecture employs a Continuous Dual Positional Encoding paired with a distance-aware Elastic Transformer to preserve natural signing rhythm. Spatially, a Kinematically-Conditioned Adaptive GCN explicitly models bimanual geometry using unified bone-joint features. To validate our framework, a 120-class, 9,453-video native ISL dataset is created. Augmented by Physical Node Dropout and ArcFace optimization to mitigate subject-specific memorization, our framework achieves a competitive 89.8% accuracy, establishing a strong baseline for complex sign language modeling.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2610.14680",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2610.14680",
+  "id": "PAP-6545b34ff8db",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
+  }
+ },
+ {
+  "title": "Crop Disease Detection Using AI",
+  "authors": [
+   "Preethi Nanjundan",
+   "Arushi Sharma",
+   "Lijo Thomas"
+  ],
+  "publication_date": "2026-10-07",
+  "abstract": "Agriculture remains a fundamental pillar of India's economy, yet it faces persistent challenges such as crop diseases, climate change, and resource constraints. Traditional methods of disease detection, primarily reliant on manual inspections, are time-consuming, labor-intensive, and often inaccurate. The advent of Artificial Intelligence (AI) has transformed agricultural disease management by enabling early detection, precise intervention, and improved crop health monitoring. This chapter explores how AI-driven technologies, particularly computer vision and machine learning (ML), are revolutionizing crop disease detection in India. Computer vision, powered by deep learning models, allows for the automated analysis of plant images captured via drones, smartphones, and IoT devices. These systems can detect symptoms such as leaf discoloration, lesions, and mold growth, providing real-time insights for farmers.ML models further enhance disease prediction by analyzing vast datasets comprising historical disease trends, environmental factors, and weather conditions. Early warning systems, predictive analytics, and IoT-based monitoring networks contribute to proactive disease management, significantly reducing crop losses and improving agricultural productivity. The integration of AI in precision agriculture offers several advantages, including cost efficiency, reduced pesticide overuse, improved yields, and environmental sustainability. However, India faces several challenges in fully adopting AI for crop disease detection, such as limited rural infrastructure, lack of quality datasets, affordability concerns for smallholder farmers, and the need for farmer training. Addressing these barriers requires a collaborative approach involving",
+  "doi": "10.1002/9781394384488.ch21",
+  "url": "https://doi.org/10.1002/9781394384488.ch21",
+  "venue": "Wiley eBooks",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-471f1c8a5f39",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
+  "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
+  "authors": [
+   "Aturinda Ronald"
+  ],
+  "publication_date": "2026-10-04",
+  "abstract": "Crop diseases remain one of the largest avoidable causes of food loss, and the burden falls most heavily on smallholder farmers, who produce roughly a third of the world's food yet have limited access to plant pathologists and extension services. This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa. Guided by a qualitative descriptive-analytical design, the study draws on an extensive review of contemporary scholarly literature, public image datasets, and published field evaluations of mobile diagnostic applications for cassava, maize, and other staple crops. The analysis demonstrates that convolutional neural networks trained on curated leaf images achieve accuracy above 99 percent under laboratory conditions, but that performance falls to approximately 31 percent when the same models are applied to images captured under different conditions. Field-collected datasets, transfer learning, and lightweight mobile architectures narrow this gap sufficiently to enable offline diagnosis on low-cost Android phones, although the detection of mild and early symptoms remains considerably weaker. The study further shows that the principal barriers to adoption are not algorithmic but relate to data coverage, device access, language, farmer trust, data governance, and the availability of affordable remedies. The study concludes that smartphone-based disease detection is most effective when deployed as an extension of the agricultural advisory system rather than a replacement for it, and recommends investment in local image datasets, independent validation of diagnostic tools, and integration with national plant health surveillance. These findings contribute to the growing body of scholarship on the responsible application of artificial intelligence to food security in developing countries.",
+  "doi": "10.5281/zenodo.23453911",
+  "url": "https://doi.org/10.5281/zenodo.23453911",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4dbc7f100576",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa.",
+  "methodology": [
+   "convolutional neural network",
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:22:37Z"
   }
  },
  {
@@ -256,6 +704,47 @@
   }
  },
  {
+  "title": "Investigating Temporal Motion Features for Pose-to-Text Indian Sign Language Translation",
+  "authors": [
+   "Manav Dhamecha",
+   "Praveen Kumar Chandaliya",
+   "Pruthwik Mishra"
+  ],
+  "publication_date": "2026-09-11",
+  "abstract": "We investigate the effect of pretrained T5 model scale and explicit motion features on pose-to-text Indian Sign Language Translation (SLT) for the WSLP 2026 Shared Task. Pose sequences are projected into the embedding space of T5 through a lightweight pose encoder, with the complete model fine-tuned to generate English text. The shared task data used for this work consists of a test set with 5,334 examples and a validation set with 5,257 examples. We compare T5-small, T5-base, and T5-large, and additionally introduce a motion-augmented variant, T5-small + Motion, that adds explicit frame-to-frame pose differences to the input representation. T5-small achieves the best BLEU and ROUGE scores among the spatial-only models, while T5-large obtains the highest chrF score. Augmenting T5-small with motion features yields the largest single improvement observed in our study, substantially improving BLEU over the spatial-only baseline and making it the strongest model overall on this metric. Our submitted system ranked 5th on the official WSLP 2026 SLT testing leaderboard. The source code and trained models are publicly available on GitHub and HuggingFace.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.12993",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.12993",
+  "id": "PAP-77585a3f43c6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We investigate the effect of pretrained T5 model scale and explicit motion features on pose-to-text Indian Sign Language Translation (SLT) for the WSLP 2026 Shared Task.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
+  }
+ },
+ {
   "title": "Pushing CPU Speech Synthesis to the Wall: Extreme Inference Tuning under Serverless Architecture and Billing",
   "authors": [
    "Pakorn Nathong",
@@ -339,6 +828,131 @@
   }
  },
  {
+  "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
+  "authors": [
+   "Mohsan Ali",
+   "Zoi Lachana",
+   "Yannis K. Charalabidis",
+   "Charalampos Alexopoulos"
+  ],
+  "publication_date": "2026-07-28",
+  "abstract": "This chapter explores how large language models (LLMs) can systematically enhance the value creation cycle of open government data (OGD). Building on three established taxonomies and evaluation frameworks for open data, we map key OGD dimensions, research areas, and lifecycle stages to concrete LLMs capabilities. Through this conceptual mapping, we identify seven functional roles for LLMs in the OGD ecosystem: (1) text summarization and comparison, (2) metadata and ontology generation and alignment, (3) multilingual translation and accessibility, (4) user interaction and personalization, (5) quality assessment and evaluation reporting, (6) data cleansing and annotation, and (7) impact and innovation analysis. The chapter synthesizes recent literature and emerging case studies (e.g., conversational interfaces to open data portals, LLM-based data exploration agents) to illustrate how these roles can support policy design, portal architectures, data quality management, and impact measurement. We argue that, when properly governed, LLMs can act as intelligent intermediaries between heterogeneous open data infrastructures and diverse user groups, turning static datasets into dynamic, dialog-driven insight generation environments. At the same time, we highlight risks related to hallucinations, bias, privacy, reproducibility, and over-reliance on proprietary AI infrastructure. The research resulted in seven key functional roles that structure and synthesize the potential contribution of LLMs across the OGD value chain. The chapter concludes with practical guidance for public organizations and researchers seeking to apply LLMs thoughtfully within national and regional open data strategies.",
+  "doi": "10.5772/intechopen.1014744",
+  "url": "https://doi.org/10.5772/intechopen.1014744",
+  "venue": "IntechOpen eBooks",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-772ebb85ca36",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:28Z"
+  }
+ },
+ {
+  "title": "LEXIC: Lightweight On-Device Decoding of Reading Comprehension from Eye Movements",
+  "authors": [
+   "Sumin Lee",
+   "Kyeonghun Kim",
+   "Subeen Lee",
+   "Jiwon Yang",
+   "Hyunsu Go",
+   "Eunseob Choi",
+   "Ken Ying-Kai Liao",
+   "Nam-Joon Kim"
+  ],
+  "publication_date": "2026-07-09",
+  "abstract": "Predicting comprehension from eye movements could support adaptive reading interfaces. We present LEXIC, a compact recurrent model that predicts response correctness from fixation sequences, word frequency, and character length. It has 41.6K parameters and requires no language-model inference. Mean area under the receiver operating characteristic curve (AUROC) reaches 0.529 for Unseen Text and 0.554 for Unseen Reader on OneStop. Matched comparisons with AhnCNN show gains from both encoder redesign and lexical augmentation in these settings. Separate training and evaluation on SB-SAT also yield higher mean AUROC than AhnCNN. LEXIC occupies only 166 KB of model weights and requires 1.4 ms per trial on a single CPU core, supporting lightweight on-device inference.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.08152",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.08152",
+  "id": "PAP-15c8006b878c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present LEXIC, a compact recurrent model that predicts response correctness from fixation sequences, word frequency, and character length.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
+  "title": "Beyond publication: addressing the usability gap in Italian open government data portals through metadata assessment and automated Support",
+  "authors": [
+   "Davide Serioli"
+  ],
+  "publication_date": "2026-07-06",
+  "abstract": "Open Government Data (OGD) holds significant potential for fostering socio-economic innovation across various domains, but its effective reuse is often constrained by several factors such as the quality of the data infrastructure. This research empirically assesses the readiness of Italian OGD portals to support structural reusability and facilitate data linkage through quantitative analysis of metadata quality and usage trends.Adopting quantitative methodologies from Neumaier (2016) and Quarati (2023), we analyzed metadata quality across major Italian regional and municipal portals using DCAT-based metrics (Existence, Conformance, Openness). We juxtaposed these technical scores against actual datasets usage trends retrieved programmatically via CKAN and Socrata APIs.Findings reveal a critical misalignment: higher technical metadata quality does not necessarily correlate with higher usage. Conversely, datasets with lower metadata quality often show significant engagement, suggesting that technical standards alone fail to drive reusability without accounting for user practices, resulting in widespread dataset underutilization regardless of platform or location. Drawing on socio-technical theory, we frame this discrepancy as a 'usability gap', where we argue that while technical compliance is essential, the concurrent neglect of the social dimension of data access creates structural barriers that hinder effective data linkage, necessitating a shift beyond mere publication towards enhanced discoverability and usability.To address these barriers, we propose preliminary AI-driven chatbot interface integrated with municipal portals. Currently in the prototyping phase, this tool represents a potential socio-technical intervention designed to translate metadata into actionable information, offering a pathway to automate support for users (especially newbies) navigating imperfect data infrastructures.",
+  "doi": "10.23889/ijpds.v11i5.3696",
+  "url": "https://doi.org/10.23889/ijpds.v11i5.3696",
+  "venue": "International Journal of Population Data Science",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-efb674cb3fe2",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research empirically assesses the readiness of Italian OGD portals to support structural reusability and facilitate data linkage through quantitative analysis of metadata quality and usage trends.Adopting quantitative methodologies from Neumaier (2016) and Quarati (2023), we analyzed metadata quality across major Italian regional and municipal portals using DCAT-based metrics (Existence, Conformance, Openness).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:31Z"
+  }
+ },
+ {
   "title": "A Machine-Learning Based Approach to Leak Detection in Water Distribution Networks",
   "authors": [
    "Jonathan Weekes",
@@ -379,6 +993,46 @@
   }
  },
  {
+  "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
+  "authors": [
+   "Farhan Tariq",
+   "Maruf Farhan"
+  ],
+  "publication_date": "2026-06-29",
+  "abstract": "Phishing attempts abuse human behaviour to steal login passwords, financial data, and personal information. Mobile users must quickly and accurately detect phishing emails owing to limited computational resources. Mobile phishing detection app PhishGuard uses machine learning and user-friendly explainability to deliver interpretable feedback. DistilBERT, Logistic Regression, and XGBoost were trained and tested on 57,804 safe and phishing emails. Accuracy, precision, recall, and F1 were assessed. DistilBERT surpassed Logistic Regression at 97.87% and XGBoost at 96.76% with 99.10% accuracy, 99.35% recall, and 99.10% F1-score. XGBoost and Logistic Regression performed well, while DistilBERT had the best predictive performance, mobile application balance, and phishing email detection. PhishGuard delivers a human-readable confidence score, risk indicator, and reason summary for decision-making. Abnormal words, urgency indicators, and sender dissimilarity enable Phishguard to bypass black-box constraints and boost user confidence. After execution-time investigation, DistilBERT achieved real-time mobile inference with strong recall and F1-score. A complete phishing-detection pipeline, including model performance, interpretability, and mobile viability, is provided. Ensemble learning may boost robustness; LIME and SHAP interpretability approaches need more research; continuous learning should adapt to future treatments; and practical implementation and usability user testing are ongoing. The experiment shows that machine learning with practical, interpretable outcomes can help consumers avoid phishing and make informed decisions. DistilBERT improved mobile email security, deployment, and performance.",
+  "doi": "10.69888/ftscl.2026.000699",
+  "url": "https://doi.org/10.69888/ftscl.2026.000699",
+  "venue": "FMDB Transactions on Sustainable Computer Letters",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a4cc2b53939e",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:52Z"
+  }
+ },
+ {
   "title": "INFORMATION LITERACY, DIGITAL LITERACY, AND BEHAVIOURAL INTENTION: STUDY OF DIGITAL TECHNOLOGY ADOPTION BY CIVIL SERVANTS IN GOVERNMENT WORKPLACES",
   "authors": [
    "Ammy Rakhmiati",
@@ -415,6 +1069,90 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:09Z"
+  }
+ },
+ {
+  "title": "AI-Readiness Assessment Tool for Open Data Catalogues",
+  "authors": [
+   "Ascensión López-Vargas",
+   "Javier Rodríguez‐Vidal",
+   "Ángel García Beltrán",
+   "Pablo Manuel Vigara Gallego"
+  ],
+  "publication_date": "2026-06-26",
+  "abstract": "This software release contains the AI-Readiness Assessment Tool for Open Data Catalogues, developed in association with the research article “Metadata-Based Framework for Assessing Catalogue-Level AI-Readiness in Open Government Data”. The software implements a reproducible metadata-based framework for assessing catalogue-level AI-readiness in open government data portals. It computes indicators related to licensing, description quality, update metadata, download/access availability, structured formats, programmatic data access, semantic catalogue metadata and distribution richness. The package includes a Streamlit application, data collection scripts, metadata normalization and scoring code, sensitivity analysis scripts, component-level decomposition scripts, statistical analysis utilities, documentation, format mappings and sample metadata. The tool is intended as a catalogue-level screening instrument. It does not assess the internal quality of dataset contents, including accuracy, bias, missing values, temporal consistency, representativeness or suitability for a specific AI task. The release is provided to support transparency, reproducibility and reuse of the methodology described in the associated article.",
+  "doi": "10.5281/zenodo.20929806",
+  "url": "https://doi.org/10.5281/zenodo.20929806",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-dbb33f6b0032",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:22:27Z"
+  }
+ },
+ {
+  "title": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars",
+  "authors": [
+   "Ramesh Nandipalli",
+   "Chandranath Adak"
+  ],
+  "publication_date": "2026-06-21",
+  "abstract": "Sign language is a primary mode of communication for the global deaf and hard-of-hearing community, yet automated tools that recognize sign gestures from video and translate them into natural language text remain limited, particularly for low-resource Indian languages. We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model. The classification model is fine-tuned on a 13-class subset of the AI4Bharat Indian Sign Language video corpus from IIT Madras, processing 16-frame clips sampled uniformly from each video at 224 x 224 resolution. Under a small-scale academic setting (13 classes, 197 clips, 80-20 split), the fine-tuned model reaches 99% training accuracy and 78% validation accuracy after 15 epochs. We provide a per-class breakdown via a confusion matrix and classification report, identify the dominant failure modes (confusable adjective pairs such as ugly, deaf, blind, hat, and dress), and describe a Streamlit-based inference demo that takes a user-uploaded video and returns the predicted English label alongside its Hindi, Telugu, and Bengali translations. We discuss the scope, limitations (small label set, isolated-word rather than continuous signing, single-signer style sensitivity, ambiguity of single-word machine translation), and directions for future work, including expanding to sentence-level generation and a larger vocabulary. Code is released to support reproducibility.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2606.22494",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2606.22494",
+  "id": "PAP-f875429a17ca",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [
+   "We discuss the scope, limitations (small label set, isolated-word rather than continuous signing, single-signer style sensitivity, ambiguity of single-word machine translation), and directions for future work, including expanding to sentence-level generation and a larger vocabulary."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
   }
  },
  {
@@ -458,6 +1196,90 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:06Z"
+  }
+ },
+ {
+  "title": "A, The To What Extent has the Local Government Optimized Open Government Data through the “Satu Data” Platform in Pekanbaru City?",
+  "authors": [
+   "Dini Permata",
+   "M. Rafi"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "The implementation of Open Government Data (OGD) constitutes an integral part of the public governance reform agenda that emphasizes transparency, accountability, and public participation. In this context, the Government of Pekanbaru City has adopted the One Data policy as a platform for the integration and dissemination of data across local government agencies. However, the extent to which OGD principles have been optimized through this platform in local governance practice remains an issue that requires further examination. Therefore, this article aims to analyze the level of OGD optimization. This study employs a descriptive qualitative method through a literature review by examining policy documents, scholarly publications, and official information from the local government. The findings indicate that the Government of Pekanbaru City has established a foundational framework for OGD through regulatory arrangements, the development of a data portal, and efforts to strengthen human resource capacity. Nevertheless, the optimization of OGD has not yet been fully achieved, as evidenced by limited data interoperability, inconsistent data updates, and low levels of public data utilization. The scientific novelty of this article lies in its empirical analysis, which not only assesses the existence and availability of data but also examines the degree of operationalization of OGD elements in supporting transparency, inter-agency coordination, and the utilization of data in the formulation and evaluation of public policies in Pekanbaru City. Based on these findings, it can be concluded that OGD optimization in Pekanbaru City remains at the stage of institutional strengthening and has not yet reached an optimal level, thereby requiring further strategic efforts to enhance the quality and value of public data.",
+  "doi": "10.33701/jipsk.v11i1.6001",
+  "url": "https://doi.org/10.33701/jipsk.v11i1.6001",
+  "venue": "Jurnal Ilmu Pemerintahan Suara Khatulistiwa",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c32568ee944e",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "Therefore, this article aims to analyze the level of OGD optimization.",
+  "methodology": [],
+  "limitations": [
+   "Nevertheless, the optimization of OGD has not yet been fully achieved, as evidenced by limited data interoperability, inconsistent data updates, and low levels of public data utilization."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:32Z"
+  }
+ },
+ {
+  "title": "Indian Sign Language Recognition and Translation System",
+  "authors": [
+   "Senthil Arun M.",
+   "Suresh P.",
+   "Prakash K.",
+   "Syed Ibrahim A.",
+   "Merlin Gethsy D."
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "The research focuses on overcoming the substantial communication barriers faced by deaf people in India because of the lack of professional sign language interpreters. The paper stresses the significance of ISL (Indian Sign Language) in enabling efficient communication in different sectors such as education and health care. The paper describes a system for recognizing and translating ISL that uses computer vision and machine learning methods. Specifically, a web camera is used to record hand gestures, which undergo the process of being tracked using MediaPipe framework. In addition, the system assesses the spatial and temporal aspects of hand movements by applying Random Forest, CNN, and BiLSTM models. Recognized signs are translated into text form, arranged in sentences and delivered through text-to-speech synthesizer. Thus, the web-based application does not need special hardware, which makes it more user-friendly. Experiments show that the system is able to recognize hand gestures and generate text and speech outputs in diverse environments thus helping to overcome the problem of communication gaps between deaf and hearing individuals. The efficacy of the comprehensive system test is excellent in practical terms; the Bi-LSTM model yielded an accuracy rate of 92.5% in dynamic word recognition, whereas the CNN models yielded an accuracy rate of 95.2% for alphabets and 96.3% for numerical gestures, and an excellent accuracy rate of 99.8% for static words, thus beating the accuracy benchmark of 81.0% set by conventional base reference systems.",
+  "doi": "10.36548/jucct.2026.2.006",
+  "url": "https://doi.org/10.36548/jucct.2026.2.006",
+  "venue": "Journal of Ubiquitous Computing and Communication Technologies",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9e9423b31bd5",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest",
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:46Z"
   }
  },
  {
@@ -633,6 +1455,264 @@
   }
  },
  {
+  "title": "Open Government Data and Urban Air Quality: Evidence from the Staggered Rollout of Provincial and City Platforms in China",
+  "authors": [
+   "Yong Shi",
+   "Xiannian Deng",
+   "Shuyang Peng"
+  ],
+  "publication_date": "2026-04-20",
+  "abstract": "This paper examines whether Open Government Data (OGD) can improve urban air quality in China. Using the staggered rollout of city-level OGD platforms as a quasi-natural experiment, it estimates the effect of platform launches on annual average PM2.5 concentration at the prefecture-city level. The results show that OGD significantly reduces PM2.5 concentration. This finding remains robust after replacing the dependent variable, conducting event-study tests, applying the Goodman–Bacon decomposition, using a heterogeneity-robust estimator, and carrying out a placebo test. The analysis also shows that controlling for the prior influence of provincial platforms is important, because ignoring this factor may lead to an underestimation of the city-level policy effect. Further analysis suggests that OGD may improve air quality by promoting green innovation, strengthening the government’s orientation toward high-quality development, and increasing public environmental attention. The effect is stronger in cities with better digital infrastructure and stronger government governance capacity, and is generally more pronounced in major urban agglomerations. Overall, the findings suggest that OGD is not only a tool for information disclosure, but also a policy instrument with broader value for environmental governance.",
+  "doi": "10.3390/su18084092",
+  "url": "https://doi.org/10.3390/su18084092",
+  "venue": "Sustainability",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2725c5b3af42",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper examines whether Open Government Data (OGD) can improve urban air quality in China.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "A Synthetic Conversational Smishing Dataset for Social Engineering Detection",
+  "authors": [
+   "Carl Lochstampfor",
+   "Ayan Roy"
+  ],
+  "publication_date": "2026-04-13",
+  "abstract": "Smishing (SMS phishing) has become a serious cybersecurity threat, especially for elderly and cyber-unaware individuals, causing financial loss and undermining user trust. Although prior work has focused on detecting smishing at the level of individual messages, real-world attackers often rely on multi-stage social engineering, gradually manipulating victims through extended conversations before attempting to steal sensitive information. Despite the existence of several datasets for single-message smishing detection, datasets capturing conversational smishing remain largely unavailable, limiting research on multi-turn attack detection. To address this gap, this paper presents a synthetically generated dataset of 3,201 labeled multi-round conversations designed to emulate realistic conversational smishing attacks. The dataset reflects diverse attacker strategies and victim responses across multiple stages of interaction. Using this dataset, we establish baseline performance by evaluating eight models, including traditional machine learning approaches (Logistic Regression, Random Forest, Linear SVM, and XGBoost) and transformer-based architectures (DistilBERT and Longformer), with both engineered conversational features and TF-IDF text representations. Experimental results show that TF-IDF-based models consistently outperform those using engineered features alone. The best-performing model, XGBoost with TF-IDF features, achieves 72.5% accuracy and a macro F1 score of 0.691, surpassing both transformer models. Our analysis suggests that transformer performance is limited primarily by input-length constraints and the relatively small size of the training data. Overall, the results highlight the value of lexical signals in conversational smishing detection and demonstrate the usefulness of the proposed dataset for advancing research on defenses against multi-turn social engineering attacks.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.11752",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.11752",
+  "id": "PAP-5aca46581090",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this gap, this paper presents a synthetically generated dataset of 3,201 labeled multi-round conversations designed to emulate realistic conversational smishing attacks.",
+  "methodology": [
+   "transformer",
+   "random forest",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:46Z"
+  }
+ },
+ {
+  "title": "From Binary Groundedness to Support Relations: Towards a Reader-Centred Taxonomy for Comprehension of AI Output",
+  "authors": [
+   "Advait Sarkar",
+   "Christian Poelitz",
+   "Viktor Kewenig"
+  ],
+  "publication_date": "2026-04-09",
+  "abstract": "Generative AI tools often answer questions using source documents, e.g., through retrieval augmented generation. Current groundedness and hallucination evaluations largely frame the relationship between an answer and its sources as binary (the answer is either supported or unsupported). However, this obscures both the syntactic moves (e.g., direct quotation vs. paraphrase) and the interpretive moves (e.g., induction vs. deduction) performed when models reformulate evidence into an answer. This limits both benchmarking and user-facing provenance interfaces. We propose the development of a reader-centred taxonomy of grounding as a set of support relations between generated statements and source documents. We explain how this might be synthesised from prior research in linguistics and philosophy of language, and evaluated through a benchmark and human annotation protocol. Such a framework would enable interfaces that communicate not just whether a claim is grounded, but how.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.08082",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.08082",
+  "id": "PAP-1c689ce20ed7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose the development of a reader-centred taxonomy of grounding as a set of support relations between generated statements and source documents.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
+  "title": "EfficientSign: An Attention-Enhanced Lightweight Architecture for Indian Sign Language Recognition",
+  "authors": [
+   "Rishabh Gupta",
+   "Shravya R. Nalla"
+  ],
+  "publication_date": "2026-04-09",
+  "abstract": "How do you build a sign language recognizer that works on a phone? That question drove this work. We built EfficientSign, a lightweight model which takes EfficientNet-B0 and focuses on two attention modules (Squeeze-and-Excitation for channel focus, and a spatial attention layer that focuses on the hand gestures). We tested it against five other approaches on 12,637 images of Indian Sign Language alphabets, all 26 classes, using 5-fold cross-validation. EfficientSign achieves the accuracy of 99.94% (+/-0.05%), which matches the performance of ResNet18's 99.97% accuracy, but with 62% fewer parameters (4.2M vs 11.2M). We also experimented with feeding deep features (1,280-dimensional vectors pulled from EfficientNet-B0's pooling layer) into classical classifiers. SVM achieved the accuracy of 99.63%, Logistic Regression achieved the accuracy of 99.03% and KNN achieved accuracy of 96.33%. All of these blow past the 92% that SURF-based methods managed on a similar dataset back in 2015. Our results show that attention-enhanced learning model provides an efficient and deployable solution for ISL recognition without requiring a massive model or hand-tuned feature pipelines anymore.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.08694",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.08694",
+  "id": "PAP-7332e508e8b9",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "That question drove this work.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
+  }
+ },
+ {
+  "title": "Tailoring AI-Driven Reading Scaffolds to the Distinct Needs of Neurodiverse Learners",
+  "authors": [
+   "Soufiane Jhilal",
+   "Eleonora Pasqua",
+   "Caterina Marchesi",
+   "Riccardo Corradi",
+   "Martina Galletti"
+  ],
+  "publication_date": "2026-03-30",
+  "abstract": "Neurodiverse learners often require reading supports, yet increasing scaffold richness can sometimes overload attention and working memory rather than improve comprehension. Grounded in the Construction-Integration model and a contingent scaffolding perspective, we examine how structural versus semantic scaffolds shape comprehension and reading experience in a supervised inclusive context. Using an adapted reading interface, we compared four modalities: unmodified text, sentence-segmented text, segmented text with pictograms, and segmented text with pictograms plus keyword labels. In a within-subject pilot with 14 primary-school learners with special educational needs and disabilities, we measured reading comprehension using standardized questions and collected brief child- and therapist-reported experience measures alongside open-ended feedback. Results highlight heterogeneous responses as some learners showed patterns consistent with benefits from segmentation and pictograms, while others showed patterns consistent with increased coordination costs when visual scaffolds were introduced. Experience ratings showed limited differences between modalities, with some apparent effects linked to clinical complexity, particularly for perceived ease of understanding. Open-ended feedback of the learners frequently requested simpler wording and additional visual supports. These findings suggest that no single scaffold is universally optimal, reinforcing the need for calibrated, adjustable scaffolding and provide design implications for human-AI co-regulation in supervised inclusive reading contexts.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2603.28370",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2603.28370",
+  "id": "PAP-76c199c84c5c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "Grounded in the Construction-Integration model and a contingent scaffolding perspective, we examine how structural versus semantic scaffolds shape comprehension and reading experience in a supervised inclusive context.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
+  "title": "Beyond Facts: Benchmarking Distributional Reading Comprehension in Large Language Models",
+  "authors": [
+   "Pei-Fu Guo",
+   "Ya-An Tsai",
+   "Chun-Chia Hsu",
+   "Kai-Xin Chen",
+   "Yun-Da Tsai",
+   "Kai-Wei Chang",
+   "Nanyun Peng",
+   "Mi-Yen Yeh",
+   "Shou-De Lin"
+  ],
+  "publication_date": "2026-03-13",
+  "abstract": "While most reading comprehension benchmarks for LLMs focus on factual information that can be answered by localizing specific textual evidence, many real-world tasks require understanding distributional information, such as population-level trends and preferences expressed across collections of text. We introduce Text2DistBench, a reading comprehension benchmark for evaluating LLMs' ability to infer distributional knowledge from natural language. Built from real-world YouTube comments about movie and music entities, the benchmark provides models with entity metadata and associated comments, and requires them to answer distributional questions, such as estimating the proportions of positive and negative comments, or identifying the most and second most frequent topics discussed among viewers. To support reliable and long-term evaluation, the construction pipeline of Text2DistBench is fully automated and continuously updated to incorporate newly emerging entities over time. Experiments across multiple LLMs show that while models substantially outperform random baselines, performance varies widely across different distribution types and characteristics. These findings highlight both the capabilities and limitations of current LLMs in distributional reading comprehension and demonstrate the value of Text2DistBench as a practical and scalable testbed for future research.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.06201",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.06201",
+  "id": "PAP-0822e310714b",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce Text2DistBench, a reading comprehension benchmark for evaluating LLMs' ability to infer distributional knowledge from natural language.",
+  "methodology": [],
+  "limitations": [
+   "These findings highlight both the capabilities and limitations of current LLMs in distributional reading comprehension and demonstrate the value of Text2DistBench as a practical and scalable testbed for future research."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
   "title": "Using tablets and smartphones as experimental tools in the physics classroom: effects on learning and motivation",
   "authors": [
    "Alice Gasparini",
@@ -672,6 +1752,133 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "AgriPath: A Systematic Exploration of Architectural Trade-offs for Crop Disease Classification",
+  "authors": [
+   "Hamza Mooraj",
+   "George Pantazopoulos",
+   "Alessandro Suglia"
+  ],
+  "publication_date": "2026-03-08",
+  "abstract": "Reliable crop disease detection requires models that perform consistently across diverse acquisition conditions, yet existing evaluations often focus on single architectural families or lab-generated datasets. This work presents a systematic empirical comparison of three model paradigms for fine-grained crop disease classification: Convolutional Neural Networks (CNNs), contrastive Vision-Language Models (VLMs), and generative VLMs. To enable controlled analysis of domain effects, we introduce AgriPath-LF16, a benchmark of 111k images spanning 16 crops and 41 diseases with explicit separation between laboratory and field imagery, alongside a balanced 30k subset for standardised training and evaluation. We train and evaluate all models under unified protocols across full, lab-only, and field-only training regimes using macro-F1 and Parse Success Rate (PSR) to account for generative reliability (i.e., output parsability measured via PSR). The results reveal distinct performance profiles: CNNs achieve the highest accuracy on in-domain imagery but exhibit pronounced degradation under domain shift; contrastive VLMs provide a robust and parameter-efficient alternative with competitive cross-domain performance; generative VLMs demonstrate the strongest resilience to distributional variation, albeit with additional failure modes stemming from free-text generation. These findings highlight that architectural choice should be guided by deployment context rather than aggregate performance alone.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2603.13354",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2603.13354",
+  "id": "PAP-b6b2583560de",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents a systematic empirical comparison of three model paradigms for fine-grained crop disease classification: Convolutional Neural Networks (CNNs), contrastive Vision-Language Models (VLMs), and generative VLMs.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing",
+  "authors": [
+   "Adam Dorian Wong",
+   "John D. Hastings"
+  ],
+  "publication_date": "2026-03-03",
+  "abstract": "Mobile devices are frequent targets of eCrime threat actors through SMS spearphishing (smishing) links that leverage Domain Generation Algorithms (DGA) to rotate hostile infrastructure, avoid individual domain blocks, and bypass perimeter enterprise defenses. Despite this, DGA research and evaluation largely emphasize malware C2 and email phishing datasets, leaving limited evidence on how well detectors generalize to smishing-driven domain tactics outside enterprise perimeters. This work addresses that gap by evaluating traditional and machine-learning DGA detectors against Gravity Falls, a new dataset derived from smishing links delivered between 2022 and 2025. Gravity Falls captures a single threat actor's evolution across four technique clusters, shifting from short randomized strings to dictionary concatenation and themed combo-squatting variants used for credential theft and fee/fine fraud. Two string-analysis approaches (Shannon entropy and Exp0se) and two ML-based detectors (an LSTM classifier and COSSAS DGAD) are assessed using Top-1M domains as benign baselines. Results are strongly tactic-dependent: performance is highest on randomized-string domains but drops on dictionary concatenation and themed combo-squatting, with generally low recall across multiple tool/cluster pairings. Overall, both traditional heuristics and some common ML detection methods are ill-suited for consistently evolving DGA tactics observed in Gravity Falls, motivating more context-aware approaches and providing a reproducible benchmark for future evaluation.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2603.03270",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2603.03270",
+  "id": "PAP-39f05e9417cd",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work addresses that gap by evaluating traditional and machine-learning DGA detectors against Gravity Falls, a new dataset derived from smishing links delivered between 2022 and 2025.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:46Z"
+  }
+ },
+ {
+  "title": "Multinational sign language recognition framework for inclusive multimedia communication",
+  "authors": [
+   "Alp Yüksel",
+   "Lavdie Rada"
+  ],
+  "publication_date": "2026-02-25",
+  "abstract": "Recent advancements in multimedia technology have revolutionized digital device interactions, with sign language recognition emerging as a crucial tool for improving accessibility. This article introduces an innovative approach to integrating language-based sign language recognition into multimedia applications, enabling automatic recognition of gestures across various nationalities in dynamic sign language environments (video). Our research explores the potential of this technology to enhance accessibility and usability, particularly for individuals with hearing impairments, by facilitating intuitive and real-time control over video conferencing applications. We identify existing challenges in multimedia applications and propose a novel framework incorporating sign language recognition algorithms. Our approach involves developing a prototype multimedia application designed for fast communication in crowded environments and backgrounds. Feature extraction is performed using the Mediapipe Holistic framework, which captures hand-shoulder distances, finger angles, and finger usage. Gesture classification is achieved using the K-Nearest Neighbors (KNN) algorithm, effectively recognizing international sign language gestures. Additionally, for language and word prediction, we employ Convolutional Recurrent Neural Networks (CRNNs) enhanced by Long Short-Term Memory (LSTM) to process diverse linguistic contexts. Experimental results confirm the robustness of our approach, achieving 89% accuracy in multiclass gesture classification and exceeding 93% accuracy in word prediction across a large, diverse dataset collected from multiple sources and languages. To enhance practical applicability, we integrated our techniques into a custom video conferencing application built with Django. This application seamlessly incorporates our feature extraction and prediction models, offering an innovative, two-way communication platform with improved accessibility features.",
+  "doi": "10.7717/peerj-cs.3634",
+  "url": "https://doi.org/10.7717/peerj-cs.3634",
+  "venue": "PeerJ Computer Science",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1521296e2b48",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This article introduces an innovative approach to integrating language-based sign language recognition into multimedia applications, enabling automatic recognition of gestures across various nationalities in dynamic sign language environments (video).",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:45Z"
   }
  },
  {
@@ -803,6 +2010,135 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:11Z"
+  }
+ },
+ {
+  "title": "Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection",
+  "authors": [
+   "Adel ElZemity",
+   "Joshua Sylvester",
+   "Budi Arief",
+   "Rogério De Lemos"
+  ],
+  "publication_date": "2026-02-11",
+  "abstract": "SMS-based phishing (smishing) attacks have surged, yet training effective on-device detectors requires labelled threat data that quickly becomes outdated. To deal with this issue, we present Agentic Knowledge Distillation, which consists of a powerful LLM acts as an autonomous teacher that fine-tunes a smaller student SLM, deployable for security tasks without human intervention. The teacher LLM autonomously generates synthetic data and iteratively refines a smaller on-device student model until performance plateaus. We compare four LLMs in this teacher role (Claude Opus 4.5, GPT 5.2 Codex, Gemini 3 Pro, and DeepSeek V3.2) on SMS spam/smishing detection with two student SLMs (Qwen2.5-0.5B and SmolLM2-135M). Our results show that performance varies substantially depending on the teacher LLM, with the best configuration achieving 94.31% accuracy and 96.25% recall. We also compare against a Direct Preference Optimisation (DPO) baseline that uses the same synthetic knowledge and LoRA setup but without iterative feedback or targeted refinement; agentic knowledge distillation substantially outperforms it (e.g. 86-94% vs 50-80% accuracy), showing that closed-loop feedback and targeted refinement are critical. These findings demonstrate that agentic knowledge distillation can rapidly yield effective security classifiers for edge deployment, but outcomes depend strongly on which teacher LLM is used.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.10869",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.10869",
+  "id": "PAP-1c1b27106611",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To deal with this issue, we present Agentic Knowledge Distillation, which consists of a powerful LLM acts as an autonomous teacher that fine-tunes a smaller student SLM, deployable for security tasks without human intervention.",
+  "methodology": [
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:46Z"
+  }
+ },
+ {
+  "title": "How College Students Use AI to Navigate Course Readings: Evidence from an Eight-Week Study",
+  "authors": [
+   "Yue Fu",
+   "Joel Wester",
+   "Niels Van Berkel",
+   "Alexis Hiniker"
+  ],
+  "publication_date": "2026-02-10",
+  "abstract": "College students increasingly use AI chatbots to support academic reading, yet we lack granular understanding of how these interactions shape their reading experience and cognitive engagement. We conducted an eight-week longitudinal study with 15 undergraduates who used AI to support assigned readings in a course. We collected 838 prompts across 239 reading sessions and developed a coding schema categorizing prompts into four cognitive themes: Decoding, Comprehension, Reasoning, and Metacognition. Comprehension prompts dominated (59.6%), with Reasoning (29.8%), Metacognition (8.5%), and Decoding (2.1%) less frequent. Most sessions (72%) contained exactly three prompts, the required minimum of the reading assignment. Within sessions, students showed natural cognitive progression from comprehension toward reasoning, but this progression was truncated. Across eight weeks, students' engagement patterns remained stable, with substantial individual differences persisting throughout. Qualitative analysis revealed an intention-behavior gap: students recognized that effective prompting required effort but rarely applied this knowledge, with efficiency emerging as the primary driver. Students also strategically triaged their engagement based on interest and academic pressures, exhibiting a novel pattern of reading through AI rather than with it: using AI-generated summaries as primary material to filter which sections merited deeper attention. We discuss design implications for AI reading systems that scaffold sustained cognitive engagement.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.09907",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.09907",
+  "id": "PAP-a80d1cdefba6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
+  "title": "The Impact of Reading Comprehension on Student's Academic Performance",
+  "authors": [
+   "Marcel E. Plateros",
+   "Divine Grace B. Soreño",
+   "Sheryll Jaen S. Teña",
+   "Patrick S. Juela",
+   "Romulo L. Bais Jr."
+  ],
+  "publication_date": "2026-02-03",
+  "abstract": "Abstract. This study investigated the relationship between reading comprehension and academic performance among General Academic Strand students at Buenavista Integrated School during the School Year 2024-2025. However, limited research has examined its direct impact within this specific academic setting. A descriptive-correlational research design was employed to assess the association between students' reading comprehension levels and their academic performance. Descriptive statistics were utilized to evaluate comprehension proficiency and general academic achievement, while purposive sampling was used to select participants. The findings revealed no significant relationship between reading comprehension and academic performance, despite a strong negative correlation (R = -0.82) and a high P-value (0.521). This suggests that the observed correlation may be due to chance, indicating that reading comprehension alone may not be a primary determinant of academic success. Notably, students demonstrated a very satisfactory level of academic performance, with a general weighted average of 89.05 in the third quarter. These results suggest that other factors, such as study habits, motivation, teacher effectiveness, and learning environments, may exert a more significant influence on students' academic outcomes. Further research is recommended to identify key determinants of academic achievement, which could inform the development of more effective teaching strategies and educational interventions to enhance student learning and success. Keywords: Academic performance, Reading Comprehension General Academic Strand, Reading",
+  "doi": "10.5281/zenodo.18665180",
+  "url": "https://doi.org/10.5281/zenodo.18665180",
+  "venue": "International Journal of Research on Multidisciplinary Studies",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9c86a4f78ef8",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigated the relationship between reading comprehension and academic performance among General Academic Strand students at Buenavista Integrated School during the School Year 2024-2025.",
+  "methodology": [],
+  "limitations": [
+   "Further research is recommended to identify key determinants of academic achievement, which could inform the development of more effective teaching strategies and educational interventions to enhance student learning and success."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
   }
  },
  {
@@ -1100,6 +2436,92 @@
   }
  },
  {
+  "title": "A framework for the automated thematic annotation of open government data",
+  "authors": [
+   "Abdul Aziz",
+   "Mohsan Ali",
+   "Dagoberto José Herrera-Murillo",
+   "Maria Ioanna Maratsi",
+   "Francisco Javier Lopez-Pellicer",
+   "Javier Nogueras-Iso"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Governmental policies for transparency and reuse of public sector information have encouraged the launch of open government data portals around the world. Many of these portals are based on pyramidal structures: national open data portals are aggregators of the contents harvested from open data portals maintained by governments in charge of administrative areas with a narrower scope. Taking into account this hierarchical organization, these open data portals lack consistent and scalable mechanisms for thematic annotation, limiting dataset discoverability. This work proposes a framework for the automated thematic classification of open government data. The framework integrates (i) thematic annotation quality assessment, (ii) supervised machine learning models trained on annotated metadata corpora, and (iii) embedding-based semantic similarity methods for theme assignment in the absence of reliable annotations. The framework is evaluated using 29,793 datasets from data.europa.eu, the European open data portal. Experimental results show that supervised models achieve high classification performance, with Support Vector Machines reaching an accuracy of 93.65%, while unsupervised embedding-based approaches achieve substantial semantic agreement with portal-assigned themes (74.56%) using transformer-based representations. These results demonstrate that the proposed framework enables scalable, consistent, and interoperable thematic annotation, offering both theoretical contributions to automated metadata enrichment and practical value for integration into large-scale open data portal infrastructures.",
+  "doi": "10.2298/csis251029022a",
+  "url": "https://doi.org/10.2298/csis251029022a",
+  "venue": "Computer Science and Information Systems",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e9cf0039448e",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work proposes a framework for the automated thematic classification of open government data.",
+  "methodology": [
+   "transformer",
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:25Z"
+  }
+ },
+ {
+  "title": "Reading Comprehension of School Students",
+  "authors": [
+   "Chiragbhai Darji"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "A key ability that helps students comprehend, analyze, and interact critically with written materials is reading comprehension. In Gujarat's upper primary schools, boosting reading comprehension skills is crucial for raising academic performance and fostering a lifelong love of learning. Students move from fundamental decoding abilities to more in-depth comprehension, analysis, and inference at this point. However, comprehension levels are frequently impacted by differences in language background, instructional strategies, and resource accessibility. Students' comprehension and engagement can be improved by emphasizing interactive and context-based reading strategies. Thus, improving upper primary students' reading comprehension is essential for encouraging autonomous thought and academic performance. The present research is carried out through a survey research method where the population includes all the students of English medium schools of Gujarat. The sample of the study was selected through the stratified sampling technique. The study was quantitative in nature. The standardized research tool was used to collect the data from the students. The students were given the sufficient time as mentioned in the test. The data were analysed through the percentage analysis technique. It was found from the study that the students are good at factual comprehension and weak in appreciative type of comprehension. The students are average on inferential comprehension. If provided regular practices, the students could development critical and appreciative type of reading comprehension skills. Further, it was recommended that the textbook contents should also include such type of contents and assessment and evaluation should be based on developing students’ critical reading skills.",
+  "doi": "10.56975/jnrid.v4i4.702336",
+  "url": "https://doi.org/10.56975/jnrid.v4i4.702336",
+  "venue": "JOURNAL OF NOVEL RESEARCH AND INNOVATIVE DEVELOPMENT",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-af70d6e55a20",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:39Z"
+  }
+ },
+ {
   "title": "Remoe: Towards Efficient and Low-Cost MoE Inference in Serverless Computing",
   "authors": [
    "Wentao Liu",
@@ -1221,7 +2643,87 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T06:48:26Z"
+   "checked_at": "2026-12-05T13:22:59Z"
+  }
+ },
+ {
+  "title": "Overview of Recent Methodologies for Open Data Quality Assessment",
+  "authors": [
+   "Klara Žnideršič",
+   "Matija Marolt",
+   "Matevž Pesek"
+  ],
+  "publication_date": "2025-11-27",
+  "abstract": "The open data movement has led to the widespread sharing of data across all sectors, offering great potential for innovation and informed decision-making. Nevertheless, open data quality remains a key challenge. This study provides a systematic overview of 16 recent methodologies for data quality assessment, emphasizing their alignment with ISO/IEC 25012 and ISO 8000 standards, FAIR principles, 5-Star Linked Open Data System, and DCAT vocabulary. We also highlight foundational work and identify adaptable methods suitable for the Slovenian open data portal. By recommending practical approaches, this work provides a strategic basis for improving data quality in regional and national platforms, supporting improved data utilization and transparency for end users.",
+  "doi": "10.15388/25-infor614",
+  "url": "https://doi.org/10.15388/25-infor614",
+  "venue": "Informatica",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2bbc88978ea6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study provides a systematic overview of 16 recent methodologies for data quality assessment, emphasizing their alignment with ISO/IEC 25012 and ISO 8000 standards, FAIR principles, 5-Star Linked Open Data System, and DCAT vocabulary.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "Exploring the Effects of Culturally Responsive Instruction on Reading Comprehension, Language Comprehension, and Decoding with Bayesian Multilevel Models",
+  "authors": [
+   "Jeanne Sinclair"
+  ],
+  "publication_date": "2025-11-19",
+  "abstract": "Reading comprehension (RC) can be predicted from language comprehension (LC) and decoding, and all three constructs are responsive to structured teaching. Culturally responsive instruction, which explicitly connects students’ lived experiences with school experiences, can also effectively support literacy learning. However, little is known about how structured and culturally responsive approaches work in tandem, and whether positive effects may occur through the path of LC or decoding, or directly on RC. Further, does culturally responsive teaching support transfer from local, personalized learning materials to standardized measures? This study investigates the impact of structured and culturally responsive teaching on standardized measures of RC, LC, and decoding among 263 students in grades 1 through 3. Participants were assigned to one of three groups: (1) generic structured teaching approach that used mainstream materials, (2) a structured culturally responsive approach that centered students’ interests, cultures, and sense of belonging, and (3) a waitlisted business-as-usual control group. Over 10 weeks, students received small-group teaching focused on decoding and LC. Bayesian multilevel ANCOVA models indicate all groups grew, with differential positive effects for LC for the culturally responsive treatment group. The findings suggest benefits to integrating cultural relevance into structured literacy teaching and that a multifaceted approach may be effective. Implications and limitations are discussed.",
+  "doi": "10.3390/educsci15111560",
+  "url": "https://doi.org/10.3390/educsci15111560",
+  "venue": "Education Sciences",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7f0bb3dce261",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates the impact of structured and culturally responsive teaching on standardized measures of RC, LC, and decoding among 263 students in grades 1 through 3.",
+  "methodology": [],
+  "limitations": [
+   "Implications and limitations are discussed."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:40Z"
   }
  },
  {
@@ -1264,6 +2766,88 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "Hand Gesture Recognition for Indian Sign Language Communication",
+  "authors": [
+   "Pragati Bhagat",
+   "Shruti Bile",
+   "Nikita Kadam",
+   "Dr. B. B. Godbole"
+  ],
+  "publication_date": "2025-11-14",
+  "abstract": "Abstract: Effective communication between people with hearing impairments and the wider population continues to pose challenges in education, work, and daily life. Indian Sign Language (ISL) serves as a crucial communication tool for individuals with hearing and speech difficulties in India. This study proposes an automated system for recognizing ISL gestures, utilizing computer vision and machine learning techniques to translate hand movements into text or speech in real time. The system captures gestures through a camera and applies preprocessing steps such as background subtraction, hand detection, and feature extraction to accurately interpret hand movements. A Convolutional Neural Network (CNN) is trained on a dataset of ISL signs to classify gestures with high precision. In addition, the system can process dynamic gestures, which involve a sequence of movements, enabling comprehensive recognition of complex signs. By converting recognized gestures into text and speech instantly, the system provides a real-time interface that enhances communication for hearing-impaired individuals in educational, social, and professional settings. Experiments demonstrate that the system performs reliably under varying lighting conditions, hand orientations, and backgrounds. Overall, this work contributes to greater accessibility and inclusivity for the hearing-impaired community in India.",
+  "doi": "10.48175/ijarsct-29490",
+  "url": "https://doi.org/10.48175/ijarsct-29490",
+  "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a52b53aafa2c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposes an automated system for recognizing ISL gestures, utilizing computer vision and machine learning techniques to translate hand movements into text or speech in real time.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:43Z"
+  }
+ },
+ {
+  "title": "A Comprehensive Review - Indian Sign Language Recognition System",
+  "authors": [
+   "Pragati Bhagat",
+   "Shruti Bile",
+   "Nikita Kadam",
+   "B. B. Godbole"
+  ],
+  "publication_date": "2025-11-14",
+  "abstract": "Abstract: Communication is a vital aspect of human interaction, yet individuals with hearing and speech impairments often face significant barriers when engaging with the general population. The Indian Sign Language (ISL) serves as a primary mode of communication for such individuals, but a lack of understanding among non-signers limits effective interaction. This project aims to develop an Indian Sign Language Recognition System that bridges this communication gap by translating hand gestures into corresponding text or speech in real time. The system utilizes computer vision and machine learning techniques to detect and interpret hand movements accurately. Image acquisition is performed using a camera, followed by preprocessing, feature extraction, and classification using a trained deep learning model. The proposed system enhances accessibility and inclusivity by enabling seamless two-way communication between hearing-impaired and non-impaired individuals. This work contributes toward the development of a more interactive and socially integrated environment for all.",
+  "doi": "10.48175/ijarsct-29489",
+  "url": "https://doi.org/10.48175/ijarsct-29489",
+  "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bec4b4085154",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work contributes toward the development of a more interactive and socially integrated environment for all.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:44Z"
   }
  },
  {
@@ -1522,6 +3106,45 @@
   }
  },
  {
+  "title": "A Deep Learning Approach to Smishing Detection in Mobile Apps Using Convolutional Neural Network and Long ShortTerm Memory",
+  "authors": [
+   "Ogah Muhammad Usman",
+   "Tahir Abdulhakim",
+   "Ayinla Munirat Tope"
+  ],
+  "publication_date": "2025-10-25",
+  "abstract": "Smishing, or SMS phishing, poses a significant cybersecurity threat to smartphone users. These attacks exploit the brevity and symbolic nature of SMS messages, making detection challenging. Existing methods, such as DSmishSMS, employ traditional machine learning techniques but require further enhancement. To address this rising and concerning issue, this thesis offers a model for an improved detection. The experiment demonstrate that the developed CNN model outperformed traditional algorithms, achieving an accuracy of 98.97% which is better than the 97.93% from the benchmark paper. By integrating deep learning techniques, this contributes to safeguarding users from fraudulent smishing attack.",
+  "doi": "10.57233/ijsgs.v11i3.920",
+  "url": "https://doi.org/10.57233/ijsgs.v11i3.920",
+  "venue": "International Journal of Science for Global Sustainability",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a4efd9479db7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:55Z"
+  }
+ },
+ {
   "title": "A Self-Determination Theory-informed Deep Work Intervention for Enhancing Focus and Flourishing of University Students",
   "authors": [
    "Afrin Mazid",
@@ -1564,6 +3187,94 @@
   }
  },
  {
+  "title": "Reading and writing comprehension among Jordanian students",
+  "authors": [
+   "Dania Fareh",
+   "Yazan Shaker Almahameed"
+  ],
+  "publication_date": "2025-10-09",
+  "abstract": "This study aims to examine how the reading subskills are illustrated in the Action Pack 10 based on the Urquhart and Weir (2014) framework, along with teachers’ perspectives of this coverage. It also investigates the Tenth-grade students’ comprehension of the writing subskills based on Aryadoust’s (2010) framework. The sample includes 235 tenth-grade students and 28 teachers from four schools in Shafa Badran, Jordan. A mixed-methods approach was used, involving content analysis, an essay writing test, and a questionnaire. The findings reveal that reading subskills are moderately covered in the textbook, with a greater emphasis on careful reading than on expeditious reading. In terms of writing subskills, students demonstrated stronger performance in coherence and cultural competence, while exhibiting notable difficulties in sentence structure and vocabulary use. Additionally, the results from the teacher questionnaire revealed that educators perceive the coverage of reading subskills in the textbook as moderate.",
+  "doi": "10.21203/rs.3.rs-7220902/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-7220902/v1",
+  "venue": "Research Square",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-536fa5d96eb6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to examine how the reading subskills are illustrated in the Action Pack 10 based on the Urquhart and Weir (2014) framework, along with teachers’ perspectives of this coverage.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:39Z"
+  }
+ },
+ {
+  "title": "CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension",
+  "authors": [
+   "Rui Li",
+   "Zeyu Zhang",
+   "Xiaohe Bo",
+   "Zihang Tian",
+   "Xu Chen",
+   "Quanyu Dai",
+   "Zhenhua Dong",
+   "Ruiming Tang"
+  ],
+  "publication_date": "2025-10-07",
+  "abstract": "Current Large Language Models (LLMs) are confronted with overwhelming information volume when comprehending long-form documents. This challenge raises the imperative of a cohesive memory module, which can elevate vanilla LLMs into autonomous reading agents. Despite the emergence of some heuristic approaches, a systematic design principle remains absent. To fill this void, we draw inspiration from Jean Piaget's Constructivist Theory, illuminating three traits of the agentic memory -- structured schemata, flexible assimilation, and dynamic accommodation. This blueprint forges a clear path toward a more robust and efficient memory system for LLM-based reading comprehension. To this end, we develop CAM, a prototype implementation of Constructivist Agentic Memory that simultaneously embodies the structurality, flexibility, and dynamicity. At its core, CAM is endowed with an incremental overlapping clustering algorithm for structured memory development, supporting both coherent hierarchical summarization and online batch integration. During inference, CAM adaptively explores the memory structure to activate query-relevant information for contextual response, akin to the human associative process. Compared to existing approaches, our design demonstrates dual advantages in both performance and efficiency across diverse long-text reading comprehension tasks, including question answering, query-based summarization, and claim verification.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2510.05520",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.05520",
+  "id": "PAP-506aa6a5eb35",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To this end, we develop CAM, a prototype implementation of Constructivist Agentic Memory that simultaneously embodies the structurality, flexibility, and dynamicity.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:38Z"
+  }
+ },
+ {
   "title": "LRA-QViT: Integrating Low-Rank Approximation and Quantization for Robust and Efficient Vision Transformers",
   "authors": [
    "Beom Jin Kang",
@@ -1603,7 +3314,49 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T06:48:14Z"
+   "checked_at": "2026-12-05T13:22:56Z"
+  }
+ },
+ {
+  "title": "Whale Optimization and AutoML for Precise Phishing Detection",
+  "authors": [
+   "Divya Singhal",
+   "Ankit Verma",
+   "Ganesh V. Radhakrishnan",
+   "Jyoti Parashar",
+   "Saroj S. Date",
+   "Kamal Upreti"
+  ],
+  "publication_date": "2025-10-03",
+  "abstract": "Online fraud and social engineering tactics frequently use phishing websites as platforms. Phishers often modify the source code of the web pages they exploit in their attacks to create the illusion that alterations were made to authentic websites. A solitary response is insufficient to mitigate phishing due to the many methods employed in its execution. This study examines machine learning algorithms and evaluates their efficacy when trained on datasets including attributes that differentiate secure websites from phishing sites. Automated algorithms facilitate real-time fraud protection by swiftly detecting suspicious URLs, domain names, and website content. This study aims to identify the optimal method for detecting a prevalent category of cyberattacks. This would enhance the security and privacy of all internet users by facilitating the identification and blocking of malicious websites. Nonetheless, there is an urgent desire for automated models that provide rapid and precise detection. This research introduces a regression-based assessment method for phishing detection to address this demand. Our approach employs a whale optimization algorithm for feature selection. An AutoML framework subsequently utilizes the selected feature subsets as input. The model showed good accuracy in its predictions with very small errors on the test data, shown by an RMSE of 0.1079, an MSE of 0.0116, and an R2 value of 0.9534. These results demonstrate the reliability of our feature selection and modeling methods.",
+  "doi": "10.13052/jmm1550-4646.2153",
+  "url": "https://doi.org/10.13052/jmm1550-4646.2153",
+  "venue": "Journal of Mobile Multimedia",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-209ecfc1da09",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines machine learning algorithms and evaluates their efficacy when trained on datasets including attributes that differentiate secure websites from phishing sites.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:56Z"
   }
  },
  {
@@ -1688,7 +3441,51 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T06:48:17Z"
+   "checked_at": "2026-12-05T13:22:57Z"
+  }
+ },
+ {
+  "title": "AgriSentinel: Privacy-Enhanced Embedded-LLM Crop Disease Alerting System",
+  "authors": [
+   "Chanti Raju Mylay",
+   "Bobin Deng",
+   "Zhipeng Cai",
+   "Honghui Xu"
+  ],
+  "publication_date": "2025-09-11",
+  "abstract": "Crop diseases pose significant threats to global food security, agricultural productivity, and sustainable farming practices, directly affecting farmers' livelihoods and economic stability. To address the growing need for effective crop disease management, AI-based disease alerting systems have emerged as promising tools by providing early detection and actionable insights for timely intervention. However, existing systems often overlook critical aspects such as data privacy, market pricing power, and farmer-friendly usability, leaving farmers vulnerable to privacy breaches and economic exploitation. To bridge these gaps, we propose AgriSentinel, the first Privacy-Enhanced Embedded-LLM Crop Disease Alerting System. AgriSentinel incorporates a differential privacy mechanism to protect sensitive crop image data while maintaining classification accuracy. Its lightweight deep learning-based crop disease classification model is optimized for mobile devices, ensuring accessibility and usability for farmers. Additionally, the system includes a fine-tuned, on-device large language model (LLM) that leverages a curated knowledge pool to provide farmers with specific, actionable suggestions for managing crop diseases, going beyond simple alerting. Comprehensive experiments validate the effectiveness of AgriSentinel, demonstrating its ability to safeguard data privacy, maintain high classification performance, and deliver practical, actionable disease management strategies. AgriSentinel offers a robust, farmer-friendly solution for automating crop disease alerting and management, ultimately contributing to improved agricultural decision-making and enhanced crop productivity.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.09103",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.09103",
+  "id": "PAP-624d7d9b4fbd",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To bridge these gaps, we propose AgriSentinel, the first Privacy-Enhanced Embedded-LLM Crop Disease Alerting System.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
   }
  },
  {
@@ -1914,6 +3711,47 @@
   }
  },
  {
+  "title": "Generation of Indian Sign Language Letters, Numbers, and Words",
+  "authors": [
+   "Ajeet Kumar Yadav",
+   "Nishant Kumar",
+   "Rathna G N"
+  ],
+  "publication_date": "2025-08-13",
+  "abstract": "Sign language, which contains hand movements, facial expressions and bodily gestures, is a significant medium for communicating with hard-of-hearing people. A well-trained sign language community communicates easily, but those who don't know sign language face significant challenges. Recognition and generation are basic communication methods between hearing and hard-of-hearing individuals. Despite progress in recognition, sign language generation still needs to be explored. The Progressive Growing of Generative Adversarial Network (ProGAN) excels at producing high-quality images, while the Self-Attention Generative Adversarial Network (SAGAN) generates feature-rich images at medium resolutions. Balancing resolution and detail is crucial for sign language image generation. We are developing a Generative Adversarial Network (GAN) variant that combines both models to generate feature-rich, high-resolution, and class-conditional sign language images. Our modified Attention-based model generates high-quality images of Indian Sign Language letters, numbers, and words, outperforming the traditional ProGAN in Inception Score (IS) and Fréchet Inception Distance (FID), with improvements of 3.2 and 30.12, respectively. Additionally, we are publishing a large dataset incorporating high-quality images of Indian Sign Language alphabets, numbers, and 129 words.",
+  "doi": "10.1109/iacis61494.2024.10721847",
+  "url": "https://arxiv.org/abs/2508.09522",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.09522",
+  "id": "PAP-26efcbb93c29",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
+  }
+ },
+ {
   "title": "λ-trim: Optimizing Function Initialization in Serverless Applications With Cost-driven Debloating",
   "authors": [
    "Xuting Liu",
@@ -2097,6 +3935,93 @@
   }
  },
  {
+  "title": "Indian Sign Language Detection for Real-Time Translation using Machine Learning",
+  "authors": [
+   "Rajat Singhal",
+   "Jatin Gupta",
+   "Akhil Sharma",
+   "Anushka Gupta",
+   "Navya Sharma"
+  ],
+  "publication_date": "2025-07-27",
+  "abstract": "Gestural language is used by deaf & mute communities to communicate through hand gestures & body movements that rely on visual-spatial patterns known as sign languages. Sign languages, which rely on visual-spatial patterns of hand gestures & body movements, are the primary mode of communication for deaf & mute communities worldwide. Effective communication is fundamental to human interaction, yet individuals in these communities often face significant barriers due to a scarcity of skilled interpreters & accessible translation technologies. This research specifically addresses these challenges within the Indian context by focusing on Indian Sign Language (ISL). By leveraging machine learning, this study aims to bridge the critical communication gap for the deaf & hard-of-hearing population in India, where technological solutions for ISL are less developed compared to other global sign languages. We propose a robust, real-time ISL detection & translation system built upon a Convolutional Neural Network (CNN). Our model is trained on a comprehensive ISL dataset & demonstrates exceptional performance, achieving a classification accuracy of 99.95%. This high precision underscores the model's capability to discern the nuanced visual features of different signs. The system's effectiveness is rigorously evaluated using key performance metrics, including accuracy, F1 score, precision & recall, ensuring its reliability for real-world applications. For real-time implementation, the framework integrates MediaPipe for precise hand tracking & motion detection, enabling seamless translation of dynamic gestures. This paper provides a detailed account of the model's architecture, the data preprocessing pipeline & the classification methodology. The research elaborates the model architecture, preprocessing & classification methodologies for enhancing communication in deaf & mute communities.",
+  "doi": "10.1109/rait65068.2025.11089142",
+  "url": "https://arxiv.org/abs/2507.20414",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.20414",
+  "id": "PAP-f0c68ca012c7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research specifically addresses these challenges within the Indian context by focusing on Indian Sign Language (ISL).",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:41Z"
+  }
+ },
+ {
+  "title": "Automated Multi-Class Crop Pathology Classification via Convolutional Neural Networks: A Deep Learning Approach for Real-Time Precision Agriculture",
+  "authors": [
+   "Sourish Suri",
+   "Yifei Shao"
+  ],
+  "publication_date": "2025-07-12",
+  "abstract": "Crop diseases present a significant barrier to agricultural productivity and global food security, especially in large-scale farming where early identification is often delayed or inaccurate. This research introduces a Convolutional Neural Network (CNN)-based image classification system designed to automate the detection and classification of eight common crop diseases using leaf imagery. The methodology involves a complete deep learning pipeline: image acquisition from a large, labeled dataset, preprocessing via resizing, normalization, and augmentation, and model training using TensorFlow with Keras' Sequential API. The CNN architecture comprises three convolutional layers with increasing filter sizes and ReLU activations, followed by max pooling, flattening, and fully connected layers, concluding with a softmax output for multi-class classification. The system achieves high training accuracy (~90%) and demonstrates reliable performance on unseen data, although a validation accuracy of ~60% suggests minor overfitting. Notably, the model integrates a treatment recommendation module, providing actionable guidance by mapping each detected disease to suitable pesticide or fungicide interventions. Furthermore, the solution is deployed on an open-source, mobile-compatible platform, enabling real-time image-based diagnostics for farmers in remote areas. This research contributes a scalable and accessible tool to the field of precision agriculture, reducing reliance on manual inspection and promoting sustainable disease management practices. By merging deep learning with practical agronomic support, this work underscores the potential of CNNs to transform crop health monitoring and enhance food production resilience on a global scale.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.09375",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.09375",
+  "id": "PAP-0178e11e6dd8",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research introduces a Convolutional Neural Network (CNN)-based image classification system designed to automate the detection and classification of eight common crop diseases using leaf imagery.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
   "title": "Towards Long-Range, Battery-less Water Leak Detection: A LoRa-Based Approach",
   "authors": [
    "Roshan Nepal",
@@ -2138,6 +4063,138 @@
     "registry_match": true
    },
    "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Detecting Multiple Diseases in Multiple Crops Using Deep Learning",
+  "authors": [
+   "Vivek Yadav",
+   "Anugrah Jain"
+  ],
+  "publication_date": "2025-07-03",
+  "abstract": "India, as a predominantly agrarian economy, faces significant challenges in agriculture, including substantial crop losses caused by diseases, pests, and environmental stress. Early detection and accurate identification of diseases across different crops are critical for improving yield and ensuring food security. This paper proposes a deep learning based solution for detecting multiple diseases in multiple crops, aimed to cover India's diverse agricultural landscape. We first create a unified dataset encompassing images of 17 different crops and 34 different diseases from various available repositories. Proposed deep learning model is trained on this dataset and outperforms the state-of-the-art in terms of accuracy and the number of crops, diseases covered. We achieve a significant detection accuracy, i.e., 99 percent for our unified dataset which is 7 percent more when compared to state-of-the-art handling 14 crops and 26 different diseases only. By improving the number of crops and types of diseases that can be detected, proposed solution aims to provide a better product for Indian farmers.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.02517",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.02517",
+  "id": "PAP-3299b8c61368",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a deep learning based solution for detecting multiple diseases in multiple crops, aimed to cover India's diverse agricultural landscape.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "An efficient plant disease detection using transfer learning approach",
+  "authors": [
+   "Bosubabu Sambana",
+   "Hillary Sunday Nnadi",
+   "Mohd Anas Wajid",
+   "Nwosu Ogochukwu Fidelia",
+   "Claudia Camacho-Zuñiga",
+   "Henry Dozie Ajuzie",
+   "Edeh Michael Onyema"
+  ],
+  "publication_date": "2025-06-28",
+  "abstract": "Plant diseases pose significant challenges to farmers and the agricultural sector at large. However, early detection of plant diseases is crucial to mitigating their effects and preventing widespread damage, as outbreaks can severely impact the productivity and quality of crops. With advancements in technology, there are increasing opportunities for automating the monitoring and detection of disease outbreaks in plants. This study proposed a system designed to identify and monitor plant diseases using a transfer learning approach. Specifically, the study utilizes YOLOv7 and YOLOv8, two state-ofthe-art models in the field of object detection. By fine-tuning these models on a dataset of plant leaf images, the system is able to accurately detect the presence of Bacteria, Fungi and Viral diseases such as Powdery Mildew, Angular Leaf Spot, Early blight and Tomato mosaic virus. The model's performance was evaluated using several metrics, including mean Average Precision (mAP), F1-score, Precision, and Recall, yielding values of 91.05, 89.40, 91.22, and 87.66, respectively. The result demonstrates the superior effectiveness and efficiency of YOLOv8 compared to other object detection methods, highlighting its potential for use in modern agricultural practices. The approach provides a scalable, automated solution for early any plant disease detection, contributing to enhanced crop yield, reduced reliance on manual monitoring, and supporting sustainable agricultural practices.",
+  "doi": "10.1038/s41598-025-02271-w",
+  "url": "https://arxiv.org/abs/2507.00070",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.00070",
+  "id": "PAP-26e007c54a93",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposed a system designed to identify and monitor plant diseases using a transfer learning approach.",
+  "methodology": [
+   "transfer learning",
+   "object detection"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
+  }
+ },
+ {
+  "title": "Comparative Analysis of Deep Learning Models for Crop Disease Detection: A Transfer Learning Approach",
+  "authors": [
+   "Saundarya Subramaniam",
+   "Shalini Majumdar",
+   "Shantanu Nadar",
+   "Kaustubh Kulkarni"
+  ],
+  "publication_date": "2025-06-25",
+  "abstract": "This research presents the development of an Artificial Intelligence (AI) - driven crop disease detection system designed to assist farmers in rural areas with limited resources. We aim to compare different deep learning models for a comparative analysis, focusing on their efficacy in transfer learning. By leveraging deep learning models, including EfficientNet, ResNet101, MobileNetV2, and our custom CNN, which achieved a validation accuracy of 95.76%, the system effectively classifies plant diseases. This research demonstrates the potential of transfer learning in reshaping agricultural practices, improving crop health management, and supporting sustainable farming in rural environments.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2506.20323",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2506.20323",
+  "id": "PAP-81e79d5ec670",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research presents the development of an Artificial Intelligence (AI) - driven crop disease detection system designed to assist farmers in rural areas with limited resources.",
+  "methodology": [
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T13:22:35Z"
   }
  }
 ]

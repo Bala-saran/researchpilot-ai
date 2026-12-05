@@ -40,5 +40,57 @@
   "new_gaps": 10,
   "new_projects": 2,
   "report": "reports/daily/2026-12-05.md"
+ },
+ {
+  "id": "RUN-2026-12-05T13:16:52Z-41287a",
+  "date": "2026-12-05",
+  "started_at": "2026-12-05T13:16:52Z",
+  "status": "partial",
+  "errors": [],
+  "topics": [
+   "open-data-quality",
+   "crop-advisory",
+   "indic-learning",
+   "sign-access",
+   "phishing"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 3,
+    "failed": 2,
+    "last_error": "OpenAlex: unreachable or rate limited"
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-05T13:24:02Z",
+  "new_papers": 49,
+  "duplicates_skipped": 0,
+  "new_gaps": 10,
+  "new_projects": 0,
+  "report": "reports/daily/2026-12-05-run2.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 7,
+   "rejected": 1,
+   "gaps": 0,
+   "projects": 0,
+   "status": "ok",
+   "pending": 92
+  }
  }
 ]

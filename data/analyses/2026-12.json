@@ -1,0 +1,542 @@
+[
+ {
+  "id": "ANA-9f6b233a80a0",
+  "paper_id": "PAP-f31f52b43e29",
+  "content_hash": "4b1af2ff4301",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to perform a direct assessment of how data quality investments shape open data quality by linking commissioned research projects to open government data outcomes in Taiwan.",
+    "quote": "enabling direct assessment of how DQ investments shape open data quality."
+   },
+   "problem": {
+    "text": "The connections between policy investments, data quality governance, and open government data outcomes are not sufficiently understood.",
+    "quote": "linkages between these policy investments, DQ governance, and OGD outcomes remain underexplored."
+   },
+   "methodology": [
+    {
+     "text": "Project abstracts were categorized across 10 data quality dimensions using semantic embedding models.",
+     "quote": "semantic embedding models classified project abstracts across 10 DQ dimensions."
+    },
+    {
+     "text": "Standardized residuals were calculated while controlling for project funding to determine each ministry's emphasis on data quality dimensions.",
+     "quote": "Standardized residuals were computed after controlling for project funding to capture ministries’ relative emphasis on each dimension."
+    },
+    {
+     "text": "The calculated measures were linked directly with Taiwan's open data quality ratings.",
+     "quote": "These measures were then linked to Taiwan’s OGD quality ratings"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Commissioned research projects retrieved from the Government Research Bulletin.",
+     "quote": "commissioned research projects documented in the Government Research Bulletin (GRB)"
+    },
+    {
+     "text": "Open Government Data quality ratings from Taiwan.",
+     "quote": "Taiwan’s OGD quality ratings"
+    }
+   ],
+   "results": [
+    {
+     "text": "A moderate positive relationship exists between the volume of commissioned research and open data production, though it varies across institutions.",
+     "quote": "Findings show a moderate positive relationship between commissioned research volume and OGD production, but this association varies with each institution."
+    },
+    {
+     "text": "Identified three governance models: internal transformation model, regulation-driven model, and dual-driver model.",
+     "quote": "Three governance patterns emerge: an internal transformation model (high DQ investment but limited openness due to data sensitivity), a regulation-driven model (openness sustained by legal mandates), and a dual-driver model (policy investment combined with regulatory accountability)."
+    },
+    {
+     "text": "High-quality datasets correlate with emphasis on relevancy, compliance, accuracy, and completeness, while low-quality datasets suffer from poor accessibility and traceability.",
+     "quote": "Analysis of OGD quality further indicates that high-quality datasets are associated with greater emphasis on data relevancy, compliance, accuracy, and completeness, whereas low-quality datasets reflect shortcomings in accessibility and traceability."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Data quality governance effects are constrained by the institutional boundaries and limits of individual ministries.",
+     "quote": "these effects should be interpreted within the institutional limits of each ministry."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Future efforts should focus on enhancing data quality governance, regulatory alignment, and coordination across different ministries.",
+     "quote": "Strengthening DQ governance, regulatory coherence, and inter-ministerial coordination remains essential for advancing a high-quality open data ecosystem."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Semantic embedding models used for text classification.",
+     "quote": "semantic embedding models"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:24:22Z",
+  "input_tokens": 467,
+  "output_tokens": 2318,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-48904bcf2160",
+  "paper_id": "PAP-7846fd444acf",
+  "content_hash": "6ca105ecb0a0",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to present synthesized OS-level schedulers that provide configurable latency-runtime trade-offs for serverless systems.",
+    "quote": "We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs."
+   },
+   "problem": {
+    "text": "Existing schedulers either minimize latency at the expense of efficiency or vice versa, leaving much of the latency-runtime trade-off space unexplored.",
+    "quote": "Prior work has shown that existing schedulers either minimize task latency at the expense of runtime efficiency or improve runtime efficiency while increasing latency. Although hybrid approaches partially mitigate this trade-off, each scheduler remains confined to a narrow region of the latency-runtime trade-off space, leaving much of the design space unexplored."
+   },
+   "methodology": [
+    {
+     "text": "The authors use reinforcement learning to synthesize core assignment, preemption, and load balancing policies across various reward objectives.",
+     "quote": "Rather than hand-designing heuristics, we use reinforcement learning to synthesize policies for core assignment, preemption, and load balancing under different reward objectives."
+    },
+    {
+     "text": "Schedulers are implemented using Linux sched_ext, trained on serverless workloads, and evaluated on a multi-core server.",
+     "quote": "We implement the synthesized schedulers using Linux sched_ext, train them on representative serverless workloads, and evaluate them on a multi-core server."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Representative serverless workloads used for training.",
+     "quote": "representative serverless workloads"
+    }
+   ],
+   "results": [
+    {
+     "text": "Synthesized schedulers compete effectively with general-purpose schedulers (CFS, EEVDF, FIFO) and state-of-the-art serverless schedulers, while allowing deployment-time tuning across a near-continuous spectrum of operating points.",
+     "quote": "Synthesized schedulers are competitive with both general-purpose Linux schedulers (CFS, EEVDF, and FIFO) and state-of-the-art serverless-aware schedulers. More importantly, they can be tuned at deployment time to span a near-continuous set of latency-runtime operating points."
+    },
+    {
+     "text": "Multiple operating points reduce both latency and runtime costs, improving profitability for users and providers.",
+     "quote": "Several of these operating points reduce both latency and runtime cost, improving profitability for both cloud users and providers."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Linux sched_ext",
+     "quote": "Linux sched_ext"
+    },
+    {
+     "text": "Reinforcement learning",
+     "quote": "reinforcement learning"
+    },
+    {
+     "text": "Completely Fair Scheduler (CFS)",
+     "quote": "Completely Fair Scheduler (CFS)"
+    },
+    {
+     "text": "Earliest Eligible Virtual Deadline First (EEVDF)",
+     "quote": "Earliest Eligible Virtual Deadline First (EEVDF)"
+    },
+    {
+     "text": "FIFO scheduler",
+     "quote": "FIFO"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:24:40Z",
+  "input_tokens": 365,
+  "output_tokens": 2705,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-7b82cefd9d85",
+  "paper_id": "PAP-d10e192d0f44",
+  "content_hash": "8d4003f65d92",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The goal of this paper is to introduce an affordable and privacy-preserving cyber-physical embedded system built for domestic study spaces to address ergonomic and educational challenges.",
+    "quote": "To mitigate these ergonomic and instructional challenges, this paper presents an affordable, privacy-preserving cyber-physical embedded system for domestic study spaces."
+   },
+   "problem": {
+    "text": "Students studying independently at home often adopt poor sitting postures, remain sedentary for too long, get distracted by digital devices, and lack real-time instructional support.",
+    "quote": "During independent home study sessions, students frequently sustain improper sitting postures, accumulate excessive sedentary hours, and experience productivity loss from off-task digital distractions. Furthermore, learners often lack real-time pedagogical scaffolding for demanding self-study curricula."
+   },
+   "methodology": [
+    {
+     "text": "Developing on-device computer vision on a Raspberry Pi 3 Model B equipped with a UVC optical camera and USB condenser microphone, using MediaPipe Pose and OpenCV for real-time monitoring of posture without saving video streams.",
+     "quote": "Engineered on a Raspberry Pi 3 Model B (1 GB RAM) paired with a UVC optical camera and a USB condenser microphone, the system executes on-device computer vision utilizing MediaPipe Pose and OpenCV to monitor upper-body alignment, sagittal head inclination, and coronal shoulder asymmetry in real time without persisting raw video streams."
+    },
+    {
+     "text": "Implementing a deterministic finite state machine to measure active study time, schedule rest breaks, and detect smartphone use.",
+     "quote": "A deterministic finite state machine (FSM) quantifies active study durations, enforces health-compliant rest periods, and detects illicit smartphone usage."
+    },
+    {
+     "text": "Integrating a multimodal AI tutoring agent that processes voice and text queries over an encrypted API gateway to offer Socratic hints.",
+     "quote": "Simultaneously, an integrated multimodal AI tutoring agent parses voice and text queries via an encrypted API gateway, synthesizing Socratic conceptual hints rather than direct solutions."
+    },
+    {
+     "text": "Providing a lightweight parental web dashboard for viewing encrypted analytics and setting schedules.",
+     "quote": "A lightweight parental web dashboard delivers encrypted session analytics and scheduling configurations."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Synthetic dataset containing 5,760 ground-truth poses.",
+     "quote": "5,760 synthetic ground-truth poses"
+    }
+   ],
+   "results": [
+    {
+     "text": "The physical prototype demonstrated an end-to-end inference latency of 244-250 ms at 352x288 resolution (4.0-4.1 FPS), a trunk-angle estimation error of 4.39 degrees MAE across 5,760 synthetic poses, a resident set size of 320 MB, a peak SoC temperature of 58.0 degrees Celsius under heavy load, and a 1.58 s total latency for the offline TTS feedback path.",
+     "quote": "Empirical benchmarks on the physical prototype confirm an end-to-end inference latency of 244-250 ms at a 352x288 resolution (4.0-4.1 FPS), a trunk-angle estimation error of 4.39 degrees MAE over 5,760 synthetic ground-truth poses, a resident set size of 320 MB, a peak SoC temperature of 58.0 degrees Celsius under sustained load, and a 1.58 s total latency for the offline TTS feedback path, proving high practicality for resource-constrained edge deployment."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Raspberry Pi 3 Model B (1 GB RAM)",
+     "quote": "Raspberry Pi 3 Model B (1 GB RAM)"
+    },
+    {
+     "text": "UVC optical camera",
+     "quote": "UVC optical camera"
+    },
+    {
+     "text": "USB condenser microphone",
+     "quote": "USB condenser microphone"
+    },
+    {
+     "text": "MediaPipe Pose",
+     "quote": "MediaPipe Pose"
+    },
+    {
+     "text": "OpenCV",
+     "quote": "OpenCV"
+    },
+    {
+     "text": "Deterministic finite state machine (FSM)",
+     "quote": "deterministic finite state machine (FSM)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:27:11Z",
+  "input_tokens": 441,
+  "output_tokens": 3022,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-9c747c144c5f",
+  "paper_id": "PAP-39e8e4d87f5a",
+  "content_hash": "6e9b30ddd9bd",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to conduct a systematic comparative analysis of text classification methods for phishing and smishing detection, comparing traditional TF-IDF vectorization with sentence embedding representations.",
+    "quote": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations."
+   },
+   "problem": {
+    "text": "The rising prevalence of phishing and smishing attacks requires robust automated systems to identify malicious content across different communication channels.",
+    "quote": "The increasing prevalence of phishing and smishing attacks demands robust automated detection systems capable of identifying malicious content across multiple communication channels."
+   },
+   "methodology": [
+    {
+     "text": "Constructed a novel dataset of annotated messages supplemented by synthetic records.",
+     "quote": "We constructed a novel dataset comprising 27,000 carefully annotated messages collected from cyber cell sources in India, supplemented with 2,000 synthetically generated records to enhance diversity and model generalization."
+    },
+    {
+     "text": "Evaluated eleven machine learning classifiers across both feature extraction paradigms, analyzing model stability, generalization, and performance gaps.",
+     "quote": "A comprehensive set of eleven machine learning classifiers was evaluated under both feature extraction paradigms, with particular attention paid to generalization behavior, model stability, and the training-testing performance gap."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset of 27,000 annotated messages from Indian cyber cell sources combined with 2,000 synthetically generated records.",
+     "quote": "novel dataset comprising 27,000 carefully annotated messages collected from cyber cell sources in India, supplemented with 2,000 synthetically generated records"
+    }
+   ],
+   "results": [
+    {
+     "text": "Under TF-IDF, Support Vector Classifier achieved 97.87% training accuracy and 89.37% test accuracy.",
+     "quote": "Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization."
+    },
+    {
+     "text": "Multilayer Perceptron and Stochastic Gradient Descent achieved 88.28% and 86.06% test accuracy respectively with TF-IDF.",
+     "quote": "The Multilayer Perceptron and Stochastic Gradient Descent classifiers achieved competitive test accuracies of 88.28% and 86.06% respectively."
+    },
+    {
+     "text": "Sentence embeddings yielded superior results overall, with Support Vector Classifier reaching 94.69% test accuracy, Multilayer Perceptron reaching 92.70%, and K-Nearest Neighbors achieving 90.27%.",
+     "quote": "Sentence embeddings, which capture deeper semantic context and linguistic nuance, yielded consistently superior results across all classifiers, with the Support Vector Classifier achieving 94.69% test accuracy and the tuned Multilayer Perceptron reaching 92.70%. The K-Nearest Neighbors classifier followed closely at 90.27%."
+    },
+    {
+     "text": "Tree-based models showed lower stability, with Decision Tree Classifier scoring 81.41% with TF-IDF and 73.10% with sentence embeddings.",
+     "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Tree-based models demonstrated lower stability and performance compared to other classifier families.",
+     "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "The work aims to serve as a benchmark for future research in NLP-based cybersecurity applications.",
+     "quote": "establish a benchmark for future research in NLP-based cybersecurity applications."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "TF-IDF Vectorization",
+     "quote": "TF-IDF vectorization"
+    },
+    {
+     "text": "Sentence Embeddings",
+     "quote": "sentence embedding representations"
+    },
+    {
+     "text": "Support Vector Classifier",
+     "quote": "Support Vector Classifier"
+    },
+    {
+     "text": "Multilayer Perceptron",
+     "quote": "Multilayer Perceptron"
+    },
+    {
+     "text": "Stochastic Gradient Descent",
+     "quote": "Stochastic Gradient Descent"
+    },
+    {
+     "text": "K-Nearest Neighbors",
+     "quote": "K-Nearest Neighbors"
+    },
+    {
+     "text": "Decision Tree Classifier",
+     "quote": "Decision Tree Classifier"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:27:36Z",
+  "input_tokens": 480,
+  "output_tokens": 2664,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-363db26d0e76",
+  "paper_id": "PAP-a58182ad4291",
+  "content_hash": "fed069fba838",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The authors present FedXCrop, a federated crop disease classification pipeline that evaluates post-aggregation explainability under client heterogeneity.",
+    "quote": "We present FedXCrop, a federated crop disease classification pipeline that quantitatively evaluates explanations of the aggregated global model."
+   },
+   "problem": {
+    "text": "Centralized machine learning models require farms to share raw data, while unexplainable model predictions provide limited value for actionable treatment decisions.",
+    "quote": "centralized training requires farms to share raw data, and predictions without explanations offer limited support for treatment decisions."
+   },
+   "methodology": [
+    {
+     "text": "Federated models initialized with ImageNet weights were trained across five clients over 30 rounds under varied non-IID label skew settings.",
+     "quote": "Federated models initialized with ImageNet weights were trained for 30 rounds across five clients."
+    },
+    {
+     "text": "Grad-CAM and SmoothGrad attribution methods were evaluated across test images to assess post-aggregation explainability.",
+     "quote": "Grad-CAM and SmoothGrad explanations were evaluated on 380 test images."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "PlantVillage dataset",
+     "quote": "PlantVillage"
+    }
+   ],
+   "results": [
+    {
+     "text": "The centralized MobileNetV2 model reached 99.38% test accuracy on 5,428 images across 38 classes.",
+     "quote": "A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes."
+    },
+    {
+     "text": "FedAvg obtained 98.81% accuracy on IID data, and 98.81%, 98.59%, and 97.78% under Dirichlet label skew (alpha = 1, 0.5, and 0.1, respectively).",
+     "quote": "FedAvg achieved 98.81% accuracy with identically distributed clients and 98.81%, 98.59%, and 97.78% under Dirichlet label skew (alpha = 1, 0.5, and 0.1, respectively)."
+    },
+    {
+     "text": "FedProx showed no statistically significant difference in performance compared to FedAvg across all heterogeneity levels.",
+     "quote": "FedProx was not significantly different from FedAvg at any heterogeneity level (McNemar p > 0.3)."
+    },
+    {
+     "text": "Both Grad-CAM and SmoothGrad attributed more explanation energy to the leaf region than chance, with federated and centralized Grad-CAM maps showing Spearman correlations of 0.74-0.76.",
+     "quote": "Both attributed more energy to the leaf than chance (0.70-0.78 versus 0.60), while Grad-CAM maps from federated and centralized models showed Spearman correlations of 0.74-0.76."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Explanation agreement declined with higher data heterogeneity, lesion localization performed only slightly better than chance, and SmoothGrad depended heavily on raw image structure rather than learned parameters.",
+     "quote": "Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters."
+    },
+    {
+     "text": "Label skew caused a performance drop of 0.6 to 1.6 percentage points compared to centralized baseline performance.",
+     "quote": "In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "MobileNetV2",
+     "quote": "MobileNetV2"
+    },
+    {
+     "text": "FedAvg",
+     "quote": "FedAvg"
+    },
+    {
+     "text": "FedProx",
+     "quote": "FedProx"
+    },
+    {
+     "text": "Grad-CAM",
+     "quote": "Grad-CAM"
+    },
+    {
+     "text": "SmoothGrad",
+     "quote": "SmoothGrad"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:28:45Z",
+  "input_tokens": 467,
+  "output_tokens": 2617,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-2755e47cdae2",
+  "paper_id": "PAP-d277cc6c4c29",
+  "content_hash": "8fd41e9fa831",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To facilitate progress measurement of organizational capabilities, this research introduces the Transparency Assessment Maturity in Open Government Data (TAM-OGD) framework.",
+    "quote": "To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD)"
+   },
+   "problem": {
+    "text": "The growth of open government data and the Corruption Perception Index show an inconsistent trend, hindering government agencies from achieving transparency performance.",
+    "quote": "Despite national governments investing in open government data (OGD) to defend against corruption, the growth of OGD and the Corruption Perception Index are currently countering the situation. The inconsistent trend hinders the government agencies' achievement of the transparency performance in OGD."
+   },
+   "methodology": [
+    {
+     "text": "Used a hierarchical decision modeling approach to establish TAM-OGD across four dimensions: policy, dataset, portal, and accountability, with five maturity stages represented by a desirability curve.",
+     "quote": "this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability. Five maturity stages are represented by a desirability curve to determine the successful level."
+    },
+    {
+     "text": "Evaluated public sector transparency using three case studies in Thailand.",
+     "quote": "evaluating the public sector’s transparency level in OGD through three case studies in Thailand."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The evaluated results offer an evidence-based tool helping public sector executives identify transparency weaknesses and strategically allocate resources.",
+     "quote": "The evaluated results advocate an evidence-based tool for public sector executives to diagnose transparency weaknesses and offer strategic investments by allocating the limited resources to maximize organizational capabilities."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Hierarchical decision modeling approach",
+     "quote": "hierarchical decision modeling approach"
+    },
+    {
+     "text": "Desirability curve",
+     "quote": "desirability curve"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:29:02Z",
+  "input_tokens": 279,
+  "output_tokens": 2071,
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "ANA-66f04b7789cd",
+  "paper_id": "PAP-0c56686817ae",
+  "content_hash": "db592c216cd3",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aimed to evaluate whether high-use Australian health and government websites meet minimum and comprehensive web accessibility standards as well as Novel Level of Success Criteria for individuals with aphasia.",
+    "quote": "This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability)."
+   },
+   "problem": {
+    "text": "Barriers to digital inclusion persist for people with disabilities due to inconsistent WCAG adherence and current standards failing to fully address communication disabilities.",
+    "quote": "barriers to digital inclusion remain for persons with disabilities. Web Content Accessibility Guidelines (WCAG) promote equitable digital access for persons with disabilities, however, guideline adherence is inconsistent, and standards do not fully address the needs of individuals with communication disabilities."
+   },
+   "methodology": [
+    {
+     "text": "Eleven Australian healthcare and government websites were selected based on usage, and their homepages alongside one internal webpage each were evaluated using Accessible Web RAMP™.",
+     "quote": "Eleven Australian healthcare and government websites were selected based on usage. The homepage and one internal webpage of each website were evaluated using Accessible Web RAMP™."
+    },
+    {
+     "text": "Websites were assessed for compliance against WCAG 2.2 Level AA, Level AAA, and Novel Level of Success Criteria for persons with aphasia.",
+     "quote": "Each website was assessed for: (1) compliance with WCAG 2.2 Level AA and Level AAA standards, and (2) performance against Novel Level of Success Criteria for persons with aphasia."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Eleven high-use Australian healthcare and government websites, including each homepage and one internal webpage.",
+     "quote": "Eleven Australian healthcare and government websites were selected based on usage."
+    }
+   ],
+   "results": [
+    {
+     "text": "At WCAG 2.2 Level AA, 7 (64%) homepages and 8 (73%) internal webpages were not fully compliant.",
+     "quote": "At WCAG 2.2 Level AA, 7 (64%) homepages and 8 (73%) internal webpages were not fully compliant."
+    },
+    {
+     "text": "At Level AAA, 10 (91%) homepages and 11 (100%) internal webpages showed violations.",
+     "quote": "At Level AAA, 10 (91%) homepages and 11 (100%) internal webpages demonstrated violations, presenting potential accessibility challenges for persons with aphasia."
+    },
+    {
+     "text": "Non-conformance persisted under Novel Criteria, though some websites had fewer total violations, with most issues located in the perceivable principle.",
+     "quote": "Performance on the Novel Criteria demonstrated a similar trend in non-conformance. However, some websites demonstrated a reduced total number of violations. The majority of issues were concentrated within the perceivable principle."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Enhancing inclusive practices, strengthening regulatory compliance, and incorporating cognitive and communication disabilities into web accessibility standards.",
+     "quote": "improving inclusive practices, strengthening regulatory compliances, and integrating cognitive and communication disabilities into digital accessibility standards."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Accessible Web RAMP™",
+     "quote": "Accessible Web RAMP™"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-05T13:29:50Z",
+  "input_tokens": 485,
+  "output_tokens": 2649,
+  "first_seen": "2026-12-05"
+ }
+]
