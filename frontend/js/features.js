@@ -1,4 +1,4 @@
-/* Comparison, knowledge graph, workspace, AI usage and monthly pages. Uses helpers from app.js. */
+/* Comparison, knowledge graph and workspace pages. Uses helpers from app.js. */
 "use strict";
 const Store = (() => {
   const blank = () => ({ items: {}, compare: [] });
@@ -39,9 +39,9 @@ function recordTools(r) {
 }
 
 function analysisBlock(a) {
-  if (!a) return [h("h2", {}, "AI analysis"), h("p", {}, "Pending. No AI analysis is stored for this paper.")];
-  const out = [h("h2", {}, "AI analysis"), h("p", {}, badge(a.analysis_basis), badge(a.quality_status === "grounded" ? "Quotes found in source" : "Some statements removed", a.quality_status === "grounded" ? "good" : "warn")),
-    h("p", {}, `${a.model}, ${a.analysed_at}. A matching quote does not prove the summary or the paper is correct.`)];
+  if (!a) return [h("h2", {}, "AI-assisted analysis"), h("p", {}, "Not yet available for this paper.")];
+  const out = [h("h2", {}, "AI-assisted analysis"), h("p", {}, badge({ "abstract-only": "Based on the abstract only", "full-text": "Based on full text", "partial-full-text": "Based on part of the full text" }[a.analysis_basis]), badge(a.quality_status === "grounded" ? "Quotes found in source" : "Some statements removed", a.quality_status === "grounded" ? "good" : "warn")),
+    h("p", {}, `Prepared ${a.analysed_at.slice(0, 10)}. A matching quote does not prove the summary or the paper is correct.`)];
   for (const [key, label] of [["objective", "Objective"], ["problem", "Problem"], ["methodology", "Methodology"], ["datasets", "Datasets"],
     ["results", "Reported results"], ["limitations", "Limitations"], ["future_work", "Future research directions"], ["technologies", "Technologies"]]) {
     const claims = [].concat(a.fields[key] || []);
@@ -114,29 +114,10 @@ function workspacePage() {
     })) : empty("Nothing saved yet. Open any record and choose “Save to workspace”.")];
 }
 
-function usagePage() {
-  const run = [...db.runs].reverse().find(r => r.ai)?.ai;
-  const sum = (rows, k) => rows.reduce((n, u) => n + (u[k] || 0), 0);
-  const columns = [["requests", "Requests"], ["input_tokens", "Input tokens"], ["output_tokens", "Output tokens"], ["cached", "Cached"], ["failed", "Failed"]];
-  const table = (title, rows) => [h("h2", {}, title), h("div", { class: "scroll" }, h("table", {},
-    h("tr", {}, h("th", {}, "Period"), columns.map(c => h("th", {}, c[1])), h("th", {}, "Est. list price (USD)")),
-    rows.map(([name, us]) => h("tr", {}, h("td", {}, name), columns.map(c => h("td", {}, String(sum(us, c[0])))), h("td", {}, sum(us, "estimated_list_price_usd").toFixed(4))))))];
-  const group = f => Object.entries(db.usage.reduce((a, u) => ((a[f(u)] ||= []).push(u), a), {})).sort().reverse();
-  return [h("h1", {}, "AI usage"),
-    h("p", {}, run ? `Latest run: AI ${run.enabled ? "enabled" : "disabled"}; model ${run.model || "none"}; status: ${run.status}; pending analyses: ${run.pending ?? "unknown"}.` : "No run with AI information yet."),
-    h("p", {}, "Estimates show what the tokens would cost at list price on a paid plan. They are not an invoice."),
-    db.usage.length ? [table("Monthly", group(u => u.date.slice(0, 7))), table("Daily", group(u => `${u.date} ${u.model} (${u.limit_status})`))] : empty("No AI requests recorded.")];
-}
-
-function healthBlock() {
-  const run = db.runs[db.runs.length - 1];
-  return section("Source health (latest run)", run ? list(Object.entries(run.sources || {}).map(([name, s]) => `${name}: ${s.ok} ok, ${s.failed} failed ${s.last_error}`)) : empty("No runs yet."));
-}
-
 function insightsBlock() {
   if (!db.insights.length) return null;
   const quotes = rows => rows.length ? list(rows.map(r => h("span", {}, r.summary, list(r.evidence.map(e => h("span", {}, `“${e.quote}” `, h("a", { href: `#/item/${e.paper_id}` }, "paper"))))))) : h("p", {}, "None found.");
-  return h("section", {}, h("h2", {}, "Cross-paper comparison (AI, verify before use)"), db.insights.map(i => h("details", { class: "card" }, h("summary", {}, `${i.name}: ${i.papers_compared.length} papers`),
+  return h("section", {}, h("h2", {}, "Cross-paper insights (AI-assisted, verify before use)"), db.insights.map(i => h("details", { class: "card" }, h("summary", {}, `${i.name}: ${i.papers_compared.length} papers`),
     h("h3", {}, "Recurring limitations"), quotes(i.recurring_limitations), h("h3", {}, "Possible conflicting findings"), quotes(i.possible_conflicts),
     h("h3", {}, "Datasets mentioned"), list(Object.entries(i.dataset_coverage).map(([d, ids]) => `${d}: ${ids.length} paper(s)`)))));
 }

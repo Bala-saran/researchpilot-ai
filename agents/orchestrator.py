@@ -10,6 +10,7 @@ from . import (discovery_agent, literature_agent, novelty_agent, project_agent, 
 from .ai import config as ai_config
 from .ai import stage as ai_stage
 from .ai.service import AIService
+from .relevance import relevance
 from .common import CODE_ROOT, Http, log, now_utc, repo_root, today_ist, write_json
 
 
@@ -58,7 +59,8 @@ def run_daily(http=None, day=None, only_topics=None, ai=None):
     papers = state["papers"] + new
 
     gaps = _stage(run, "novelty", lambda: novelty_agent.analyse(
-        http, topics, aspects, papers, state["projects"], scoring, day), [])
+        http, topics, aspects, [p for p in papers if relevance(p, {t["id"]: t for t in config["topics"]}) != "low"],
+        state["projects"], scoring, day), [])
     all_gaps = storage.upsert(state["gaps"], gaps)
     proposals = _stage(run, "project", lambda: project_agent.propose(
         topics, aspects, gaps, papers, state["projects"], scoring, day), [])

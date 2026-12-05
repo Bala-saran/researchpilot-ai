@@ -17,7 +17,7 @@ def run(ai, http, topics, state, scoring, day):
             before = {(a["id"], a["content_hash"]) for a in analyses}
             # Reserve requests so comparison, proposal and review can still run.
             limit = min(ai.s.max_papers_per_run, max(1, ai.s.max_requests_per_run - 3))
-            analyses, summary["rejected"] = analysis.literature(ai, http, state["papers"], analyses, day, limit)
+            analyses, summary["rejected"] = analysis.literature(ai, http, state["papers"], analyses, day, limit, topics)
             summary["analysed"] = len({(a["id"], a["content_hash"]) for a in analyses} - before)
             analysis.save_analyses(analyses)
             _synthesis(ai, topics, state, analyses, scoring, day, summary)

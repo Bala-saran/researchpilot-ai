@@ -5,27 +5,43 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
 <title>ResearchPilot AI</title>
-<meta name="description" content="Daily research discovery: papers, candidate research gaps and project proposals.">
+<meta name="description" content="Discover research papers, compare literature and explore evidence-linked research gaps.">
 <link rel="icon" href="frontend/assets/icon.svg">
 <link rel="stylesheet" href="frontend/css/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="brand" href="#/overview"><img src="frontend/assets/icon.svg" alt="" width="24" height="24">ResearchPilot <b>AI</b></a>
-  <input id="search" type="search" placeholder="Search titles, authors, technologies, problems…" aria-label="Search all research">
+  <button id="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#/overview"><img src="frontend/assets/icon.svg" alt="" width="26" height="26">ResearchPilot <b>AI</b></a>
+  <input id="search" type="search" placeholder="Search papers, authors, topics…" aria-label="Search all research">
   <div class="actions">
     <button id="refresh" type="button">Refresh</button>
     <button id="theme" type="button" aria-label="Toggle dark or light theme">Theme</button>
   </div>
 </header>
-<nav aria-label="Sections">
-  <a href="#/overview">Overview</a><a href="#/research">Latest research</a><a href="#/reviews">Literature reviews</a>
-  <a href="#/gaps">Research gaps</a><a href="#/projects">Project proposals</a><a href="#/domains">Domain explorer</a>
-  <a href="#/timeline">Timeline</a><a href="#/daily">Daily reports</a><a href="#/weekly">Weekly reports</a><a href="#/references">References</a>
-  <a href="#/compare">Compare</a><a href="#/graph">Knowledge graph</a><a href="#/workspace">Workspace</a><a href="#/usage">AI usage</a><a href="#/monthly">Monthly</a>
+<nav id="nav" aria-label="Sections">
+    <p>Discover</p>
+    <a href="#/overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>Overview</a>
+    <a href="#/research"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"/></svg>Latest research</a>
+    <a href="#/domains"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Domain explorer</a>
+    <a href="#/timeline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg>Timeline</a>
+    <p>Understand</p>
+    <a href="#/reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg>Literature reviews</a>
+    <a href="#/compare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16M16 4v16M4 8h8M12 16h8"/></svg>Compare papers</a>
+    <a href="#/graph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7a2 2 0 1 0 0-.1M18 6a2 2 0 1 0 0-.1M12 18a2 2 0 1 0 0-.1M8 7l8-1M7 9l4 7M17 8l-4 8"/></svg>Knowledge graph</a>
+    <a href="#/gaps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3 11v1h6v-1a6 6 0 0 0-3-11z"/></svg>Research gaps</a>
+    <a href="#/projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg>Project proposals</a>
+    <p>Reports</p>
+    <a href="#/daily"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14v14H5zM5 10h14M9 3v4M15 3v4"/></svg>Daily reports</a>
+    <a href="#/weekly"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg>Weekly reports</a>
+    <a href="#/monthly"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Monthly insights</a>
+    <a href="#/references"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7H5v6h4v4M19 7h-4v6h4v4"/></svg>References</a>
+    <p>Yours</p>
+    <a href="#/workspace"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>Workspace</a>
 </nav>
-<p id="status" role="status" aria-live="polite">Loading repository data…</p>
+<div class="page">
+<p id="status" role="status" aria-live="polite">Loading research…</p>
 <form id="filters" hidden>
   <label>Domain<select name="domain"><option value="">All</option></select></label>
   <label>Date<select name="range"><option value="">Any time</option><option value="today">Today</option><option value="yesterday">Yesterday</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="custom">Custom range</option></select></label>
@@ -36,11 +52,14 @@
   <label>Research status<select name="status"><option value="">All</option><option>Verified metadata</option><option>Partially verified</option><option>Requires manual verification</option><option>Source unavailable</option></select></label>
   <label>Novelty<select name="novelty"><option value="">All</option><option>Potentially differentiated</option><option>Existing research is crowded</option><option>Research gap unclear</option><option>Hypothesis requiring further validation</option></select></label>
   <label>Feasibility<select name="feasibility"><option value="">All</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+  <label class="check"><input type="checkbox" name="loose"> Include loosely related papers</label>
   <button type="reset">Clear all filters</button>
 </form>
 <main id="main" tabindex="-1"></main>
-<footer>Records are screened by rules from titles and abstracts. Research gaps are leads to validate, not proven findings. Data lives in this GitHub repository.</footer>
-<noscript>This dashboard needs JavaScript.</noscript>
+<footer>Insights are screened from published metadata and abstracts, some with AI assistance. Research gaps are hypotheses to validate, not proven findings.</footer>
+</div>
+<a class="credit" href="https://vj-solutions-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Bala's Craft portfolio (opens in a new tab)">Bala's Craft</a>
+<noscript>Please enable JavaScript to browse the research library.</noscript>
 <script src="frontend/js/data.js"></script>
 <script src="frontend/js/compare.js"></script>
 <script src="frontend/js/features.js"></script>

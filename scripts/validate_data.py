@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from agents import storage
 from agents.common import read_json, repo_root
 
-SECRET = re.compile(r"AIza[0-9A-Za-z_-]{35}")
+SECRET = re.compile(r"AIza[0-9A-Za-z_-]{35}|AQ\.[0-9A-Za-z_-]{30,}")
 
 def main() -> int:
     root = repo_root()

@@ -152,6 +152,14 @@
     ],
     "additionalProperties": false
    }
+  },
+  "relevance": {
+   "type": "string",
+   "enum": [
+    "high",
+    "medium",
+    "low"
+   ]
   }
  },
  "required": [
@@ -162,7 +170,8 @@
   "results",
   "limitations",
   "future_work",
-  "technologies"
+  "technologies",
+  "relevance"
  ],
  "additionalProperties": false
 }

@@ -56,7 +56,7 @@ If the first "Deploy website" run failed because Pages was not yet enabled, re-r
 1. In [Google AI Studio](https://aistudio.google.com/apikey), create an API key **in a project with no billing account linked**, and check that its plan is not marked "Paid". The code cannot detect billing: a key from a billed project will be charged.
 2. Repository **Settings → Secrets and variables → Actions → Secrets → New repository secret**: name `GEMINI_API_KEY`.
 3. Same page, **Variables** tab: add `AI_ENABLED` = `true`.
-4. Run **Actions → Daily research**. Open the daily report's "AI analysis" section and the site's "AI usage" page.
+4. Run **Actions → Daily research**. Then run `python scripts/owner_status.py` in your clone after `git pull`.
 
 Never put the key in a file, commit or issue. The website has no way to call Gemini.
 
@@ -74,7 +74,7 @@ Google states that free-tier content is used to improve its products. This pipel
 | `AI_MAX_REQUESTS_PER_DAY` | 20 | Counted by this repository, by IST date |
 | `AI_MAX_PAPERS_PER_RUN` | 8 | Also limited to requests per run minus 3 |
 | `AI_MAX_INPUT_TOKENS` | 12000 | Approximate: 4 characters per token |
-| `AI_MAX_OUTPUT_TOKENS` | 4096 | Includes thinking; raise it if responses are rejected |
+| `AI_MAX_OUTPUT_TOKENS` | 8192 | Includes thinking; raise it if responses are rejected |
 | `AI_FULL_TEXT` | off | `true` reads arXiv HTML full text when available |
 | `SEMANTIC_SCHOLAR_API_KEY` | none | Optional **secret** |
 | `OPENALEX_API_KEY` | none | Optional **secret** |
@@ -90,6 +90,22 @@ Your actual Google quota is shown in AI Studio and may be lower than these defau
 {"GAP-0123456789ab": {"status": "Checked, still open", "note": "...", "reviewer": "Name", "date": "2026-12-10"}}
 ```
 
+## Public website and owner monitoring
+
+The website is built by `scripts/build_site.py`, which copies only an allow-list of research fields. Usage records, the AI cache, queues, model names, run errors and schemas are not published. The build also strips operational sections from reports and rebuilds report PDFs.
+
+There is no owner web page. Monitor with `git pull && python scripts/owner_status.py` and the Actions tab.
+
+**This only protects the website.** In a public repository, anyone can still read the code, data files and Actions logs. Hiding those requires a private repository, and GitHub Pages from a private repository needs a paid GitHub plan.
+
+Pages must use **Source: GitHub Actions**. "Deploy from a branch" would publish the raw files.
+
+Preview the public site locally:
+```bash
+python scripts/build_site.py _site
+python -m http.server 8000 --directory _site
+```
+
 ## Run locally
 
 ```bash
@@ -99,7 +115,7 @@ python scripts/run_daily.py                  # or: --topics crop-advisory phishi
 python scripts/generate_report.py
 python scripts/validate_data.py
 python scripts/deduplicate.py
-python -m http.server 8000                   # open http://localhost:8000
+python scripts/owner_status.py
 ```
 
 ## Data layout

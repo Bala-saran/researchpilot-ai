@@ -1,10 +1,10 @@
 /* UI rendering. All third-party text is added as text nodes; never as HTML. */
 "use strict";
 let DOMAINS = ["AI/ML","Deep Learning","Cybersecurity","Cloud Computing","UI/UX and HCI","Computer Vision","NLP","Edge AI/IoT","Accessibility Technology","Interdisciplinary"];
-const PAGE = 24;
+const PAGE = 18;
 const $ = s => document.querySelector(s);
 const main = $("#main"), form = $("#filters"), search = $("#search");
-let db = null, shown = PAGE, renderId = 0;
+let db = null, shown = 1, renderId = 0; // shown = current page number
 
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
 function h(tag, attrs = {}, ...kids) {
@@ -17,6 +17,7 @@ const ext = (url, label) => safeUrl(url) ? h("a", { href: url, target: "_blank",
 const list = items => h("ul", {}, (items || []).map(i => h("li", {}, i)));
 const empty = msg => h("div", { class: "empty" }, msg);
 const kind = r => r.id.slice(0, 3);
+const skeleton = () => h("div", { class: "grid", "aria-busy": "true", "aria-label": "Loading" }, [1, 2, 3, 4, 5, 6].map(() => h("div", { class: "card skeleton" })));
 const TONE = { "Verified metadata": "good", "Partially verified": "warn", "Source unavailable": "bad", "Requires manual verification": "warn",
   "Potentially differentiated": "good", "High": "good", "Low": "bad" };
 const badge = (label, tone) => label ? h("span", { class: "badge " + (tone || TONE[label] || "") }, label) : null;
@@ -39,7 +40,8 @@ function applyFilters(rows) {
       && (!from || date(r) >= from) && (!to || date(r) <= to)
       && (!f.status || statusOf(r) === f.status)
       && (!f.novelty || noveltyOf(r) === f.novelty)
-      && (!f.feasibility || r.feasibility === f.feasibility))
+      && (!f.feasibility || r.feasibility === f.feasibility)
+      && (f.loose === "on" || r.relevance !== "low"))
     .sort((a, b) => (f.order === "relevance" && relevance(b) - relevance(a))
       || (f.order === "old" ? 1 : -1) * date(a).localeCompare(date(b)));
 }
@@ -68,21 +70,27 @@ const matches = (r, q) => {
 function card(r) {
   const summary = r.problem || r.not_addressed || r.objective || r.abstract || "";
   return h("a", { class: "card", href: `#/item/${r.id}` },
-    badge({ PAP: "Paper", GAP: "Research gap", PRJ: "Project" }[kind(r)]), badge(statusOf(r)), badge(noveltyOf(r)),
+    badge({ PAP: "Paper", GAP: "Research gap", PRJ: "Project proposal" }[kind(r)]), badge(statusOf(r)), badge(noveltyOf(r)),
     r.feasibility && badge(`Feasibility: ${r.feasibility}`, TONE[r.feasibility]),
     h("h3", {}, r.title),
     h("p", {}, summary.length > 170 ? summary.slice(0, 170) + "…" : summary),
     h("p", {}, [r.domain, r.publication_date ? `Published ${r.publication_date}` : `Added ${r.first_seen}`, r.authors?.slice(0, 2).join(", ")].filter(Boolean).join(" · ")));
 }
+function pager(total, size) {
+  const pages = Math.ceil(total / size);
+  if (pages <= 1) return null;
+  const go = (label, page) => {
+    const b = h("button", { type: "button", disabled: page < 1 || page > pages }, label);
+    b.onclick = () => { shown = page; render(); window.scrollTo(0, 0); };
+    return b;
+  };
+  return h("div", { class: "pager" }, go("Previous", shown - 1), h("span", {}, `Page ${shown} of ${pages}`), go("Next", shown + 1));
+}
 function cards(rows, none) {
   if (!rows.length) return empty(none || "No records match. Try clearing the filters.");
-  const box = h("div", {}, h("p", {}, `${rows.length} record${rows.length === 1 ? "" : "s"}`), h("div", { class: "grid" }, rows.slice(0, shown).map(card)));
-  if (rows.length > shown) {
-    const more = h("button", { type: "button" }, "Load more");
-    more.onclick = () => { shown += PAGE; render(); };
-    box.append(h("p", {}, more));
-  }
-  return box;
+  shown = Math.min(shown, Math.ceil(rows.length / PAGE));
+  return h("div", {}, h("p", { class: "muted" }, `${rows.length} result${rows.length === 1 ? "" : "s"}`),
+    h("div", { class: "grid" }, rows.slice((shown - 1) * PAGE, shown * PAGE).map(card)), pager(rows.length, PAGE));
 }
 function bars(pairs) {
   const max = Math.max(1, ...pairs.map(p => p[1]));
@@ -92,23 +100,25 @@ function bars(pairs) {
 const count = (rows, key) => Object.entries(rows.reduce((a, r) => (a[r[key]] = (a[r[key]] || 0) + 1, a), {}));
 const section = (title, ...body) => h("section", { class: "card" }, h("h2", {}, title), ...body);
 
+const monthName = m => new Date(m + "-01T00:00:00Z").toLocaleDateString("en-IN", { month: "short", year: "numeric", timeZone: "UTC" });
+const byMonth = (rows, key) => count(rows.map(r => ({ m: (r[key] || "").slice(0, 7) })).filter(r => r.m), "m")
+  .sort((a, b) => a[0].localeCompare(b[0])).slice(-18).map(([m, n]) => [monthName(m), n]);
+const related = () => db.papers.filter(p => p.relevance !== "low");
+
 function overview() {
   const totals = db.meta.totals || {};
-  const stat = (n, label) => h("div", { class: "card stat" }, h("strong", {}, String(n)), h("span", {}, label));
-  const recent = db.runs.slice(-14).map(r => [`${r.date} (${r.status})`, r.new_papers]);
-  return [h("h1", {}, "Research overview"),
-    h("div", { class: "grid" }, stat(totals.papers ?? db.papers.length, "Research papers collected"),
-      stat(totals.projects ?? db.projects.length, "Project proposals"), stat(totals.gaps ?? db.gaps.length, "Potential research gaps assessed"),
-      stat(db.meta.last_success ? new Date(db.meta.last_success).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "Never", "Latest research update")),
-    !db.runs.length && empty("No research has been collected yet. Run the “Daily research” workflow in the repository's Actions tab."),
-    h("div", { class: "two" }, healthBlock(),
-      section(db.complete ? "Domain distribution (papers)" : "Domain distribution (recent papers)", bars(count(db.papers, "domain").sort((a, b) => b[1] - a[1]))),
-      section("Research activity (new papers per run)", bars(recent))),
-    h("h2", {}, "Recently searched topics"),
-    db.topics.length ? h("div", { class: "grid" }, [...db.topics].sort((a, b) => b.last_searched.localeCompare(a.last_searched)).slice(0, 6)
-      .map(t => h("div", { class: "card" }, badge(t.domain), h("h3", {}, t.name), h("p", {}, t.problem), h("p", {}, `${t.paper_count} papers · last searched ${t.last_searched}`)))) : empty("No topics yet."),
-    h("h2", {}, "Latest project proposals"),
-    db.projects.length ? h("div", { class: "grid" }, db.projects.slice(0, 4).map(card)) : empty("No proposals yet. They appear once enough evidence has been collected.")];
+  const stat = (n, label, href) => h("a", { class: "card stat", href }, h("span", {}, label), h("strong", {}, String(n)));
+  const activity = db.runs.slice(-14).map(r => [r.date, r.new_papers]);
+  return [h("div", { class: "hero" }, h("h1", {}, "Research intelligence, with the evidence attached"),
+      h("p", {}, "Discover recent papers, compare them, and explore potential research gaps that link back to their sources.")),
+    h("div", { class: "stats" }, stat(totals.papers ?? db.papers.length, "Research papers", "#/research"),
+      stat(totals.gaps ?? db.gaps.length, "Potential research gaps", "#/gaps"), stat(totals.projects ?? db.projects.length, "Project proposals", "#/projects"),
+      stat(db.analyses.size, "Papers with AI-assisted analysis", "#/reviews")),
+    !db.papers.length && empty("Research collection has not started yet. Please check back soon."),
+    h("div", { class: "two" }, section("Papers by domain", bars(count(related(), "domain").sort((a, b) => b[1] - a[1]))),
+      section("Recently added papers by day", bars(activity))),
+    h("h2", {}, "Latest research"), h("div", { class: "grid" }, [...related()].sort((a, b) => b.publication_date.localeCompare(a.publication_date)).slice(0, 6).map(card)),
+    db.projects.length ? [h("h2", {}, "Latest project proposals"), h("div", { class: "grid" }, db.projects.slice(0, 3).map(card))] : null];
 }
 
 function detail(id) {
@@ -123,7 +133,7 @@ function detail(id) {
     add("Citation", p(`${r.authors.join(", ")} (${r.publication_date.slice(0, 4)}). ${r.title}. ${r.venue}`));
     add("Source", h("p", {}, ext(r.url), r.doi && h("br"), r.doi && ext(`https://doi.org/${r.doi}`, `DOI: ${r.doi}`)));
     add("Publication date", p(r.publication_date));
-    add("Found via", p((r.sources || []).join(", ")));
+    add("Indexed in", p((r.sources || []).join(", ")));
     add("Analysis basis", p(r.analysis_basis === "abstract-only" ? "Abstract only. The full paper was not read." : "Metadata only."));
     add("Objective (quoted from abstract)", r.objective ? h("blockquote", {}, r.objective) : p("Not stated in a recognised form."));
     add("Methodology (keywords found in abstract)", p(r.methodology.join(", ") || "Not determined."));
@@ -131,7 +141,7 @@ function detail(id) {
     add("Abstract", p(r.abstract));
     out.push(...analysisBlock(db.analyses.get(r.id)));
     const v = r.verification;
-    add("Verification", h("div", {}, p(`${v.status}. Confidence: ${v.confidence}. Method: ${v.method}. Checked ${v.checked_at}.`), list(v.flags)));
+    add("Metadata check", h("div", {}, p(`${v.status}. Checked ${v.checked_at.slice(0, 10)}. This confirms publication details, not the findings.`), list(v.flags)));
   } else if (kind(r) === "GAP") {
     add("Evidence label", p(r.evidence_label));
     const note = db.notes[r.id];
@@ -144,13 +154,14 @@ function detail(id) {
     add("Why it matters (hypothesis)", p(r.why_it_matters));
     add("Further research needed", list(r.further_research));
     const e = r.evidence, found = x => x ? `${x.count}` : "not checked";
-    if (r.origin === "ai") add("Screening evidence", p(`${e.papers_screened} papers compared by ${e.model} on ${e.checked_at}. No external prior-art search was run.`));
+    if (r.assisted) add("Screening evidence", p(`${e.papers_screened} papers compared with AI assistance. No wider prior-art search was run for this item.`));
     else add("Screening evidence", list([`Papers screened: ${e.papers_screened}`, `Search phrase: ${e.search_phrase}`, `OpenAlex title/abstract matches: ${e.openalex_matches ?? "not checked"}`,
       `GitHub repositories: ${found(e.repositories)}`, `Zenodo datasets: ${found(e.datasets)}`, `Checked: ${e.checked_at}`]));
     add("Open-source implementations", e.repositories?.examples.length ? list(e.repositories.examples.map(x => ext(x.url, x.name))) : null);
     add("References", list(r.references.map(ref)));
   } else {
-    out.push(badge(`Feasibility: ${r.feasibility}`, TONE[r.feasibility]), badge(r.quality.verdict.replaceAll("_", " ")), p(r.generation_method));
+    out.push(badge(`Feasibility: ${r.feasibility}`, TONE[r.feasibility]), badge(r.validation, "warn"),
+      h("p", { class: "notice" }, r.assisted ? "AI-assisted concept drawn from the cited evidence. Validate it before relying on it." : "Concept template matched with literature screening. Validate it before relying on it."));
     add("Real-world problem", p(r.problem)); add("Target users", list(r.target_users)); add("Existing approaches", list(r.existing_approaches));
     add("Research gap", h("p", {}, r.research_gap, " ", h("a", { href: `#/item/${r.gap_id}` }, "See evidence")));
     add("Proposed solution", p(r.proposed_solution)); add("Key innovation", p(r.key_innovation));
@@ -162,8 +173,7 @@ function detail(id) {
     add("Six-month roadmap", list(r.roadmap.map(m => `Month ${m.month}: ${m.milestone}`)));
     add("Evaluation metrics", list(r.evaluation_metrics)); add("Expected outcome", p(r.expected_outcome));
     add("Risks and limitations", list(r.risks)); add("Estimated implementation cost", p(r.estimated_cost));
-    add("Quality review notes", r.quality.issues.length ? list(r.quality.issues) : p("No issues raised."));
-    add("Research references", list(r.references.map(ref)));
+        add("Research references", list(r.references.map(ref)));
   }
   return [h("article", { class: "detail" }, out)];
 }
@@ -194,24 +204,35 @@ function markdown(src) {
   return root;
 }
 const fileName = p => p.split("/").pop();
-function files(title, paths, none) {
-  return [h("h1", {}, title), paths?.length ? h("div", { class: "grid" }, paths.map(p => p.endsWith(".pdf")
-    ? h("a", { class: "card", href: p }, h("h3", {}, fileName(p)), h("p", {}, "Download PDF"))
-    : h("a", { class: "card", href: `#/doc/${p}` }, h("h3", {}, fileName(p).replace(".md", ""))))) : empty(none)];
+const niceName = p => fileName(p).replace(/\.(md|pdf)$/, "").replace(/-run(\d+)$/, " (update $1)").replace("-weekly", " weekly").replace("-monthly", " monthly");
+function files(title, paths, none, level = "h1") {
+  return [h(level, {}, title), paths?.length ? h("div", { class: "grid" }, paths.map(p => p.endsWith(".pdf")
+    ? h("a", { class: "card", href: p }, h("h3", {}, niceName(p)), h("p", {}, "Download PDF"))
+    : h("a", { class: "card", href: `#/doc/${p}` }, h("h3", {}, niceName(p)), h("p", {}, "Read online")))) : empty(none)];
 }
 
 function timeline() {
-  const days = [...new Set([...db.runs.map(r => r.date), ...db.papers.map(p => p.first_seen)])].sort().reverse();
+  const days = [...new Set(db.papers.map(p => p.first_seen))].sort().reverse();
   const on = (rows, d) => rows.filter(r => r.first_seen === d);
-  const group = (label, rows) => rows.length ? h("details", {}, h("summary", {}, `${rows.length} ${label}`), list(rows.map(r => h("a", { href: `#/item/${r.id}` }, r.title)))) : h("p", {}, `0 ${label}`);
-  return [h("h1", {}, "Research timeline"), days.length ? h("div", {}, days.slice(0, shown).map(d => {
-    const runs = db.runs.filter(r => r.date === d);
-    const reports = (db.meta.daily_reports || []).filter(p => fileName(p).startsWith(d));
-    return h("section", { class: "card" }, h("h2", {}, d),
-      runs.length ? runs.map(r => h("p", {}, badge(`Automation: ${r.status}`, { success: "good", partial: "warn", failed: "bad" }[r.status]), r.errors.join("; "))) : h("p", {}, "No run recorded."),
-      group("new papers", on(db.papers, d)), group("new gaps", on(db.gaps, d)), group("new projects", on(db.projects, d)),
-      reports.map(p => h("p", {}, h("a", { href: `#/doc/${p}` }, `Open report ${fileName(p)}`))));
-  }), days.length > shown ? (() => { const b = h("button", { type: "button" }, "Load more"); b.onclick = () => { shown += PAGE; render(); }; return b; })() : null) : empty("No runs yet.")];
+  const group = (label, rows) => rows.length ? h("details", {}, h("summary", {}, `${rows.length} ${label}`), list(rows.map(r => h("a", { href: `#/item/${r.id}` }, r.title)))) : null;
+  return [h("h1", {}, "Research timeline"),
+    h("div", { class: "two" }, section("Publications by month", bars(byMonth(related(), "publication_date"))),
+      section("Added to the library by month", bars(byMonth(related(), "first_seen")))),
+    h("h2", {}, "Day by day"), days.length ? h("div", {}, days.slice((shown - 1) * 10, shown * 10).map(d => h("section", { class: "card day" }, h("h3", {}, d),
+      group("papers added", on(db.papers, d)), group("potential research gaps", on(db.gaps, d)), group("project proposals", on(db.projects, d)),
+      (db.meta.daily_reports || []).filter(p => fileName(p).startsWith(d)).map(p => h("p", {}, h("a", { href: `#/doc/${p}` }, "Read the daily summary"))))),
+      pager(days.length, 10)) : empty("No research activity yet.")];
+}
+
+function monthlyPage() {
+  const months = [...new Set(db.papers.map(p => p.first_seen.slice(0, 7)))].sort().reverse();
+  return [h("h1", {}, "Monthly insights"), months.length ? months.map(m => {
+    const rows = related().filter(p => p.first_seen.startsWith(m));
+    return h("section", { class: "card day" }, h("h2", {}, monthName(m)),
+      h("p", { class: "muted" }, `${rows.length} papers added, ${db.gaps.filter(g => g.first_seen.startsWith(m)).length} potential research gaps, ${db.projects.filter(g => g.first_seen.startsWith(m)).length} project proposals.`),
+      bars(count(rows, "domain").sort((a, b) => b[1] - a[1])));
+  }) : empty("No monthly data yet."),
+    files("Downloadable summaries", [...(db.meta.monthly_pdfs || []), ...(db.meta.monthly_reports || [])], "A written summary is published after each month ends.", "h2")];
 }
 
 async function view(route, arg) {
@@ -219,29 +240,28 @@ async function view(route, arg) {
   if (q && !["compare", "workspace", "item"].includes(route)) return [h("h1", {}, `Search: ${q}`), cards(applyFilters([...db.projects, ...db.gaps, ...db.papers].filter(r => matches(r, q))))];
   switch (route) {
     case "research": return [h("h1", {}, "Latest research"), cards(applyFilters(db.papers), db.papers.length ? undefined : "No papers collected yet.")];
-    case "gaps": return [h("h1", {}, "Research gaps"), cards(applyFilters(db.gaps), db.gaps.length ? undefined : "No gaps assessed yet."), insightsBlock()];
-    case "projects": return [h("h1", {}, "Project proposals"), cards(applyFilters(db.projects), db.projects.length ? undefined : "No proposals yet.")];
+    case "gaps": return [h("h1", {}, "Research gaps"), cards(applyFilters(db.gaps), db.gaps.length ? undefined : "No research gaps identified yet."), insightsBlock()];
+    case "projects": return [h("h1", {}, "Project proposals"), cards(applyFilters(db.projects), db.projects.length ? undefined : "No project proposals yet.")];
     case "domains": {
       const all = [...db.projects, ...db.gaps, ...db.papers];
       return [h("h1", {}, "Domain explorer"), h("div", { class: "grid" }, DOMAINS.map(d => {
         const b = h("button", { type: "button", class: "card" }, h("h3", {}, d), h("p", {}, `${all.filter(r => r.domain === d).length} records`));
-        b.onclick = () => { form.elements.domain.value = d; shown = PAGE; render(); };
+        b.onclick = () => { form.elements.domain.value = d; shown = 1; render(); };
         return b;
       })), filters().domain ? cards(applyFilters(all)) : null];
     }
     case "references": return [h("h1", {}, "References"), h("p", {}, h("a", { href: "references/references.bib", download: "" }, "Download BibTeX")),
-      db.papers.length ? h("ol", {}, applyFilters(db.papers).slice(0, shown * 4).map(p => h("li", {}, `${p.authors.join(", ")} (${p.publication_date.slice(0, 4)}). `,
-        h("a", { href: `#/item/${p.id}` }, p.title), ". ", ext(p.url, "Source"), " ", badge(p.verification.status)))) : empty("No references yet.")];
+      db.papers.length ? h("ol", { start: (shown - 1) * 40 + 1 }, applyFilters(db.papers).slice((shown - 1) * 40, shown * 40).map(p => h("li", {}, `${p.authors.join(", ")} (${p.publication_date.slice(0, 4)}). `,
+        h("a", { href: `#/item/${p.id}` }, p.title), ". ", ext(p.url, "Source"), " ", badge(p.verification.status)))) : empty("No references yet."), pager(applyFilters(db.papers).length, 40)];
     case "reviews": {
       const analysed = applyFilters(db.papers.filter(x => db.analyses.has(x.id)));
-      return [h("h1", {}, "AI paper analyses"), cards(analysed, "No AI analyses yet. Enable Gemini to create them."),
+      return [h("h1", {}, "AI-assisted paper analyses"), cards(analysed, "Detailed analyses are being prepared. Abstracts and sources are available now."),
         ...files("Literature reviews", db.meta.literature_reviews, "No literature reviews yet.")];
     }
     case "compare": return comparePage();
     case "graph": return graphPage(arg);
     case "workspace": return workspacePage();
-    case "usage": return usagePage();
-    case "monthly": return files("Monthly summaries", [...(db.meta.monthly_pdfs || []), ...(db.meta.monthly_reports || [])], "No monthly summary yet. The first appears after a month ends.");
+        case "monthly": return monthlyPage();
     case "daily": return files("Daily reports", db.meta.daily_reports, "No daily reports yet.");
     case "weekly": return files("Weekly reports", [...(db.meta.weekly_pdfs || []), ...(db.meta.weekly_reports || [])], "No weekly reports yet.");
     case "timeline": return timeline();
@@ -255,32 +275,34 @@ async function view(route, arg) {
 }
 
 function showStatus() {
-  const when = db.meta.last_success ? new Date(db.meta.last_success).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST" : "never";
-  let msg = `Last successful update: ${when}.`;
-  if (db.meta.last_status === "failed") msg += " The latest run failed; showing earlier data.";
-  if (db.errors.length) msg += ` Some data could not be loaded (${db.errors.slice(0, 2).join("; ")}). Use Refresh to retry.`;
+  const when = db.meta.last_success ? new Date(db.meta.last_success).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST" : null;
+  let msg = when ? `Research updated ${when}` : db.errors.length ? "Research is temporarily unavailable" : "Awaiting the first research update";
+  if (db.errors.length) msg += " · Some content could not be loaded. Use Refresh to try again.";
   $("#status").textContent = msg;
-  $("#status").classList.toggle("error", db.errors.length > 0 || db.meta.last_status === "failed");
+  $("#status").classList.toggle("error", db.errors.length > 0);
 }
 
 async function render() {
   if (!db) return;
   const mine = ++renderId;
-  const [, route = "overview", ...rest] = location.hash.split("/");
+  let [, route = "overview", ...rest] = location.hash.split("/");
+  if (!route || route === "usage") route = "overview";
+  document.body.classList.remove("menu-open");
+  $("#menu").setAttribute("aria-expanded", "false");
   const arg = decodeURIComponent(rest.join("/"));
   const f = filters();
   document.querySelectorAll(".custom").forEach(n => n.hidden = f.range !== "custom");
   form.hidden = !(search.value.trim() || ["research", "reviews", "gaps", "projects", "domains", "references"].includes(route));
   document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === `#/${route}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   const needsAll = search.value.trim() || f.range || f.domain || f.status || f.order === "old" || ["item", "references", "timeline", "domains", "reviews", "compare", "graph", "workspace"].includes(route);
-  if (needsAll && !db.complete) { main.replaceChildren(empty("Loading history…")); await Data.loadHistory(db); showStatus(); }
+  if (needsAll && !db.complete) { main.replaceChildren(skeleton()); await Data.loadHistory(db); showStatus(); }
   const nodes = await view(route, arg);
   if (mine === renderId) main.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
 }
 
 async function start() {
-  $("#status").textContent = "Loading repository data…";
-  main.replaceChildren(empty("Loading…"));
+  $("#status").textContent = "Loading research…";
+  main.replaceChildren(skeleton());
   db = await Data.load();
   if (db.domains) DOMAINS = db.domains;
   form.elements.domain.replaceChildren(h("option", { value: "" }, "All"), ...DOMAINS.map(d => h("option", {}, d)));
@@ -289,11 +311,13 @@ async function start() {
 }
 
 let timer;
-search.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { shown = PAGE; render(); }, 200); });
-form.addEventListener("change", () => { shown = PAGE; render(); });
+search.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { shown = 1; render(); }, 200); });
+form.addEventListener("change", () => { shown = 1; render(); });
 form.addEventListener("submit", e => e.preventDefault());
-form.addEventListener("reset", () => setTimeout(() => { shown = PAGE; search.value = ""; render(); }));
-window.addEventListener("hashchange", () => { if (location.hash === "#main") return; shown = PAGE; search.value = ""; render(); window.scrollTo(0, 0); });
+form.addEventListener("reset", () => setTimeout(() => { shown = 1; search.value = ""; render(); }));
+$("#menu").onclick = () => $("#menu").setAttribute("aria-expanded", String(document.body.classList.toggle("menu-open")));
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.body.classList.remove("menu-open"); });
+window.addEventListener("hashchange", () => { if (location.hash === "#main") return; shown = 1; search.value = ""; render(); window.scrollTo(0, 0); });
 $("#refresh").onclick = start;
 $("#theme").onclick = () => {
   const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;

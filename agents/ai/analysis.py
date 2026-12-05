@@ -61,7 +61,7 @@ def pending_papers(papers, analyses):
     return sorted(rows, key=lambda p: (p["first_seen"], p["publication_date"]), reverse=True)
 
 
-def literature(ai, http, papers, analyses, day, limit):
+def literature(ai, http, papers, analyses, day, limit, topics=None):
     """Analyse pending papers, newest first. Returns (analyses, rejected_count)."""
     rejected = 0
     for paper in pending_papers(papers, analyses)[:limit]:
@@ -70,7 +70,9 @@ def literature(ai, http, papers, analyses, day, limit):
         body = arxiv_full_text(http, paper.get("arxiv_id")) if ai.s.full_text else ""
         source = f"{paper['title']}\n{body or paper['abstract']}"
         try:
-            data, meta = ai.ask("literature", "Extract the research details of this paper.", source)
+            problems = " ".join(t["problem"] for t in (topics or []) if t["id"] in paper["topic_ids"])
+            data, meta = ai.ask("literature", "Extract the research details of this paper. Rate its relevance "
+                                f"to this problem as high, medium or low: {problems or 'not specified'}", source)
         except AIInvalid as exc:
             log.warning("%s", exc)
             rejected += 1
@@ -84,7 +86,7 @@ def literature(ai, http, papers, analyses, day, limit):
             continue
         basis = "abstract-only" if not body else "partial-full-text" if meta["truncated"] else "full-text"
         analyses = [a for a in analyses if a["paper_id"] != paper["id"]] + [{
-            "id": "ANA-" + short_hash(paper["id"]), "paper_id": paper["id"], "content_hash": content_hash(paper),
+            "id": "ANA-" + short_hash(paper["id"]), "paper_id": paper["id"], "relevance": data.get("relevance"), "content_hash": content_hash(paper),
             "analysis_basis": basis, "fields": fields, "unsupported_removed": dropped,
             "quality_status": "needs_review" if dropped else "grounded",
             "model": meta["model"], "analysed_at": meta["analysed_at"], "input_tokens": meta["input_tokens"],
@@ -108,6 +110,7 @@ def novelty(ai, topic, papers, analyses, existing_gaps, day):
     by_paper = {a["paper_id"]: a for a in analyses}
     # Stable order, so unchanged content produces the same prompt and is answered from cache.
     chosen = sorted((p for p in papers if topic["id"] in p["topic_ids"] and p["id"] in by_paper
+                     and by_paper[p["id"]].get("relevance") != "low"
                      and p["verification"]["status"] != UNAVAILABLE),
                     key=lambda p: (p["publication_date"], p["id"]), reverse=True)[:12]
     if len(chosen) < 3:

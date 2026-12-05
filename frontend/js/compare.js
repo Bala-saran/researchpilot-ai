@@ -13,7 +13,7 @@ function comparePapers(papers, analyses) {
     return [];
   };
   const table = rows.map(([label, key]) => ({ label, cells: papers.map(p => key ? values(p, key)
-    : [analyses.get(p.id) ? `AI, ${analyses.get(p.id).analysis_basis}` : "Rule-based, abstract only"]) }));
+    : [analyses.get(p.id) ? `AI-assisted, ${analyses.get(p.id).analysis_basis}` : "Automated extract, abstract only"]) }));
   const terms = ["methodology", "datasets", "technologies"].map(key => {
     const sets = papers.map(p => new Set(values(p, key).map(v => v.toLowerCase().trim())));
     const all = [...new Set(sets.flatMap(s => [...s]))];

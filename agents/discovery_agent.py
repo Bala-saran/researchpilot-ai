@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import date, timedelta
 
 from . import sources
+from .relevance import score
 from .common import has_term, log
 
 
@@ -38,7 +39,7 @@ def discover(http, config: dict, topics: list[dict], day: str):
             health[name]["ok"] += 1
             for paper in results:
                 dated = since <= paper["publication_date"] <= day  # rejects missing and future dates
-                if paper["title"] and paper["url"] and dated and is_relevant(paper, topic):
+                if paper["title"] and paper["url"] and dated and is_relevant(paper, topic) and score(paper, topic) != "low":
                     paper.update(domain=topic["domain"], topic_ids=[topic["id"]])
                     found.append(paper)
     log.info("Discovery: %d relevant candidate records", len(found))

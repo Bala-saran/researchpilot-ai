@@ -43,7 +43,7 @@ class MockProvider:
         if "objective" in props:
             data = {"objective": claim, "problem": None, "methodology": [], "results":
                     [{"text": "Accuracy was 99 percent", "quote": QUOTE}], "limitations": [claim],
-                    "datasets": [{"text": "Invented set", "quote": "this is not in the paper"}],
+                    "datasets": [{"text": "Invented set", "quote": "this is not in the paper"}], "relevance": "high",
                     "future_work": [], "technologies": []}
         elif "opportunities" in props:
             ids = [json.loads(line)["paper_id"] for line in prompt.splitlines() if line.startswith('{"paper_id"')]
