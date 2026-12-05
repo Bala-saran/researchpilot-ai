@@ -1,0 +1,62 @@
+name: Daily research
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # 06:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-data
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: Run the agent pipeline
+        id: pipeline
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}   # optional
+          RP_CONTACT_EMAIL: ${{ vars.RP_CONTACT_EMAIL }}      # optional
+        run: python scripts/run_daily.py
+      - name: Validate and commit
+        # Also runs after a failed fetch so the failure is recorded in run history.
+        if: ${{ !cancelled() && (steps.pipeline.outcome == 'success' || steps.pipeline.outcome == 'failure') }}
+        run: |
+          python scripts/validate_data.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports literature-reviews references
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "research: daily update $(TZ=Asia/Kolkata date +%F)"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull --rebase || exit 1
+            sleep $((attempt * 10))
+          done
+          exit 1
+
+  deploy:
+    needs: research
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

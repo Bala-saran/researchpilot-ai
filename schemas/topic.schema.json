@@ -1,0 +1,44 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "topic",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "domain": {
+   "type": "string",
+   "minLength": 1
+  },
+  "problem": {
+   "type": "string",
+   "minLength": 1
+  },
+  "first_seen": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "last_searched": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "paper_count": {
+   "type": "integer",
+   "minimum": 0
+  }
+ },
+ "required": [
+  "id",
+  "name",
+  "domain",
+  "problem",
+  "first_seen",
+  "last_searched",
+  "paper_count"
+ ]
+}

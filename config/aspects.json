@@ -1,0 +1,98 @@
+{
+ "offline": {
+  "id": "offline",
+  "label": "offline or on-device operation",
+  "terms": [
+   "offline",
+   "on-device",
+   "edge device",
+   "low-bandwidth",
+   "intermittent connectivity",
+   "tinyml"
+  ],
+  "why": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
+  "innovation": "Core function runs on the user's device and synchronises only when a connection is available.",
+  "metric": "On-device latency, model size and task success with the network disabled"
+ },
+ "indic": {
+  "id": "indic",
+  "label": "Indian languages and Indian context",
+  "terms": [
+   "india",
+   "indian",
+   "hindi",
+   "tamil",
+   "telugu",
+   "bengali",
+   "marathi",
+   "kannada",
+   "malayalam",
+   "indic"
+  ],
+  "why": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start.",
+  "metric": "Task performance on a locally collected Indian test set, reported separately per language or region"
+ },
+ "field": {
+  "id": "field",
+  "label": "real-world field evaluation",
+  "terms": [
+   "field study",
+   "field trial",
+   "real-world deployment",
+   "deployed",
+   "pilot study",
+   "in the wild",
+   "user study",
+   "usability study"
+  ],
+  "why": "Benchmark accuracy does not show that a system works for its intended users.",
+  "innovation": "A staged field pilot with consenting users is part of the design, with failures logged and published.",
+  "metric": "Task completion rate, error types and System Usability Scale score from a pilot"
+ },
+ "lowcost": {
+  "id": "lowcost",
+  "label": "low-cost or resource-constrained use",
+  "terms": [
+   "low-cost",
+   "affordable",
+   "resource-constrained",
+   "low-end",
+   "inexpensive",
+   "lightweight"
+  ],
+  "why": "Cost and device capability decide whether the intended users can adopt a solution.",
+  "innovation": "The design budget is a low-end Android phone or equivalent, enforced by tests.",
+  "metric": "Peak memory, latency and recurring cost per user on a low-end device"
+ },
+ "explain": {
+  "id": "explain",
+  "label": "explanations and uncertainty shown to users",
+  "terms": [
+   "explainable",
+   "explainability",
+   "interpretable",
+   "interpretability",
+   "uncertainty",
+   "confidence calibration"
+  ],
+  "why": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "innovation": "Every output carries a calibrated confidence and a reason, with an explicit 'not sure' path.",
+  "metric": "Expected calibration error and user agreement with explanations"
+ },
+ "privacy": {
+  "id": "privacy",
+  "label": "privacy protection",
+  "terms": [
+   "privacy",
+   "privacy-preserving",
+   "anonymization",
+   "anonymisation",
+   "federated",
+   "consent"
+  ],
+  "why": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
+  "innovation": "Data minimisation: processing stays local and only consented, de-identified samples are kept.",
+  "metric": "Number of personal data fields leaving the device and results of a privacy review"
+ }
+}

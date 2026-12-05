@@ -1,0 +1,37 @@
+/* Data loading only. Files are served by GitHub Pages from this repository. */
+"use strict";
+const Data = (() => {
+  // "no-cache" still uses the HTTP cache but revalidates, so new commits are never hidden.
+  async function request(path) {
+    const res = await fetch(path, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+    return res;
+  }
+  async function load() {
+    const errors = [];
+    const get = async (path, fallback) => {
+      try { return await (await request(path)).json(); }
+      catch (e) { errors.push(e.message); return fallback; }
+    };
+    const [meta, papers, projects, gaps, topics, runs] = await Promise.all([
+      get("data/metadata/last_updated.json", {}), get("data/papers/papers.json", []),
+      get("data/projects/projects.json", []), get("data/research_gaps/gaps.json", []),
+      get("data/topics/topics.json", []), get("data/metadata/runs.json", [])]);
+    return { meta, papers, projects, gaps, topics, runs, errors,
+      complete: papers.length >= (meta.totals?.papers || 0) };
+  }
+  /* Older monthly shards are fetched only when search, filters or a detail view need them. */
+  async function loadHistory(db) {
+    if (db.complete) return;
+    const byId = new Map(db.papers.map(p => [p.id, p]));
+    let failed = false;
+    await Promise.all((db.meta.paper_shards || []).map(async path => {
+      try { for (const p of await (await request(path)).json()) byId.set(p.id, p); }
+      catch (e) { failed = true; db.errors.push(e.message); }
+    }));
+    db.papers = [...byId.values()];
+    db.complete = !failed;
+  }
+  const text = async path => (await request(path)).text();
+  return { load, loadHistory, text };
+})();

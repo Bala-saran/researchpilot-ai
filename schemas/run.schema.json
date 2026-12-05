@@ -1,0 +1,72 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "run",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "started_at": {
+   "type": "string",
+   "minLength": 1
+  },
+  "finished_at": {
+   "type": "string",
+   "minLength": 1
+  },
+  "status": {
+   "enum": [
+    "success",
+    "partial",
+    "failed"
+   ]
+  },
+  "errors": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "new_papers": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "new_gaps": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "new_projects": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "duplicates_skipped": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "sources": {
+   "type": "object"
+  },
+  "report": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "id",
+  "date",
+  "started_at",
+  "finished_at",
+  "status",
+  "errors",
+  "new_papers",
+  "new_gaps",
+  "new_projects",
+  "duplicates_skipped",
+  "sources",
+  "report"
+ ]
+}

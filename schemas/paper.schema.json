@@ -1,0 +1,113 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "paper",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^PAP-[0-9a-f]{12}$"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1
+  },
+  "authors": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "publication_date": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "abstract": {
+   "type": "string"
+  },
+  "doi": {
+   "type": "string"
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https?://"
+  },
+  "domain": {
+   "type": "string",
+   "minLength": 1
+  },
+  "topic_ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "analysis_basis": {
+   "enum": [
+    "abstract-only",
+    "metadata-only"
+   ]
+  },
+  "objective": {
+   "type": "string"
+  },
+  "methodology": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "limitations": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "first_seen": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "verification": {
+   "type": "object",
+   "required": [
+    "status",
+    "confidence",
+    "flags",
+    "checked_at"
+   ],
+   "properties": {
+    "status": {
+     "enum": [
+      "Verified metadata",
+      "Partially verified",
+      "Source unavailable",
+      "Requires manual verification"
+     ]
+    }
+   }
+  }
+ },
+ "required": [
+  "id",
+  "title",
+  "authors",
+  "publication_date",
+  "abstract",
+  "doi",
+  "url",
+  "domain",
+  "topic_ids",
+  "sources",
+  "analysis_basis",
+  "objective",
+  "methodology",
+  "limitations",
+  "first_seen",
+  "verification"
+ ]
+}

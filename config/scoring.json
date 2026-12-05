@@ -1,0 +1,16 @@
+{
+ "max_new_papers_per_topic": 10,
+ "min_abstract_chars": 200,
+ "min_papers_for_gap": 6,
+ "rare_aspect_ratio": 0.2,
+ "crowded_aspect_count": 200,
+ "crowded_repo_count": 50,
+ "max_gaps_per_topic": 2,
+ "max_projects_per_day": 2,
+ "max_projects_per_topic": 1,
+ "title_duplicate_similarity": 0.9,
+ "project_duplicate_similarity": 0.75,
+ "min_references": 3,
+ "recheck_per_day": 20,
+ "recent_window": 600
+}

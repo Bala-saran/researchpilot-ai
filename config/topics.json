@@ -1,0 +1,997 @@
+{
+ "topics_per_day": 5,
+ "lookback_days": 540,
+ "results_per_source": 8,
+ "sources": [
+  "arxiv",
+  "openalex",
+  "crossref",
+  "semantic_scholar"
+ ],
+ "topics": [
+  {
+   "id": "crop-advisory",
+   "domain": "AI/ML",
+   "name": "Pest and disease triage for smallholder farms",
+   "query": "crop disease detection smartphone farmers",
+   "must": [
+    [
+     "crop",
+     "plant",
+     "leaf"
+    ],
+    [
+     "disease",
+     "pest"
+    ]
+   ],
+   "problem": "Smallholder farmers often notice crop disease late and lack timely, local diagnostic help.",
+   "users": [
+    "Smallholder farmers",
+    "Agricultural extension workers"
+   ],
+   "priority": "Agriculture",
+   "project": {
+    "title": "Field-ready crop disease triage with abstention",
+    "solution": "A phone application that classifies leaf images, refuses unclear or unknown cases and routes them to an extension worker.",
+    "existing_approaches": [
+     "Image classifiers trained on curated leaf datasets",
+     "Mobile advisory applications",
+     "Manual extension visits"
+    ],
+    "architecture": [
+     "Mobile capture with image-quality check",
+     "Compact classifier with rejection of unknown classes",
+     "Local advisory content store",
+     "Review queue for extension workers"
+    ],
+    "stack": [
+     "Python",
+     "PyTorch",
+     "ONNX Runtime Mobile or TensorFlow Lite",
+     "Kotlin or Flutter"
+    ],
+    "datasets": [
+     "Public leaf-disease image sets (check each licence)",
+     "Field photographs of one or two chosen crops"
+    ],
+    "collection": "Collect field images with farmer consent and have an agriculture expert label them.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data collection and expert labelling protocol",
+     "Model training and calibration",
+     "Mobile application",
+     "Evaluation, field pilot and documentation"
+    ],
+    "metrics": [
+     "Macro-F1 on field images",
+     "Rejection accuracy for unknown cases"
+    ],
+    "risks": [
+     "Lab images differ from field images",
+     "Expert labelling may be slow"
+    ],
+    "cost": "INR 3,000–10,000 (travel, printing, test phone)"
+   }
+  },
+  {
+   "id": "indic-learning",
+   "domain": "NLP",
+   "name": "Reading support in Indian languages",
+   "query": "reading comprehension support Indian languages students",
+   "must": [
+    [
+     "reading",
+     "readability",
+     "literacy",
+     "comprehension",
+     "simplification"
+    ],
+    [
+     "language",
+     "indic",
+     "hindi",
+     "tamil",
+     "student",
+     "children",
+     "learner"
+    ]
+   ],
+   "problem": "Students studying in a regional language have few tools that adapt text difficulty or support reading practice.",
+   "users": [
+    "School students",
+    "Teachers",
+    "Adult learners"
+   ],
+   "priority": "Education",
+   "project": {
+    "title": "Readability grading and guided reading for one Indian language",
+    "solution": "A tool that scores text difficulty, highlights hard words and builds practice passages that teachers approve.",
+    "existing_approaches": [
+     "English readability formulas",
+     "Machine translation tools",
+     "Generic language-learning applications"
+    ],
+    "architecture": [
+     "Text ingestion",
+     "Linguistic feature extraction",
+     "Difficulty model",
+     "Teacher review screen",
+     "Learner reading view"
+    ],
+    "stack": [
+     "Python",
+     "Indic NLP Library",
+     "scikit-learn",
+     "React"
+    ],
+    "datasets": [
+     "Openly licensed textbooks and stories graded by school level",
+     "Teacher difficulty ratings"
+    ],
+    "collection": "Gather openly licensed graded text; ask teachers to rate a held-out sample.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Corpus building and licensing",
+     "Features and difficulty model",
+     "Web interface",
+     "Teacher study and documentation"
+    ],
+    "metrics": [
+     "Correlation with teacher ratings",
+     "Mean absolute grade-level error"
+    ],
+    "risks": [
+     "Few openly licensed graded texts",
+     "Dialect variation"
+    ],
+    "cost": "INR 2,000–6,000"
+   }
+  },
+  {
+   "id": "sign-access",
+   "domain": "Accessibility Technology",
+   "name": "Service-counter communication for deaf users",
+   "query": "Indian sign language recognition communication",
+   "must": [
+    [
+     "sign language"
+    ],
+    [
+     "recognition",
+     "translation",
+     "communication",
+     "deaf"
+    ]
+   ],
+   "problem": "Deaf signers face communication barriers at public service counters where no interpreter is available.",
+   "users": [
+    "Deaf and hard-of-hearing people",
+    "Public service staff"
+   ],
+   "priority": "Accessibility",
+   "project": {
+    "title": "Constrained-vocabulary sign communication aid for service counters",
+    "solution": "A two-way aid for a small, co-designed set of counter phrases: sign recognition one way, captions and sign video the other.",
+    "existing_approaches": [
+     "Isolated-sign recognisers on research datasets",
+     "Written notes",
+     "Human interpreters"
+    ],
+    "architecture": [
+     "Camera pose and hand landmark extraction",
+     "Sequence classifier over a fixed phrase set",
+     "Confirmation screen",
+     "Caption and sign-video reply panel"
+    ],
+    "stack": [
+     "Python",
+     "MediaPipe",
+     "PyTorch",
+     "Web or Android client"
+    ],
+    "datasets": [
+     "Public Indian Sign Language datasets (check terms)",
+     "Consented recordings of the chosen phrases"
+    ],
+    "collection": "Co-design the vocabulary with deaf users and record several signers with written consent.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Community liaison, consent and recording",
+     "Recognition model",
+     "Two-way interface",
+     "Signer-independent evaluation and documentation"
+    ],
+    "metrics": [
+     "Signer-independent accuracy",
+     "Time to complete a counter task"
+    ],
+    "risks": [
+     "Sign language is more than isolated gestures",
+     "Needs genuine participation of deaf users"
+    ],
+    "cost": "INR 5,000–15,000 (participant honoraria, camera)"
+   }
+  },
+  {
+   "id": "phishing",
+   "domain": "Cybersecurity",
+   "name": "Scam message detection for first-time digital users",
+   "query": "phishing smishing detection mobile users",
+   "must": [
+    [
+     "phishing",
+     "smishing",
+     "scam",
+     "fraud"
+    ],
+    [
+     "detection",
+     "sms",
+     "message",
+     "mobile",
+     "upi",
+     "user"
+    ]
+   ],
+   "problem": "People receive fraudulent messages and payment requests, including in regional and mixed languages, and may not recognise them.",
+   "users": [
+    "New digital payment users",
+    "Elderly people",
+    "Small merchants"
+   ],
+   "priority": "Digital safety",
+   "project": {
+    "title": "Explainable on-device scam warning for code-mixed messages",
+    "solution": "A client that checks text a user chooses to share and explains which signals make it suspicious.",
+    "existing_approaches": [
+     "Spam filters",
+     "URL blocklists",
+     "Awareness campaigns"
+    ],
+    "architecture": [
+     "Share-to-check input",
+     "URL and text feature extraction",
+     "Compact classifier",
+     "Explanation panel",
+     "Opt-in sample donation"
+    ],
+    "stack": [
+     "Python",
+     "scikit-learn",
+     "ONNX",
+     "Kotlin or Flutter"
+    ],
+    "datasets": [
+     "Public SMS spam and phishing URL datasets",
+     "Consented, anonymised scam samples"
+    ],
+    "collection": "Accept voluntary donations of messages after removing personal data on the device.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Dataset curation and anonymisation",
+     "Detection model",
+     "Android client",
+     "Adversarial testing, user study and documentation"
+    ],
+    "metrics": [
+     "Recall at a fixed false-positive rate",
+     "User decision accuracy with and without explanations"
+    ],
+    "risks": [
+     "Scammers adapt quickly",
+     "Mishandling private messages"
+    ],
+    "cost": "INR 1,000–5,000"
+   }
+  },
+  {
+   "id": "transit",
+   "domain": "Interdisciplinary",
+   "name": "Bus arrival information where tracking is sparse",
+   "query": "bus arrival time prediction sparse GPS developing cities",
+   "must": [
+    [
+     "bus",
+     "public transport",
+     "transit"
+    ],
+    [
+     "arrival",
+     "travel time",
+     "prediction",
+     "gps",
+     "crowd*"
+    ]
+   ],
+   "problem": "Passengers in many towns wait without reliable arrival information because vehicle tracking is missing or patchy.",
+   "users": [
+    "Daily commuters",
+    "Transport operators"
+   ],
+   "priority": "Transportation",
+   "project": {
+    "title": "Crowd-assisted bus arrival estimates with honest uncertainty",
+    "solution": "A service that combines timetables with voluntary rider location reports and shows an arrival range instead of one number.",
+    "existing_approaches": [
+     "Timetables",
+     "GPS-based tracking where fitted",
+     "Commercial map applications"
+    ],
+    "architecture": [
+     "Consent-based rider reports",
+     "Map matching",
+     "Arrival-range model",
+     "Static feed publisher",
+     "Rider web app"
+    ],
+    "stack": [
+     "Python",
+     "pandas",
+     "LightGBM",
+     "OpenStreetMap data",
+     "Progressive web app"
+    ],
+    "datasets": [
+     "Local timetables",
+     "Trip traces recorded by the team"
+    ],
+    "collection": "Record traces on two or three routes over several weeks.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data collection and map matching",
+     "Prediction and intervals",
+     "Web app",
+     "Field evaluation and documentation"
+    ],
+    "metrics": [
+     "Mean absolute arrival error",
+     "Prediction-interval coverage"
+    ],
+    "risks": [
+     "Too few contributors",
+     "Route changes"
+    ],
+    "cost": "INR 3,000–8,000 (travel, data)"
+   }
+  },
+  {
+   "id": "msme-inventory",
+   "domain": "Cloud Computing",
+   "name": "Offline-first stock keeping for small shops",
+   "query": "inventory management small retailers offline demand forecasting",
+   "must": [
+    [
+     "inventory",
+     "retail*",
+     "small business",
+     "sme",
+     "msme"
+    ],
+    [
+     "forecast*",
+     "management",
+     "offline",
+     "digital",
+     "adoption"
+    ]
+   ],
+   "problem": "Small shops often track stock by memory or paper, leading to stock-outs and expired goods.",
+   "users": [
+    "Small retailers",
+    "Self-help group enterprises"
+   ],
+   "priority": "Small businesses",
+   "project": {
+    "title": "Offline-first inventory with expiry and reorder alerts",
+    "solution": "A progressive web app with local storage, conflict-free sync when online and simple, explainable reorder rules.",
+    "existing_approaches": [
+     "Billing software",
+     "Spreadsheets",
+     "Paper ledgers"
+    ],
+    "architecture": [
+     "Local-first data store",
+     "Barcode or manual entry",
+     "Sync through user-owned file export",
+     "Reorder and expiry rules"
+    ],
+    "stack": [
+     "TypeScript",
+     "React",
+     "IndexedDB",
+     "Service workers"
+    ],
+    "datasets": [
+     "Shop transaction logs shared with consent",
+     "Synthetic loads for stress tests only"
+    ],
+    "collection": "Pilot with two or three shops and keep data on their devices.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "User research and shop pilot",
+     "Local data and sync",
+     "Interface",
+     "Forecasting rules, testing and documentation"
+    ],
+    "metrics": [
+     "Entry time per item",
+     "Stock-out and expiry events before and during pilot"
+    ],
+    "risks": [
+     "Shop owners may not sustain data entry",
+     "Short pilot window"
+    ],
+    "cost": "INR 2,000–6,000"
+   }
+  },
+  {
+   "id": "air-quality",
+   "domain": "Edge AI/IoT",
+   "name": "Neighbourhood air-quality sensing",
+   "query": "low-cost air quality sensor calibration machine learning",
+   "must": [
+    [
+     "air quality",
+     "air pollution",
+     "pm2.5",
+     "particulate"
+    ],
+    [
+     "sensor",
+     "calibration",
+     "low-cost",
+     "iot"
+    ]
+   ],
+   "problem": "Official air monitors are sparse, and cheap sensors drift without calibration.",
+   "users": [
+    "Residents",
+    "Schools",
+    "Local civic groups"
+   ],
+   "priority": "Environment",
+   "project": {
+    "title": "Calibrated low-cost air-quality node with drift warnings",
+    "solution": "A small sensor node with on-device correction and a dashboard that marks readings as unreliable when conditions leave the calibrated range.",
+    "existing_approaches": [
+     "Regulatory reference stations",
+     "Consumer sensors without local calibration"
+    ],
+    "architecture": [
+     "Sensor node",
+     "On-device calibration model",
+     "Drift and range checks",
+     "Open data export",
+     "Dashboard"
+    ],
+    "stack": [
+     "Microcontroller (ESP32)",
+     "C++",
+     "Python",
+     "scikit-learn"
+    ],
+    "datasets": [
+     "Co-location readings next to a reference monitor",
+     "Open government air-quality data"
+    ],
+    "collection": "Co-locate nodes near a reference station with permission.",
+    "hardware": "ESP32, particulate sensor, temperature and humidity sensor, enclosure and power supply (needed to take measurements).",
+    "needs_special_hardware": true,
+    "team": [
+     "Hardware and enclosure",
+     "Firmware",
+     "Calibration modelling",
+     "Dashboard, field validation and documentation"
+    ],
+    "metrics": [
+     "RMSE and R² against reference",
+     "Drift over the deployment period"
+    ],
+    "risks": [
+     "Access to a reference station",
+     "Sensor failure in rain or heat"
+    ],
+    "cost": "INR 8,000–18,000 (two or three nodes)"
+   }
+  },
+  {
+   "id": "grievance",
+   "domain": "NLP",
+   "name": "Routing civic complaints to the right office",
+   "query": "citizen complaint classification public grievance NLP",
+   "must": [
+    [
+     "complaint",
+     "grievance",
+     "citizen"
+    ],
+    [
+     "classification",
+     "routing",
+     "nlp",
+     "text",
+     "e-governance",
+     "government"
+    ]
+   ],
+   "problem": "Civic complaints written in mixed languages are often misrouted or duplicated, delaying action.",
+   "users": [
+    "Citizens",
+    "Municipal staff"
+   ],
+   "priority": "Public services",
+   "project": {
+    "title": "Duplicate-aware, multilingual civic complaint triage",
+    "solution": "A staff-facing tool that groups duplicate complaints and suggests a department with evidence, leaving the decision to a person.",
+    "existing_approaches": [
+     "Manual sorting",
+     "Fixed category forms"
+    ],
+    "architecture": [
+     "Complaint intake",
+     "Language normalisation",
+     "Similarity-based duplicate grouping",
+     "Department suggestion",
+     "Staff review"
+    ],
+    "stack": [
+     "Python",
+     "sentence-transformers",
+     "FastAPI (local demo)",
+     "React"
+    ],
+    "datasets": [
+     "Public grievance datasets where licensed",
+     "Team-collected anonymised civic issues"
+    ],
+    "collection": "Use published open data and anonymise any new submissions.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data and anonymisation",
+     "Duplicate detection and routing",
+     "Staff interface",
+     "Evaluation with staff and documentation"
+    ],
+    "metrics": [
+     "Top-3 routing accuracy",
+     "Duplicate detection precision and recall"
+    ],
+    "risks": [
+     "Labelled data may be unavailable",
+     "Bias against some writing styles"
+    ],
+    "cost": "INR 1,000–4,000"
+   }
+  },
+  {
+   "id": "road-damage",
+   "domain": "Computer Vision",
+   "name": "Road damage mapping from phones",
+   "query": "road damage pothole detection smartphone",
+   "must": [
+    [
+     "road",
+     "pavement",
+     "pothole"
+    ],
+    [
+     "damage",
+     "pothole",
+     "crack",
+     "defect"
+    ],
+    [
+     "detect*",
+     "segment*",
+     "classif*",
+     "monitor*"
+    ]
+   ],
+   "problem": "Damaged roads cause accidents, and surveys are infrequent.",
+   "users": [
+    "Road users",
+    "Municipal maintenance teams"
+   ],
+   "priority": "Transportation",
+   "project": {
+    "title": "Privacy-preserving road damage survey with severity ranking",
+    "solution": "A phone survey tool that detects damage, blurs faces and plates on device and merges repeat sightings into a ranked map.",
+    "existing_approaches": [
+     "Manual surveys",
+     "Object detectors trained on road-damage datasets",
+     "Complaint portals"
+    ],
+    "architecture": [
+     "Phone capture",
+     "On-device detection and blurring",
+     "Location de-duplication",
+     "Severity ranking",
+     "Map view"
+    ],
+    "stack": [
+     "Python",
+     "PyTorch",
+     "ONNX",
+     "Leaflet with OpenStreetMap"
+    ],
+    "datasets": [
+     "Public road-damage datasets including Indian images (check licence)",
+     "Local survey images"
+    ],
+    "collection": "Collect from a moving two-wheeler or on foot only with a safe, mounted phone.",
+    "hardware": "Android phones and a mount; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data and annotation",
+     "Detection model",
+     "Capture app and map",
+     "Field accuracy, privacy checks and documentation"
+    ],
+    "metrics": [
+     "mAP on local images",
+     "Duplicate merge accuracy"
+    ],
+    "risks": [
+     "Night and rain performance",
+     "Rider safety during collection"
+    ],
+    "cost": "INR 2,000–6,000"
+   }
+  },
+  {
+   "id": "web-a11y",
+   "domain": "UI/UX and HCI",
+   "name": "Usable public-service web forms",
+   "query": "accessibility evaluation government websites users with low digital literacy",
+   "must": [
+    [
+     "accessibility",
+     "usability",
+     "low literacy",
+     "digital literacy"
+    ],
+    [
+     "website",
+     "web",
+     "interface",
+     "government",
+     "form",
+     "mobile"
+    ]
+   ],
+   "problem": "Public-service forms can be hard to complete for people with low digital literacy or disabilities.",
+   "users": [
+    "Citizens with low digital literacy",
+    "Screen-reader users",
+    "Form designers"
+   ],
+   "priority": "Public services",
+   "project": {
+    "title": "Task-based form usability and accessibility auditor",
+    "solution": "A tool that combines automated accessibility checks with recorded task walk-throughs to rank the barriers that actually stop users.",
+    "existing_approaches": [
+     "Automated accessibility checkers",
+     "Expert heuristic review"
+    ],
+    "architecture": [
+     "Page capture",
+     "Automated rule checks",
+     "Opt-in task logging on a replica form",
+     "Barrier ranking report"
+    ],
+    "stack": [
+     "TypeScript",
+     "axe-core",
+     "Playwright",
+     "React"
+    ],
+    "datasets": [
+     "Publicly reachable form pages (observe terms)",
+     "Consented usability session logs"
+    ],
+    "collection": "Study replica forms with volunteers; never submit data to live government systems.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "User research and ethics",
+     "Audit engine",
+     "Report interface",
+     "Usability study and documentation"
+    ],
+    "metrics": [
+     "Precision of flagged barriers against expert review",
+     "Task completion improvement on redesigned replica"
+    ],
+    "risks": [
+     "Recruiting participants",
+     "Automated checks miss many barriers"
+    ],
+    "cost": "INR 3,000–8,000 (participant honoraria)"
+   }
+  },
+  {
+   "id": "deep-compress",
+   "domain": "Deep Learning",
+   "name": "Reliable compressed models on cheap phones",
+   "query": "model compression quantization mobile robustness",
+   "must": [
+    [
+     "quantization",
+     "quantisation",
+     "pruning",
+     "distillation",
+     "compression"
+    ],
+    [
+     "mobile",
+     "edge",
+     "device",
+     "robust*"
+    ]
+   ],
+   "problem": "Compressing models for low-end phones can silently degrade accuracy for particular groups or conditions.",
+   "users": [
+    "Student and startup developers",
+    "Users of low-end devices"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Compression audit toolkit for on-device models",
+    "solution": "A toolkit that compares original and compressed models by subgroup, lighting or noise condition and device, and blocks regressions.",
+    "existing_approaches": [
+     "Post-training quantisation tools",
+     "Aggregate accuracy reporting"
+    ],
+    "architecture": [
+     "Model loader",
+     "Compression recipes",
+     "Slice-based evaluation",
+     "Device benchmark runner",
+     "HTML report"
+    ],
+    "stack": [
+     "Python",
+     "PyTorch",
+     "ONNX Runtime",
+     "Android benchmark app"
+    ],
+    "datasets": [
+     "Public vision or speech datasets with condition labels",
+     "Corrupted-input benchmarks"
+    ],
+    "collection": "Use licensed public datasets; define slices before experiments.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Compression recipes",
+     "Slice evaluation",
+     "Device benchmarking",
+     "Reporting, validation and documentation"
+    ],
+    "metrics": [
+     "Worst-slice accuracy drop",
+     "Latency and memory per device"
+    ],
+    "risks": [
+     "Device variance",
+     "Scope creep across model families"
+    ],
+    "cost": "INR 1,000–4,000"
+   }
+  },
+  {
+   "id": "water-leak",
+   "domain": "AI/ML",
+   "name": "Water supply interruption and leak reporting",
+   "query": "water leak detection distribution network machine learning",
+   "must": [
+    [
+     "water"
+    ],
+    [
+     "leak*",
+     "distribution network",
+     "supply"
+    ],
+    [
+     "detect*",
+     "monitor*",
+     "predict*",
+     "machine learning"
+    ]
+   ],
+   "problem": "Leaks and irregular supply waste water, and many neighbourhoods have no meters or pressure sensors.",
+   "users": [
+    "Residents' associations",
+    "Water utility staff",
+    "Campus facility teams"
+   ],
+   "priority": "Environment",
+   "project": {
+    "title": "Leak screening from sparse campus or building meter readings",
+    "solution": "A screening tool that flags unusual night-time consumption from manual or low-frequency readings and ranks places to inspect.",
+    "existing_approaches": [
+     "Acoustic leak detectors",
+     "Pressure sensor networks",
+     "Manual inspection"
+    ],
+    "architecture": [
+     "Reading entry or import",
+     "Baseline model per meter",
+     "Anomaly ranking",
+     "Inspection feedback loop"
+    ],
+    "stack": [
+     "Python",
+     "pandas",
+     "scikit-learn",
+     "Progressive web app"
+    ],
+    "datasets": [
+     "Public water-network benchmark simulations",
+     "Campus meter readings with permission"
+    ],
+    "collection": "Obtain facility-office permission and log readings at fixed times.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data access and entry app",
+     "Anomaly models",
+     "Dashboard",
+     "Simulation and inspection validation, documentation"
+    ],
+    "metrics": [
+     "Detection rate on simulated leaks",
+     "Confirmed findings per inspection"
+    ],
+    "risks": [
+     "Too little real data",
+     "Simulation may not match reality"
+    ],
+    "cost": "INR 2,000–8,000"
+   }
+  },
+  {
+   "id": "focus-privacy",
+   "domain": "UI/UX and HCI",
+   "name": "Private study-time and distraction support",
+   "query": "smartphone distraction students self-regulation intervention",
+   "must": [
+    [
+     "smartphone",
+     "digital",
+     "screen time",
+     "distraction"
+    ],
+    [
+     "student",
+     "study",
+     "self-regulat*",
+     "wellbeing",
+     "productivity"
+    ]
+   ],
+   "problem": "Students struggle to manage phone distraction, and many tracking tools collect detailed personal data.",
+   "users": [
+    "College students"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Local-only study companion with testable interventions",
+    "solution": "An application that keeps usage data on the phone and lets users compare which gentle interventions help their own study sessions.",
+    "existing_approaches": [
+     "Screen-time dashboards",
+     "App blockers",
+     "Timers"
+    ],
+    "architecture": [
+     "Local usage collection",
+     "Intervention scheduler",
+     "Self-experiment analysis",
+     "Export under user control"
+    ],
+    "stack": [
+     "Kotlin",
+     "Android usage APIs",
+     "Local storage",
+     "Python for offline analysis"
+    ],
+    "datasets": [
+     "Opt-in, self-exported study logs"
+    ],
+    "collection": "Run a consented study with institutional approval.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Study design and ethics",
+     "Android data layer",
+     "Intervention interface",
+     "Analysis and documentation"
+    ],
+    "metrics": [
+     "Planned versus completed study minutes",
+     "Retention over four weeks"
+    ],
+    "risks": [
+     "Self-selection bias",
+     "Platform permission limits"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "cloud-cost",
+   "domain": "Cloud Computing",
+   "name": "Predictable cloud use for student and small teams",
+   "query": "serverless cost optimization small applications",
+   "must": [
+    [
+     "cloud",
+     "serverless"
+    ],
+    [
+     "cost",
+     "autoscaling",
+     "resource",
+     "carbon"
+    ]
+   ],
+   "problem": "Small teams can exceed free tiers or waste resources because cost behaviour is hard to predict before deployment.",
+   "users": [
+    "Student teams",
+    "Small software businesses"
+   ],
+   "priority": "Small businesses",
+   "project": {
+    "title": "Pre-deployment resource and free-tier budget simulator",
+    "solution": "A simulator that replays load profiles against declared service limits and warns where a design will exceed a budget.",
+    "existing_approaches": [
+     "Provider calculators",
+     "Post-deployment billing alerts"
+    ],
+    "architecture": [
+     "Architecture description file",
+     "Local load measurement",
+     "Limit and price tables with dates",
+     "Simulation and report"
+    ],
+    "stack": [
+     "Python",
+     "Docker",
+     "k6 or Locust",
+     "React"
+    ],
+    "datasets": [
+     "Published provider limits (dated)",
+     "Load traces from the team's test apps"
+    ],
+    "collection": "Measure sample applications locally; record the date of every price entry.",
+    "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Measurement harness",
+     "Simulation engine",
+     "Interface",
+     "Validation against real deployments and documentation"
+    ],
+    "metrics": [
+     "Prediction error against measured usage",
+     "Share of limit breaches predicted"
+    ],
+    "risks": [
+     "Provider prices change",
+     "Local tests differ from cloud"
+    ],
+    "cost": "INR 0–2,000"
+   }
+  }
+ ]
+}

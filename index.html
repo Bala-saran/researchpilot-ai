@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>ResearchPilot AI</title>
+<meta name="description" content="Daily research discovery: papers, candidate research gaps and project proposals.">
+<link rel="icon" href="frontend/assets/icon.svg">
+<link rel="stylesheet" href="frontend/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#/overview"><img src="frontend/assets/icon.svg" alt="" width="24" height="24">ResearchPilot <b>AI</b></a>
+  <input id="search" type="search" placeholder="Search titles, authors, technologies, problems…" aria-label="Search all research">
+  <div class="actions">
+    <button id="refresh" type="button">Refresh</button>
+    <button id="theme" type="button" aria-label="Toggle dark or light theme">Theme</button>
+  </div>
+</header>
+<nav aria-label="Sections">
+  <a href="#/overview">Overview</a><a href="#/research">Latest research</a><a href="#/reviews">Literature reviews</a>
+  <a href="#/gaps">Research gaps</a><a href="#/projects">Project proposals</a><a href="#/domains">Domain explorer</a>
+  <a href="#/timeline">Timeline</a><a href="#/daily">Daily reports</a><a href="#/weekly">Weekly reports</a><a href="#/references">References</a>
+</nav>
+<p id="status" role="status" aria-live="polite">Loading repository data…</p>
+<form id="filters" hidden>
+  <label>Domain<select name="domain"><option value="">All</option></select></label>
+  <label>Date<select name="range"><option value="">Any time</option><option value="today">Today</option><option value="yesterday">Yesterday</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="custom">Custom range</option></select></label>
+  <label class="custom" hidden>From<input type="date" name="from"></label>
+  <label class="custom" hidden>To<input type="date" name="to"></label>
+  <label>Date means<select name="field"><option value="first_seen">Date collected</option><option value="publication_date">Date published</option></select></label>
+  <label>Order<select name="order"><option value="new">Newest first</option><option value="old">Oldest first</option></select></label>
+  <label>Research status<select name="status"><option value="">All</option><option>Verified metadata</option><option>Partially verified</option><option>Requires manual verification</option><option>Source unavailable</option></select></label>
+  <label>Novelty<select name="novelty"><option value="">All</option><option>Potentially differentiated</option><option>Existing research is crowded</option><option>Research gap unclear</option><option>Hypothesis requiring further validation</option></select></label>
+  <label>Feasibility<select name="feasibility"><option value="">All</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+  <button type="reset">Clear all filters</button>
+</form>
+<main id="main" tabindex="-1"></main>
+<footer>Records are screened by rules from titles and abstracts. Research gaps are leads to validate, not proven findings. Data lives in this GitHub repository.</footer>
+<noscript>This dashboard needs JavaScript.</noscript>
+<script src="frontend/js/data.js"></script>
+<script src="frontend/js/app.js"></script>
+</body>
+</html>

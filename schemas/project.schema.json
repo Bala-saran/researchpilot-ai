@@ -1,0 +1,180 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "project",
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "minLength": 1
+  },
+  "domain": {
+   "type": "string",
+   "minLength": 1
+  },
+  "problem": {
+   "type": "string",
+   "minLength": 1
+  },
+  "research_gap": {
+   "type": "string",
+   "minLength": 1
+  },
+  "proposed_solution": {
+   "type": "string",
+   "minLength": 1
+  },
+  "key_innovation": {
+   "type": "string",
+   "minLength": 1
+  },
+  "data_collection": {
+   "type": "string",
+   "minLength": 1
+  },
+  "hardware": {
+   "type": "string",
+   "minLength": 1
+  },
+  "expected_outcome": {
+   "type": "string",
+   "minLength": 1
+  },
+  "estimated_cost": {
+   "type": "string",
+   "minLength": 1
+  },
+  "target_users": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "existing_approaches": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "architecture": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "technology_stack": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "dataset_requirements": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "evaluation_metrics": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "risks": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "references": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^PRJ-[0-9a-f]{12}$"
+  },
+  "gap_id": {
+   "type": "string",
+   "pattern": "^GAP-[0-9a-f]{12}$"
+  },
+  "topic_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "first_seen": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "team": {
+   "type": "array",
+   "minItems": 4,
+   "maxItems": 4
+  },
+  "roadmap": {
+   "type": "array",
+   "minItems": 6,
+   "maxItems": 6
+  },
+  "feasibility": {
+   "enum": [
+    "High",
+    "Medium",
+    "Low"
+   ]
+  },
+  "novelty_assessment": {
+   "enum": [
+    "Potentially differentiated",
+    "Existing research is crowded",
+    "Research gap unclear",
+    "Hypothesis requiring further validation"
+   ]
+  },
+  "quality": {
+   "type": "object",
+   "required": [
+    "verdict",
+    "issues"
+   ]
+  }
+ },
+ "required": [
+  "title",
+  "domain",
+  "problem",
+  "research_gap",
+  "proposed_solution",
+  "key_innovation",
+  "data_collection",
+  "hardware",
+  "expected_outcome",
+  "estimated_cost",
+  "target_users",
+  "existing_approaches",
+  "architecture",
+  "technology_stack",
+  "dataset_requirements",
+  "evaluation_metrics",
+  "risks",
+  "references",
+  "id",
+  "gap_id",
+  "topic_id",
+  "first_seen",
+  "team",
+  "roadmap",
+  "feasibility",
+  "novelty_assessment",
+  "quality"
+ ]
+}
