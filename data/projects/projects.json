@@ -1,1 +1,275 @@
-[]
+[
+ {
+  "id": "PRJ-af937a41edda",
+  "topic_id": "deep-compress",
+  "aspect_id": "indic",
+  "gap_id": "GAP-af937a41edda",
+  "first_seen": "2026-12-05",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "title": "Compression audit toolkit for on-device models (focus: Indian languages and Indian context)",
+  "domain": "Deep Learning",
+  "priority_area": "Personal productivity",
+  "problem": "Compressing models for low-end phones can silently degrade accuracy for particular groups or conditions.",
+  "target_users": [
+   "Student and startup developers",
+   "Users of low-end devices"
+  ],
+  "existing_approaches": [
+   "Post-training quantisation tools",
+   "Aggregate accuracy reporting"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A toolkit that compares original and compressed models by subgroup, lighting or noise condition and device, and blocks regressions.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Model loader",
+   "Compression recipes",
+   "Slice-based evaluation",
+   "Device benchmark runner",
+   "HTML report"
+  ],
+  "technology_stack": [
+   "Python",
+   "PyTorch",
+   "ONNX Runtime",
+   "Android benchmark app"
+  ],
+  "dataset_requirements": [
+   "Public vision or speech datasets with condition labels",
+   "Corrupted-input benchmarks"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Quantization Does Not Undo Abliteration / Substring Refusal Detection Fabricates Safety Effects under Quantization (artifact)",
+    "url": "https://zenodo.org/records/24269294"
+   },
+   {
+    "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
+    "url": "https://zenodo.org/records/13790575"
+   },
+   {
+    "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+    "url": "https://zenodo.org/records/23361332"
+   },
+   {
+    "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
+    "url": "https://zenodo.org/records/23540145"
+   },
+   {
+    "name": "LittleBit on microcontroller-scale language models: code, raw results and preregistration files (stages S1 to S7)",
+    "url": "https://zenodo.org/records/24349030"
+   }
+  ],
+  "data_collection": "Use licensed public datasets; define slices before experiments.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Compression recipes"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Slice evaluation"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Device benchmarking"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Reporting, validation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Worst-slice accuracy drop",
+   "Latency and memory per device",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for reliable compressed models on cheap phones with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Device variance",
+   "Scope creep across model families",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 1,000–4,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-5453bfcb3a32",
+   "PAP-1bd95d90c874",
+   "PAP-ec6b3f8e497f",
+   "PAP-353b77346a15",
+   "PAP-59cbb5628679",
+   "PAP-9d25c4eafa46"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-a5201fb1c14e",
+  "topic_id": "water-leak",
+  "aspect_id": "indic",
+  "gap_id": "GAP-a5201fb1c14e",
+  "first_seen": "2026-12-05",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "title": "Leak screening from sparse campus or building meter readings (focus: Indian languages and Indian context)",
+  "domain": "AI/ML",
+  "priority_area": "Environment",
+  "problem": "Leaks and irregular supply waste water, and many neighbourhoods have no meters or pressure sensors.",
+  "target_users": [
+   "Residents' associations",
+   "Water utility staff",
+   "Campus facility teams"
+  ],
+  "existing_approaches": [
+   "Acoustic leak detectors",
+   "Pressure sensor networks",
+   "Manual inspection"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A screening tool that flags unusual night-time consumption from manual or low-frequency readings and ranks places to inspect.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Reading entry or import",
+   "Baseline model per meter",
+   "Anomaly ranking",
+   "Inspection feedback loop"
+  ],
+  "technology_stack": [
+   "Python",
+   "pandas",
+   "scikit-learn",
+   "Progressive web app"
+  ],
+  "dataset_requirements": [
+   "Public water-network benchmark simulations",
+   "Campus meter readings with permission"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Acoustic data for the manuscript entitled 'Self-supervised acoustic leakage detection for water distribution systems: A real-time diagnosis framework under data scarcity'",
+    "url": "https://zenodo.org/records/18631450"
+   },
+   {
+    "name": "Supporting data for paper submission to JHE (Aug. 2024)",
+    "url": "https://zenodo.org/records/10807760"
+   },
+   {
+    "name": "Supporting data for paper submission to JHE (Aug. 2024)",
+    "url": "https://zenodo.org/records/13225650"
+   },
+   {
+    "name": "Coding workbook, verbatim evidence and verification log for 28 studies of leak-detection evaluation protocols",
+    "url": "https://zenodo.org/records/24805551"
+   },
+   {
+    "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
+    "url": "https://zenodo.org/records/17369487"
+   }
+  ],
+  "data_collection": "Obtain facility-office permission and log readings at fixed times.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Data access and entry app"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Anomaly models"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Dashboard"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Simulation and inspection validation, documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Detection rate on simulated leaks",
+   "Confirmed findings per inspection",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for water supply interruption and leak reporting with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Too little real data",
+   "Simulation may not match reality",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 2,000–8,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-03c6f578a6eb",
+   "PAP-77234ff86ec3",
+   "PAP-62ae12409a05",
+   "PAP-6e289493df05",
+   "PAP-d14fcc62ea8e",
+   "PAP-03036818cf34"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ }
+]

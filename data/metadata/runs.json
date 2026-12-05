@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "id": "RUN-2026-12-05T06:47:37Z-38a5d5",
+  "date": "2026-12-05",
+  "started_at": "2026-12-05T06:47:37Z",
+  "status": "partial",
+  "errors": [],
+  "topics": [
+   "web-a11y",
+   "deep-compress",
+   "water-leak",
+   "focus-privacy",
+   "cloud-cost"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 1,
+    "failed": 4,
+    "last_error": "Semantic Scholar: unreachable"
+   }
+  },
+  "finished_at": "2026-12-05T06:49:30Z",
+  "new_papers": 50,
+  "duplicates_skipped": 4,
+  "new_gaps": 10,
+  "new_projects": 2,
+  "report": "reports/daily/2026-12-05.md"
+ }
+]

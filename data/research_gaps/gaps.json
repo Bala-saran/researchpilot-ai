@@ -1,1 +1,1035 @@
-[]
+[
+ {
+  "id": "GAP-d8a198d5cb19",
+  "topic_id": "web-a11y",
+  "aspect_id": "explain",
+  "domain": "UI/UX and HCI",
+  "title": "Usable public-service web forms: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-0c56686817ae",
+    "title": "Examining the digital divide for persons with aphasia: an evaluation of the accessibility of Australian health and government websites",
+    "statement": "This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability)."
+   },
+   {
+    "paper_id": "PAP-3a3c8cd37b67",
+    "title": "Characterizing Agentic Flooding of Government Services",
+    "statement": "We develop a risk matrix to analyze a service's exposure, and suggest that near-term risk is highest for financially attractive, but complex services."
+   },
+   {
+    "paper_id": "PAP-72fda4ef2c32",
+    "title": "INFORMATION LITERACY, DIGITAL LITERACY, AND BEHAVIOURAL INTENTION: STUDY OF DIGITAL TECHNOLOGY ADOPTION BY CIVIL SERVANTS IN GOVERNMENT WORKPLACES",
+    "statement": "The low level of digital technology adoption by local governments to support public services and performance prompted this study."
+   },
+   {
+    "paper_id": "PAP-4a190efaf767",
+    "title": "Accessible for all? A longitudinal evaluation of the digital accessibility of all Australian university websites",
+    "statement": "This study addresses these gaps by conducting a two-phase accessibility evaluation (2022–2024) of 42 Australian university websites, employing a multi-method approach integrating automated tools and manual auditing."
+   },
+   {
+    "paper_id": "PAP-c1794bb192ab",
+    "title": "Evaluating the Readability, Accessibility, and Quality of Online Health Information on Opioid Use Disorder: A Comparative Analysis of Government and Non-Government Websites",
+    "statement": "This study aims to evaluate and compare the readability, accessibility, and quality of OUD-related information on government and non-government websites to identify areas for improvement."
+   },
+   {
+    "paper_id": "PAP-0f013a0ec8a6",
+    "title": "Beyond Checklist Compliance: A Tale of the Accessibility-Usability Dilemma across Government and Non-Government Web Systems in Bangladesh",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-4a190efaf767",
+    "quote": "Additionally, we examine reasons behind the persistence of specific accessibility barriers and highlight the limitations of solely automated evaluations, illustrating why a hybrid evaluation approach is essential."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'accessibility evaluation government explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "accessibility evaluation government explainable",
+   "openalex_matches": 861,
+   "repositories": {
+    "count": 2,
+    "query": "accessibility evaluation government explainable",
+    "examples": [
+     {
+      "name": "SallowJacob/Pharmaceutical-Aseptic-Fill-Finish-CMO-Market-Size-Share-Trend-Volume-Key-Players-Production-",
+      "url": "https://github.com/SallowJacob/Pharmaceutical-Aseptic-Fill-Finish-CMO-Market-Size-Share-Trend-Volume-Key-Players-Production-",
+      "stars": 2
+     },
+     {
+      "name": "SallowJacob/Logic-Test-Probe-Card-Market-Size-Latest-COVID19-Impact-Analysis-Future-Demand-Growth-Share-T",
+      "url": "https://github.com/SallowJacob/Logic-Test-Probe-Card-Market-Size-Latest-COVID19-Impact-Analysis-Future-Demand-Growth-Share-T",
+      "stars": 1
+     }
+    ]
+   },
+   "datasets": {
+    "count": 18,
+    "query": "accessibility AND evaluation AND government",
+    "examples": [
+     {
+      "name": "Territorial analysis of web accessibility in Portuguese local public administration",
+      "url": "https://zenodo.org/records/24292798"
+     },
+     {
+      "name": "WCAG 2.1 Compliance in European Local Governments",
+      "url": "https://zenodo.org/records/24024428"
+     },
+     {
+      "name": "Evaluation of the Digital Accessibility of Institutional Portals and Electronic Ombudsman Channels in the Municipalities of Mato Grosso",
+      "url": "https://zenodo.org/records/23069093"
+     },
+     {
+      "name": "WhatsApp-Based Administrative Information Service with Knowledge Management for Subdistricts Using the Prototyping Method",
+      "url": "https://zenodo.org/records/20966614"
+     },
+     {
+      "name": "Data from: Evaluation of the first pharmacist-administered vaccinations in Western Australia: a mixed-methods study",
+      "url": "https://zenodo.org/records/4966334"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:48:29Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-0c56686817ae",
+   "PAP-3a3c8cd37b67",
+   "PAP-72fda4ef2c32",
+   "PAP-4a190efaf767",
+   "PAP-c1794bb192ab",
+   "PAP-0f013a0ec8a6"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-d7b6844e5a34",
+  "topic_id": "web-a11y",
+  "aspect_id": "field",
+  "domain": "UI/UX and HCI",
+  "title": "Usable public-service web forms: limited attention to real-world field evaluation",
+  "classification": "Existing research is crowded",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-0c56686817ae",
+    "title": "Examining the digital divide for persons with aphasia: an evaluation of the accessibility of Australian health and government websites",
+    "statement": "This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability)."
+   },
+   {
+    "paper_id": "PAP-3a3c8cd37b67",
+    "title": "Characterizing Agentic Flooding of Government Services",
+    "statement": "We develop a risk matrix to analyze a service's exposure, and suggest that near-term risk is highest for financially attractive, but complex services."
+   },
+   {
+    "paper_id": "PAP-72fda4ef2c32",
+    "title": "INFORMATION LITERACY, DIGITAL LITERACY, AND BEHAVIOURAL INTENTION: STUDY OF DIGITAL TECHNOLOGY ADOPTION BY CIVIL SERVANTS IN GOVERNMENT WORKPLACES",
+    "statement": "The low level of digital technology adoption by local governments to support public services and performance prompted this study."
+   },
+   {
+    "paper_id": "PAP-4a190efaf767",
+    "title": "Accessible for all? A longitudinal evaluation of the digital accessibility of all Australian university websites",
+    "statement": "This study addresses these gaps by conducting a two-phase accessibility evaluation (2022–2024) of 42 Australian university websites, employing a multi-method approach integrating automated tools and manual auditing."
+   },
+   {
+    "paper_id": "PAP-c1794bb192ab",
+    "title": "Evaluating the Readability, Accessibility, and Quality of Online Health Information on Opioid Use Disorder: A Comparative Analysis of Government and Non-Government Websites",
+    "statement": "This study aims to evaluate and compare the readability, accessibility, and quality of OUD-related information on government and non-government websites to identify areas for improvement."
+   },
+   {
+    "paper_id": "PAP-0f013a0ec8a6",
+    "title": "Beyond Checklist Compliance: A Tale of the Accessibility-Usability Dilemma across Government and Non-Government Web Systems in Bangladesh",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-4a190efaf767",
+    "quote": "Additionally, we examine reasons behind the persistence of specific accessibility barriers and highlight the limitations of solely automated evaluations, illustrating why a hybrid evaluation approach is essential."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'accessibility evaluation government field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "accessibility evaluation government field study",
+   "openalex_matches": 1458,
+   "repositories": {
+    "count": 0,
+    "query": "accessibility evaluation government field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 18,
+    "query": "accessibility AND evaluation AND government",
+    "examples": [
+     {
+      "name": "Territorial analysis of web accessibility in Portuguese local public administration",
+      "url": "https://zenodo.org/records/24292798"
+     },
+     {
+      "name": "WCAG 2.1 Compliance in European Local Governments",
+      "url": "https://zenodo.org/records/24024428"
+     },
+     {
+      "name": "Evaluation of the Digital Accessibility of Institutional Portals and Electronic Ombudsman Channels in the Municipalities of Mato Grosso",
+      "url": "https://zenodo.org/records/23069093"
+     },
+     {
+      "name": "WhatsApp-Based Administrative Information Service with Knowledge Management for Subdistricts Using the Prototyping Method",
+      "url": "https://zenodo.org/records/20966614"
+     },
+     {
+      "name": "Data from: Evaluation of the first pharmacist-administered vaccinations in Western Australia: a mixed-methods study",
+      "url": "https://zenodo.org/records/4966334"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:48:36Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-0c56686817ae",
+   "PAP-3a3c8cd37b67",
+   "PAP-72fda4ef2c32",
+   "PAP-4a190efaf767",
+   "PAP-c1794bb192ab",
+   "PAP-0f013a0ec8a6"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-cbe255206f65",
+  "topic_id": "deep-compress",
+  "aspect_id": "explain",
+  "domain": "Deep Learning",
+  "title": "Reliable compressed models on cheap phones: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-5453bfcb3a32",
+    "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
+    "statement": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities."
+   },
+   {
+    "paper_id": "PAP-1bd95d90c874",
+    "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
+    "statement": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD)."
+   },
+   {
+    "paper_id": "PAP-ec6b3f8e497f",
+    "title": "Quantization Methods for Transformer-Based Models on Edge Devices",
+    "statement": "This article reviews various state-of-the-art quantization methods, focusing on three key areas: image recognition, large language models, and image generation."
+   },
+   {
+    "paper_id": "PAP-353b77346a15",
+    "title": "Quantization Blindspots: How Model Compression Breaks Backdoor Defenses",
+    "statement": "This work asks a simple question: how do existing backdoor defenses behave under standard quantization pipelines?"
+   },
+   {
+    "paper_id": "PAP-59cbb5628679",
+    "title": "LRA-QViT: Integrating Low-Rank Approximation and Quantization for Robust and Efficient Vision Transformers",
+    "statement": "To address these challenges, we propose a robust LRA framework that preserves weight information after matrix decomposition and incorporates quantization tailored to LRA characteristics."
+   },
+   {
+    "paper_id": "PAP-9d25c4eafa46",
+    "title": "Integrating Pruning with Quantization for Efficient Deep Neural Networks Compression",
+    "statement": "In this paper, we propose two approaches that integrate similarity-based filter pruning with Adaptive Power-of-Two (APoT) quantization to achieve higher compression efficiency while preserving model accuracy."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-9d25c4eafa46",
+    "quote": "However, their deployment on resource-constrained devices remains a challenge due to the large number of layers and parameters, which result in considerable computational and memory demands."
+   },
+   {
+    "paper_id": "PAP-ec7845428bf1",
+    "quote": "To address these limitations, a growing body of research has focused on model compression and quantization techniques, aiming to reduce memory footprint, accelerate inference, and enable efficient deployment on hardware with limited precision capabilities, without sacrificing generative fidelity."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'model compression quantization explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "model compression quantization explainable",
+   "openalex_matches": 200,
+   "repositories": {
+    "count": 0,
+    "query": "model compression quantization explainable",
+    "examples": []
+   },
+   "datasets": {
+    "count": 29,
+    "query": "model AND compression AND quantization",
+    "examples": [
+     {
+      "name": "Quantization Does Not Undo Abliteration / Substring Refusal Detection Fabricates Safety Effects under Quantization (artifact)",
+      "url": "https://zenodo.org/records/24269294"
+     },
+     {
+      "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
+      "url": "https://zenodo.org/records/13790575"
+     },
+     {
+      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+      "url": "https://zenodo.org/records/23361332"
+     },
+     {
+      "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
+      "url": "https://zenodo.org/records/23540145"
+     },
+     {
+      "name": "LittleBit on microcontroller-scale language models: code, raw results and preregistration files (stages S1 to S7)",
+      "url": "https://zenodo.org/records/24349030"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:48:43Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-5453bfcb3a32",
+   "PAP-1bd95d90c874",
+   "PAP-ec6b3f8e497f",
+   "PAP-353b77346a15",
+   "PAP-59cbb5628679",
+   "PAP-9d25c4eafa46"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-af937a41edda",
+  "topic_id": "deep-compress",
+  "aspect_id": "indic",
+  "domain": "Deep Learning",
+  "title": "Reliable compressed models on cheap phones: limited attention to Indian languages and Indian context",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-5453bfcb3a32",
+    "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
+    "statement": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities."
+   },
+   {
+    "paper_id": "PAP-1bd95d90c874",
+    "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
+    "statement": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD)."
+   },
+   {
+    "paper_id": "PAP-ec6b3f8e497f",
+    "title": "Quantization Methods for Transformer-Based Models on Edge Devices",
+    "statement": "This article reviews various state-of-the-art quantization methods, focusing on three key areas: image recognition, large language models, and image generation."
+   },
+   {
+    "paper_id": "PAP-353b77346a15",
+    "title": "Quantization Blindspots: How Model Compression Breaks Backdoor Defenses",
+    "statement": "This work asks a simple question: how do existing backdoor defenses behave under standard quantization pipelines?"
+   },
+   {
+    "paper_id": "PAP-59cbb5628679",
+    "title": "LRA-QViT: Integrating Low-Rank Approximation and Quantization for Robust and Efficient Vision Transformers",
+    "statement": "To address these challenges, we propose a robust LRA framework that preserves weight information after matrix decomposition and incorporates quantization tailored to LRA characteristics."
+   },
+   {
+    "paper_id": "PAP-9d25c4eafa46",
+    "title": "Integrating Pruning with Quantization for Efficient Deep Neural Networks Compression",
+    "statement": "In this paper, we propose two approaches that integrate similarity-based filter pruning with Adaptive Power-of-Two (APoT) quantization to achieve higher compression efficiency while preserving model accuracy."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-9d25c4eafa46",
+    "quote": "However, their deployment on resource-constrained devices remains a challenge due to the large number of layers and parameters, which result in considerable computational and memory demands."
+   },
+   {
+    "paper_id": "PAP-ec7845428bf1",
+    "quote": "To address these limitations, a growing body of research has focused on model compression and quantization techniques, aiming to reduce memory footprint, accelerate inference, and enable efficient deployment on hardware with limited precision capabilities, without sacrificing generative fidelity."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'model compression quantization india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "model compression quantization india",
+   "openalex_matches": 10,
+   "repositories": {
+    "count": 0,
+    "query": "model compression quantization india",
+    "examples": []
+   },
+   "datasets": {
+    "count": 29,
+    "query": "model AND compression AND quantization",
+    "examples": [
+     {
+      "name": "Quantization Does Not Undo Abliteration / Substring Refusal Detection Fabricates Safety Effects under Quantization (artifact)",
+      "url": "https://zenodo.org/records/24269294"
+     },
+     {
+      "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
+      "url": "https://zenodo.org/records/13790575"
+     },
+     {
+      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+      "url": "https://zenodo.org/records/23361332"
+     },
+     {
+      "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
+      "url": "https://zenodo.org/records/23540145"
+     },
+     {
+      "name": "LittleBit on microcontroller-scale language models: code, raw results and preregistration files (stages S1 to S7)",
+      "url": "https://zenodo.org/records/24349030"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:48:49Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-5453bfcb3a32",
+   "PAP-1bd95d90c874",
+   "PAP-ec6b3f8e497f",
+   "PAP-353b77346a15",
+   "PAP-59cbb5628679",
+   "PAP-9d25c4eafa46"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-04093876a896",
+  "topic_id": "water-leak",
+  "aspect_id": "field",
+  "domain": "AI/ML",
+  "title": "Water supply interruption and leak reporting: limited attention to real-world field evaluation",
+  "classification": "Existing research is crowded",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-03c6f578a6eb",
+    "title": "The Tethys Dataset: Seven Years of Hourly Smart Water Metering and a Pipeline for Making It Usable",
+    "statement": "We present Tethys: 91 months of hourly water consumption data from 24 buildings of a municipal water network, published with a quantitative account of its quality, rather than in place of one."
+   },
+   {
+    "paper_id": "PAP-77234ff86ec3",
+    "title": "A Machine-Learning Based Approach to Leak Detection in Water Distribution Networks",
+    "statement": "This study develops a machine learning framework for leak detection and localization using pressure data enhanced by signal and statistical feature engineering."
+   },
+   {
+    "paper_id": "PAP-62ae12409a05",
+    "title": "Battery-Free and Gateway-Free Cellular IoT Water Leak Detection System",
+    "statement": "This paper presents a battery-free and gateway-free water leak detection system capable of direct communication over LTE-M (Cat-M1)."
+   },
+   {
+    "paper_id": "PAP-6e289493df05",
+    "title": "Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks",
+    "statement": "We propose an explainable GNN framework that integrates mutual information to identify critical network regions and fuzzy logic to provide clear, rule-based explanations for node classification tasks."
+   },
+   {
+    "paper_id": "PAP-d14fcc62ea8e",
+    "title": "Machine Learning-Based Leak Detection in Urban Water Distribution Networks",
+    "statement": "The purpose of the study is to (i) avoid dependence on large, labeled leak levels, (ii) improve sensitivity in different regime of demand and operation and (iii) offer interpretable and transferable detectors of different types of WDNs."
+   },
+   {
+    "paper_id": "PAP-03036818cf34",
+    "title": "Enhanced Water Leak Detection with Convolutional Neural Networks and One-Class Support Vector Machine",
+    "statement": "In this paper, we propose a new method for leak detection."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-c373efe9200c",
+    "quote": "We analyse their main characteristics, discussing differences, advantages and limitations, and compare them theoretically in terms of accuracy and complexity."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'water leak detection field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "water leak detection field study",
+   "openalex_matches": 482,
+   "repositories": {
+    "count": 0,
+    "query": "water leak detection field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 29,
+    "query": "water AND leak AND detection",
+    "examples": [
+     {
+      "name": "Acoustic data for the manuscript entitled 'Self-supervised acoustic leakage detection for water distribution systems: A real-time diagnosis framework under data scarcity'",
+      "url": "https://zenodo.org/records/18631450"
+     },
+     {
+      "name": "Supporting data for paper submission to JHE (Aug. 2024)",
+      "url": "https://zenodo.org/records/10807760"
+     },
+     {
+      "name": "Supporting data for paper submission to JHE (Aug. 2024)",
+      "url": "https://zenodo.org/records/13225650"
+     },
+     {
+      "name": "Coding workbook, verbatim evidence and verification log for 28 studies of leak-detection evaluation protocols",
+      "url": "https://zenodo.org/records/24805551"
+     },
+     {
+      "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
+      "url": "https://zenodo.org/records/17369487"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:48:56Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-03c6f578a6eb",
+   "PAP-77234ff86ec3",
+   "PAP-62ae12409a05",
+   "PAP-6e289493df05",
+   "PAP-d14fcc62ea8e",
+   "PAP-03036818cf34"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-a5201fb1c14e",
+  "topic_id": "water-leak",
+  "aspect_id": "indic",
+  "domain": "AI/ML",
+  "title": "Water supply interruption and leak reporting: limited attention to Indian languages and Indian context",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-03c6f578a6eb",
+    "title": "The Tethys Dataset: Seven Years of Hourly Smart Water Metering and a Pipeline for Making It Usable",
+    "statement": "We present Tethys: 91 months of hourly water consumption data from 24 buildings of a municipal water network, published with a quantitative account of its quality, rather than in place of one."
+   },
+   {
+    "paper_id": "PAP-77234ff86ec3",
+    "title": "A Machine-Learning Based Approach to Leak Detection in Water Distribution Networks",
+    "statement": "This study develops a machine learning framework for leak detection and localization using pressure data enhanced by signal and statistical feature engineering."
+   },
+   {
+    "paper_id": "PAP-62ae12409a05",
+    "title": "Battery-Free and Gateway-Free Cellular IoT Water Leak Detection System",
+    "statement": "This paper presents a battery-free and gateway-free water leak detection system capable of direct communication over LTE-M (Cat-M1)."
+   },
+   {
+    "paper_id": "PAP-6e289493df05",
+    "title": "Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks",
+    "statement": "We propose an explainable GNN framework that integrates mutual information to identify critical network regions and fuzzy logic to provide clear, rule-based explanations for node classification tasks."
+   },
+   {
+    "paper_id": "PAP-d14fcc62ea8e",
+    "title": "Machine Learning-Based Leak Detection in Urban Water Distribution Networks",
+    "statement": "The purpose of the study is to (i) avoid dependence on large, labeled leak levels, (ii) improve sensitivity in different regime of demand and operation and (iii) offer interpretable and transferable detectors of different types of WDNs."
+   },
+   {
+    "paper_id": "PAP-03036818cf34",
+    "title": "Enhanced Water Leak Detection with Convolutional Neural Networks and One-Class Support Vector Machine",
+    "statement": "In this paper, we propose a new method for leak detection."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-c373efe9200c",
+    "quote": "We analyse their main characteristics, discussing differences, advantages and limitations, and compare them theoretically in terms of accuracy and complexity."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'water leak detection india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "water leak detection india",
+   "openalex_matches": 50,
+   "repositories": {
+    "count": 4,
+    "query": "water leak detection india",
+    "examples": [
+     {
+      "name": "Mausam5055/SIH-2025",
+      "url": "https://github.com/Mausam5055/SIH-2025",
+      "stars": 12
+     },
+     {
+      "name": "AaravGupta17/AcousticLeakNet",
+      "url": "https://github.com/AaravGupta17/AcousticLeakNet",
+      "stars": 0
+     },
+     {
+      "name": "adityadubeyyy87-droid/AquaAlert",
+      "url": "https://github.com/adityadubeyyy87-droid/AquaAlert",
+      "stars": 0
+     },
+     {
+      "name": "officialshivanichaudhary/SIH2025-showcase",
+      "url": "https://github.com/officialshivanichaudhary/SIH2025-showcase",
+      "stars": 1
+     }
+    ]
+   },
+   "datasets": {
+    "count": 29,
+    "query": "water AND leak AND detection",
+    "examples": [
+     {
+      "name": "Acoustic data for the manuscript entitled 'Self-supervised acoustic leakage detection for water distribution systems: A real-time diagnosis framework under data scarcity'",
+      "url": "https://zenodo.org/records/18631450"
+     },
+     {
+      "name": "Supporting data for paper submission to JHE (Aug. 2024)",
+      "url": "https://zenodo.org/records/10807760"
+     },
+     {
+      "name": "Supporting data for paper submission to JHE (Aug. 2024)",
+      "url": "https://zenodo.org/records/13225650"
+     },
+     {
+      "name": "Coding workbook, verbatim evidence and verification log for 28 studies of leak-detection evaluation protocols",
+      "url": "https://zenodo.org/records/24805551"
+     },
+     {
+      "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
+      "url": "https://zenodo.org/records/17369487"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:49:03Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-03c6f578a6eb",
+   "PAP-77234ff86ec3",
+   "PAP-62ae12409a05",
+   "PAP-6e289493df05",
+   "PAP-d14fcc62ea8e",
+   "PAP-03036818cf34"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-64ed7635b80f",
+  "topic_id": "focus-privacy",
+  "aspect_id": "explain",
+  "domain": "UI/UX and HCI",
+  "title": "Private study-time and distraction support: limited attention to explanations and uncertainty shown to users",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-d10e192d0f44",
+    "title": "An Embedded Ergonomic Posture Monitoring and AI-Assisted Home Learning System on a Raspberry Pi 3B Edge Platform",
+    "statement": "To mitigate these ergonomic and instructional challenges, this paper presents an affordable, privacy-preserving cyber-physical embedded system for domestic study spaces."
+   },
+   {
+    "paper_id": "PAP-a483911b2f59",
+    "title": "The Effects of Smartphone Use on College Students’ Learning Competence among Bachelor of Technology and Livelihood Education Evening Program Students",
+    "statement": "This research assessed the relationship between smartphone distraction experience and the digital learning competence of the BTLED Evening Program students studying in Cebu Technological University Main Campus during the school year 2024-2025."
+   },
+   {
+    "paper_id": "PAP-22daa55a3334",
+    "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
+    "statement": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice."
+   },
+   {
+    "paper_id": "PAP-d3d76296f64e",
+    "title": "Using tablets and smartphones as experimental tools in the physics classroom: effects on learning and motivation",
+    "statement": "We present a study of a mechanics course in such a new setting, addressing the tight curricular, material, and practical constraints inherent to it."
+   },
+   {
+    "paper_id": "PAP-bd8f0c7bfad7",
+    "title": "AI Integration in Classroom: The Classroom Distraction Dilemma and Countermeasures",
+    "statement": "This study aims to explore the causes of classroom distraction and strategies to mitigate it."
+   },
+   {
+    "paper_id": "PAP-519a096539a9",
+    "title": "Smartphone Distraction and Time Management in Learning Mathematics",
+    "statement": "This study examined the relationship between smartphone distraction and time management among first-year pre-service teachers."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'smartphone distraction students explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "smartphone distraction students explainable",
+   "openalex_matches": 44,
+   "repositories": {
+    "count": 0,
+    "query": "smartphone distraction students explainable",
+    "examples": []
+   },
+   "datasets": {
+    "count": 2,
+    "query": "smartphone AND distraction AND students",
+    "examples": [
+     {
+      "name": "MAKTABLARDA MOBIL TELEFON VA SMARTFONLARDAN FOYDALANISHNING HUQUQIY VA IJTIMOIY JIHATLARI",
+      "url": "https://zenodo.org/records/24577664"
+     },
+     {
+      "name": "THE INFLUENCE OF DIGITAL DISTRACTION ON UNIVERSITY STUDENTS' ENGLISH LEARNING",
+      "url": "https://zenodo.org/records/23211585"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:49:10Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-d10e192d0f44",
+   "PAP-a483911b2f59",
+   "PAP-22daa55a3334",
+   "PAP-d3d76296f64e",
+   "PAP-bd8f0c7bfad7",
+   "PAP-519a096539a9"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-cd8d192eb263",
+  "topic_id": "focus-privacy",
+  "aspect_id": "field",
+  "domain": "UI/UX and HCI",
+  "title": "Private study-time and distraction support: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-d10e192d0f44",
+    "title": "An Embedded Ergonomic Posture Monitoring and AI-Assisted Home Learning System on a Raspberry Pi 3B Edge Platform",
+    "statement": "To mitigate these ergonomic and instructional challenges, this paper presents an affordable, privacy-preserving cyber-physical embedded system for domestic study spaces."
+   },
+   {
+    "paper_id": "PAP-a483911b2f59",
+    "title": "The Effects of Smartphone Use on College Students’ Learning Competence among Bachelor of Technology and Livelihood Education Evening Program Students",
+    "statement": "This research assessed the relationship between smartphone distraction experience and the digital learning competence of the BTLED Evening Program students studying in Cebu Technological University Main Campus during the school year 2024-2025."
+   },
+   {
+    "paper_id": "PAP-22daa55a3334",
+    "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
+    "statement": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice."
+   },
+   {
+    "paper_id": "PAP-d3d76296f64e",
+    "title": "Using tablets and smartphones as experimental tools in the physics classroom: effects on learning and motivation",
+    "statement": "We present a study of a mechanics course in such a new setting, addressing the tight curricular, material, and practical constraints inherent to it."
+   },
+   {
+    "paper_id": "PAP-bd8f0c7bfad7",
+    "title": "AI Integration in Classroom: The Classroom Distraction Dilemma and Countermeasures",
+    "statement": "This study aims to explore the causes of classroom distraction and strategies to mitigate it."
+   },
+   {
+    "paper_id": "PAP-519a096539a9",
+    "title": "Smartphone Distraction and Time Management in Learning Mathematics",
+    "statement": "This study examined the relationship between smartphone distraction and time management among first-year pre-service teachers."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'smartphone distraction students field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "smartphone distraction students field study",
+   "openalex_matches": 47,
+   "repositories": {
+    "count": 0,
+    "query": "smartphone distraction students field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 2,
+    "query": "smartphone AND distraction AND students",
+    "examples": [
+     {
+      "name": "MAKTABLARDA MOBIL TELEFON VA SMARTFONLARDAN FOYDALANISHNING HUQUQIY VA IJTIMOIY JIHATLARI",
+      "url": "https://zenodo.org/records/24577664"
+     },
+     {
+      "name": "THE INFLUENCE OF DIGITAL DISTRACTION ON UNIVERSITY STUDENTS' ENGLISH LEARNING",
+      "url": "https://zenodo.org/records/23211585"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:49:16Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-d10e192d0f44",
+   "PAP-a483911b2f59",
+   "PAP-22daa55a3334",
+   "PAP-d3d76296f64e",
+   "PAP-bd8f0c7bfad7",
+   "PAP-519a096539a9"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-623c8d29e61b",
+  "topic_id": "cloud-cost",
+  "aspect_id": "indic",
+  "domain": "Cloud Computing",
+  "title": "Predictable cloud use for student and small teams: limited attention to Indian languages and Indian context",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-7846fd444acf",
+    "title": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
+    "statement": "We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs."
+   },
+   {
+    "paper_id": "PAP-905ae84012b6",
+    "title": "Stable Token-level Scheduling for Serverless LLM Inference",
+    "statement": "To address this, we propose Token Window Pacing (TWP), a closed-loop scheduling framework that leverages runtime feedback from ITL, queue depth, and workload characteristics to regulate request admission at the token level instead of the batch level."
+   },
+   {
+    "paper_id": "PAP-48640797f377",
+    "title": "Pushing CPU Speech Synthesis to the Wall: Extreme Inference Tuning under Serverless Architecture and Billing",
+    "statement": "We present billing-aware neural text-to-speech (TTS) serving on serverless CPUs, optimizing CPU-seconds and GB-seconds rather than throughput or latency alone."
+   },
+   {
+    "paper_id": "PAP-fb27299adc13",
+    "title": "GraphFlash: Enabling Fast and Elastic Graph Processing on Serverless Infrastructure",
+    "statement": "We present GraphFlash, a fast and elastic graph processing framework built on serverless infrastructure."
+   },
+   {
+    "paper_id": "PAP-323e0df9b6f6",
+    "title": "Operationalization of Machine Learning with Serverless Architecture: An Industrial Operationalization of Machine Learning with Serverless Architecture: An Industrial Implementation for Harmonized System Code Prediction",
+    "statement": "This paper presents a serverless MLOps framework orchestrating the complete ML lifecycle from data ingestion, training, deployment, monitoring, and retraining to using event-driven pipelines and managed services."
+   },
+   {
+    "paper_id": "PAP-c54647a3bc8c",
+    "title": "Konflux: Optimized Function Fusion for Serverless Applications",
+    "statement": "In this paper, we present a system that can analyze every possible fusion setup of complex applications."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-fb27299adc13",
+    "quote": "Serverless computing offers automatic scaling and fine-grained billing, but existing serverless graph systems suffer from performance limitations due to inefficient state management and high communication overhead through external storage."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'serverless cost optimization india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "serverless cost optimization india",
+   "openalex_matches": 2,
+   "repositories": {
+    "count": 0,
+    "query": "serverless cost optimization india",
+    "examples": []
+   },
+   "datasets": {
+    "count": 2,
+    "query": "serverless AND cost AND optimization",
+    "examples": [
+     {
+      "name": "Supplementary data and code for \"When Does Serverless Pay Off for AI Workloads? A Systematic Mapping, an Optimization Taxonomy, and Cost and Carbon Break-Even Analysis\"",
+      "url": "https://zenodo.org/records/23983714"
+     },
+     {
+      "name": "Reproducibility package: Perbandingan Komprehensif Model Kecerdasan Buatan untuk Klasifikasi Kode HS: Sebuah Tinjauan Sistematis tentang Kinerja, Tantangan, dan Penerapan",
+      "url": "https://zenodo.org/records/21695601"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:49:23Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-7846fd444acf",
+   "PAP-905ae84012b6",
+   "PAP-48640797f377",
+   "PAP-fb27299adc13",
+   "PAP-323e0df9b6f6",
+   "PAP-c54647a3bc8c"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ },
+ {
+  "id": "GAP-c8ce6c65857f",
+  "topic_id": "cloud-cost",
+  "aspect_id": "offline",
+  "domain": "Cloud Computing",
+  "title": "Predictable cloud use for student and small teams: limited attention to offline or on-device operation",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-7846fd444acf",
+    "title": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
+    "statement": "We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs."
+   },
+   {
+    "paper_id": "PAP-905ae84012b6",
+    "title": "Stable Token-level Scheduling for Serverless LLM Inference",
+    "statement": "To address this, we propose Token Window Pacing (TWP), a closed-loop scheduling framework that leverages runtime feedback from ITL, queue depth, and workload characteristics to regulate request admission at the token level instead of the batch level."
+   },
+   {
+    "paper_id": "PAP-48640797f377",
+    "title": "Pushing CPU Speech Synthesis to the Wall: Extreme Inference Tuning under Serverless Architecture and Billing",
+    "statement": "We present billing-aware neural text-to-speech (TTS) serving on serverless CPUs, optimizing CPU-seconds and GB-seconds rather than throughput or latency alone."
+   },
+   {
+    "paper_id": "PAP-fb27299adc13",
+    "title": "GraphFlash: Enabling Fast and Elastic Graph Processing on Serverless Infrastructure",
+    "statement": "We present GraphFlash, a fast and elastic graph processing framework built on serverless infrastructure."
+   },
+   {
+    "paper_id": "PAP-323e0df9b6f6",
+    "title": "Operationalization of Machine Learning with Serverless Architecture: An Industrial Operationalization of Machine Learning with Serverless Architecture: An Industrial Implementation for Harmonized System Code Prediction",
+    "statement": "This paper presents a serverless MLOps framework orchestrating the complete ML lifecycle from data ingestion, training, deployment, monitoring, and retraining to using event-driven pipelines and managed services."
+   },
+   {
+    "paper_id": "PAP-c54647a3bc8c",
+    "title": "Konflux: Optimized Function Fusion for Serverless Applications",
+    "statement": "In this paper, we present a system that can analyze every possible fusion setup of complex applications."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-fb27299adc13",
+    "quote": "Serverless computing offers automatic scaling and fine-grained billing, but existing serverless graph systems suffer from performance limitations due to inefficient state management and high communication overhead through external storage."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'serverless cost optimization offline'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "serverless cost optimization offline",
+   "openalex_matches": 7,
+   "repositories": {
+    "count": 2,
+    "query": "serverless cost optimization offline",
+    "examples": [
+     {
+      "name": "MarcosRibeiroJesus/ecommerce-recommendations-aws-architecture",
+      "url": "https://github.com/MarcosRibeiroJesus/ecommerce-recommendations-aws-architecture",
+      "stars": 0
+     },
+     {
+      "name": "Emailmarketingbest/suite.azadseo.com",
+      "url": "https://github.com/Emailmarketingbest/suite.azadseo.com",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 2,
+    "query": "serverless AND cost AND optimization",
+    "examples": [
+     {
+      "name": "Supplementary data and code for \"When Does Serverless Pay Off for AI Workloads? A Systematic Mapping, an Optimization Taxonomy, and Cost and Carbon Break-Even Analysis\"",
+      "url": "https://zenodo.org/records/23983714"
+     },
+     {
+      "name": "Reproducibility package: Perbandingan Komprehensif Model Kecerdasan Buatan untuk Klasifikasi Kode HS: Sebuah Tinjauan Sistematis tentang Kinerja, Tantangan, dan Penerapan",
+      "url": "https://zenodo.org/records/21695601"
+     }
+    ]
+   },
+   "checked_at": "2026-12-05T06:49:30Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-7846fd444acf",
+   "PAP-905ae84012b6",
+   "PAP-48640797f377",
+   "PAP-fb27299adc13",
+   "PAP-323e0df9b6f6",
+   "PAP-c54647a3bc8c"
+  ],
+  "first_seen": "2026-12-05",
+  "last_assessed": "2026-12-05"
+ }
+]

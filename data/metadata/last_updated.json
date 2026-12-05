@@ -1,14 +1,26 @@
 {
- "last_status": "never run",
+ "last_status": "partial",
  "totals": {
-  "papers": 0,
-  "projects": 0,
-  "gaps": 0,
-  "topics": 0
+  "papers": 50,
+  "projects": 2,
+  "gaps": 10,
+  "topics": 5
  },
- "paper_shards": [],
- "daily_reports": [],
+ "paper_shards": [
+  "data/papers/archive/2026-12.json"
+ ],
+ "daily_reports": [
+  "reports/daily/2026-12-05.md"
+ ],
  "weekly_reports": [],
  "weekly_pdfs": [],
- "literature_reviews": []
+ "literature_reviews": [
+  "literature-reviews/2026-12-05-web-a11y.md",
+  "literature-reviews/2026-12-05-water-leak.md",
+  "literature-reviews/2026-12-05-focus-privacy.md",
+  "literature-reviews/2026-12-05-deep-compress.md",
+  "literature-reviews/2026-12-05-cloud-cost.md"
+ ],
+ "last_attempt": "2026-12-05T06:49:30Z",
+ "last_success": "2026-12-05T06:49:30Z"
 }
