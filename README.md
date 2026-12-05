@@ -1,12 +1,12 @@
 # ResearchPilot AI
 
-A research discovery dashboard that runs on GitHub alone: Python agents, GitHub Actions for scheduling, JSON/Markdown/PDF files as storage and GitHub Pages for hosting. No LLM, no database, no required API key.
+A research discovery dashboard that runs on GitHub alone: Python agents, GitHub Actions for scheduling, JSON/Markdown/PDF files as storage and GitHub Pages for hosting. No database and no required API key. Optional AI analysis uses the Google Gemini API; collection works fully without it.
 
 **The repository ships with no research data.** The first workflow run collects real records. No sample research is included.
 
 ## What the "agents" are
 
-They are independent Python modules using rules, text matching and public metadata. They do not reason like an LLM.
+They are independent Python modules. Discovery and Verification are always rule-based. Literature, Novelty, Project and Quality add Gemini analysis (`agents/ai/`) when enabled.
 
 | Agent | File | What it does |
 |---|---|---|
@@ -18,7 +18,7 @@ They are independent Python modules using rules, text matching and public metada
 | Project | `agents/project_agent.py` | Fills **pre-written blueprints** (`config/topics.json`) with gap evidence |
 | Quality | `agents/quality_agent.py` | Rejects incomplete, duplicate or overclaiming proposals |
 
-An LLM could later be added inside `literature_agent.analyse` or `project_agent.build`; keep the Quality Agent checks after it.
+The provider interface is `generate(system, prompt, schema, max_output_tokens)`; another provider can be added beside `agents/ai/gemini.py`.
 
 ## Setup and deployment
 
@@ -50,6 +50,45 @@ If the first "Deploy website" run failed because Pages was not yet enabled, re-r
 - GitHub may start scheduled runs late. It can also disable schedules in inactive public repositories; re-enable them in the Actions tab.
 - If `main` is protected against direct pushes, the commit step will fail.
 - Optional: secret `OPENALEX_API_KEY` (free key, larger daily budget); variable `RP_CONTACT_EMAIL` (sent in the User-Agent to the research APIs; no email is ever sent).
+
+## Enabling Gemini (optional)
+
+1. In [Google AI Studio](https://aistudio.google.com/apikey), create an API key **in a project with no billing account linked**, and check that its plan is not marked "Paid". The code cannot detect billing: a key from a billed project will be charged.
+2. Repository **Settings → Secrets and variables → Actions → Secrets → New repository secret**: name `GEMINI_API_KEY`.
+3. Same page, **Variables** tab: add `AI_ENABLED` = `true`.
+4. Run **Actions → Daily research**. Open the daily report's "AI analysis" section and the site's "AI usage" page.
+
+Never put the key in a file, commit or issue. The website has no way to call Gemini.
+
+Google states that free-tier content is used to improve its products. This pipeline sends only public paper text and the project's own topic descriptions.
+
+### Environment variables (set as Actions Variables, except secrets)
+
+| Name | Default | Meaning |
+|---|---|---|
+| `GEMINI_API_KEY` | none | **Secret.** |
+| `AI_ENABLED` | off | Must be `true` |
+| `AI_PROVIDER` | `gemini` | Only `gemini` is implemented |
+| `GEMINI_MODEL` | `gemini-3.5-flash` | Must be listed in `config/ai.json` |
+| `AI_MAX_REQUESTS_PER_RUN` | 12 | Includes retries |
+| `AI_MAX_REQUESTS_PER_DAY` | 20 | Counted by this repository, by IST date |
+| `AI_MAX_PAPERS_PER_RUN` | 8 | Also limited to requests per run minus 3 |
+| `AI_MAX_INPUT_TOKENS` | 12000 | Approximate: 4 characters per token |
+| `AI_MAX_OUTPUT_TOKENS` | 4096 | Includes thinking; raise it if responses are rejected |
+| `AI_FULL_TEXT` | off | `true` reads arXiv HTML full text when available |
+| `SEMANTIC_SCHOLAR_API_KEY` | none | Optional **secret** |
+| `OPENALEX_API_KEY` | none | Optional **secret** |
+
+Your actual Google quota is shown in AI Studio and may be lower than these defaults. On a rate limit the run pauses AI, keeps papers queued (`data/usage/queue.json`) and carries on.
+
+**Models:** `config/ai.json` lists models that had a free tier on Google's pricing page on 5 December 2026, with list prices for estimates. Before adding a newer one, confirm its free tier and price on that page.
+
+**Evidence rules:** each extracted statement needs a quote found in the analysed text, and its numbers must appear there, or it is dropped. This does not prove the summary is right. AI gaps are always hypotheses and AI proposals always need manual review.
+
+**Manual validation notes:** edit `data/validation_notes.json`:
+```json
+{"GAP-0123456789ab": {"status": "Checked, still open", "note": "...", "reviewer": "Name", "date": "2026-12-10"}}
+```
 
 ## Run locally
 
@@ -93,6 +132,6 @@ Thresholds are in `config/scoring.json`.
 
 ## Customising
 
-Add problem areas in `config/topics.json` (query, required term groups, blueprint) and aspects in `config/aspects.json`. There is one proposal per problem area and at most two per day, so **new proposals stop once the 14 shipped areas are covered**. Add areas to get more.
+Add problem areas in `config/topics.json` (query, required term groups, blueprint) and aspects in `config/aspects.json`. Without AI there is one blueprint proposal per problem area (16 shipped) and at most two per day. With AI there can be one more per area, at most one per run. Website domains are listed in `data/domains.json`; the saved workspace stays in each visitor's browser.
 
 See [TESTING.md](TESTING.md) for what was tested and the known limitations.

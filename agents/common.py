@@ -110,7 +110,7 @@ class Http:
     """GET with timeout, retries, Retry-After support and per-host pacing."""
 
     DELAYS = {"export.arxiv.org": 3.2, "api.github.com": 6.5, "api.semanticscholar.org": 3.0,
-              "zenodo.org": 2.0, "api.openalex.org": 0.5, "api.crossref.org": 0.5}
+              "zenodo.org": 2.0, "arxiv.org": 15.0, "api.openalex.org": 0.5, "api.crossref.org": 0.5}
 
     def __init__(self, session=None, sleep=time.sleep, retries=3, timeout=30):
         self.session = session or requests.Session()

@@ -1,6 +1,6 @@
 /* UI rendering. All third-party text is added as text nodes; never as HTML. */
 "use strict";
-const DOMAINS = ["AI/ML","Deep Learning","Cybersecurity","Cloud Computing","UI/UX and HCI","Computer Vision","NLP","Edge AI/IoT","Accessibility Technology","Interdisciplinary"];
+let DOMAINS = ["AI/ML","Deep Learning","Cybersecurity","Cloud Computing","UI/UX and HCI","Computer Vision","NLP","Edge AI/IoT","Accessibility Technology","Interdisciplinary"];
 const PAGE = 24;
 const $ = s => document.querySelector(s);
 const main = $("#main"), form = $("#filters"), search = $("#search");
@@ -10,7 +10,7 @@ const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
 function h(tag, attrs = {}, ...kids) {
   const node = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) if (v != null && v !== false) node.setAttribute(k, v);
-  node.append(...kids.flat().filter(k => k != null && k !== false && k !== ""));
+  node.append(...kids.flat(Infinity).filter(k => k != null && k !== false && k !== ""));
   return node;
 }
 const ext = (url, label) => safeUrl(url) ? h("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, label || url) : h("span", {}, label || "No link");
@@ -40,7 +40,15 @@ function applyFilters(rows) {
       && (!f.status || statusOf(r) === f.status)
       && (!f.novelty || noveltyOf(r) === f.novelty)
       && (!f.feasibility || r.feasibility === f.feasibility))
-    .sort((a, b) => (f.order === "old" ? 1 : -1) * date(a).localeCompare(date(b)));
+    .sort((a, b) => (f.order === "relevance" && relevance(b) - relevance(a))
+      || (f.order === "old" ? 1 : -1) * date(a).localeCompare(date(b)));
+}
+
+/* Search words in the title count most; without a search, verified and multi-topic records rank first. */
+function relevance(r) {
+  const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length) return words.reduce((n, w) => n + (r.title.toLowerCase().includes(w) ? 3 : 0) + (haystack(r).split(w).length - 1 > 2 ? 1 : 0), 0);
+  return (statusOf(r) === "Verified metadata" ? 2 : 0) + (r.topic_ids?.length || 0);
 }
 
 function haystack(r) {
@@ -51,7 +59,11 @@ function haystack(r) {
   }
   return r._hay;
 }
-const matches = (r, q) => q.toLowerCase().split(/\s+/).filter(Boolean).every(w => haystack(r).includes(w));
+const matches = (r, q) => {
+  const analysis = db.analyses.get(r.id);
+  const text = haystack(r) + (analysis ? " " + haystack(analysis) : "");
+  return q.toLowerCase().split(/\s+/).filter(Boolean).every(w => text.includes(w));
+};
 
 function card(r) {
   const summary = r.problem || r.not_addressed || r.objective || r.abstract || "";
@@ -89,7 +101,7 @@ function overview() {
       stat(totals.projects ?? db.projects.length, "Project proposals"), stat(totals.gaps ?? db.gaps.length, "Potential research gaps assessed"),
       stat(db.meta.last_success ? new Date(db.meta.last_success).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "Never", "Latest research update")),
     !db.runs.length && empty("No research has been collected yet. Run the “Daily research” workflow in the repository's Actions tab."),
-    h("div", { class: "two" },
+    h("div", { class: "two" }, healthBlock(),
       section(db.complete ? "Domain distribution (papers)" : "Domain distribution (recent papers)", bars(count(db.papers, "domain").sort((a, b) => b[1] - a[1]))),
       section("Research activity (new papers per run)", bars(recent))),
     h("h2", {}, "Recently searched topics"),
@@ -104,7 +116,7 @@ function detail(id) {
   if (!r) return [empty("Record not found.")];
   const paper = pid => db.papers.find(p => p.id === pid);
   const ref = pid => { const p = paper(pid); return p ? h("span", {}, h("a", { href: `#/item/${pid}` }, p.title), ` (${p.publication_date}, ${p.verification.status}) `, ext(p.url, "source")) : pid; };
-  const out = [h("h1", {}, r.title), badge(r.domain), badge(statusOf(r)), badge(noveltyOf(r)), h("p", {}, `ID ${r.id} · added ${r.first_seen}`)];
+  const out = [h("h1", {}, r.title), badge(r.domain), badge(statusOf(r)), badge(noveltyOf(r)), h("p", {}, `ID ${r.id} · added ${r.first_seen}`), recordTools(r)];
   const add = (title, node) => node && out.push(h("h2", {}, title), node);
   const p = t => t && h("p", {}, t);
   if (kind(r) === "PAP") {
@@ -117,10 +129,14 @@ function detail(id) {
     add("Methodology (keywords found in abstract)", p(r.methodology.join(", ") || "Not determined."));
     add("Limitations (quoted from abstract)", r.limitations.length ? h("div", {}, r.limitations.map(s => h("blockquote", {}, s))) : p("None stated in the abstract."));
     add("Abstract", p(r.abstract));
+    out.push(...analysisBlock(db.analyses.get(r.id)));
     const v = r.verification;
     add("Verification", h("div", {}, p(`${v.status}. Confidence: ${v.confidence}. Method: ${v.method}. Checked ${v.checked_at}.`), list(v.flags)));
   } else if (kind(r) === "GAP") {
     add("Evidence label", p(r.evidence_label));
+    const note = db.notes[r.id];
+    add("Confidence and validation", p(`Confidence: ${r.confidence || "Low"}. ${note ? `${note.status} (${note.reviewer || "reviewer not named"}, ${note.date || "undated"})` : r.validation_status || "Not manually validated"}.`));
+    add("Manual validation notes", p(note?.note || "None. Add notes in data/validation_notes.json."));
     add("What existing research addresses", list(r.existing_research.map(e => h("span", {}, ref(e.paper_id), e.statement && h("blockquote", {}, e.statement)))));
     add(r.limitations_relate_to_gap ? "Documented limitations related to this gap" : "Documented limitations (general, not specific to this gap)",
       r.documented_limitations.length ? list(r.documented_limitations.map(l => h("span", {}, `“${l.quote}” — `, ref(l.paper_id)))) : p("None found in the screened abstracts."));
@@ -128,7 +144,8 @@ function detail(id) {
     add("Why it matters (hypothesis)", p(r.why_it_matters));
     add("Further research needed", list(r.further_research));
     const e = r.evidence, found = x => x ? `${x.count}` : "not checked";
-    add("Screening evidence", list([`Papers screened: ${e.papers_screened}`, `Search phrase: ${e.search_phrase}`, `OpenAlex title/abstract matches: ${e.openalex_matches ?? "not checked"}`,
+    if (r.origin === "ai") add("Screening evidence", p(`${e.papers_screened} papers compared by ${e.model} on ${e.checked_at}. No external prior-art search was run.`));
+    else add("Screening evidence", list([`Papers screened: ${e.papers_screened}`, `Search phrase: ${e.search_phrase}`, `OpenAlex title/abstract matches: ${e.openalex_matches ?? "not checked"}`,
       `GitHub repositories: ${found(e.repositories)}`, `Zenodo datasets: ${found(e.datasets)}`, `Checked: ${e.checked_at}`]));
     add("Open-source implementations", e.repositories?.examples.length ? list(e.repositories.examples.map(x => ext(x.url, x.name))) : null);
     add("References", list(r.references.map(ref)));
@@ -136,7 +153,8 @@ function detail(id) {
     out.push(badge(`Feasibility: ${r.feasibility}`, TONE[r.feasibility]), badge(r.quality.verdict.replaceAll("_", " ")), p(r.generation_method));
     add("Real-world problem", p(r.problem)); add("Target users", list(r.target_users)); add("Existing approaches", list(r.existing_approaches));
     add("Research gap", h("p", {}, r.research_gap, " ", h("a", { href: `#/item/${r.gap_id}` }, "See evidence")));
-    add("Proposed solution", p(r.proposed_solution)); add("Key innovation", p(r.key_innovation)); add("System architecture", list(r.architecture));
+    add("Proposed solution", p(r.proposed_solution)); add("Key innovation", p(r.key_innovation));
+    add("Objectives", r.objectives && list(r.objectives)); add("Methodology", r.methodology && list(r.methodology)); add("System architecture", list(r.architecture));
     add("Technology stack", list(r.technology_stack)); add("Dataset requirements", list(r.dataset_requirements));
     add("Candidate datasets from automatic search (check relevance and licence)", r.dataset_search_results.length ? list(r.dataset_search_results.map(d => ext(d.url, d.name))) : p("None found."));
     add("Data collection strategy", p(r.data_collection)); add("Hardware requirements", p(r.hardware));
@@ -198,10 +216,10 @@ function timeline() {
 
 async function view(route, arg) {
   const q = search.value.trim();
-  if (q) return [h("h1", {}, `Search: ${q}`), cards(applyFilters([...db.projects, ...db.gaps, ...db.papers].filter(r => matches(r, q))))];
+  if (q && !["compare", "workspace", "item"].includes(route)) return [h("h1", {}, `Search: ${q}`), cards(applyFilters([...db.projects, ...db.gaps, ...db.papers].filter(r => matches(r, q))))];
   switch (route) {
     case "research": return [h("h1", {}, "Latest research"), cards(applyFilters(db.papers), db.papers.length ? undefined : "No papers collected yet.")];
-    case "gaps": return [h("h1", {}, "Research gaps"), cards(applyFilters(db.gaps), db.gaps.length ? undefined : "No gaps assessed yet.")];
+    case "gaps": return [h("h1", {}, "Research gaps"), cards(applyFilters(db.gaps), db.gaps.length ? undefined : "No gaps assessed yet."), insightsBlock()];
     case "projects": return [h("h1", {}, "Project proposals"), cards(applyFilters(db.projects), db.projects.length ? undefined : "No proposals yet.")];
     case "domains": {
       const all = [...db.projects, ...db.gaps, ...db.papers];
@@ -214,14 +232,23 @@ async function view(route, arg) {
     case "references": return [h("h1", {}, "References"), h("p", {}, h("a", { href: "references/references.bib", download: "" }, "Download BibTeX")),
       db.papers.length ? h("ol", {}, applyFilters(db.papers).slice(0, shown * 4).map(p => h("li", {}, `${p.authors.join(", ")} (${p.publication_date.slice(0, 4)}). `,
         h("a", { href: `#/item/${p.id}` }, p.title), ". ", ext(p.url, "Source"), " ", badge(p.verification.status)))) : empty("No references yet.")];
-    case "reviews": return files("Literature reviews", db.meta.literature_reviews, "No literature reviews yet.");
+    case "reviews": {
+      const analysed = applyFilters(db.papers.filter(x => db.analyses.has(x.id)));
+      return [h("h1", {}, "AI paper analyses"), cards(analysed, "No AI analyses yet. Enable Gemini to create them."),
+        ...files("Literature reviews", db.meta.literature_reviews, "No literature reviews yet.")];
+    }
+    case "compare": return comparePage();
+    case "graph": return graphPage(arg);
+    case "workspace": return workspacePage();
+    case "usage": return usagePage();
+    case "monthly": return files("Monthly summaries", [...(db.meta.monthly_pdfs || []), ...(db.meta.monthly_reports || [])], "No monthly summary yet. The first appears after a month ends.");
     case "daily": return files("Daily reports", db.meta.daily_reports, "No daily reports yet.");
     case "weekly": return files("Weekly reports", [...(db.meta.weekly_pdfs || []), ...(db.meta.weekly_reports || [])], "No weekly reports yet.");
     case "timeline": return timeline();
     case "item": return detail(arg);
     case "doc": {
-      if (!/^(reports\/(daily|weekly)|literature-reviews)\/[\w.-]+\.md$/.test(arg)) return [empty("Unknown document.")];
-      try { return [markdown(await Data.text(arg))]; } catch (e) { return [empty(`Could not load the document. ${e.message}`)]; }
+      if (!/^(reports\/(daily|weekly|monthly)|literature-reviews)\/[\w.-]+\.md$/.test(arg)) return [empty("Unknown document.")];
+      try { return [h("p", {}, h("a", { href: arg, download: "" }, "Download Markdown"), " ", button("Print or save as PDF", () => window.print())), markdown(await Data.text(arg))]; } catch (e) { return [empty(`Could not load the document. ${e.message}`)]; }
     }
     default: return overview();
   }
@@ -243,23 +270,24 @@ async function render() {
   const arg = decodeURIComponent(rest.join("/"));
   const f = filters();
   document.querySelectorAll(".custom").forEach(n => n.hidden = f.range !== "custom");
-  form.hidden = !(search.value.trim() || ["research", "gaps", "projects", "domains", "references"].includes(route));
+  form.hidden = !(search.value.trim() || ["research", "reviews", "gaps", "projects", "domains", "references"].includes(route));
   document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === `#/${route}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-  const needsAll = search.value.trim() || f.range || f.domain || f.status || f.order === "old" || ["item", "references", "timeline", "domains"].includes(route);
+  const needsAll = search.value.trim() || f.range || f.domain || f.status || f.order === "old" || ["item", "references", "timeline", "domains", "reviews", "compare", "graph", "workspace"].includes(route);
   if (needsAll && !db.complete) { main.replaceChildren(empty("Loading history…")); await Data.loadHistory(db); showStatus(); }
   const nodes = await view(route, arg);
-  if (mine === renderId) main.replaceChildren(...nodes.filter(Boolean));
+  if (mine === renderId) main.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
 }
 
 async function start() {
   $("#status").textContent = "Loading repository data…";
   main.replaceChildren(empty("Loading…"));
   db = await Data.load();
+  if (db.domains) DOMAINS = db.domains;
+  form.elements.domain.replaceChildren(h("option", { value: "" }, "All"), ...DOMAINS.map(d => h("option", {}, d)));
   showStatus();
   render();
 }
 
-DOMAINS.forEach(d => form.elements.domain.append(h("option", {}, d)));
 let timer;
 search.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { shown = PAGE; render(); }, 200); });
 form.addEventListener("change", () => { shown = PAGE; render(); });

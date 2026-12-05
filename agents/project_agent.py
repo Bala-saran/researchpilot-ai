@@ -30,7 +30,11 @@ def build(topic, aspect, gap, refs, day):
         "id": "PRJ-" + short_hash(f"{topic['id']}|{aspect['id']}"),
         "topic_id": topic["id"], "aspect_id": aspect["id"], "gap_id": gap["id"], "first_seen": day,
         "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
-        "title": f"{bp['title']} (focus: {aspect['label']})",
+        "origin": "template", "title": f"{bp['title']} (focus: {aspect['label']})",
+        "objectives": [f"Reproduce a baseline for {topic['name'].lower()}", f"Address {aspect['label']}",
+                       "Evaluate with the stated metrics and report failures"],
+        "methodology": ["Review full texts", "Collect and document data", "Build a baseline",
+                        "Add the design focus and compare", "Evaluate with users or field data"],
         "domain": topic["domain"], "priority_area": topic["priority"],
         "problem": topic["problem"], "target_users": topic["users"],
         "existing_approaches": bp["existing_approaches"],
@@ -58,12 +62,12 @@ def propose(topics, aspects, gaps, papers, existing, scoring, day):
     by_paper = {p["id"]: p for p in papers}
     proposals = []
     per_topic = {}
-    for p in existing:
+    for p in (x for x in existing if x.get("origin") != "ai"):
         per_topic[p["topic_id"]] = per_topic.get(p["topic_id"], 0) + 1
-    made_today = sum(p["first_seen"] == day for p in existing)
+    made_today = sum(p["first_seen"] == day and p.get("origin") != "ai" for p in existing)
     known = {p["id"] for p in existing}
     order = {DIFFERENT: 0, HYPOTHESIS: 1}
-    for gap in sorted((g for g in gaps if g["classification"] in order), key=lambda g: order[g["classification"]]):
+    for gap in sorted((g for g in gaps if g["classification"] in order and g.get("origin") != "ai"), key=lambda g: order[g["classification"]]):
         if made_today + len(proposals) >= scoring["max_projects_per_day"]:
             break
         if per_topic.get(gap["topic_id"], 0) >= scoring["max_projects_per_topic"]:

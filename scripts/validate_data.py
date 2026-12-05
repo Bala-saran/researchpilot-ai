@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Validate every JSON file, record schema, unique ids and cross-references."""
-import json, sys
+import json, os, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from agents import storage
-from agents.common import repo_root
+from agents.common import read_json, repo_root
+
+SECRET = re.compile(r"AIza[0-9A-Za-z_-]{35}")
 
 def main() -> int:
     root = repo_root()
@@ -20,6 +22,16 @@ def main() -> int:
             missing = set(rec["references"]) - ids
             if missing:
                 raise ValueError(f"{rec['id']} cites unknown papers: {sorted(missing)}")
+        from agents.ai.analysis import load_analyses
+        storage.validate_records("analysis", load_analyses())
+        storage.validate_records("usage", read_json(root / "data/usage/usage.json", []))
+        key = os.environ.get("GEMINI_API_KEY", "")
+        for folder in ("data", "reports", "literature-reviews", "references"):
+            for path in (root / folder).rglob("*"):
+                if path.is_file() and path.suffix != ".pdf":
+                    text = path.read_text(encoding="utf-8", errors="ignore")
+                    if SECRET.search(text) or (len(key) > 8 and key in text):
+                        raise ValueError(f"possible API key in {path.name}")
     except (ValueError, KeyError) as exc:
         print(f"INVALID: {exc}", file=sys.stderr)
         return 1

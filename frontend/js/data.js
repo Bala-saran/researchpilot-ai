@@ -13,11 +13,21 @@ const Data = (() => {
       try { return await (await request(path)).json(); }
       catch (e) { errors.push(e.message); return fallback; }
     };
+    const optional = async (path, fallback) => {
+      try { return await (await request(path)).json(); } catch (e) { return fallback; }
+    };
     const [meta, papers, projects, gaps, topics, runs] = await Promise.all([
       get("data/metadata/last_updated.json", {}), get("data/papers/papers.json", []),
       get("data/projects/projects.json", []), get("data/research_gaps/gaps.json", []),
       get("data/topics/topics.json", []), get("data/metadata/runs.json", [])]);
-    return { meta, papers, projects, gaps, topics, runs, errors,
+    // AI files do not exist until AI has run, so their absence is not an error.
+    const [usage, insights, notes, domains] = await Promise.all([optional("data/usage/usage.json", []),
+      optional("data/analyses/insights.json", []), optional("data/validation_notes.json", {}), optional("data/domains.json", null)]);
+    const analyses = new Map();
+    for (const shard of await Promise.all((meta.analysis_shards || []).map(path => get(path, [])))) {
+      for (const a of shard) analyses.set(a.paper_id, a);
+    }
+    return { meta, papers, projects, gaps, topics, runs, errors, usage, insights, notes, domains, analyses,
       complete: papers.length >= (meta.totals?.papers || 0) };
   }
   /* Older monthly shards are fetched only when search, filters or a detail view need them. */

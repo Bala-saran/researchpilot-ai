@@ -34,6 +34,17 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}   # optional
           RP_CONTACT_EMAIL: ${{ vars.RP_CONTACT_EMAIL }}      # optional
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}   # optional
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_ENABLED: ${{ vars.AI_ENABLED }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          AI_FULL_TEXT: ${{ vars.AI_FULL_TEXT }}
+          AI_MAX_REQUESTS_PER_RUN: ${{ vars.AI_MAX_REQUESTS_PER_RUN }}
+          AI_MAX_REQUESTS_PER_DAY: ${{ vars.AI_MAX_REQUESTS_PER_DAY }}
+          AI_MAX_PAPERS_PER_RUN: ${{ vars.AI_MAX_PAPERS_PER_RUN }}
+          AI_MAX_INPUT_TOKENS: ${{ vars.AI_MAX_INPUT_TOKENS }}
+          AI_MAX_OUTPUT_TOKENS: ${{ vars.AI_MAX_OUTPUT_TOKENS }}
         run: python scripts/run_daily.py
       - name: Validate and commit
         # Also runs after a failed fetch so the failure is recorded in run history.

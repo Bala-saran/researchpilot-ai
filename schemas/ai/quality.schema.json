@@ -1,0 +1,22 @@
+{
+ "type": "object",
+ "properties": {
+  "unsupported_claims": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "missing_evidence": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "unsupported_claims",
+  "missing_evidence"
+ ],
+ "additionalProperties": false
+}

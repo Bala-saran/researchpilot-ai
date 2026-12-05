@@ -7,6 +7,9 @@ from uuid import uuid4
 
 from . import (discovery_agent, literature_agent, novelty_agent, project_agent, quality_agent,
                reporting, storage, verification_agent)
+from .ai import config as ai_config
+from .ai import stage as ai_stage
+from .ai.service import AIService
 from .common import CODE_ROOT, Http, log, now_utc, repo_root, today_ist, write_json
 
 
@@ -25,7 +28,7 @@ def _stage(run, name, fn, fallback):
         return fallback
 
 
-def run_daily(http=None, day=None, only_topics=None):
+def run_daily(http=None, day=None, only_topics=None, ai=None):
     http, day = http or Http(), day or today_ist()
     config, aspects, scoring = load_config()
     state = storage.load()
@@ -66,12 +69,25 @@ def run_daily(http=None, day=None, only_topics=None):
     topic_rows = [{"id": t["id"], "name": t["name"], "domain": t["domain"], "problem": t["problem"],
                    "priority_area": t["priority"], "first_seen": day, "last_searched": day,
                    "paper_count": sum(t["id"] in p["topic_ids"] for p in papers)} for t in topics]
-    if run["errors"] or any(h["failed"] for h in health.values()):
+    if run["errors"] or any(h["failed"] for name, h in health.items()
+                            if name not in config.get("optional_sources", [])):
         run["status"] = "partial"
     run.update(finished_at=now_utc(), new_papers=len(new), duplicates_skipped=duplicates,
                new_gaps=sum(g["id"] not in known_gaps for g in gaps), new_projects=len(accepted), report="")
 
-    state.update(papers=papers, gaps=all_gaps, projects=state["projects"] + accepted,
+    ai_state = {"papers": papers, "gaps": list(all_gaps), "projects": state["projects"] + accepted}
+    service = ai or AIService(ai_config.load(), day=day)
+    # Compare across every problem area with analyses; unchanged comparisons come from cache.
+    all_topics = config["topics"]
+    run["ai"] = _stage(run, "ai", lambda: ai_stage.run(service, http, all_topics, ai_state, scoring, day),
+                       {"enabled": service.s.enabled, "status": "AI stage failed"})
+    all_gaps = ai_state["gaps"]
+    run["new_gaps"] += run["ai"].get("gaps", 0)
+    run["new_projects"] += run["ai"].get("projects", 0)
+    if run["errors"] and run["status"] == "success":
+        run["status"] = "partial"
+
+    state.update(papers=papers, gaps=all_gaps, projects=ai_state["projects"],
                  topics=storage.upsert(state["topics"], topic_rows), runs=state["runs"] + [run])
     for kind in storage.SCHEMAS:  # validate before writing any file, reports included
         storage.validate(kind, state[kind])
@@ -81,6 +97,9 @@ def run_daily(http=None, day=None, only_topics=None):
         if fresh:
             reporting.literature_review(day, topic, fresh, [g for g in gaps if g["topic_id"] == topic["id"]])
     storage.save(state, scoring["recent_window"])
+    write_json(repo_root() / f"data/source-health/{day[:7]}.json", [
+        {"run_id": r["id"], "date": r["date"], "sources": r["sources"]}
+        for r in state["runs"] if r["date"][:7] == day[:7]])
     storage.write_manifest({"last_attempt": run["finished_at"], "last_success": run["finished_at"],
                             "last_status": run["status"]})
     return run

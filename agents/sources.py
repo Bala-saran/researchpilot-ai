@@ -17,7 +17,7 @@ class SourceError(RuntimeError):
 
 def _check(response, name):
     if response is None:
-        raise SourceError(f"{name}: unreachable")
+        raise SourceError(f"{name}: unreachable or rate limited")
     if response.status_code != 200:
         raise SourceError(f"{name}: HTTP {response.status_code}")
     return response
@@ -136,7 +136,9 @@ def crossref_by_doi(http, doi):
 
 
 def semantic_scholar_search(http, query, since, limit):
-    data = _json(http.get("https://api.semanticscholar.org/graph/v1/paper/search", retries=2, params={
+    key = os.environ.get("SEMANTIC_SCHOLAR_API_KEY")
+    data = _json(http.get("https://api.semanticscholar.org/graph/v1/paper/search", retries=2,
+                          headers={"x-api-key": key} if key else None, params={
         "query": query, "limit": limit, "year": f"{since[:4]}-",
         "fields": "title,authors,publicationDate,abstract,externalIds,url,venue"}), "Semantic Scholar")
     return [record("Semantic Scholar", p.get("title"), [a.get("name") for a in p.get("authors") or []],

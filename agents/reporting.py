@@ -18,10 +18,13 @@ def link(paper):
 
 def daily_report(day, run, new_papers, gaps, projects, rejected):
     out = [f"# Daily research report: {day}", "",
-           f"Run status: **{run['status']}**. Method: rule-based screening of titles and abstracts; no LLM.", "",
+           f"Run status: **{run['status']}**. Collection and checks are rule-based; AI use is stated below.", "",
            "## Source health", ""]
     out += [f"- {name}: {h['ok']} successful, {h['failed']} failed {md(h['last_error'])}".rstrip()
             for name, h in run["sources"].items()]
+    ai = run.get("ai") or {}
+    out += ["", f"## AI analysis", "", f"Status: {md(ai.get('status', 'not run'))}. Analysed: {ai.get('analysed', 0)}. "
+            f"Pending: {ai.get('pending', 'unknown')}. AI gaps: {ai.get('gaps', 0)}. AI proposals: {ai.get('projects', 0)}."]
     out += ["", f"Duplicates skipped: {run['duplicates_skipped']}", "", f"## New papers ({len(new_papers)})", ""]
     out += [f"- {link(p)} — {p['publication_date']} — {p['verification']['status']} — `{p['id']}`"
             for p in new_papers] or ["No new qualifying papers today."]

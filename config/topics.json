@@ -992,6 +992,146 @@
     ],
     "cost": "INR 0–2,000"
    }
+  },
+  {
+   "id": "rural-triage",
+   "domain": "Healthcare Technology",
+   "name": "Health screening support for community health workers",
+   "query": "community health worker screening mobile decision support",
+   "must": [
+    [
+     "health worker",
+     "primary care",
+     "rural health",
+     "community health"
+    ],
+    [
+     "screening",
+     "triage",
+     "decision support",
+     "mobile",
+     "mhealth"
+    ]
+   ],
+   "problem": "Community health workers have limited decision support during home visits.",
+   "users": [
+    "Community health workers",
+    "Primary health centre staff"
+   ],
+   "priority": "Public services",
+   "project": {
+    "title": "Referral checklist assistant for community health visits",
+    "solution": "An offline checklist that records observations and shows referral guidance taken from an approved protocol, without diagnosing.",
+    "existing_approaches": [
+     "Paper registers and protocols",
+     "General health record applications"
+    ],
+    "architecture": [
+     "Offline form",
+     "Protocol rule engine",
+     "Referral summary",
+     "Supervisor review"
+    ],
+    "stack": [
+     "TypeScript",
+     "React",
+     "IndexedDB"
+    ],
+    "datasets": [
+     "Published public health protocols",
+     "Consented usability session data"
+    ],
+    "collection": "Work with a clinical mentor and obtain ethics approval before any user study.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Clinical liaison and ethics",
+     "Protocol rules",
+     "Application",
+     "Usability evaluation and documentation"
+    ],
+    "metrics": [
+     "Agreement with clinician on referral",
+     "Form completion time"
+    ],
+    "risks": [
+     "Not a medical device; clinical validation required",
+     "Sensitive health data"
+    ],
+    "cost": "INR 2,000–8,000"
+   }
+  },
+  {
+   "id": "open-data-quality",
+   "domain": "Data Science",
+   "name": "Quality problems in public open data",
+   "query": "open government data quality assessment",
+   "must": [
+    [
+     "open data",
+     "open government data",
+     "public data"
+    ],
+    [
+     "quality",
+     "completeness",
+     "consistency",
+     "assessment"
+    ]
+   ],
+   "problem": "Public datasets often have missing, inconsistent or outdated values that block reuse.",
+   "users": [
+    "Students",
+    "Journalists",
+    "Civic groups",
+    "Data publishers"
+   ],
+   "priority": "Public services",
+   "project": {
+    "title": "Open data quality auditor with reproducible reports",
+    "solution": "A tool that profiles a downloaded dataset, applies declared quality rules and tracks changes between releases.",
+    "existing_approaches": [
+     "Manual inspection",
+     "General data profiling libraries"
+    ],
+    "architecture": [
+     "File import",
+     "Profiler",
+     "Rule engine",
+     "Release comparison",
+     "Report"
+    ],
+    "stack": [
+     "Python",
+     "pandas",
+     "Great Expectations",
+     "Static web report"
+    ],
+    "datasets": [
+     "Openly licensed government datasets"
+    ],
+    "collection": "Download published releases and record their dates and licences.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Dataset survey",
+     "Profiling and rules",
+     "Reporting interface",
+     "Validation with users and documentation"
+    ],
+    "metrics": [
+     "Precision of flagged issues",
+     "Share of known issues detected"
+    ],
+    "risks": [
+     "Publishers change formats",
+     "Rules may not generalise"
+    ],
+    "cost": "INR 2,000–8,000"
+   }
   }
+ ],
+ "optional_sources": [
+  "semantic_scholar"
  ]
 }

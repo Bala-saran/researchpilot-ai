@@ -1,45 +1,33 @@
-# Testing report (5 December 2026)
+# Testing report (5 December 2026, AI upgrade)
 
-## Passed here (offline)
+## Live results (from the repository's own run, before this upgrade)
+Daily research run of 5 December: arXiv, OpenAlex and Crossref succeeded for all five queries; Semantic Scholar succeeded once and failed four times. 50 papers collected.
 
-Automated tests (`tests/test_pipeline.py`, synthetic fixtures in `tests/fakes.py`):
-- Full seven-agent run produces schema-valid, cross-referenced records.
-- Second run adds no duplicate papers or projects and keeps the earlier report.
-- Total source outage leaves research data unchanged and records the failure.
-- A corrupt history file stops the run without overwriting it.
-- Duplicate detection by DOI, title and arXiv id; duplicate project rejection.
-- Invalid sources flagged; overclaiming and incomplete proposals rejected.
-- Gap labels, whole-word matching, HTTP retry, weekly PDF creation.
+## Offline and MOCK tests: 24 passed
+No network and **no Gemini requests**. `tests/test_pipeline.py` covers the original pipeline. `tests/test_ai.py` covers settings, grounding, pipeline with AI, rate limit, retry, billing-error stop, request limits, token records, cache, schema rejection, secret leakage, monthly report, paper comparison (Node) and workflow lock configuration.
 
-Browser check (Chromium, synthetic data in a temporary copy): all sections open, author search, combined domain/status/date filters, custom date range, clear filters, paper/gap/project detail views, daily report view, no horizontal overflow at 375 px on the pages checked, no console errors.
+The Gemini adapter is checked against a stand-in module, not the real SDK.
 
-Workflow files parse as YAML.
+Browser (Chromium): new and existing pages with the repository's real data and with mock AI data; comparison, workspace save and note, graph, relevance sort; no horizontal overflow at 375 px on the pages checked.
 
-## NOT yet tested
-
-Do these after pushing:
-
-| Check | How |
-|---|---|
-| Real arXiv, OpenAlex, Crossref, Semantic Scholar, GitHub, Zenodo responses | Run "Daily research"; read the Source health section of the report |
-| GitHub Actions runs and commits | Actions tab and commit history |
-| GitHub Pages deployment | Open the site |
-| Relevance of collected papers | Read a sample; tune `query` and `must` in `config/topics.json` |
-| Accuracy of verification labels | Spot-check several DOIs and links by hand |
-| Tablet layout, screen readers, large data volumes | Manual testing |
-
-The build environment could not reach the research APIs, so the clients are written to their documented formats and have not run against live services.
+## NOT tested
+- **Any real Gemini request.** The `google-genai` SDK could not be installed in the build environment.
+- Real structured-output acceptance of the schemas in `schemas/ai/`.
+- Full-text retrieval from arXiv.
+- This upgrade running in GitHub Actions or on GitHub Pages.
+- Two workflows running at the same moment (only the shared concurrency group is checked).
+- Tablet layout, screen readers, large data volumes.
 
 ## Known limitations
-
-- Abstracts only. No full text is read.
-- A missing mention in an abstract is weak evidence of a gap. Long search phrases can return few matches and make a topic look less crowded than it is.
-- No patent or commercial product search.
-- Objective, limitation and method extraction uses English keyword patterns and will miss or mis-pick sentences.
-- Project proposals are pre-written blueprints, not newly invented ideas. Costs, roadmap and feasibility are planning estimates. The roadmap is the same outline for every project.
-- Semantic Scholar without a key is often rate limited, which marks a run "partial".
-- OpenAlex has a limited daily budget without a key.
-- Feasibility rarely drops below Medium with the shipped blueprints.
-- Search is substring matching in the browser; it will slow down with tens of thousands of records.
-- The PDF may not render non-Latin scripts correctly.
-- Abstracts are third-party text. arXiv metadata is CC0; review the terms of other sources before redistributing at scale. No licence file is included for your code; choose one.
+- Gaps are screening leads. AI comparison sees up to 12 papers per problem area, extracts only.
+- Grounding checks that quotes exist, not that interpretations follow. Datasets named in AI proposals may be inaccurate.
+- Papers rejected by grounding stay pending and are retried (answered from cache) and can occupy the per-run paper limit.
+- Conflicting findings are AI suggestions and need reading the papers.
+- Paper comparison matches exact wording; it makes no AI call.
+- The knowledge graph shows one node's neighbours (up to 24) and matches authors by name.
+- Workspace is per browser; export it to keep a copy.
+- Relevance sorting is a simple word and verification score.
+- Keyword collection can admit off-topic papers; tune `must` terms in `config/topics.json`.
+- Daily reports export to PDF through the browser's print dialog; weekly and monthly have PDF files.
+- Token limits are approximate. Cost figures are list-price estimates.
+- Third-party text: review source terms before redistributing at scale. No licence file is included.

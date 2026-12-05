@@ -1,0 +1,130 @@
+{
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string"
+  },
+  "problem": {
+   "type": "string"
+  },
+  "existing_research": {
+   "type": "string"
+  },
+  "opportunity": {
+   "type": "string"
+  },
+  "proposed_solution": {
+   "type": "string"
+  },
+  "key_innovation": {
+   "type": "string"
+  },
+  "data_collection": {
+   "type": "string"
+  },
+  "hardware": {
+   "type": "string"
+  },
+  "expected_outcome": {
+   "type": "string"
+  },
+  "estimated_cost": {
+   "type": "string"
+  },
+  "target_users": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "objectives": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "methodology": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "architecture": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "datasets": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "technology_stack": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "evaluation_metrics": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "limitations": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 1
+  },
+  "team": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 4,
+   "maxItems": 4
+  },
+  "roadmap": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 6,
+   "maxItems": 6
+  }
+ },
+ "required": [
+  "title",
+  "problem",
+  "existing_research",
+  "opportunity",
+  "proposed_solution",
+  "key_innovation",
+  "data_collection",
+  "hardware",
+  "expected_outcome",
+  "estimated_cost",
+  "target_users",
+  "objectives",
+  "methodology",
+  "architecture",
+  "datasets",
+  "technology_stack",
+  "evaluation_metrics",
+  "limitations",
+  "team",
+  "roadmap"
+ ],
+ "additionalProperties": false
+}

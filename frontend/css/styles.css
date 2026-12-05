@@ -34,3 +34,10 @@ a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
 .empty{padding:28px;text-align:center;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
 footer{color:var(--muted);font-size:12px;padding-bottom:24px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}a.card:hover{transform:none}}
+.scroll{overflow-x:auto;max-width:100%}table{border-collapse:collapse;font-size:13px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;min-width:110px}td ul{padding-left:16px;margin:0}
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px;min-height:70px;width:100%}
+.stack{display:flex;flex-direction:column;gap:8px}
+.graph{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}.graph line{stroke:var(--line)}.graph text{fill:var(--ink);font-size:11px}
+.graph .topic{fill:var(--accent)}.graph .author{fill:var(--warn)}.graph .paper{fill:var(--good)}
+@media print{header,nav,#filters,#status,footer,button{display:none!important}}

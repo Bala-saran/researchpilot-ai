@@ -21,6 +21,12 @@ def repo(tmp_path, monkeypatch):
     return tmp_path
 
 
+@pytest.fixture(autouse=True)
+def no_real_ai(monkeypatch):
+    for name in ("AI_ENABLED", "GEMINI_API_KEY", "GEMINI_MODEL"):
+        monkeypatch.delenv(name, raising=False)
+
+
 def run(day="2026-12-01", **kw):
     return run_daily(http=FakeHttp(**kw), day=day, only_topics=["crop-advisory"])
 
@@ -28,7 +34,8 @@ def run(day="2026-12-01", **kw):
 def test_full_pipeline_publishes_valid_linked_records(repo):
     result = run()
     state = storage.load()
-    assert result["status"] == "partial"  # the fake Semantic Scholar is rate limited
+    assert result["status"] == "success"  # only the optional source is rate limited
+    assert result["ai"]["enabled"] is False and result["ai"]["pending"] == 8
     assert len(state["papers"]) == 8
     assert {p["verification"]["status"] for p in state["papers"]} == {"Verified metadata"}
     assert state["gaps"] and all(g["evidence_label"] and g["classification"] for g in state["gaps"])

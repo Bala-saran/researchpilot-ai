@@ -1,0 +1,124 @@
+{
+ "type": "object",
+ "properties": {
+  "opportunities": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "type": "string"
+     },
+     "not_addressed": {
+      "type": "string"
+     },
+     "why_it_matters": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "paper_id": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "paper_id",
+        "quote"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "title",
+     "not_addressed",
+     "why_it_matters",
+     "evidence"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "recurring_limitations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "summary": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "paper_id": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "paper_id",
+        "quote"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "summary",
+     "evidence"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "conflicts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "summary": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "paper_id": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "paper_id",
+        "quote"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "summary",
+     "evidence"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "opportunities",
+  "recurring_limitations",
+  "conflicts"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,168 @@
+{
+ "type": "object",
+ "properties": {
+  "objective": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "quote": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "text",
+    "quote"
+   ],
+   "additionalProperties": false
+  },
+  "problem": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "quote": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "text",
+    "quote"
+   ],
+   "additionalProperties": false
+  },
+  "methodology": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "datasets": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "results": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "limitations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "future_work": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "technologies": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "text",
+     "quote"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "objective",
+  "problem",
+  "methodology",
+  "datasets",
+  "results",
+  "limitations",
+  "future_work",
+  "technologies"
+ ],
+ "additionalProperties": false
+}

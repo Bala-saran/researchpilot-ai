@@ -21,7 +21,12 @@ def load():
 
 
 def validate(kind, records):
-    schema = json.loads((CODE_ROOT / "schemas" / f"{SCHEMAS[kind]}.schema.json").read_text(encoding="utf-8"))
+    validate_records(SCHEMAS[kind], records, kind)
+
+
+def validate_records(name, records, kind=None):
+    kind = kind or name
+    schema = json.loads((CODE_ROOT / "schemas" / f"{name}.schema.json").read_text(encoding="utf-8"))
     validator = jsonschema.Draft202012Validator(schema)
     seen = set()
     for rec in records:
@@ -87,4 +92,6 @@ def write_manifest(extra):
         "paper_shards": listing("data/papers/archive/*.json"),
         "daily_reports": listing("reports/daily/*.md"),
         "weekly_reports": listing("reports/weekly/*.md"), "weekly_pdfs": listing("reports/weekly/*.pdf"),
-        "literature_reviews": listing("literature-reviews/*.md")})
+        "literature_reviews": listing("literature-reviews/*.md"),
+        "analysis_shards": listing("data/analyses/20*.json"), "monthly_reports": listing("reports/monthly/*.md"),
+        "monthly_pdfs": listing("reports/monthly/*.pdf")})
