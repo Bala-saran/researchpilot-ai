@@ -1,1 +1,2143 @@
-[]
+[
+ {
+  "title": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
+  "authors": [
+   "Yuxuan Zhao",
+   "Zhao Yang",
+   "Weikang Weng",
+   "Vincent François-Lavet",
+   "Rob van Nieuwpoort",
+   "Alexandru Uta"
+  ],
+  "publication_date": "2026-11-26",
+  "abstract": "Serverless cloud platforms typically rely on operating-system schedulers such as the Completely Fair Scheduler (CFS) and Earliest Eligible Virtual Deadline First (EEVDF) to schedule function executions across CPU cores. Prior work has shown that existing schedulers either minimize task latency at the expense of runtime efficiency or improve runtime efficiency while increasing latency. Although hybrid approaches partially mitigate this trade-off, each scheduler remains confined to a narrow region of the latency-runtime trade-off space, leaving much of the design space unexplored. We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs. Rather than hand-designing heuristics, we use reinforcement learning to synthesize policies for core assignment, preemption, and load balancing under different reward objectives. We implement the synthesized schedulers using Linux sched_ext, train them on representative serverless workloads, and evaluate them on a multi-core server. Synthesized schedulers are competitive with both general-purpose Linux schedulers (CFS, EEVDF, and FIFO) and state-of-the-art serverless-aware schedulers. More importantly, they can be tuned at deployment time to span a near-continuous set of latency-runtime operating points. Several of these operating points reduce both latency and runtime cost, improving profitability for both cloud users and providers.",
+  "doi": "10.1145/3828161.3857877",
+  "url": "https://arxiv.org/abs/2611.35986",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.35986",
+  "id": "PAP-7846fd444acf",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs.",
+  "methodology": [
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "An Embedded Ergonomic Posture Monitoring and AI-Assisted Home Learning System on a Raspberry Pi 3B Edge Platform",
+  "authors": [
+   "Truyen T. Le",
+   "Vinh Dang Ngoc",
+   "Thai Bao Huynh"
+  ],
+  "publication_date": "2026-11-25",
+  "abstract": "During independent home study sessions, students frequently sustain improper sitting postures, accumulate excessive sedentary hours, and experience productivity loss from off-task digital distractions. Furthermore, learners often lack real-time pedagogical scaffolding for demanding self-study curricula. To mitigate these ergonomic and instructional challenges, this paper presents an affordable, privacy-preserving cyber-physical embedded system for domestic study spaces. Engineered on a Raspberry Pi 3 Model B (1 GB RAM) paired with a UVC optical camera and a USB condenser microphone, the system executes on-device computer vision utilizing MediaPipe Pose and OpenCV to monitor upper-body alignment, sagittal head inclination, and coronal shoulder asymmetry in real time without persisting raw video streams. A deterministic finite state machine (FSM) quantifies active study durations, enforces health-compliant rest periods, and detects illicit smartphone usage. Simultaneously, an integrated multimodal AI tutoring agent parses voice and text queries via an encrypted API gateway, synthesizing Socratic conceptual hints rather than direct solutions. A lightweight parental web dashboard delivers encrypted session analytics and scheduling configurations. Empirical benchmarks on the physical prototype confirm an end-to-end inference latency of 244-250 ms at a 352x288 resolution (4.0-4.1 FPS), a trunk-angle estimation error of 4.39 degrees MAE over 5,760 synthetic ground-truth poses, a resident set size of 320 MB, a peak SoC temperature of 58.0 degrees Celsius under sustained load, and a 1.58 s total latency for the offline TTS feedback path, proving high practicality for resource-constrained edge deployment.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.34669",
+  "venue": "arXiv preprint",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.34669",
+  "id": "PAP-d10e192d0f44",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To mitigate these ergonomic and instructional challenges, this paper presents an affordable, privacy-preserving cyber-physical embedded system for domestic study spaces.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "Examining the digital divide for persons with aphasia: an evaluation of the accessibility of Australian health and government websites",
+  "authors": [
+   "Murray Mai",
+   "Peter Worthy",
+   "Jennifer Lee",
+   "Sarah J. Wallace"
+  ],
+  "publication_date": "2026-11-02",
+  "abstract": "Purpose The Internet has transformed the way we access healthcare and information, yet barriers to digital inclusion remain for persons with disabilities. Web Content Accessibility Guidelines (WCAG) promote equitable digital access for persons with disabilities, however, guideline adherence is inconsistent, and standards do not fully address the needs of individuals with communication disabilities. This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability). Methods Eleven Australian healthcare and government websites were selected based on usage. The homepage and one internal webpage of each website were evaluated using Accessible Web RAMP™. Each website was assessed for: (1) compliance with WCAG 2.2 Level AA and Level AAA standards, and (2) performance against Novel Level of Success Criteria for persons with aphasia. Results At WCAG 2.2 Level AA, 7 (64%) homepages and 8 (73%) internal webpages were not fully compliant. At Level AAA, 10 (91%) homepages and 11 (100%) internal webpages demonstrated violations, presenting potential accessibility challenges for persons with aphasia. Performance on the Novel Criteria demonstrated a similar trend in non-conformance. However, some websites demonstrated a reduced total number of violations. The majority of issues were concentrated within the perceivable principle. Conclusion A high proportion of selected high-use Australian health and government websites presented accessibility non-compliances across all levels of criteria, including the Novel Criteria. Despite some websites demonstrating fewer violations against the Novel Criteria, accessibility barriers remain prevalent. This highlights the importance of improving inclusive practices, strengthening regulatory compliances, and integrating cognitive and communication disabilities into digital accessibility standards.",
+  "doi": "10.1007/s10209-026-01397-6",
+  "url": "https://doi.org/10.1007/s10209-026-01397-6",
+  "venue": "Universal Access in the Information Society",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0c56686817ae",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:04Z"
+  }
+ },
+ {
+  "title": "Stable Token-level Scheduling for Serverless LLM Inference",
+  "authors": [
+   "Hardi Ashishbhai Desai",
+   "Balaji N K",
+   "Sourav Kanti Addya"
+  ],
+  "publication_date": "2026-10-13",
+  "abstract": "Serverless inference is emerging as an efficient deployment model for Large Language Models (LLMs) due to its ability to elastically scale resources, improve GPU utilization through resource sharing, and reduce infrastructure costs. However, existing approaches primarily optimize time to first token (TTFT) while overlooking inter-token latency (ITL), a key determinant of user experience during response generation. We observe that LLM inference comprises a computation-intensive prefill stage and a bandwidth-bound decode stage, where admitting new requests can disrupt ongoing decoding and increase latency. To address this, we propose Token Window Pacing (TWP), a closed-loop scheduling framework that leverages runtime feedback from ITL, queue depth, and workload characteristics to regulate request admission at the token level instead of the batch level. TWP dynamically adjusts a selfregulating token window and incorporates chunk-based prefill to minimize interference from incoming requests. Experiments on realistic serverless workloads show that TWP delivers stable TTFT, significantly reduces latency spikes, lowers P99 tail latency, minimizes ITL variation, and improves throughput by up to 45% over ServerlessLLM and 58% over conventional schedulers. These results demonstrate that feedback-driven tokenlevel scheduling enables stable, high-throughput serverless LLM inference without modifying the underlying model.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2610.17689",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2610.17689",
+  "id": "PAP-905ae84012b6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this, we propose Token Window Pacing (TWP), a closed-loop scheduling framework that leverages runtime feedback from ITL, queue depth, and workload characteristics to regulate request admission at the token level instead of the batch level.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
+  "authors": [
+   "Foundation Model",
+   "Li Auto Inc"
+  ],
+  "publication_date": "2026-09-21",
+  "abstract": "Physical AI requires models to ground visual and linguistic understanding in real-world environments while accounting for environmental constraints and execution feedback. We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities. Our work emphasizes physical perception and spatiotemporal reasoning, together with planning, interaction, and outcome assessment in both digital and physical environments. We construct training data spanning embodied and multimodal agent tasks, including execution observations and feedback to support outcome assessment and decision refinement. The training pipeline comprises embodied capability injection, separate reinforcement learning of embodied and multimodal-agent experts, and multi-teacher on-policy distillation that consolidates their complementary capabilities into a single model. Experiments show competitive performance on both embodied and agent benchmarks, as well as on autonomous-driving and embodied-navigation tasks. For edge deployment, visual token compression, W4A8 quantization, and hardware-software co-optimization enable on-device inference of the 4B variant on the M100, reducing prefill latency from 400 ms to 188 ms. Project Page: https://machembodied.com/ME-Brain/ME-VLM.html Code Repository: https://github.com/MachEmbodied/ME-VLM",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.24526",
+  "venue": "arXiv preprint",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.24526",
+  "id": "PAP-5453bfcb3a32",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities.",
+  "methodology": [
+   "reinforcement learning",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:11Z"
+  }
+ },
+ {
+  "title": "The Tethys Dataset: Seven Years of Hourly Smart Water Metering and a Pipeline for Making It Usable",
+  "authors": [
+   "Dimitrios Amaxilatis",
+   "Themistoklis Sarantakos",
+   "Georgios Mylonas",
+   "Ioannis Chatzigiannakis"
+  ],
+  "publication_date": "2026-09-17",
+  "abstract": "Methods for water demand forecasting and leak detection are based on public datasets, and for water those are scarce, short, or released only after an undocumented cleaning process, hiding defects of the deployment they came from. We present Tethys: 91 months of hourly water consumption data from 24 buildings of a municipal water network, published with a quantitative account of its quality, rather than in place of one. Raw availability is 59.4%, while loss is not random: 4 fleet-wide outages totalling 595 days interrupt the entire estate at once. We show that the aggregation producing the released files silently introduced 205,200 impossible decreases in a cumulative index, and that correcting it is a one-line change. Because the meters are cumulative, the readings bracketing a short gap fix the volume that passed through it, so 75.9% of hours rest on a measurement, while 24.1% are reported as unknown. We release the dataset, its per-hour provenance, and the pipeline that produces it.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.22358",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.22358",
+  "id": "PAP-03c6f578a6eb",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present Tethys: 91 months of hourly water consumption data from 24 buildings of a municipal water network, published with a quantitative account of its quality, rather than in place of one.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Pushing CPU Speech Synthesis to the Wall: Extreme Inference Tuning under Serverless Architecture and Billing",
+  "authors": [
+   "Pakorn Nathong",
+   "Kunat Pipatanakul"
+  ],
+  "publication_date": "2026-09-04",
+  "abstract": "Instance-billed serverless platforms charge for CPU and memory over the lifetime of a warm instance, making idle inference state a direct serving cost. We present billing-aware neural text-to-speech (TTS) serving on serverless CPUs, optimizing CPU-seconds and GB-seconds rather than throughput or latency alone. Conventional runtimes are poorly suited to this setting: per-request parallelism causes CPU contention under concurrency, while warm instances retain gigabytes of billable inference and page-cache state. We address these costs with request-sized concurrent inference, which bounds per-request CPU parallelism, and a reclaimable instance lifecycle, which releases inference state and page-cache memory after idle periods while retaining the server process and compile cache. On Kokoro-82M, our system achieves 2.71 audio-seconds per CPU-second versus 0.89 with ONNX Runtime defaults and reduces cost per audio-hour from $0.0631 with PyTorch to $0.0153, a 4.1x reduction. Idle billed memory falls from 8.7 GB to 1.33 GB, while restoration reaches first audio in 2.2 s versus 7.7 s for a PyTorch cold start. Under bursty traffic, lifecycle reclamation is essential for translating inference efficiency into lower serverless cost.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2610.00063",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2610.00063",
+  "id": "PAP-48640797f377",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present billing-aware neural text-to-speech (TTS) serving on serverless CPUs, optimizing CPU-seconds and GB-seconds rather than throughput or latency alone.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "Characterizing Agentic Flooding of Government Services",
+  "authors": [
+   "Chris Schmitz",
+   "Lewis Hammond",
+   "Alan Chan"
+  ],
+  "publication_date": "2026-08-17",
+  "abstract": "AI agents are making it easier for the public to interact with government, such as by helping them apply for benefits, understand complex policies, and make their opinions heard. Although improving service accessibility is beneficial, any resulting surges in demand could strain unprepared government services. We term such surges agentic flooding of government services (\"flooding\") and provide three contributions. First, based on a collected dataset of 84 potential cases of flooding across 11 jurisdictions, we posit that flooding is likely occurring widely today, mostly through large language models (LLMs) generating text cheaply. Second, we evaluate what services are most exposed to flooding. We develop a risk matrix to analyze a service's exposure, and suggest that near-term risk is highest for financially attractive, but complex services. Finally, we map possible government responses to flooding. Precedent suggests these responses will likely be sufficient to stop most cases of flooding, but the fastest to deploy - friction-inducing measures like fees - often trade off equitable access to public services. Accordingly, we close by recommending near-term actions that may allow governments to mitigate flooding without invoking this trade-off.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2608.16603",
+  "venue": "arXiv preprint",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2608.16603",
+  "id": "PAP-3a3c8cd37b67",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We develop a risk matrix to analyze a service's exposure, and suggest that near-term risk is highest for financially attractive, but complex services.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:02Z"
+  }
+ },
+ {
+  "title": "A Machine-Learning Based Approach to Leak Detection in Water Distribution Networks",
+  "authors": [
+   "Jonathan Weekes",
+   "Patrick Hosein"
+  ],
+  "publication_date": "2026-07-01",
+  "abstract": "Pipeline leaks in water distribution networks cause major losses and infrastructure damage. While traditional detection methods are effective at locating leaks, they remain costly and unsuitable for real-time monitoring. This study develops a machine learning framework for leak detection and localization using pressure data enhanced by signal and statistical feature engineering. Signal transformations (Fourier, Wavelet, Cepstral), statistical metrics, and three classifiers (XGBoost, SVM, and ANN) were evaluated on a benchmark dataset under varied flow conditions. Post optimization, the ANN achieved 97% accuracy under low-flow scenarios, with XGBoost reaching 93% and demonstrating superior robustness. SVM matched peak performance but lacked consistency. A meta-analysis showed that the proposed framework outperformed a pressure-only comparable ANN model with the feature-rich XGBoost model of this research achieving the highest overall leak detection performance (89%). Feature importance analysis highlighted the discriminative role of dominant frequencies, wavelet coefficients, and statistical descriptors. Overall, the findings confirm that integrating signal analysis with statistical profiling enables scalable and accurate leak detection in smart water networks.",
+  "doi": "10.1109/acmlc70381.2026.11700498",
+  "url": "https://doi.org/10.1109/acmlc70381.2026.11700498",
+  "venue": "Asia Conference on Machine Learning and Computing (ACMLC)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-77234ff86ec3",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study develops a machine learning framework for leak detection and localization using pressure data enhanced by signal and statistical feature engineering.",
+  "methodology": [
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "INFORMATION LITERACY, DIGITAL LITERACY, AND BEHAVIOURAL INTENTION: STUDY OF DIGITAL TECHNOLOGY ADOPTION BY CIVIL SERVANTS IN GOVERNMENT WORKPLACES",
+  "authors": [
+   "Ammy Rakhmiati",
+   "Suwandi Sumartias",
+   "Priyo Subekti"
+  ],
+  "publication_date": "2026-06-27",
+  "abstract": "The low level of digital technology adoption by local governments to support public services and performance prompted this study. This study employs the Technology Acceptance Model (TAM) to evaluate how information literacy and digital literacy influence civil servants’ behavioral intentions regarding the use of digital technology in the workplace. A probability sample of 258 civil servants was surveyed for the quantitative investigation. PLS-SEM was used to analyze the data. The results indicate that information literacy and digital literacy have a significant positive effect on perceived ease of use, whereas only information literacy has a direct and significant effect on perceived usefulness. Furthermore, perceived ease of use strongly influences perceived usefulness and enhances civil servants’ behavioral intentions to adopt digital technology. This study concludes that civil servants’ information literacy and digital literacy play a crucial role in driving the adoption of digital technology within the government workplace. Strengthening information literacy and digital literacy integrated with user-friendly technology system design is essential to foster sustainable technology use and improve public service performance.",
+  "doi": "10.36526/sosioedukasi.v15i2.8233",
+  "url": "https://doi.org/10.36526/sosioedukasi.v15i2.8233",
+  "venue": "SOSIOEDUKASI JURNAL ILMIAH ILMU PENDIDIKAN DAN SOSIAL",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-72fda4ef2c32",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "The low level of digital technology adoption by local governments to support public services and performance prompted this study.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:09Z"
+  }
+ },
+ {
+  "title": "Accessible for all? A longitudinal evaluation of the digital accessibility of all Australian university websites",
+  "authors": [
+   "Md Badiuzzaman",
+   "Zixi Jiang",
+   "Jung‐Sook Lee",
+   "Therese M. Cumming"
+  ],
+  "publication_date": "2026-06-16",
+  "abstract": "University websites are essential platforms for disseminating information and facilitating online education. While existing research has identified accessibility gaps in Oceania’s higher education institutions, there remains a limited understanding of persistent barriers and insufficient continuous evaluation practices. This study addresses these gaps by conducting a two-phase accessibility evaluation (2022–2024) of 42 Australian university websites, employing a multi-method approach integrating automated tools and manual auditing. The findings reveal some improvement, primarily due to a reduction in the number of accessibility errors detected across university websites. However, common issues persist, including missing alternative text, inconsistent heading structures, unclear link and button labels, and elements that are not compatible with screen readers or other assistive technologies. Notably, critical accessibility issues that cannot be reliably detected by automated tools, such as focus visibility, inadequate colour contrast, and poor keyboard navigability, also persist. This study argues that ongoing web inaccessibility may exacerbate educational inequality. Additionally, we examine reasons behind the persistence of specific accessibility barriers and highlight the limitations of solely automated evaluations, illustrating why a hybrid evaluation approach is essential. Acknowledging limitations such as the time-bound nature of the evaluation, this study provides practical recommendations for administrators, developers, and policymakers, offering a robust framework for continuous and comprehensive accessibility assessment. While grounded in the Australian university context, these insights have global relevance for improving web accessibility in higher education institutions worldwide.",
+  "doi": "10.1057/s41599-026-07283-z",
+  "url": "https://doi.org/10.1057/s41599-026-07283-z",
+  "venue": "Humanities and Social Sciences Communications",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4a190efaf767",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study addresses these gaps by conducting a two-phase accessibility evaluation (2022–2024) of 42 Australian university websites, employing a multi-method approach integrating automated tools and manual auditing.",
+  "methodology": [],
+  "limitations": [
+   "Additionally, we examine reasons behind the persistence of specific accessibility barriers and highlight the limitations of solely automated evaluations, illustrating why a hybrid evaluation approach is essential.",
+   "Acknowledging limitations such as the time-bound nature of the evaluation, this study provides practical recommendations for administrators, developers, and policymakers, offering a robust framework for continuous and comprehensive accessibility assessment."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:06Z"
+  }
+ },
+ {
+  "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
+  "authors": [
+   "Beomseok Ko",
+   "Hyeryung Jang"
+  ],
+  "publication_date": "2026-05-20",
+  "abstract": "Diffusion models demonstrate outstanding performance in image generation, but their iterative sampling processes incur substantial computational costs and error accumulation, hindering deployment on resource-constrained IoT devices. In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD). PQ employs a two-stage strategy with momentum-guided adaptive bit-width transitions to suppress instability, while CAD leverages a dual-calibration dataset to reconstruct robust full-precision guidance for low-bit students. Aligned with an industrial server-to-device deployment paradigm, PQCAD-DM optimizes models on high-resource servers for efficient edge inference. Extensive experiments, including validation on aerial and urban surveillance IoT datasets, demonstrate that PQCAD-DM consistently outperforms fixed-bit quantization baselines and architecture-optimized hybrid models. On a mobile smartphone, our framework achieves a 2.8× higher throughput and 48% reduction in model size while maintaining high visual fidelity, making it uniquely suited for latency-sensitive IoT applications.",
+  "doi": "10.1109/jiot.2026.3695280",
+  "url": "https://doi.org/10.1109/jiot.2026.3695280",
+  "venue": "IEEE Internet of Things Journal",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1bd95d90c874",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD).",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:12Z"
+  }
+ },
+ {
+  "title": "GraphFlash: Enabling Fast and Elastic Graph Processing on Serverless Infrastructure",
+  "authors": [
+   "Chen Zhao",
+   "Parsa Poorsistani",
+   "Mohammad Goudarzi",
+   "Tawfiq Islam",
+   "Adel N. Toosi"
+  ],
+  "publication_date": "2026-05-12",
+  "abstract": "Graph processing systems are essential for analyzing large-scale data with complex relationships, yet most existing frameworks rely on statically provisioned clusters, resulting in poor elasticity and inefficient resource utilization under dynamic workloads. Serverless computing offers automatic scaling and fine-grained billing, but existing serverless graph systems suffer from performance limitations due to inefficient state management and high communication overhead through external storage. We present GraphFlash, a fast and elastic graph processing framework built on serverless infrastructure. GraphFlash adopts a subgraph-centric programming model and leverages shared external storage for coordination and communication, enabling stateless, fine-grained function execution. It supports two execution modes: rotating mode for resource-constrained environments and pinned mode for higher performance when resources are sufficient. To address serverless limitations, GraphFlash introduces system-level optimizations, including partition-aware key aggregation, intra-function partition co-location, and superstep-aware activation. Across multiple graph algorithms and datasets, GraphFlash outperforms existing serverless-compatible systems by up to 127x in execution time and reduces resource consumption by up to 98% under higher-resource configurations, while matching the performance of traditional distributed frameworks on large workloads. Even with limited resources, it achieves up to 48x speedup and 99.97% cost reduction over prior serverless solutions, demonstrating that GraphFlash makes serverless graph processing practical and performant.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.11631",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2605.11631",
+  "id": "PAP-fb27299adc13",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present GraphFlash, a fast and elastic graph processing framework built on serverless infrastructure.",
+  "methodology": [],
+  "limitations": [
+   "Serverless computing offers automatic scaling and fine-grained billing, but existing serverless graph systems suffer from performance limitations due to inefficient state management and high communication overhead through external storage.",
+   "To address serverless limitations, GraphFlash introduces system-level optimizations, including partition-aware key aggregation, intra-function partition co-location, and superstep-aware activation."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "The Effects of Smartphone Use on College Students’ Learning Competence among Bachelor of Technology and Livelihood Education Evening Program Students",
+  "authors": [
+   "Roxan C. Alolor",
+   "Rean S. Bayron",
+   "Lucy Marie Raven N. Mahilum",
+   "Loverly Ann Mejares",
+   "Jessicca G. Yubal"
+  ],
+  "publication_date": "2026-05-08",
+  "abstract": "This research assessed the relationship between smartphone distraction experience and the digital learning competence of the BTLED Evening Program students studying in Cebu Technological University Main Campus during the school year 2024-2025. It aimed to develop an intervention plan that will help students develop a more mindful and balance approached to smartphone use. It utilized the descriptive-correlation method. There are 138 students from College of Teacher Education who answered the survey questionnaires adapted from Smartphone Distraction Scale (SDS) by Throuvala et al. (2021), Digital Learning Competence Scale by Yang et al. (2020). The study found that most participants were female, primarily within the 19 to 21 age range. More than half lived with both parents and reported having 3 and 5 siblings. Additionally, a notable portion of the respondents identified themselves as the youngest among their siblings. Academically, the study found that smartphone distraction, characterized by attention impulsiveness, online vigilance, emotion regulation, and multitasking, is significantly correlated with various aspects of digital learning competence. Respondents demonstrated varying levels of digital competence, with attention impulsiveness showing a weak but significant negative correlation with skills such as technology use, cognitive processing, digital reading, time management, and will management except peer management. Conversely, online vigilance and emotion regulation were positively associated with most digital learning competencies, particularly cognitive processing, digital reading, and self-regulation domains, though not with technology use. Notably, multitasking was significantly linked to all areas of digital learning competence, especially will management, suggesting a more nuanced role in supporting academic self-regulation than traditionally assumed. These findings underscore the complex relationship between smartphone-related behaviors and digital learning skills, emphasizing the need to develop targeted interventions that help students manage distractions and strengthen their competencies in digital learning environments. Based on the findings and conclusions, a digital learning competence-related career guidance intervention plan is proposed for implementation.",
+  "doi": "10.47772/ijriss.2026.100400329",
+  "url": "https://doi.org/10.47772/ijriss.2026.100400329",
+  "venue": "International Journal of Research and Innovation in Social Science",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a483911b2f59",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This research assessed the relationship between smartphone distraction experience and the digital learning competence of the BTLED Evening Program students studying in Cebu Technological University Main Campus during the school year 2024-2025.",
+  "methodology": [
+   "survey",
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:19Z"
+  }
+ },
+ {
+  "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
+  "authors": [
+   "Hidayatul Fadliah",
+   "Riska Meisyi Putri",
+   "Mardalena"
+  ],
+  "publication_date": "2026-04-22",
+  "abstract": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice. A quantitative approach with an explanatory research design was employed. The study involved 124 students selected through purposive sampling. Data were collected using a five-point Likert-scale questionnaire measuring smartphone usage and learning concentration. Data were analyzed using descriptive statistics and simple linear regression with SPSS version 25, preceded by normality and linearity tests. The findings show that smartphone usage had a mean score of 38.42, while learning concentration had a mean score of 39.16. Regression analysis revealed a significant negative effect of smartphone usage on learning concentration (β = −0.562; t = −7.507; p < 0.001). The coefficient of determination (R² = 0.316) indicates that smartphone usage explains 31.6% of the variation in learning concentration. The study concludes that excessive or poorly regulated smartphone usage is associated with reduced concentration. The findings imply that schools, teachers, students, and parents should promote purposeful smartphone use, strengthen self-regulation, and establish appropriate digital-use guidelines.",
+  "doi": "10.61987/jsse.v4i1.3004",
+  "url": "https://doi.org/10.61987/jsse.v4i1.3004",
+  "venue": "Journal of Social Studies and Education",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-22daa55a3334",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:24Z"
+  }
+ },
+ {
+  "title": "Using tablets and smartphones as experimental tools in the physics classroom: effects on learning and motivation",
+  "authors": [
+   "Alice Gasparini",
+   "Florian Stern",
+   "Marine Delaval",
+   "Andreas Müller"
+  ],
+  "publication_date": "2026-03-11",
+  "abstract": "According to the literature, mobile devices as experimental tools (MDET) can offer educational benefits by creating authentic, real-life contexts for physics learning, enhancing student motivation through the use of familiar technology, and supporting cognitive processes by providing multiple representations of phenomena. However, concerns have been raised about potential distractions and cognitive overload. Regarding these conflicting perspectives, few empirical studies on the impact of MDET in real classroom settings of regular, full-length physics courses are available, focusing on a non-specialized high-school target group. We present a study of a mechanics course in such a new setting, addressing the tight curricular, material, and practical constraints inherent to it. A quasi experimental pre post design comparing a treatment group using MDET and a control group without (same content, lesson plan, and teachers) was used. The 19-week teaching sequence focused on conceptual learning and motivational outcomes, controlled by several predictor variables. Findings reveal substantial pre post learning gains for both groups (Cohen d = 0.9) and small gains for perceived relation to reality (d = 0.29). But no significant differences between treatments were found, indicating that MDET do not outperform conventional teaching under the given constraints. Moreover, no evidence of negative effects such as distraction or cognitive overload was observed, and little to no interactions with predictors such as gender or prior knowledge were found. In conclusion, MDET show considerable potential as an effective option for integrating technology into teaching, offering learning outcomes comparable to those of successful conventional teaching, but not better.",
+  "doi": "10.1103/96gp-gqvj",
+  "url": "https://arxiv.org/abs/2603.10959",
+  "venue": "arXiv preprint",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2603.10959",
+  "id": "PAP-d3d76296f64e",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present a study of a mechanics course in such a new setting, addressing the tight curricular, material, and practical constraints inherent to it.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "Operationalization of Machine Learning with Serverless Architecture: An Industrial Operationalization of Machine Learning with Serverless Architecture: An Industrial Implementation for Harmonized System Code Prediction",
+  "authors": [
+   "Sai Vineeth Kandappareddigari",
+   "Santhoshkumar Jagadish",
+   "Gauri Verma",
+   "Ilhuicamina Contreras",
+   "Christopher Dignam",
+   "Anmol Srivastava",
+   "Benjamin Demers"
+  ],
+  "publication_date": "2026-02-19",
+  "abstract": "This paper presents a serverless MLOps framework orchestrating the complete ML lifecycle from data ingestion, training, deployment, monitoring, and retraining to using event-driven pipelines and managed services. The architecture is model-agnostic, supporting diverse inference patterns through standardized interfaces, enabling rapid adaptation without infrastructure overhead. We demonstrate practical applicability through an industrial implementation for Harmonized System (HS) code prediction, a compliance-critical task where short, unstructured product descriptions are mapped to standardized codes used by customs authorities in global trade. Frequent updates and ambiguous descriptions make classification challenging, with errors causing shipment delays and financial losses. Our solution uses a custom text embedding encoder and multiple deep learning architectures, with Text-CNN achieving 98 percent accuracy on ground truth data. Beyond accuracy, the pipeline ensures reproducibility, auditability, and SLA adherence under variable loads via auto-scaling. A key feature is automated A/B testing, enabling dynamic model selection and safe promotion in production. Cost-efficiency drives model choice; while transformers may achieve similar accuracy, their long-term operational costs are significantly higher. Deterministic classification with predictable latency and explainability is prioritized, though the architecture remains extensible to transformer variants and LLM-based inference. The paper first introduces the deep learning architectures with simulations and model comparisons, then discusses industrialization through serverless architecture, demonstrating automated retraining, prediction, and validation of HS codes. This work provides a replicable blueprint for operationalizing ML using serverless architecture, enabling enterprises to scale while optimizing performance and economics.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.17102",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.17102",
+  "id": "PAP-323e0df9b6f6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a serverless MLOps framework orchestrating the complete ML lifecycle from data ingestion, training, deployment, monitoring, and retraining to using event-driven pipelines and managed services.",
+  "methodology": [
+   "transformer",
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "Quantization Methods for Transformer-Based Models on Edge Devices",
+  "authors": [
+   "Zhixiang Zeng"
+  ],
+  "publication_date": "2026-02-18",
+  "abstract": "As the rapid development and the broad usage of Transformer-based models like ChatGPT and Gemini, and the popularity of edge devices like mobile phones, the request of deployment of Transformer-based models on edge devices is growing urgently. However, the original Transformer-based models have numerous parameters and large expense of computation and storage, which made it almost impossible for deployment on edge devices. To tackle this problem, quantization, which is an efficient and energy-saving model compression approach, eventually emerged and gradually developed into the mainstream method of compressing models on edge devices. This article reviews various state-of-the-art quantization methods, focusing on three key areas: image recognition, large language models, and image generation. We analyze their applicability, application requirements, and performance across different tasks, and compare them with typical experiments and case studies. We further identify shortcomings in existing methods in terms of accuracy preservation, model robustness, and hardware adaptability, and propose potential areas for improvement. These findings aim to contribute to a deeper understanding of on-device model quantization and provide a reference for more efficient and universal large-scale model deployment.",
+  "doi": "10.2991/978-94-6463-986-5_70",
+  "url": "https://doi.org/10.2991/978-94-6463-986-5_70",
+  "venue": "Advances in engineering research/Advances in Engineering Research",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ec6b3f8e497f",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This article reviews various state-of-the-art quantization methods, focusing on three key areas: image recognition, large language models, and image generation.",
+  "methodology": [
+   "transformer",
+   "large language model",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:14Z"
+  }
+ },
+ {
+  "title": "Evaluating the Readability, Accessibility, and Quality of Online Health Information on Opioid Use Disorder: A Comparative Analysis of Government and Non-Government Websites",
+  "authors": [
+   "Fatema Z. Ahmed",
+   "Alice M. Noblin",
+   "Kendall Courtelyou",
+   "Georgiana Tynes"
+  ],
+  "publication_date": "2026-02-12",
+  "abstract": "Background: The opioid crisis in the US remains a critical public health issue. Accessible, high-quality online health information is vital for educating the public about opioid use disorder (OUD) and available treatment options. This study aims to evaluate and compare the readability, accessibility, and quality of OUD-related information on government and non-government websites to identify areas for improvement. Methods: A total of 30 websites, 21 government-operated and 9 non-governmental, were selected through a systematic search. Readability was assessed using Gunning Fog, Simple Measure of Gobbledygook (SMOG), and Flesch Reading Ease Score (FRES) tests. Accessibility was evaluated using the WAVE tool, which checks for errors and adherence to Web Content Accessibility Guidelines (WCAG). Quality was measured using the DISCERN Instrument, a standardized tool for evaluating the quality of health information. Data were analyzed for statistical differences between government and non-government websites. Results: The average readability grade level across all websites was 14.63 and average FRES score was 31.63, indicating content requiring advanced reading skills, with no significant difference between government and non-government websites. Accessibility issues were more prevalent on non-government websites. Government websites scored significantly lower in terms of quality, with 80.95% of them rated as \"poor\" or \"very poor\" compared with 22.22% of non-government websites. The overall quality scores for both groups remained suboptimal, with an average DISCERN score of 39.52 out of 80. Conclusions: The findings highlight a critical need for improvements in the readability, accessibility, and quality of online health information on OUD. Government websites, in particular, require enhancements to ensure they meet the public's need for reliable, accessible, and comprehensible health resources.",
+  "doi": "10.63116/svxo9846",
+  "url": "https://doi.org/10.63116/svxo9846",
+  "venue": "Advances in Health Information Science and Practice",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c1794bb192ab",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to evaluate and compare the readability, accessibility, and quality of OUD-related information on government and non-government websites to identify areas for improvement.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:11Z"
+  }
+ },
+ {
+  "title": "Battery-Free and Gateway-Free Cellular IoT Water Leak Detection System",
+  "authors": [
+   "Roshan Nepal",
+   "Brandon Brown",
+   "Shishangbo Yu",
+   "Roozbeh Abbasi",
+   "Norman Zhou",
+   "George Shaker"
+  ],
+  "publication_date": "2026-01-25",
+  "abstract": "This paper presents a battery-free and gateway-free water leak detection system capable of direct communication over LTE-M (Cat-M1). The system operates solely on energy harvested through a hydroelectric mechanism driven by an electrochemical sensor, thereby removing the need for conventional batteries. To address the stringent startup and operational power demands of LTE-M transceivers, the architecture incorporates a compartmentalized sensing module and a dedicated power management subsystem, comprising a boost converter, supercapacitor based energy storage, and a hysteresis controlled load isolation circuit. This design enables autonomous, direct to cloud data transmission without reliance on local networking infrastructure. Experimental results demonstrate consistent LTE-M beacon transmissions triggered by water induced energy generation, underscoring the system's potential for sustainable, maintenance free, and globally scalable IoT leak detection applications in smart infrastructure.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.17656",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.17656",
+  "id": "PAP-62ae12409a05",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a battery-free and gateway-free water leak detection system capable of direct communication over LTE-M (Cat-M1).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Konflux: Optimized Function Fusion for Serverless Applications",
+  "authors": [
+   "Niklas Kowallik",
+   "Trever Schirmer",
+   "David Bermbach"
+  ],
+  "publication_date": "2026-01-16",
+  "abstract": "Function-as-a-Service (FaaS) has become a central paradigm in serverless cloud computing, yet optimizing FaaS deployments remains challenging. Using function fusion, multiple functions can be combined into a single deployment unit, which can be used to reduce cost and latency of complex serverless applications comprising multiple functions. Even in small-scale applications, the number of possible fusion configurations is vast, making brute-force benchmarking in production both cost- and time-prohibitive. In this paper, we present a system that can analyze every possible fusion setup of complex applications. By emulating the FaaS platform, our system enables local experimentation, eliminating the need to reconfigure the live platform and significantly reducing associated cost and time. We evaluate all fusion configurations across a number of example FaaS applications and resource limits. Our results reveal that, when analyzing cost and latency trade-offs, only a limited set of fusion configurations represent optimal solutions, which are strongly influenced by the specific pricing model in use.",
+  "doi": "10.48550/arxiv.2601.11156",
+  "url": "https://arxiv.org/abs/2601.11156",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2601.11156",
+  "id": "PAP-c54647a3bc8c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we present a system that can analyze every possible fusion setup of complex applications.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks",
+  "authors": [
+   "Qusai Khaled",
+   "Pasquale De Marinis",
+   "Moez Louati",
+   "David Ferras",
+   "Laura Genga",
+   "Uzay Kaymak"
+  ],
+  "publication_date": "2026-01-06",
+  "abstract": "Timely leak detection in water distribution networks is critical for conserving resources and maintaining operational efficiency. Although Graph Neural Networks (GNNs) excel at capturing spatial-temporal dependencies in sensor data, their black-box nature and the limited work on graph-based explainable models for water networks hinder practical adoption. We propose an explainable GNN framework that integrates mutual information to identify critical network regions and fuzzy logic to provide clear, rule-based explanations for node classification tasks. After benchmarking several GNN architectures, we selected the generalized graph convolution network (GENConv) for its superior performance and developed a fuzzy-enhanced variant that offers intuitive explanations for classified leak locations. Our fuzzy graph neural network (FGENConv) achieved Graph F1 scores of 0.889 for detection and 0.814 for localization, slightly below the crisp GENConv 0.938 and 0.858, respectively. Yet it compensates by providing spatially localized, fuzzy rule-based explanations. By striking the right balance between precision and explainability, the proposed fuzzy network could enable hydraulic engineers to validate predicted leak locations, conserve human resources, and optimize maintenance strategies. The code is available at github.com/pasqualedem/GNNLeakDetection.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.03062",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.03062",
+  "id": "PAP-6e289493df05",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose an explainable GNN framework that integrates mutual information to identify critical network regions and fuzzy logic to provide clear, rule-based explanations for node classification tasks.",
+  "methodology": [
+   "graph neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Beyond Checklist Compliance: A Tale of the Accessibility-Usability Dilemma across Government and Non-Government Web Systems in Bangladesh",
+  "authors": [
+   "Sanjida Islam Era",
+   "Tanjeem Azwad Zaman",
+   "Ishika Tarin Ime",
+   "Ashequl Islam Tofa",
+   "Farzin Awsaf Zaman",
+   "A. B. M. Alim al Islam"
+  ],
+  "publication_date": "2026-01-02",
+  "abstract": "Examining whether technical accessibility measures align with users' usability experiences across web systems in Bangladesh is of utmost significance, given the country's rapidly expanding digital ecosystem. We, therefore, evaluated 207 web systems using WAVE, AChecks, and Squidler and surveyed 103 young adult users. Automated evaluation revealed mixed patterns across government and non-government sectors, with neither consistently performing better across accessibility, functionality, web practices, and performance. In contrast, participants clearly favored non-government platforms for navigation, usability, clarity, and cross-device experience. Qualitative analysis identified three barriers to practical access: system instability disrupting task completion, interaction and navigational friction, and socio-technical barriers involving information access, service continuity, and trust. These findings show that automated accessibility measures capture only part of users' experiences. Accessible web services therefore require attention beyond detectable accessibility problems to reliable task progression, understandable interaction, information access, and continuity across the broader service process.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.00592",
+  "venue": "arXiv preprint",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.00592",
+  "id": "PAP-0f013a0ec8a6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:02Z"
+  }
+ },
+ {
+  "title": "Bridging the digital divide: Digital literacy and E-government in India",
+  "authors": [
+   "E Laxminarayana"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The digital transformation in India has brought forth new opportunities concerning the inclusive governance and empowerment of citizens. However, there is a big gap in digital inclusion and literacy on a socio-economic as well as a geographical front. It is a complete research paper that investigates the complex interconnectedness between the digital literacy programs and e-government applications in dealing with the digital divide in India. This study, which uses mixed-methodological analysis to present private information with quantitative statistics in the National Sample Survey (NSS) 78th round (2020-21) and contemporary government figures, establishes the fact that, although the number of Indians using the digital space has now reached more than 751 million active users as at January 2024, significant rural-urban inequality gaps persist. The percent of computer literacy rate by persons aged 15 years and older is 24.7, and the rural regions are 18.1, as opposed to 39.6 in urban regions. More than four million people have benefited from digital literacy training schemes in the financial year 2024, but it is still inadequate to reach out to the enormous population of India. The policies of e-government powered by the Digital India program have shown much promise in enhancing service delivery and transparency. However, accessibility to technology reduces the effectiveness of these policies in underserved locations. The research isolates the key success factors, such as developed skills programmes, structural expansion through continuously improving infrastructure fundamentals like BharatNet, and flexible policy frameworks such as broader gender provisions. The main findings are that avoiding the severe loss of the problem of a digital divide is to coordinate measures and integrate efforts entailing the infrastructural development, literacy intensification, and e-governments design. The study ends with the verdict that although India has come a long way in attaining digital inclusion, there is still a need to continuously invest in rural connectivity, culture-specific digital literacy courses, and a user-friendly e-government interface to attain digital equality. The key future strategies should work to reduce the 41.5 percentage-point disparity between urban and rural computer literacy rates and also make sure that e-government services are available to the digitally excluded groups. This exam will assist in comprehending the dynamics behind digital inclusion in the context of developing economies and will give policymakers something they can act on by designing inclusive frameworks of digital governance.",
+  "doi": "10.33545/26649799.2026.v8.i1a.318",
+  "url": "https://doi.org/10.33545/26649799.2026.v8.i1a.318",
+  "venue": "International Journal of Humanities and Education Research",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4de223fdc97a",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study, which uses mixed-methodological analysis to present private information with quantitative statistics in the National Sample Survey (NSS) 78th round (2020-21) and contemporary government figures, establishes the fact that, although the number of Indians using the digital space has now reached more than 751 million active users as at January 2024, significant rural-urban inequality gaps persist.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:06Z"
+  }
+ },
+ {
+  "title": "AI Integration in Classroom: The Classroom Distraction Dilemma and Countermeasures",
+  "authors": [
+   "正奇 林"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "AI serves as an effective tool in present teaching and learning, yet its application often leads to classroom distraction by disrupting users’ attention to learning activities for smartphone addiction. It’s necessary for educators and learners to apply AI-tech and devices while avoiding classroom distraction and addiction. This study aims to explore the causes of classroom distraction and strategies to mitigate it. This study utilizes a quasi-experiment with control and experimental groups to analyze the classroom distraction among college students in AI-assisted English course. The students’ classroom distraction was quantified by Smartphone Distraction Scale (SDS). The classroom distraction of experimental group was intervened with strategies, including behavioral, technical and environmental interventions. This research found that the strategies were insignificant, but research observation and students’ feedback offered valuable clues. The distraction in classroom is mainly caused by 3 subjective and 4 objective reasons. During intervention, 6 types of withdrawal reactions appeared. Although the effect of the 3 strategies is not significant for low application frequency, they still played obvious role in motivating classroom atmosphere. The main difference between improved and declining students is self-regulation ability and learning motivation. The significant effect of the 3 intervention strategies might depend on 3 preconditions: high frequency of intervention, self-regulation ability and learning motivation.",
+  "doi": "10.12677/ae.2026.1691917",
+  "url": "https://doi.org/10.12677/ae.2026.1691917",
+  "venue": "Advances in Education",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bd8f0c7bfad7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to explore the causes of classroom distraction and strategies to mitigate it.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:20Z"
+  }
+ },
+ {
+  "title": "Smartphone Distraction and Time Management in Learning Mathematics",
+  "authors": [
+   "Cindy D. Dedicatoria",
+   "Abegail T. Gonzaga",
+   "Jovan Ian S. Manila",
+   "Jonah L. Antipuesto"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The increasing use of smartphones among students has raised concerns about their potential impact on their ability to manage time effectively, particularly in learning mathematics. This study examined the relationship between smartphone distraction and time management among first-year pre-service teachers. Specifically, it aimed to determine smartphone distraction and time management levels and assess the relationship between the two variables. Using a correlational research design, the study involved 110 respondents who answered a validated Likert-scale questionnaire. The results revealed that students demonstrated moderate smartphone distraction and time management levels. A significant positive relationship was found between the two variables, suggesting that while students may experience frequent smartphone distractions, they also make efforts to manage their time effectively. These findings underscore the importance of promoting digital self-awareness and reinforcing time management practices to support students' academic journey, particularly in mathematics learning.",
+  "doi": "10.46328/ijses.5667",
+  "url": "https://doi.org/10.46328/ijses.5667",
+  "venue": "International Journal of Studies in Education and Science",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-519a096539a9",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examined the relationship between smartphone distraction and time management among first-year pre-service teachers.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:22Z"
+  }
+ },
+ {
+  "title": "Remoe: Towards Efficient and Low-Cost MoE Inference in Serverless Computing",
+  "authors": [
+   "Wentao Liu",
+   "Yuhao Hu",
+   "Ruiting Zhou",
+   "Baochun Li",
+   "Ne Wang"
+  ],
+  "publication_date": "2025-12-21",
+  "abstract": "Mixture-of-Experts (MoE) has become a dominant architecture in large language models (LLMs) due to its ability to scale model capacity via sparse expert activation. Meanwhile, serverless computing, with its elasticity and pay-per-use billing, is well-suited for deploying MoEs with bursty workloads. However, the large number of experts in MoE models incurs high inference costs due to memory-intensive parameter caching. These costs are difficult to mitigate via simple model partitioning due to input-dependent expert activation. To address these issues, we propose Remoe, a heterogeneous MoE inference system tailored for serverless computing. Remoe assigns non-expert modules to GPUs and expert modules to CPUs, and further offloads infrequently activated experts to separate serverless functions to reduce memory overhead and enable parallel execution. We incorporate three key techniques: (1) a Similar Prompts Searching (SPS) algorithm to predict expert activation patterns based on semantic similarity of inputs; (2) a Main Model Pre-allocation (MMP) algorithm to ensure service-level objectives (SLOs) via worst-case memory estimation; and (3) a joint memory and replica optimization framework leveraging Lagrangian duality and the Longest Processing Time (LPT) algorithm. We implement Remoe on Kubernetes and evaluate it across multiple LLM benchmarks. Experimental results show that Remoe reduces inference cost by up to 57% and cold start latency by 47% compared to state-of-the-art baselines.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.18674",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.18674",
+  "id": "PAP-a93e31f2edbb",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these issues, we propose Remoe, a heterogeneous MoE inference system tailored for serverless computing.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "Quantization Blindspots: How Model Compression Breaks Backdoor Defenses",
+  "authors": [
+   "Rohan Pandey",
+   "Eric Ye"
+  ],
+  "publication_date": "2025-12-06",
+  "abstract": "Backdoor attacks embed input-dependent malicious behavior into neural networks while preserving high clean accuracy, making them a persistent threat for deployed ML systems. At the same time, real-world deployments almost never serve full-precision models: post-training quantization to INT8 or lower precision is now standard practice for reducing memory and latency. This work asks a simple question: how do existing backdoor defenses behave under standard quantization pipelines? We conduct a systematic empirical study of five representative defenses across three precision settings (FP32, INT8 dynamic, INT4 simulated) and two standard vision benchmarks using a canonical BadNet attack. We observe that INT8 quantization reduces the detection rate of all evaluated defenses to 0% while leaving attack success rates above 99%. For INT4, we find a pronounced dataset dependence: Neural Cleanse remains effective on GTSRB but fails on CIFAR-10, even though backdoors continue to survive quantization with attack success rates above 90%. Our results expose a mismatch between how defenses are commonly evaluated (on FP32 models) and how models are actually deployed (in quantized form), and they highlight quantization robustness as a necessary axis in future evaluations and designs of backdoor defenses.",
+  "doi": "10.48550/arxiv.2512.06243",
+  "url": "http://arxiv.org/abs/2512.06243",
+  "venue": "arXiv",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "2512.06243",
+  "id": "PAP-353b77346a15",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work asks a simple question: how do existing backdoor defenses behave under standard quantization pipelines?",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:12Z"
+  }
+ },
+ {
+  "title": "Digital Distraction pada Mahasiswa: Implikasi untuk Desain Pembelajaran dan Kurikulum Pendidikan Tinggi",
+  "authors": [
+   "Dariyono Dariyono",
+   "Muhammad Faizal Rizky"
+  ],
+  "publication_date": "2025-12-03",
+  "abstract": "The rapid development of digital technology has significantly impacted learning in higher education, including the rise of digital distraction among university students. This theoretical review aims to integrate various concepts, models, and empirical findings related to digital distraction based on relevant literature. The study employed a theoretical review approach by analyzing articles addressing classroom distraction frequency, self-regulation mechanisms, and the dimensions of the Smartphone Distraction Scale (SDS). The synthesis reveals that digital distraction unfolds through a multilayered cycle beginning with digital stimuli, attention shifts, increased cognitive load, and reduced self-regulation, ultimately affecting academic performance. This review proposes the conceptual model of the Digital Distraction Cycle as a theoretical contribution explaining how digital distraction occurs among students and offers practical implications to support educators in designing learning strategies and self-regulation interventions that are more adaptive to digital-era challenges..",
+  "doi": "",
+  "url": "https://ejurnal.kampusakademik.co.id/index.php/jssr/article/view/7335",
+  "venue": "JOURNAL SAINS STUDENT RESEARCH",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b1a1c93642fe",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "Machine Learning-Based Leak Detection in Urban Water Distribution Networks",
+  "authors": [
+   "Tanay Kulkarni",
+   "Ayush singh",
+   "Suchith Goud Arella"
+  ],
+  "publication_date": "2025-11-14",
+  "abstract": "Water distribution networks (WDNs) in cities are characterized by substantial losses in the operating and economic level because there is no detection of leakage, and the early identification and accurate localization are the urgent research interests. Although recent improvements in machine learning (ML) have been very promising, the existing systems are still limited to the problems of scarcity of data, sim-to-real generalization, sensor sparsity, and lack of generalization over heterogeneous networks. The old, supervised models like support vector machines and boosted trees are interpretable but they are not adaptable to the dynamic hydraulic conditions. Convolutional and recurrent neural network architecture frameworks are more sensitive to the fine details of anomalies; however, they require high-quality and large amounts of labelled data and cannot withstand topological variation. Graph neural networks take advantage of the spatial dependencies to have better localization but is computationally unstable, and they are hard to understand to operate on. Bayesian model based as well as hybrid methods add consistency to physics models as well as quantifying uncertainties but rely heavily on a precise calibration of hydraulic simulators. Moreover, the evaluation of most published work is done on synthetically written datasets, which creates issues concerning domain adaptation when issued to actual urban systems. As a remedy of these gaps, the proposed research suggests a physics-informed, uncertainty-calibrated ML system comprising of graph-aware representation learning, as well as domain adaptation techniques, trained semi-supervised on multi-modal sensing data. The purpose of the study is to (i) avoid dependence on large, labeled leak levels, (ii) improve sensitivity in different regime of demand and operation and (iii) offer interpretable and transferable detectors of different types of WDNs. The proposed framework will enhance the theoretical progress by allocating some advanced theoretical aspects into the applicability of research findings in practice and delivering a scalable, reliable, and deployable solution addressing urban water facilities.",
+  "doi": "10.1109/smart66937.2025.11389665",
+  "url": "https://doi.org/10.1109/smart66937.2025.11389665",
+  "venue": "International Conference on System Modeling & Advancement in Research Trends (SMART)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d14fcc62ea8e",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "The purpose of the study is to (i) avoid dependence on large, labeled leak levels, (ii) improve sensitivity in different regime of demand and operation and (iii) offer interpretable and transferable detectors of different types of WDNs.",
+  "methodology": [
+   "support vector machine",
+   "graph neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:16Z"
+  }
+ },
+ {
+  "title": "JobSphere: An AI-Powered Multilingual Career Copilot for Government Employment Platforms",
+  "authors": [
+   "Srihari R",
+   "Adarsha B",
+   "Mohammed Usman Hussain",
+   "Shweta Singh"
+  ],
+  "publication_date": "2025-11-11",
+  "abstract": "Users of government employment websites commonly face engagement and accessibility challenges linked to navigational complexity, a dearth of language options, and a lack of personalized support. This paper introduces JobSphere, an AI-powered career assistant that is redefining the employment platform in Punjab called PGRKAM. JobSphere employs Retrieval-Augmented Generation (RAG) architecture, and it is multilingual, available in English, Hindi and Punjabi. JobSphere technique uses 4-bit quantization, allowing the platform to deploy on consumer-grade GPUs (i.e., NVIDIA RTX 3050 4GB), making the implementation 89% cheaper than that of cloud-based systems. Key innovations include voice-enabled interaction with the assistant, automated mock tests, resume parsing with skills recognition, and embed-based job recommendation that achieves a precision@10 score of 68%. An evaluation of JobSphere's implementation reveals 94% factual accuracy, a median response time of 1.8 seconds, and a System Usability Scale score of 78.5/100, a 50% improvement compared to the baseline PGRKAM platform context. In conclusion, JobSphere effectively fills significant accessibility gaps for Punjab/Hindi-speaking users in rural locations, while also affirming the users access to trusted job content provided by government agencies.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2511.08343",
+  "venue": "arXiv preprint",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2511.08343",
+  "id": "PAP-6e6d531f8f5c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces JobSphere, an AI-powered career assistant that is redefining the employment platform in Punjab called PGRKAM.",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:02Z"
+  }
+ },
+ {
+  "title": "Enhanced Water Leak Detection with Convolutional Neural Networks and One-Class Support Vector Machine",
+  "authors": [
+   "Daniele Ugo Leonzio",
+   "Paolo Bestagini",
+   "Marco Marcon",
+   "Stefano Tubaro"
+  ],
+  "publication_date": "2025-11-10",
+  "abstract": "Water is a critical resource that must be managed efficiently. However, a substantial amount of water is lost each year due to leaks in Water Distribution Networks (WDNs). This underscores the need for reliable and effective leak detection and localization systems. In recent years, various solutions have been proposed, with data-driven approaches gaining increasing attention due to their superior performance. In this paper, we propose a new method for leak detection. The method is based on water pressure measurements acquired at a series of nodes of a WDN. Our technique is a fully data-driven solution that makes only use of the knowledge of the WDN topology, and a series of pressure data acquisitions obtained in absence of leaks. The proposed solution is based on an feature extractor and a one-class Support Vector Machines (SVM) trained on no-leak data, so that leaks are detected as anomalies. The results achieved on a simulate dataset using the Modena WDN demonstrate that the proposed solution outperforms recent methods for leak detection.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2511.11650",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2511.11650",
+  "id": "PAP-03036818cf34",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we propose a new method for leak detection.",
+  "methodology": [
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Ultralow-power standoff acoustic leak detection",
+  "authors": [
+   "Michael P. Hasselbeck"
+  ],
+  "publication_date": "2025-11-01",
+  "abstract": "An automated, standoff acoustic leak detection scheme has been designed, built, and tested. It merges the principles of glass breakage and smoke detection to alert for the presence of leaks emanating from pressurized plumbing. A simulated water leak flowing at 0.15 l/min has been reliably detected at a standoff distance of more than 10 m. The device is also effective at identifying the presence of leaks located behind surfaces such as walls, doors, floors, and ceilings. The anticipated application is as an autonomous, battery-powered, remote wireless node. All signal processing and analysis takes place on the edge with no need to stream audio data to the cloud. Sensor status is conveyed on-demand with only a few bytes of information, requiring minimal bandwidth. Power consumption is the range of 20--200 micro-Watts, depending on the amount of environmental noise and desired sensor latency. To attain optimum sensitivity and reliability, the hardware operates at acoustic frequencies well above the range of human conversations, making eavesdropping impossible. Development has been done with water escaping from pressurized plumbing, but the sensor concept can be used effectively to detect gas leaks.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2511.00348",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2511.00348",
+  "id": "PAP-aef283bc07f7",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "When Smartphones Fragment the Mind: Exploring the Links between Fragmented Smartphone Use and Anxiety among College Students through Distraction and Procrastination",
+  "authors": [
+   "Hongfa Yi",
+   "Xiaoqin Wu",
+   "Xin Liu"
+  ],
+  "publication_date": "2025-10-30",
+  "abstract": "With the widespread adoption of smartphones among college students, fragmented smartphone use has become a defining feature of their digital lives. Fragmented smartphone use may exacerbate anxiety among college students; however, existing research has yet to provide clear empirical evidence for this relationship, and studies that systematically examine its underlying mechanisms remain scarce. To address this gap, this study combined self-report questionnaires with application logs obtained through a monitoring program installed on participants’ smartphones, which continuously tracked their usage over a full week, yielding valid data from 322 Chinese college students. Using a structural equation model (SEM), we examined the relationship between fragmented smartphone use and anxiety, focusing on the mediating roles of distraction and procrastination. The results revealed that although fragmented smartphone use itself did not exert a significant direct effect on anxiety (β = -0.034, p > 0.05), distraction emerged as a significant mediator in this relationship (β = 0.054, 95% CI: 0.003–0.104, p 0.05). These findings underscore the pivotal influence of distraction, enriching our understanding of how fragmented smartphone use shapes psychological well-being. Importantly, by leveraging objective, real-time behavioral data, this study provides robust empirical evidence to advance theoretical modeling and to inform precise intervention strategies for promoting digital health among college students.",
+  "doi": "10.21203/rs.3.rs-7600425/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-7600425/v1",
+  "venue": "Research Square",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0088141b575e",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this gap, this study combined self-report questionnaires with application logs obtained through a monitoring program installed on participants’ smartphones, which continuously tracked their usage over a full week, yielding valid data from 322 Chinese college students.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:24Z"
+  }
+ },
+ {
+  "title": "A comparison between joint and dual UKF implementations for state estimation and leak localization in water distribution networks",
+  "authors": [
+   "Luis Romero-Ben",
+   "Paul Irofti",
+   "Florin Stoican",
+   "Vicenç Puig"
+  ],
+  "publication_date": "2025-10-28",
+  "abstract": "The sustainability of modern cities highly depends on efficient water distribution management, including effective pressure control and leak detection and localization. Accurate information about the network hydraulic state is therefore essential. This article presents a comparison between two data-driven state estimation methods based on the Unscented Kalman Filter (UKF), fusing pressure, demand and flow data for head and flow estimation. One approach uses a joint state vector with a single estimator, while the other uses a dual-estimator scheme. We analyse their main characteristics, discussing differences, advantages and limitations, and compare them theoretically in terms of accuracy and complexity. Finally, we show several estimation results for the L-TOWN benchmark, allowing to discuss their properties in a real implementation.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2510.24228",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.24228",
+  "id": "PAP-c373efe9200c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This article presents a comparison between two data-driven state estimation methods based on the Unscented Kalman Filter (UKF), fusing pressure, demand and flow data for head and flow estimation.",
+  "methodology": [],
+  "limitations": [
+   "We analyse their main characteristics, discussing differences, advantages and limitations, and compare them theoretically in terms of accuracy and complexity."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "Odyssey: An End-to-End System for Pareto-Optimal Serverless Query Processing",
+  "authors": [
+   "Shyam Jesalpura",
+   "Shengda Zhu",
+   "Amir Shaikhha",
+   "Antonio Barbalace",
+   "Boris Grot"
+  ],
+  "publication_date": "2025-10-28",
+  "abstract": "Running data analytics queries on serverless (FaaS) workers has been shown to be cost- and performance-efficient for a variety of real-world scenarios, including intermittent query arrival patterns, sudden load spikes and management challenges that afflict managed VM clusters. Alas, existing serverless data analytics works focus primarily on the serverless execution engine and assume the existence of a \"good\" query execution plan or rely on user guidance to construct such a plan. Meanwhile, even simple analytics queries on serverless have a huge space of possible plans, with vast differences in both performance and cost among plans. This paper introduces Odyssey, an end-to-end serverless-native data analytics pipeline that integrates a query planner, cost model and execution engine. Odyssey automatically generates and evaluates serverless query plans, utilizing state space pruning heuristics and a novel search algorithm to identify Pareto-optimal plans that balance cost and performance with low latency even for complex queries. Our evaluations demonstrate that Odyssey accurately predicts both monetary cost and latency, and consistently outperforms AWS Athena on cost and/or latency.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2510.24307",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.24307",
+  "id": "PAP-c1e51d8fcd25",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces Odyssey, an end-to-end serverless-native data analytics pipeline that integrates a query planner, cost model and execution engine.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "A Self-Determination Theory-informed Deep Work Intervention for Enhancing Focus and Flourishing of University Students",
+  "authors": [
+   "Afrin Mazid",
+   "Narendra Nath Samantaray",
+   "Sandhyarani Moirangthem",
+   "Manoj Sharma"
+  ],
+  "publication_date": "2025-10-15",
+  "abstract": "Background: Current academic landscape is highly competitive, constantly pushing students to be persistent and focused in their academic tasks. However, today’s world is filled with digital distractions, impairing focus and student engagement (SE), especially affecting those with limited self-regulation. Aim: In this context, the study aims to develop an intervention grounded in Deep Work (DW) principles, integrating components from Self-Determination Theory (SDT), and the PERMA model. Method: Using a non-concurrent, multiple baseline case series design eight participants (M=24.9 years, SD = 3.05, Male=1, Female=7) were recruited for six-session intervention. Outcome measures were the deep and effortless concentration scale (DEC), the PERMA-Profile, the basic need satisfaction on a general scale (BNS), smartphone distraction scale (SDS), and the Utrecht work engagement scale-students form-9 items. Visual analysis and interrupted time series analysis (ITSA) were done. Result: Findings revealed a statistically significant immediate effect on DW skills (b=20.30, p=.032; τu=.975 (p < 0.001), while the overall model for flourishing was significant [R2=.221, F(5, 82)= 4.659, p =.001]. Conclusion: The study, being first-of-its-kind offers initial empirical evidence to an intervention aimed at enhancing DW and flourishing, highlighting the need for a more robust design with prolonged intervention.",
+  "doi": "10.31124/advance.176052856.64834393/v1",
+  "url": "https://doi.org/10.31124/advance.176052856.64834393/v1",
+  "venue": "",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ff9b0b771a8b",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:22Z"
+  }
+ },
+ {
+  "title": "LRA-QViT: Integrating Low-Rank Approximation and Quantization for Robust and Efficient Vision Transformers",
+  "authors": [
+   "Beom Jin Kang",
+   "Namjoon Kim",
+   "Hyun Kim"
+  ],
+  "publication_date": "2025-10-06",
+  "abstract": "Recently, transformer-based models have demonstrated state-of-the-art performance across various computer vision tasks, including image classification, detection, and segmentation. However, their substantial parameter count poses significant challenges for deployment in resource-constrained environments such as edge or mobile devices. Low-rank approximation (LRA) has emerged as a promising model compression technique, effectively reducing the number of parameters in transformer models by decomposing high-dimensional weight matrices into low-rank representations. Nevertheless, matrix decomposition inherently introduces information loss, often leading to a decline in model accuracy. Furthermore, existing studies on LRA largely overlook the quantization process, which is a critical step in deploying practical vision transformer (ViT) models. To address these challenges, we propose a robust LRA framework that preserves weight information after matrix decomposition and incorporates quantization tailored to LRA characteristics. First, we introduce a reparameterizable branch-based low-rank approximation (RB-LRA) method coupled with weight reconstruction to minimize information loss during matrix decomposition. Subsequently, we enhance model accuracy by integrating RB-LRA with knowledge distillation techniques. Lastly, we present an LRA-aware quantization method designed to mitigate the large outliers generated by LRA, thereby improving the robustness of the quantized model. To validate the effectiveness of our approach, we conducted extensive experiments on the ImageNet dataset using various ViT-based models. Notably, the Swin-B model with RB-LRA achieved a 31.8% reduction in parameters and a 30.4% reduction in GFLOPs, with only a 0.03% drop in accuracy. Furthermore, incorporating the proposed LRA-aware quantization method reduced accuracy loss by an additional 0.83% compared to naive quantization.",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v267/kang25d.html",
+  "venue": "International Conference on Machine Learning",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-59cbb5628679",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these challenges, we propose a robust LRA framework that preserves weight information after matrix decomposition and incorporates quantization tailored to LRA characteristics.",
+  "methodology": [
+   "transformer",
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T06:48:14Z"
+  }
+ },
+ {
+  "title": "Factor Graph Optimization for Leak Localization in Water Distribution Networks",
+  "authors": [
+   "Paul Irofti",
+   "Luis Romero-Ben",
+   "Florin Stoican",
+   "Vicenç Puig"
+  ],
+  "publication_date": "2025-09-13",
+  "abstract": "Detecting and localizing leaks in water distribution network systems is an important topic with direct environmental, economic, and social impact. Our paper is the first to explore the use of factor graph optimization techniques for leak localization in water distribution networks, enabling us to perform sensor fusion between pressure and demand sensor readings and to estimate the network's temporal and structural state evolution across all network nodes. The methodology introduces specific water network factors and proposes a new architecture composed of two factor graphs: a leak-free state estimation factor graph and a leak localization factor graph. When a new sensor reading is obtained, unlike Kalman and other interpolation-based methods, which estimate only the current network state, factor graphs update both current and past states. Results on Modena, L-TOWN and synthetic networks show that factor graphs are much faster than nonlinear Kalman-based alternatives such as the UKF, while also providing improvements in localization compared to state-of-the-art estimation-localization approaches. Implementation and benchmarks are available at https://github.com/pirofti/FGLL.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.10982",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.10982",
+  "id": "PAP-2f0e357508d6",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "SMARTPHONE DISTRACTIONS IN VOCABULARY LEARNING AMONG UNIVERSITY STUDENTS",
+  "authors": [
+   "Aulia Agustiani",
+   "Triana Ramdha",
+   "Nurul Masyithah Rery",
+   "Sri Nurussima Awani"
+  ],
+  "publication_date": "2025-09-11",
+  "abstract": "The pervasive use of smartphones in Indonesia has significantly impacted educational practices, offering substantial benefits for vocabulary learning, such as easy access to information and interactive applications. However, these devices also present a major challenge: digital distraction. This study investigates the types and contributing factors of distractions experienced by second-semester English students at a university in Indonesia during vocabulary learning via smartphones. Data were collected through a questionnaire administered to 33 students and follow-up interviews with three selected respondents. Quantitative findings revealed that notifications or pop-up messages (75.8%), texting (72.75%), social media and entertainment applications (68.2%), and multitasking (68.15%) were the most prevalent and disruptive types of distractions. Qualitative analysis further contextualized these distractions, highlighting habitual app-switching and the allure of entertainment content as key disruptors. The factors contributing to these distractions were identified as low self-regulation (74.7%), attentional impulsiveness (69.6%), and the ease of access to social media (71.7%). Interview data underscored the role of emotional regulation, such as using entertainment apps to combat boredom or tiredness, and habitual behavior in exacerbating these distractions. The study concludes that while smartphones are powerful tools for language learning, their potential for distraction is significant and multifaceted. It recommends that students adopt better self-regulation strategies and use focus-enhancing features, while educators and institutions should integrate digital literacy training to promote more mindful and effective smartphone use in academic contexts.",
+  "doi": "",
+  "url": "https://journal.unpas.ac.id/index.php/pendas/article/view/32851",
+  "venue": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-aade430fdd72",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates the types and contributing factors of distractions experienced by second-semester English students at a university in Indonesia during vocabulary learning via smartphones.",
+  "methodology": [
+   "questionnaire",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-05T06:48:17Z"
+  }
+ },
+ {
+  "title": "Integrating Pruning with Quantization for Efficient Deep Neural Networks Compression",
+  "authors": [
+   "Sara Makenali",
+   "Babak Rokh",
+   "Ali Azarpeyvand"
+  ],
+  "publication_date": "2025-09-04",
+  "abstract": "Deep Neural Networks (DNNs) have achieved significant advances in a wide range of applications. However, their deployment on resource-constrained devices remains a challenge due to the large number of layers and parameters, which result in considerable computational and memory demands. To address this issue, pruning and quantization are two widely used compression techniques, commonly applied individually in most studies to reduce model size and enhance processing speed. Nevertheless, combining these two techniques can yield even greater compression benefits. Effectively integrating pruning and quantization to harness their complementary advantages poses a challenging task, primarily due to their potential impact on model accuracy and the complexity of jointly optimizing both processes. In this paper, we propose two approaches that integrate similarity-based filter pruning with Adaptive Power-of-Two (APoT) quantization to achieve higher compression efficiency while preserving model accuracy. In the first approach, pruning and quantization are applied simultaneously during training. In the second approach, pruning is performed first to remove less important parameters, followed by quantization of the pruned model using low-bit representations. Experimental results demonstrate that our proposed approaches achieve effective model compression with minimal accuracy degradation, making them well-suited for deployment on devices with limited computational resources.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.04244",
+  "venue": "arXiv preprint",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.04244",
+  "id": "PAP-9d25c4eafa46",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we propose two approaches that integrate similarity-based filter pruning with Adaptive Power-of-Two (APoT) quantization to achieve higher compression efficiency while preserving model accuracy.",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [
+   "However, their deployment on resource-constrained devices remains a challenge due to the large number of layers and parameters, which result in considerable computational and memory demands."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:11Z"
+  }
+ },
+ {
+  "title": "Adaptive Compression and Quantization Techniques for Robust and Scalable Generative Diffusion Networks",
+  "authors": [
+   "Marco Jensen",
+   "Wei Li",
+   "Sofia Ramirez",
+   "Ahmed El-Sayed",
+   "Priya Nair",
+   "Tobias Schmidt",
+   "Elena Petrova",
+   "Chand Aline"
+  ],
+  "publication_date": "2025-09-03",
+  "abstract": "Generative diffusion models have emerged as a paradigmshifting approach in the field of artificial intelligence, demonstrating unprecedented capabilities in synthesizing high-fidelity, diverse, and multimodal data across a range of modalities including images, audio, and text. Despite their remarkable generative performance, these models are characterized by extremely large parameter counts, high computational complexity, and significant memory demands, which pose substantial challenges for deployment in real-world, large-scale, or resource-constrained environments. To address these limitations, a growing body of research has focused on model compression and quantization techniques, aiming to reduce memory footprint, accelerate inference, and enable efficient deployment on hardware with limited precision capabilities, without sacrificing generative fidelity. This work provides a comprehensive and detailed survey of compression and quantization strategies tailored specifically for generative diffusion models in the context of big data, where billions of samples may need to be processed or synthesized efficiently. We begin by presenting the mathematical foundations of diffusion processes, including the forward and reverse stochastic processes, iterative denoising mechanisms, and the sensitivity of these models to numerical perturbations, which underpin the critical challenges in applying compression and quantization. We then introduce a systematic taxonomy of methods, encompassing pruning, post-training quantization, quantization-aware training, mixed-precision schemes, low-rank factorization, knowledge distillation, and hybrid approaches, highlighting their principles, advantages, and limitations in the context of generative diffusion. Implementation strategies and hardware-aware considerations are discussed in depth, emphasizing memory hierarchy optimization, vectorized computation, structured sparsity, and adaptive precision allocation to maximize throughput and efficiency, particularly in distributed and large-scale data environments. Evaluation metrics are analyzed extensively, ranging from traditional generative quality measures such as Fréchet Inception Distance and Kernel Inception Distance to systemlevel metrics capturing latency, memory consumption, throughput, and robustness under iterative denoising. We further explore the key challenges and open research directions, including error propagation across iterative steps, adaptive and context-aware precision strategies, hybrid compression techniques, theoretical analyses of compression limits, and the development of large-scale benchmarking frameworks for big data. Finally, we outline emerging trends and future directions, emphasizing the integration of hardware-aware architecture search, dynamic quantization, co-design of compression strategies, and rigorous evaluation frameworks, which collectively aim to unlock the full potential of generative diffusion models in scalable, efficient, and",
+  "doi": "10.36227/techrxiv.175693734.42139855/v1",
+  "url": "https://doi.org/10.36227/techrxiv.175693734.42139855/v1",
+  "venue": "TechRxiv",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ec7845428bf1",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work provides a comprehensive and detailed survey of compression and quantization strategies tailored specifically for generative diffusion models in the context of big data, where billions of samples may need to be processed or synthesized efficiently.",
+  "methodology": [
+   "quantization",
+   "knowledge distillation",
+   "survey"
+  ],
+  "limitations": [
+   "To address these limitations, a growing body of research has focused on model compression and quantization techniques, aiming to reduce memory footprint, accelerate inference, and enable efficient deployment on hardware with limited precision capabilities, without sacrificing generative fidelity.",
+   "We then introduce a systematic taxonomy of methods, encompassing pruning, post-training quantization, quantization-aware training, mixed-precision schemes, low-rank factorization, knowledge distillation, and hybrid approaches, highlighting their principles, advantages, and limitations in the context of generative diffusion."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:12Z"
+  }
+ },
+ {
+  "title": "Evaluating accessibility of e-health websites in Indonesia: Bridging the digital divide for people with disabilities",
+  "authors": [
+   "Hanny Hafiar",
+   "Yuliani Dewi Risanti",
+   "Frila Nurfadila",
+   "Eny Ratnasari",
+   "Adzkia Kirana Dipa",
+   "Riki Nasrullah",
+   "Abdul Qayoum Safi"
+  ],
+  "publication_date": "2025-09-01",
+  "abstract": "BACKGROUND: This research evaluates the accessibility of eHealth websites in Indonesia, a country with a population of 213 million internet users and nearly 23 million people with disabilities. This study examines the usability of e-health websites in Indonesia, where there has been a significant gap in complying with global accessibility standards. MATERIALS AND METHODS: This study is an applied study that evaluated eHealth websites accessibility in Indonesia or called Website Accessibility Conformity Evaluation Methodology (WCAG-EM). The evaluation scale consists of 4 main components. This study population included 16 e-health websites in Indonesia. This research used 3 accessibility evaluation tools, TAW, aXe, and Accessibility Checker. RESULTS: Several websites have an excellent example of robust compliance, providing an accessible digital experience. There was, however, a series of accessibility violations on another website that did not promote the inclusion of users with impairments. The Homecare24 website exhibits excellent compliance, ensuring a smooth user experience, including those with disabilities. In contrast, it turns out that websites such as \"Pro Sehat\" and \"Aido Health\" show several crucial errors, thus creating obstacles for users with disabilities. CONCLUSIONS: This research suggests the need for ongoing accessibility audits, namely by combining automated tools and manual evaluations to identify complex problems more effectively. In addition, researchers also advise policymakers and website developers to study and implement more comprehensive accessibility, it is also important to provide training and raise awareness about website accessibility for all stakeholders in the e-health sector. There will also be ongoing monitoring to maintain inclusive access to health information and services for all users, especially people with disabilities in Indonesia.",
+  "doi": "10.4103/jehp.jehp_1572_24",
+  "url": "https://doi.org/10.4103/jehp.jehp_1572_24",
+  "venue": "Journal of Education and Health Promotion",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d002e8a0ad3a",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "BACKGROUND: This research evaluates the accessibility of eHealth websites in Indonesia, a country with a population of 213 million internet users and nearly 23 million people with disabilities.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:10Z"
+  }
+ },
+ {
+  "title": "Serverless Architectures: Redefining Scalability and Cost Optimization in Cloud Computing",
+  "authors": [
+   "Sudhir Saxena"
+  ],
+  "publication_date": "2025-08-20",
+  "abstract": "Serverless computing, especially the FaaS, has disrupted the development of cloud-native applications by fundamentally changing the way organizations build their infrastructure and deploy their applications. This is an architectural paradigm that abstracts away the issue of provisioning servers and, as such, enables the developers to simply think about business-related logic with cloud providers taking care of the underlying execution environment. The article will look at the evolution path of cloud computing using Infrastructure as a Service, Containerization, and the serverless models. It will look at the major components that make up standard serverless models, comprising event triggers, execution environments, handler functions, and backend cloud services. Examples of strategic benefits that are discussed and factored in alongside the technical concerns are automatic scaling, cost efficiency on a granular level based on actual consumption, and the reduction in operation complexity. The article will also deal with new trends defining the current state of serverless environments, such as artificial intelligence as an element of workload prediction, stateful function paradigm, multi-cloud deployment strategies, specialized workload hardware acceleration, and sustainability. Exploring the real implementations and up-to-date studies, this article will thoroughly describe how serverless architectures can bring elastic computing at a low cost, with the considerations of benefiting implementations in a variety of application landscapes.",
+  "doi": "10.52783/jisem.v10i58s.12642",
+  "url": "https://doi.org/10.52783/jisem.v10i58s.12642",
+  "venue": "Journal of Information Systems Engineering & Management",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8f8996a92973",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "Exploring the real implementations and up-to-date studies, this article will thoroughly describe how serverless architectures can bring elastic computing at a low cost, with the considerations of benefiting implementations in a variety of application landscapes.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:26Z"
+  }
+ },
+ {
+  "title": "RampNet: A Two-Stage Pipeline for Bootstrapping Curb Ramp Detection in Streetscape Images from Open Government Metadata",
+  "authors": [
+   "John S. O'Meara",
+   "Jared Hwang",
+   "Zeyu Wang",
+   "Michael Saugstad",
+   "Jon E. Froehlich"
+  ],
+  "publication_date": "2025-08-13",
+  "abstract": "Curb ramps are critical for urban accessibility, but robustly detecting them in images remains an open problem due to the lack of large-scale, high-quality datasets. While prior work has attempted to improve data availability with crowdsourced or manually labeled data, these efforts often fall short in either quality or scale. In this paper, we introduce and evaluate a two-stage pipeline called RampNet to scale curb ramp detection datasets and improve model performance. In Stage 1, we generate a dataset of more than 210,000 annotated Google Street View (GSV) panoramas by auto-translating government-provided curb ramp location data to pixel coordinates in panoramic images. In Stage 2, we train a curb ramp detection model (modified ConvNeXt V2) from the generated dataset, achieving state-of-the-art performance. To evaluate both stages of our pipeline, we compare to manually labeled panoramas. Our generated dataset achieves 94.0% precision and 92.5% recall, and our detection model reaches 0.9236 AP -- far exceeding prior work. Our work contributes the first large-scale, high-quality curb ramp detection dataset, benchmark, and model.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.09415",
+  "venue": "arXiv preprint",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.09415",
+  "id": "PAP-4e396cef834c",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we introduce and evaluate a two-stage pipeline called RampNet to scale curb ramp detection datasets and improve model performance.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:02Z"
+  }
+ },
+ {
+  "title": "λ-trim: Optimizing Function Initialization in Serverless Applications With Cost-driven Debloating",
+  "authors": [
+   "Xuting Liu",
+   "Spyros Pavlatos",
+   "Yuhao Liu",
+   "Vincent Liu"
+  ],
+  "publication_date": "2025-08-06",
+  "abstract": "In this paper, we focus on an often-overlooked component of serverless application cold starts: monetary costs and Function Initialization. Traditionally considered the user's responsibility, Function Initialization is billable and accounts for more than 50% of the monetary cost associated with cold starts in real-world machine-learning applications. We introduce λ-trim a system that optimizes Python serverless applications by eliminating redundant code while maintaining correctness. To maximize cost savings, λ-trim leverages the typical serverless pricing model to prioritize modules that significantly impact latency and memory usage. λ-trim features an automated pipeline comprising a static analyzer, a profiler specialized for the serverless pricing model, and a debloater. The optimized application can be directly deployed on serverless platforms, leading to substantial reductions in both latency and cost for cold starts.",
+  "doi": "10.1145/3676642.3736129",
+  "url": "https://doi.org/10.1145/3676642.3736129",
+  "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-80b507fdd268",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we focus on an often-overlooked component of serverless application cold starts: monetary costs and Function Initialization.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:27Z"
+  }
+ },
+ {
+  "title": "Exploring Layer-wise Information Effectiveness for Post-Training Quantization in Small Language Models",
+  "authors": [
+   "He Xiao",
+   "Qingyao Yang",
+   "Dirui Xie",
+   "Wendong Xu",
+   "Zunhai Su",
+   "Runming yang",
+   "Wenyong Zhou",
+   "Haobo Liu",
+   "Zhengwu Liu",
+   "Ngai Wong"
+  ],
+  "publication_date": "2025-08-05",
+  "abstract": "Large language models with billions of parameters are often over-provisioned: many layers contribute little unique information yet dominate the memory and energy footprint during inference. We present LieQ Layer-wise information effectiveness Quantization, a hardware-native, metric-driven post-training quantization framework that addresses the critical challenge of maintaining accuracy in sub-8B models, model parameters less than 8B, under extreme low-bit compression. LieQ keeps uniform bit-width within each layer while mixing precision across layers, preserving standard multiplication kernels and avoiding irregular memory access, codebooks, or irregular formats at inference time. Our method uncovers a strong correlation between layer-wise functional saliency and representational compactness, revealing that layers with higher training-induced energy concentration are functionally irreplaceable. Leveraging this insight, we propose a purely geometry-driven sensitivity proxy that enables automatic bit-width allocation under a target average-bit budget without expensive gradient updates or inference-based perplexity probing. At sub 2-bit, LieQ consistently reduces the large accuracy gap typically observed for naive 2-bit baselines on Qwen3 and LLaMA3.x families, while retaining standard-kernel efficiency. These properties make LieQ a practical path toward deploying small language models on resource-constrained edge devices. Code will available here: https://github.com/HeXiao-55/LieQ-official.git.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.03332",
+  "venue": "arXiv preprint",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.03332",
+  "id": "PAP-98b53d77d260",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "We present LieQ Layer-wise information effectiveness Quantization, a hardware-native, metric-driven post-training quantization framework that addresses the critical challenge of maintaining accuracy in sub-8B models, model parameters less than 8B, under extreme low-bit compression.",
+  "methodology": [
+   "large language model",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:11Z"
+  }
+ },
+ {
+  "title": "Efficient Inference of Large Language Models through Model Compression",
+  "authors": [
+   "James Whitmore",
+   "Clara Hastings",
+   "Amir Patel",
+   "Stephany Brody"
+  ],
+  "publication_date": "2025-08-05",
+  "abstract": "The increasing scale and complexity of large language models (LLMs) have revolutionized natural language processing (NLP), driving remarkable progress in a wide range of tasks such as machine translation, text summarization, sentiment analysis, and conversational AI. However, these performance gains have come at a substantial cost: modern LLMs often require billions of parameters, resulting in excessive computational demands, extensive memory footprints, and increased energy consumption. Such challenges significantly hinder the deployment of these models in resource-constrained environments, including mobile devices, edge platforms, and cost-sensitive cloud infrastructure. Consequently, model compression techniques have emerged as a vital solution for enhancing inference efficiency, reducing resource consumption, and accelerating model deployment without compromising task performance. This survey provides a comprehensive and structured overview of model compression techniques specifically designed to improve the efficiency of large language models. We categorize existing approaches into five major paradigms: \\textit{pruning}, \\textit{quantization}, \\textit{knowledge distillation}, \\textit{low-rank approximation}, and \\textit{neural architecture search (NAS)}. For each category, we examine the underlying theoretical principles, highlight state-of-the-art methods, and discuss their practical implementations. We further analyze the trade-offs between compression ratios, inference speed, and model accuracy, shedding light on the suitability of different approaches for various real-world scenarios. In addition to covering core compression techniques, this survey explores evaluation metrics that extend beyond traditional accuracy measures. We discuss latency, throughput, memory efficiency, and energy consumption as crucial performance indicators for compressed models. Furthermore, we examine deployment strategies that integrate compressed models into diverse environments, including cloud-based services, edge devices, and on-premises infrastructure. We outline best practices for efficient serving frameworks, scalable resource management, and hardware-aware optimization techniques to maximize the benefits of compressed models in production systems. Despite significant advancements, the field of model compression faces persistent challenges. Aggressive compression can lead to catastrophic performance degradation, loss of generalization capabilities, and increased vulnerability to adversarial attacks. Furthermore, compressed models may unintentionally amplify biases present in the original models, posing ethical concerns in sensitive applications such as healthcare, finance, and legal decision-making. Additionally, deploying compressed models across heterogeneous hardware platforms presents new challenges in optimizing performance while maintaining compatibility. To address these challenges, we identify promising research directions aimed at improving mode",
+  "doi": "10.20944/preprints202508.0192.v1",
+  "url": "https://doi.org/10.20944/preprints202508.0192.v1",
+  "venue": "Preprints.org",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-02d2a67a9241",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "For each category, we examine the underlying theoretical principles, highlight state-of-the-art methods, and discuss their practical implementations.",
+  "methodology": [
+   "large language model",
+   "quantization",
+   "knowledge distillation",
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ },
+ {
+  "title": "A review of state-of-the-art techniques for large language model compression",
+  "authors": [
+   "Pierre V. Dantas",
+   "Lucas Carvalho Cordeiro",
+   "S. S. Waldir"
+  ],
+  "publication_date": "2025-08-01",
+  "abstract": "The rapid advancement of large language models (LLMs) has driven significant progress in natural language processing (NLP) and related domains. However, their deployment remains constrained by challenges related to computation, memory, and energy efficiency—particularly in real-world applications. This work presents a comprehensive review of state-of-the-art compression techniques, including pruning, quantization, knowledge distillation, and neural architecture search (NAS), which collectively aim to reduce model size, enhance inference speed, and lower energy consumption while maintaining performance. A robust evaluation framework is introduced, incorporating traditional metrics, such as accuracy and perplexity (PPL), alongside advanced criteria including latency-accuracy trade-offs, parameter efficiency, multi-objective Pareto optimization, and fairness considerations. This study further highlights trends and challenges, such as fairness-aware compression, robustness against adversarial attacks, and hardware-specific optimizations. Additionally, NAS-driven strategies are explored as a means to design task-aware, hardware-adaptive architectures that enhance LLM compression efficiency. Hybrid and adaptive methods are also examined to dynamically optimize computational efficiency across diverse deployment scenarios. This work not only synthesizes recent advancements and identifies open problems but also proposes a structured research roadmap to guide the development of efficient, scalable, and equitable LLMs. By bridging the gap between compression research and real-world deployment, this study offers actionable insights for optimizing LLMs across a range of environments, including mobile devices and large-scale cloud infrastructures.",
+  "doi": "10.1007/s40747-025-02019-z",
+  "url": "https://doi.org/10.1007/s40747-025-02019-z",
+  "venue": "Complex & Intelligent Systems",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f78c68bfd515",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents a comprehensive review of state-of-the-art compression techniques, including pruning, quantization, knowledge distillation, and neural architecture search (NAS), which collectively aim to reduce model size, enhance inference speed, and lower energy consumption while maintaining performance.",
+  "methodology": [
+   "large language model",
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:13Z"
+  }
+ },
+ {
+  "title": "Towards Long-Range, Battery-less Water Leak Detection: A LoRa-Based Approach",
+  "authors": [
+   "Roshan Nepal",
+   "Roozbeh Abbasi",
+   "Brandon Brown",
+   "Adunni Oginni",
+   "Norman Zhou",
+   "George Shaker"
+  ],
+  "publication_date": "2025-07-04",
+  "abstract": "This paper presents a battery-less, self-powered water leak detection system that utilizes LoRa communication for long-range, real-time monitoring. The system harvests hydroelectric energy through a layered stack of conductive nanomaterials and metals, achieving a peak short-circuit current of over 500 mA and 1.65 V open-circuit voltage upon exposure to water. To address LoRa's higher power demands, an energy management subsystem -- comprising a DC-DC boost converter and a 100 mF supercapacitor -- ensures stable power delivery for the LLCC68 LoRa module. Experimental results demonstrate the system's ability to detect leaks as shallow as 0.5 mm, activate within 50 seconds across varying water depths, and transmit data reliably over LoRaWAN. This solution eliminates battery dependency, offering a scalable, maintenance-free approach for industrial, commercial, and residential applications, while advancing sustainable IoT infrastructure.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.03649",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.03649",
+  "id": "PAP-5b335f1e4bfd",
+  "first_seen": "2026-12-05",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a battery-less, self-powered water leak detection system that utilizes LoRa communication for long-range, real-time monitoring.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-05T06:48:15Z"
+  }
+ }
+]
