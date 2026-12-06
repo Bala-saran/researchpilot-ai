@@ -7,6 +7,8 @@ import argparse, json, re, shutil, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from agents import storage
+from agents.finder import build_ideas
 from agents.common import CODE_ROOT, read_json, repo_root, write_json, write_text
 from agents.relevance import relevance
 from generate_report import write_pdf
@@ -106,6 +108,14 @@ def build(out: Path):
     write_json(out / "data/topics/topics.json", read_json(root / "data/topics/topics.json", []))
     for name in ("domains.json", "validation_notes.json"):
         write_json(out / "data" / name, read_json(root / "data" / name, [] if name == "domains.json" else {}))
+
+    ideas = build_ideas(root)
+    storage.validate_records("idea", ideas)  # an invalid idea stops the deployment
+    known = {p["id"] for f in (out / "data/papers/archive").glob("*.json") for p in read_json(f, [])}
+    missing = [r["id"] for i in ideas for r in i["references"] if r["id"] not in known]
+    if missing:
+        raise ValueError(f"idea references unknown papers: {missing[:3]}")
+    write_json(out / "data/ideas/ideas.json", ideas)
 
     days = {}
     for r in read_json(root / "data/metadata/runs.json", []):

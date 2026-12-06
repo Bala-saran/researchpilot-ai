@@ -1,0 +1,639 @@
+{
+ "crop-advisory": {
+  "domains": [
+   "Agriculture Technology",
+   "Computer Vision",
+   "Deep Learning",
+   "Artificial Intelligence"
+  ],
+  "difficulty": "Advanced",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "AI/ML Model",
+   "Social Impact Project",
+   "Application Development"
+  ],
+  "skills": [
+   "Python",
+   "Deep Learning",
+   "Computer Vision"
+  ],
+  "individual_ok": false,
+  "featured": true,
+  "added": "2026-12-06",
+  "why": "Late disease identification can cost a farmer part of a season's income.",
+  "different": "It refuses unclear images and hands them to a person, and is tested on field photos instead of only clean datasets.",
+  "database": [],
+  "dataset_links": [
+   {
+    "name": "PlantDoc (field-style leaf images)",
+    "url": "https://github.com/pratikkayal/PlantDoc-Dataset"
+   }
+  ]
+ },
+ "indic-learning": {
+  "domains": [
+   "Education Technology",
+   "Natural Language Processing",
+   "Machine Learning"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "AI/ML Model",
+   "Social Impact Project",
+   "Application Development"
+  ],
+  "skills": [
+   "Python",
+   "NLP",
+   "Machine Learning",
+   "React"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Students read better with material matched to their level in their own language.",
+  "different": "Targets one Indian language with teacher-approved grading.",
+  "database": [
+   "texts",
+   "teacher_ratings",
+   "reading_sessions"
+  ],
+  "dataset_links": []
+ },
+ "sign-access": {
+  "domains": [
+   "Accessibility Technology",
+   "Computer Vision",
+   "Deep Learning"
+  ],
+  "difficulty": "Advanced",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "AI/ML Model",
+   "Social Impact Project",
+   "Research-Based Project"
+  ],
+  "skills": [
+   "Python",
+   "Deep Learning",
+   "Computer Vision"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Deaf people often cannot communicate at counters without an interpreter.",
+  "different": "A small vocabulary co-designed with deaf users, tested on signers not seen in training.",
+  "database": [],
+  "dataset_links": [
+   {
+    "name": "INCLUDE Indian Sign Language dataset",
+    "url": "https://zenodo.org/records/4010759"
+   }
+  ]
+ },
+ "phishing": {
+  "domains": [
+   "Cybersecurity",
+   "Natural Language Processing",
+   "Machine Learning"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "AI/ML Model",
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "Machine Learning",
+   "NLP",
+   "Java"
+  ],
+  "individual_ok": true,
+  "featured": true,
+  "added": "2026-12-06",
+  "why": "Fraud messages target people who are new to digital payments.",
+  "different": "Explains the warning signs and checks text on the device, including code-mixed messages.",
+  "database": [
+   "user_reports"
+  ],
+  "dataset_links": [
+   {
+    "name": "UCI SMS Spam Collection (English)",
+    "url": "https://archive.ics.uci.edu/dataset/228/"
+   }
+  ]
+ },
+ "transit": {
+  "domains": [
+   "Data Science",
+   "Machine Learning"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "Data Analytics",
+   "Full-Stack Application",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "SQL",
+   "React",
+   "APIs",
+   "Machine Learning"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Unpredictable waiting affects students and workers every day.",
+  "different": "Shows an arrival range with its uncertainty from sparse rider reports.",
+  "database": [
+   "routes",
+   "stops",
+   "trip_reports"
+  ],
+  "dataset_links": []
+ },
+ "msme-inventory": {
+  "domains": [
+   "Software Engineering",
+   "Cloud Computing",
+   "Data Science"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Full-Stack Application",
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "React",
+   "SQL",
+   "Cloud",
+   "APIs"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Stock-outs and expired goods directly reduce a small shop's earnings.",
+  "different": "Works without a connection and uses reorder rules the owner can understand.",
+  "database": [
+   "products",
+   "stock_batches",
+   "sales",
+   "reorder_rules"
+  ],
+  "dataset_links": []
+ },
+ "air-quality": {
+  "domains": [
+   "IoT",
+   "Machine Learning",
+   "Data Science"
+  ],
+  "difficulty": "Advanced",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Moderate Budget",
+  "categories": [
+   "Research-Based Project",
+   "Data Analytics",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "Machine Learning"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "People cannot act on pollution they cannot measure near home or school.",
+  "different": "Marks readings as unreliable outside calibrated conditions.",
+  "database": [
+   "sensors",
+   "readings",
+   "calibrations"
+  ],
+  "dataset_links": [
+   {
+    "name": "Real time Air Quality Index (data.gov.in)",
+    "url": "https://data.gov.in/catalog/real-time-air-quality-index"
+   }
+  ]
+ },
+ "grievance": {
+  "domains": [
+   "Natural Language Processing",
+   "Artificial Intelligence",
+   "Software Engineering"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "AI/ML Model",
+   "Full-Stack Application",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "NLP",
+   "React",
+   "APIs",
+   "SQL"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Misrouted complaints delay fixes that affect whole neighbourhoods.",
+  "different": "Groups duplicates and shows evidence while a person makes the decision.",
+  "database": [
+   "complaints",
+   "duplicate_groups",
+   "departments",
+   "decisions"
+  ],
+  "dataset_links": []
+ },
+ "road-damage": {
+  "domains": [
+   "Computer Vision",
+   "Deep Learning",
+   "Artificial Intelligence"
+  ],
+  "difficulty": "Advanced",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "AI/ML Model",
+   "Social Impact Project",
+   "Application Development"
+  ],
+  "skills": [
+   "Python",
+   "Deep Learning",
+   "Computer Vision",
+   "Java"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Unrepaired damage causes accidents, especially for two-wheelers.",
+  "different": "Blurs faces and plates on the phone and merges repeat sightings.",
+  "database": [
+   "sightings",
+   "locations",
+   "severity"
+  ],
+  "dataset_links": [
+   {
+    "name": "Road damage dataset (sekilab)",
+    "url": "https://github.com/sekilab/RoadDamageDetector"
+   }
+  ]
+ },
+ "web-a11y": {
+  "domains": [
+   "Software Engineering",
+   "Accessibility Technology"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Research-Based Project",
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "React",
+   "APIs"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "A form someone cannot complete can block access to a public service.",
+  "different": "Combines automated checks with observed task attempts on replica forms.",
+  "database": [
+   "audits",
+   "issues",
+   "sessions"
+  ],
+  "dataset_links": []
+ },
+ "deep-compress": {
+  "domains": [
+   "Deep Learning",
+   "Machine Learning",
+   "Artificial Intelligence"
+  ],
+  "difficulty": "Advanced",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Research-Based Project",
+   "AI/ML Model"
+  ],
+  "skills": [
+   "Python",
+   "Deep Learning",
+   "Machine Learning"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "A model that is fine on average can fail badly for some conditions after compression.",
+  "different": "Checks accuracy by condition and device, not only overall.",
+  "database": [],
+  "dataset_links": []
+ },
+ "water-leak": {
+  "domains": [
+   "Data Science",
+   "Machine Learning",
+   "IoT"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "Data Analytics",
+   "Research-Based Project",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "Machine Learning",
+   "SQL"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Undetected leaks waste water and money.",
+  "different": "Works from sparse readings without a sensor network.",
+  "database": [
+   "meters",
+   "readings",
+   "inspections"
+  ],
+  "dataset_links": [
+   {
+    "name": "LeakDB benchmark",
+    "url": "https://github.com/KIOS-Research/LeakDB"
+   }
+  ]
+ },
+ "focus-privacy": {
+  "domains": [
+   "Education Technology",
+   "Software Engineering"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   1,
+   3
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Research-Based Project"
+  ],
+  "skills": [
+   "Java"
+  ],
+  "individual_ok": true,
+  "featured": true,
+  "added": "2026-12-06",
+  "why": "Students want help with distraction without handing over their phone data.",
+  "different": "Usage data stays on the phone and students test what works for themselves.",
+  "database": [
+   "sessions",
+   "interventions"
+  ],
+  "dataset_links": []
+ },
+ "cloud-cost": {
+  "domains": [
+   "Cloud Computing",
+   "Software Engineering"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Research-Based Project",
+   "Data Analytics"
+  ],
+  "skills": [
+   "Python",
+   "Cloud",
+   "APIs",
+   "React"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Unexpected cloud bills can end a student project.",
+  "different": "Estimates limits before deployment and validates against measurements.",
+  "database": [
+   "designs",
+   "limits",
+   "load_profiles"
+  ],
+  "dataset_links": []
+ },
+ "rural-triage": {
+  "domains": [
+   "Healthcare Technology",
+   "Software Engineering"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "Application Development",
+   "Full-Stack Application",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "React",
+   "SQL",
+   "APIs"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Health workers need consistent referral guidance during home visits.",
+  "different": "Follows an approved protocol offline and does not diagnose.",
+  "database": [
+   "visits",
+   "protocol_rules",
+   "referrals"
+  ],
+  "dataset_links": []
+ },
+ "open-data-quality": {
+  "domains": [
+   "Data Science",
+   "Software Engineering"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   1,
+   3
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Data Analytics",
+   "Application Development"
+  ],
+  "skills": [
+   "Python",
+   "SQL"
+  ],
+  "individual_ok": true,
+  "featured": true,
+  "added": "2026-12-06",
+  "why": "Errors in public data lead to wrong conclusions.",
+  "different": "Declares its quality rules and tracks changes between releases.",
+  "database": [
+   "datasets",
+   "releases",
+   "rules",
+   "findings"
+  ],
+  "dataset_links": [
+   {
+    "name": "data.gov.in catalogue example",
+    "url": "https://data.gov.in/catalog/real-time-air-quality-index"
+   }
+  ]
+ },
+ "txn-anomaly": {
+  "domains": [
+   "FinTech",
+   "Machine Learning",
+   "Cybersecurity",
+   "Data Science"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "AI/ML Model",
+   "Data Analytics",
+   "Full-Stack Application"
+  ],
+  "skills": [
+   "Python",
+   "SQL",
+   "Machine Learning",
+   "React"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "People act on a warning only if they understand it.",
+  "different": "Pairs every alert with a plain reason and measures whether users understand it.",
+  "database": [
+   "accounts",
+   "transactions",
+   "alerts",
+   "feedback"
+  ],
+  "dataset_links": []
+ },
+ "flaky-tests": {
+  "domains": [
+   "Software Engineering"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   1,
+   3
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Research-Based Project",
+   "Data Analytics"
+  ],
+  "skills": [
+   "Java",
+   "Python",
+   "SQL"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Unreliable tests make teams ignore failures.",
+  "different": "Shows the evidence for each suspected cause at small-team scale.",
+  "database": [
+   "test_cases",
+   "runs",
+   "findings"
+  ],
+  "dataset_links": [
+   {
+    "name": "iDoFT flaky test records",
+    "url": "https://github.com/TestingResearchIllinois/idoft"
+   }
+  ]
+ }
+}

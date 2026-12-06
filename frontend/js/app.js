@@ -237,7 +237,8 @@ function monthlyPage() {
 
 async function view(route, arg) {
   const q = search.value.trim();
-  if (q && !["compare", "workspace", "item"].includes(route)) return [h("h1", {}, `Search: ${q}`), cards(applyFilters([...db.projects, ...db.gaps, ...db.papers].filter(r => matches(r, q))))];
+  if (q && !["compare", "workspace", "item", "finder", "idea", "plan"].includes(route)) return [h("h1", {}, `Search: ${q}`),
+    Finder.searchIdeas(db.ideas, q).length ? [h("h2", {}, "Project ideas"), h("div", { class: "grid" }, Finder.searchIdeas(db.ideas, q).slice(0, 6).map(ideaCard)), h("h2", {}, "Research records")] : null, cards(applyFilters([...db.projects, ...db.gaps, ...db.papers].filter(r => matches(r, q))))];
   switch (route) {
     case "research": return [h("h1", {}, "Latest research"), cards(applyFilters(db.papers), db.papers.length ? undefined : "No papers collected yet.")];
     case "gaps": return [h("h1", {}, "Research gaps"), cards(applyFilters(db.gaps), db.gaps.length ? undefined : "No research gaps identified yet."), insightsBlock()];
@@ -258,6 +259,9 @@ async function view(route, arg) {
       return [h("h1", {}, "AI-assisted paper analyses"), cards(analysed, "Detailed analyses are being prepared. Abstracts and sources are available now."),
         ...files("Literature reviews", db.meta.literature_reviews, "No literature reviews yet.")];
     }
+    case "finder": return finderPage(arg);
+    case "idea": return ideaPage(arg);
+    case "plan": return planPage(arg);
     case "compare": return comparePage();
     case "graph": return graphPage(arg);
     case "workspace": return workspacePage();
@@ -293,7 +297,7 @@ async function render() {
   const f = filters();
   document.querySelectorAll(".custom").forEach(n => n.hidden = f.range !== "custom");
   form.hidden = !(search.value.trim() || ["research", "reviews", "gaps", "projects", "domains", "references"].includes(route));
-  document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === `#/${route}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === `#/${["idea", "plan"].includes(route) ? "finder" : route}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   const needsAll = search.value.trim() || f.range || f.domain || f.status || f.order === "old" || ["item", "references", "timeline", "domains", "reviews", "compare", "graph", "workspace"].includes(route);
   if (needsAll && !db.complete) { main.replaceChildren(skeleton()); await Data.loadHistory(db); showStatus(); }
   const nodes = await view(route, arg);

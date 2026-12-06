@@ -25,6 +25,8 @@ def main() -> int:
         from agents.ai.analysis import load_analyses
         storage.validate_records("analysis", load_analyses())
         storage.validate_records("usage", read_json(root / "data/usage/usage.json", []))
+        from agents.finder import build_ideas
+        storage.validate_records("idea", build_ideas(root))
         key = os.environ.get("GEMINI_API_KEY", "")
         for folder in ("data", "reports", "literature-reviews", "references"):
             for path in (root / folder).rglob("*"):

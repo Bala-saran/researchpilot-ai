@@ -57,3 +57,11 @@ body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:34px;z-inde
 nav{bottom:34px;padding-bottom:16px}
 @media (max-width:900px){.menu-open .actions{bottom:44px}}
 @media print{body::after{display:none}}
+/* Project Finder */
+.finder-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:0 0 14px}.finder-bar label,.guide label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted);min-width:0}
+.finder-bar input[type=search]{min-width:220px}.actions-row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.cta{display:inline-block;padding:7px 14px;border-radius:8px;border:1px solid var(--accent);text-decoration:none}.cta.primary{background:var(--accent);color:var(--card)}
+.guide{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+fieldset{border:1px solid var(--line);border-radius:10px;display:flex;flex-wrap:wrap;gap:6px 14px;grid-column:1/-1}fieldset label{flex-direction:row;align-items:center;gap:5px}
+.plan textarea{min-height:110px}.plan h2{margin-top:18px}.print-only{display:none;white-space:pre-wrap}
+@media print{.plan textarea,.actions-row{display:none}.print-only{display:block}}

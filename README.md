@@ -151,3 +151,16 @@ Thresholds are in `config/scoring.json`.
 Add problem areas in `config/topics.json` (query, required term groups, blueprint) and aspects in `config/aspects.json`. Without AI there is one blueprint proposal per problem area (16 shipped) and at most two per day. With AI there can be one more per area, at most one per run. Website domains are listed in `data/domains.json`; the saved workspace stays in each visitor's browser.
 
 See [TESTING.md](TESTING.md) for what was tested and the known limitations.
+
+## Project Finder
+
+Pages: `#/finder` (landing), `#/finder/browse`, `#/finder/guide`, `#/idea/<id>`, `#/plan/<id>`.
+
+- `config/ideas.json`: student metadata for each problem area in `config/topics.json` (same keys). Add an idea by adding both entries.
+- `agents/finder.py`: attaches collected papers, quoted limitations and gaps when the site is built. It makes no AI requests; it reuses stored analyses and falls back to rule-extracted quotes.
+- `schemas/idea.schema.json`: checked by `validate_data.py` and the build. A reference to an unknown paper stops the build.
+- `data/ideas/ideas.json` exists only in the built site, so it is never committed or stale.
+
+Novelty labels are rule-based: **Limited evidence** (fewer than 3 related papers), **Potential research opportunity** (a gap backed by quoted limitations, or quotes from at least 2 papers), **Existing work found** (8 or more related papers or a crowded gap), otherwise **Needs further investigation**. Every idea shows "Human validation required" until you add a note, keyed by idea id, in `data/validation_notes.json`.
+
+Verify dataset links and licences periodically.
