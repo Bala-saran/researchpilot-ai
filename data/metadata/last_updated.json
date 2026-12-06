@@ -15,8 +15,12 @@
   "reports/daily/2026-12-05-run3.md",
   "reports/daily/2026-12-05-run2.md"
  ],
- "weekly_reports": [],
- "weekly_pdfs": [],
+ "weekly_reports": [
+  "reports/weekly/2026-12-07-weekly.md"
+ ],
+ "weekly_pdfs": [
+  "reports/weekly/2026-12-07-weekly.pdf"
+ ],
  "literature_reviews": [
   "literature-reviews/2026-12-06-transit.md",
   "literature-reviews/2026-12-06-sign-access.md",
