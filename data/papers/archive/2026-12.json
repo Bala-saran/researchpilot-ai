@@ -1,5 +1,527 @@
 [
  {
+  "title": "Artificial Intelligent Public Bus Arrivals for Smart Cities: A Survey",
+  "authors": [
+   "Song-Kyoo Kim",
+   "Yingtong Chen"
+  ],
+  "publication_date": "2026-11-17",
+  "abstract": "This article aims at exploring the applications of smart bus systems and gives an overview of the main terms related to public transportation systems in smart cities and introduces several relevant technologies. The study explores the application of machine learning and related technologies to enhance bus arrival predictions within smart city frameworks by reviewing 120 papers selected from IEEE Xplore, Google Scholar, and arXiv. Key findings categorize research into four areas revealing a balanced distribution as depicted. The survey traces the evolution from early GPS-based methods to integrated data-driven approaches, highlighting improvements in prediction accuracy, urban efficiency, and passenger experience, while noting challenges. Statistical analysis of publication trends from 2002 to 2025, with a peak of 16 papers in 2017, underscores growing interest, offering a valuable reference for advancing intelligent transportation systems. By studying and analyzing the latest situations of smart bus arrivals, the article summarizes the findings based on different applied technologies and presents several key points. Additional, this study discusses four main research topics related to smart bus arrivals and shows the potential value of smart bus arrival systems in smart cities. Through a systematic review of academic papers on smart bus arrivals, it provides a deeper understanding of the basic concepts and processes of these systems. It is expected that this review will serve as a useful reference for future research in the fields of smart buses and smart cities.",
+  "doi": "10.1145/3859870",
+  "url": "https://doi.org/10.1145/3859870",
+  "venue": "ACM Computing Surveys",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bd391d756370",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "This article aims at exploring the applications of smart bus systems and gives an overview of the main terms related to public transportation systems in smart cities and introduces several relevant technologies.",
+  "methodology": [
+   "survey",
+   "systematic review"
+  ],
+  "limitations": [
+   "It is expected that this review will serve as a useful reference for future research in the fields of smart buses and smart cities."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:52Z"
+  }
+ },
+ {
+  "title": "CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection",
+  "authors": [
+   "Zhiquan Liu",
+   "Haolin Gao",
+   "Bo Wu",
+   "Jingjing Guo",
+   "Heng Sun",
+   "Jianfeng Ma"
+  ],
+  "publication_date": "2026-11-05",
+  "abstract": "The Controller Area Network (CAN) bus lacks built-in security mechanisms, making real-time intrusion detection necessary. However, resource and latency constraints limit vehicle-side intrusion detection systems (IDSs) to lightweight models, whose detection performance and generalization can degrade under non-independent and identically distributed (non-IID) data. Meanwhile, uploading original CAN messages to the cloud for more powerful model inference risks exposing sensitive vehicle information. We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection. Each vehicle first performs local inference, and a privacy-aware generator then produces proxies from the original CAN messages for cloud-side teacher inference to protect data privacy. The vehicle uses the teacher prediction only when the response arrives within a prescribed latency bound and otherwise retains the local prediction; all returned teacher logits are converted into soft targets for periodic knowledge distillation. On non-IID partitions of the ROAD dataset and the HCRL Car-Hacking dataset, knowledge distillation yields maximum relative Macro F1 improvements of 25.01% and 20.79%, respectively. Teacher predictions also improve detection accuracy for CAN messages near the local decision boundary by 38.71-42.00 percentage points.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.07853",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.07853",
+  "id": "PAP-d023db2938d4",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection.",
+  "methodology": [
+   "large language model",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
+  "authors": [
+   "Seema Rawat",
+   "Alyona Abaidullina",
+   "Dilnaz Alimbayeva",
+   "Deepak Kumar",
+   "Praveen Kumar"
+  ],
+  "publication_date": "2026-09-22",
+  "abstract": "Introduction Bus bunching is a major challenge in urban public transportation because it reduces operational efficiency and increases passenger waiting times. Although transit agencies increasingly use real-time passenger information (RTPI) systems, existing predictive approaches often face limitations caused by sparse historical GPS data, particularly when data are collected at long polling intervals such as 10 minutes. In addition, conventional reactive control strategies frequently depend on a central dispatcher. This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs). Methods The proposed framework uses Metropolitan Transportation Authority (MTA) Service Interface for Real-time Information (SIRI) data and introduces a forward-looking target-imputation mechanism to address data sparsity while retaining more than 90% of the original telemetry. A long short-term memory (LSTM) neural network with categorical route embeddings was developed to simultaneously predict estimated times of arrival (ETAs) at stops across New York City’s 20 highest-frequency bus routes. The predictive model was then embedded directly into autonomous bus agents within an MAS simulation. Through localized communication, the agents could cooperatively implement decentralized stop-skipping, referred to as “EXPRESS” mode, without relying on a central dispatcher. The operational effectiveness of the framework was evaluated through 120-step simulations on routes B82 and Bx9. Results The LSTM model achieved an overall mean absolute error (MAE) of 2.02 minutes, representing a 28.5% improvement over historical baseline models. The forward-looking imputation mechanism preserved more than 90% of the raw telemetry, demonstrating its effectiveness in mitigating data sparsity. In the MAS simulations, complete bus-bunching collapse, defined as a headway gap approaching zero, did not occur. EXPRESS mode was activated during 19.2% of simulation steps on route B82 and 25.8% on route Bx9. Following every intervention, bus headways recovered above the predefined safe threshold. Discussion The findings demonstrate that combining local deep-learning-based ETA prediction with cooperative multi-agent control can provide an effective decentralized solution to bus bunching. The proposed approach enables autonomous buses to anticipate operational disruptions and coordinate corrective actions without human intervention or centralized dispatching. Its low ETA prediction error and consistent recovery of safe headways indicate that the framework can improve both predictive accuracy and operational stability. More broadly, the study provides a scalable example of how decentralized artificial intelligence and multi-agent coordination could support proactive transit management and contribute to the development of smart-city transportation systems.",
+  "doi": "10.3389/fbuil.2026.1894212",
+  "url": "https://doi.org/10.3389/fbuil.2026.1894212",
+  "venue": "Frontiers in Built Environment",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-36aa9fb4090b",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs).",
+  "methodology": [
+   "LSTM",
+   "simulation"
+  ],
+  "limitations": [
+   "Although transit agencies increasingly use real-time passenger information (RTPI) systems, existing predictive approaches often face limitations caused by sparse historical GPS data, particularly when data are collected at long polling intervals such as 10 minutes.",
+   "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:50Z"
+  }
+ },
+ {
+  "title": "Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction",
+  "authors": [
+   "Pratham Payra",
+   "Jagadish"
+  ],
+  "publication_date": "2026-09-14",
+  "abstract": "Accurate bus Estimated Time of Arrival (ETA) prediction is vital for urban mobility, passenger satisfaction, and transit efficiency, yet existing models falter against nonlinear spatiotemporal dynamics, data sparsity, and factors such as weather. This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context. Evaluated on GPS and weather data from three Kolkata bus routes comprising more than 4,000 trips, the framework leverages the individual strengths of its components (for example, the low-latency explainability of MST-AV, the weather resilience of FENN, and the network-dynamics capture of MGCN) to deliver the superior robustness of HYB(2), state-of-the-art accuracy rivalling leading graph neural networks, and balanced trade-offs in stability and efficiency across prediction horizons and operating conditions. The extensible HYB(k) architecture equips transit agencies with flexible tools, ranging from economical single models to tailored high-fidelity hybrids, advancing predictive, equitable urban transport.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.31667",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.31667",
+  "id": "PAP-e04789c0c6fd",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context.",
+  "methodology": [
+   "graph neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "Computing Headway Bounds under Worst-Case Bunching in Fixed-Line Transit Systems",
+  "authors": [
+   "Michael Yuhas",
+   "George Gunter",
+   "Jose Paulo Talusan",
+   "Aron Laszka",
+   "Dan Freudberg",
+   "Abhishek Dubey"
+  ],
+  "publication_date": "2026-06-11",
+  "abstract": "Vehicle bunching is a major problem for transit operators. When vehicles bunch together, the lead vehicle will service the majority of passenger demand, leaving the following vehicles to operate below capacity, wasting fuel and money. Furthermore, after the last vehicle in the bunch passes, the time before the next vehicle's arrival (headway) will be large. Transit operators can combat bunching by holding buses at stops along a route, trading riding time for even headway times. While prior work has focused on developing holding policies to minimize average case bunching, no work has focused on analyzing the longest and shortest possible headway times under a broad group of such policies. We assume that dwell times at stops and travel times between stops are bounded and develop a dynamic program that computes the maximum and minimum headway times for a single bus route with an arbitrary number of control points, vehicles, and holding policies. These bounds are tight in the sense that it is always possible to identify the specific sequence of events that lead to their occurrence. We use these bounds to investigate the effects of different holding policies, stop placement, and number of vehicles on route headways and worst-case bunching. Finally, we apply these analysis techniques to a real-world transit system in Nashville, TN and show their utility for transit planning.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2606.12855",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2606.12855",
+  "id": "PAP-22932ebd5509",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "Boundary-Refined DeepLabV3+ for Crop Disease Detection in Greenhouse Vegetable Images",
+  "authors": [
+   "Milorad Vlahović",
+   "Gojko Vasiljev"
+  ],
+  "publication_date": "2026-05-04",
+  "abstract": "Accurate pixel-level delineation of crop disease in greenhouse images is challenging due to weak lesion margins, scale variations, leaf-vein interference, specular highlights and partial occlusion. This paper introduces a boundary-refined DeepLabV3+ model that keeps the encoder-decoder efficiency of the original framework and adds a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate. The network is tested on a set of 6,840 curated greenhouse images that include leaves of tomatoes, cucumbers, peppers and eggplants, as well as 8 disease categories and healthy tissue. Under a fixed split by greenhouse compartment, the proposed model has achieved a mean intersection over union of 89.7%, a mean F1 score of 94.8%, and a boundary F1 of 86.9% at a two-pixel tolerance. The corresponding values are 3.8, 2.4 and 7.6 percentage points higher than those of the standard DeepLabV3+. The mean Intersection over Union (IoU) under low-illumination and condensation-blur conditions are 3.1 and 2.7, respectively. Ablation studies show that boundary supervision is responsible for most of the contour improvement, and uncertainty-aware fusion reduces false lesion expansion along veins. The model has 31.6 million parameters and, after mixed-precision optimisation, runs at 18.7 frames per second on an embedded graphics chip. Based on the above results, explicit boundary reasoning can improve the precision of disease-area estimation without sacrificing the efficiency required in practice; it is thus suitable for greenhouse scouting, targeted spraying and longitudinal severity assessment.",
+  "doi": "10.64972/dea.2026.v5i2.2997d:87-100",
+  "url": "https://doi.org/10.64972/dea.2026.v5i2.2997d:87-100",
+  "venue": "Data Engineering and Applications",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-007a88e9a2ae",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces a boundary-refined DeepLabV3+ model that keeps the encoder-decoder efficiency of the original framework and adds a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:47Z"
+  }
+ },
+ {
+  "title": "SamvaadAI: An Indian Sign Language Recognition System",
+  "authors": [
+   "Anubha Kushwaha",
+   "Archana Chaurshiya",
+   "Deepti Verma",
+   "Mayank Tyagi",
+   "Vineeta Shrivastava"
+  ],
+  "publication_date": "2026-04-01",
+  "abstract": "There is still a communication gap between the deaf and hard-of-hearing community and the general public. To address this problem, this paper presents a real-time Indian Sign Language recognition system based on a dual-stream feature-level fusion architecture, referred to as HybridFusionNet. The proposed framework utilizes a pretrained EfficientNetV2 backbone to extract visual features along with geometric hand pose features obtained from MediaPipe hand landmarks. To reduce catastrophic forgetting, the model is fine-tuned in three stages to support adaptation. The system is trained on a custom dataset comprising 12,724 samples covering 35 static Indian Sign Language gestures, collected under real-world conditions with variations in lighting, background, and signer characteristics. Experimental results show a validation accuracy of 99.69% and a real-time accuracy of approximately 95%, with an average inference latency ranging from 140 ms to 160 ms per frame. The findings show that integrating visual and geometric features improves robustness and stability in real-world Indian Sign Language recognition scenarios.",
+  "doi": "10.1109/icndsa68777.2026.11652319",
+  "url": "https://doi.org/10.1109/icndsa68777.2026.11652319",
+  "venue": "International Conference on NextGen Data Science and Analytics (ICNDSA)",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-70add2104aa3",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this problem, this paper presents a real-time Indian Sign Language recognition system based on a dual-stream feature-level fusion architecture, referred to as HybridFusionNet.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "rt2gtfs: A scalable framework for correcting public transport timetables using real-time data for accessibility analysis",
+  "authors": [
+   "Zihao Chen",
+   "Federico Botta"
+  ],
+  "publication_date": "2026-03-12",
+  "abstract": "Travel time is a fundamental component of accessibility measurement, yet most accessibility analyses rely on static timetable data that assume public transport services operate exactly as scheduled. Such representations overlook the substantial variability in travel times arising from operational conditions and service disruptions. In this paper, we present rt2gtfs, an open-source Python package for reconstructing empirical public transport timetables from high-frequency vehicle location data. The package provides a configurable and scalable workflow for collecting GTFS-Realtime vehicle position feeds from the UK Bus Open Data Service (BODS), matching observed vehicle locations to scheduled GTFS trips and stops, inferring stop-level arrival and departure times, and exporting corrected GTFS format timetable bundles. Using national-scale real-time bus data feeds from BODS, we demonstrate how rt2gtfs can be used to generate observed timetables suitable for routing and origin-destination travel time calculation, as well as accessibility analysis. By packaging the framework as reusable software, this work supports more reproducible and realistic accessibility analysis and provides a practical tool for researchers and practitioners seeking to incorporate observed public transport performance into transport planning.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2603.11477",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2603.11477",
+  "id": "PAP-2fcabf4d0756",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we present rt2gtfs, an open-source Python package for reconstructing empirical public transport timetables from high-frequency vehicle location data.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "Time Sensitive Multiple POIs Route Planning on Bus Networks",
+  "authors": [
+   "Simu Liu",
+   "Kailin Jiao",
+   "Junping Du",
+   "Yawen Li",
+   "Zhe Xue",
+   "Xiaoyang Sean Wang",
+   "Ziqiang Yu",
+   "Yunchuan Shi"
+  ],
+  "publication_date": "2025-12-28",
+  "abstract": "This work addresses a route planning problem constrained by a bus road network that includes the schedules of all buses. Given a query with a starting bus stop and a set of Points of Interest (POIs) to visit, our goal is to find an optimal route on the bus network that allows the user to visit all specified POIs from the starting stop with minimal travel time, which includes both bus travel time and waiting time at bus stops. Although this problem resembles a variant of the Traveling Salesman Problem, it cannot be effectively solved using existing solutions due to the complex nature of bus networks, particularly the constantly changing bus travel times and user waiting times. In this paper, we first propose a modified graph structure to represent the bus network, accommodating the varying bus travel times and their arrival schedules at each stop. Initially, we suggest a brute-force exploration algorithm based on the Dijkstra principle to evaluate all potential routes and determine the best one; however, this approach is too costly for large bus networks. To address this, we introduce the EA-Star algorithm, which focuses on computing the shortest route for promising POI visit sequences. The algorithm includes a terminal condition that halts evaluation once the optimal route is identified, avoiding the need to evaluate all possible POI sequences. During the computation of the shortest route for each POI visiting sequence, it employs the A* algorithm on the modified graph structure, narrowing the search space toward the destination and improving search efficiency. Experiments using New York bus network datasets demonstrate the effectiveness of our approach.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.22893",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.22893",
+  "id": "PAP-2e4abbb79cae",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "This work addresses a route planning problem constrained by a bus road network that includes the schedules of all buses.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "Less is More: Non-uniform Road Segments are Efficient for Bus Arrival Prediction",
+  "authors": [
+   "Zhen Huang",
+   "Jiaxin Deng",
+   "Jiayu Xu",
+   "Junbiao Pang",
+   "Haitao Yu"
+  ],
+  "publication_date": "2025-12-08",
+  "abstract": "In bus arrival time prediction, the process of organizing road infrastructure network data into homogeneous entities is known as segmentation. Segmenting a road network is widely recognized as the first and most critical step in developing an arrival time prediction system, particularly for auto-regressive-based approaches. Traditional methods typically employ a uniform segmentation strategy, which fails to account for varying physical constraints along roads, such as road conditions, intersections, and points of interest, thereby limiting prediction efficiency. In this paper, we propose a Reinforcement Learning (RL)-based approach to efficiently and adaptively learn non-uniform road segments for arrival time prediction. Our method decouples the prediction process into two stages: 1) Non-uniform road segments are extracted based on their impact scores using the proposed RL framework; and 2) A linear prediction model is applied to the selected segments to make predictions. This method ensures optimal segment selection while maintaining computational efficiency, offering a significant improvement over traditional uniform approaches. Furthermore, our experimental results suggest that the linear approach can even achieve better performance than more complex methods. Extensive experiments demonstrate the superiority of the proposed method, which not only enhances efficiency but also improves learning performance on large-scale benchmarks. The dataset and the code are publicly accessible at: https://github.com/pangjunbiao/Less-is-More.",
+  "doi": "10.48550/arxiv.2512.07200",
+  "url": "https://arxiv.org/abs/2512.07200",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2512.07200",
+  "id": "PAP-504e23cc735f",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we propose a Reinforcement Learning (RL)-based approach to efficiently and adaptively learn non-uniform road segments for arrival time prediction.",
+  "methodology": [
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "Exploring Over-stationarization in Deep Learning-based Bus/Tram Arrival Time Prediction: Analysis and Non-stationary Effect Recovery",
+  "authors": [
+   "Zirui Li",
+   "Bin Yang",
+   "Meng Wang"
+  ],
+  "publication_date": "2025-08-31",
+  "abstract": "Arrival time prediction (ATP) of public transport vehicles is essential in improving passenger experience and supporting traffic management. Deep learning has demonstrated outstanding performance in ATP due to its ability to model non-linear and temporal dynamics. In the multi-step ATP, non-stationary data will degrade the model performance due to the variation in variables' joint distribution along the temporal direction. Previous studies mainly applied normalization to eliminate the non-stationarity in time series, thereby achieving better predictability. However, the normalization may obscure useful characteristics inherent in non-stationarity, which is known as the over-stationarization. In this work, to trade off predictability and non-stationarity, a new approach for multi-step ATP, named non-stationary ATP ( NSATP), is proposed. The method consists of two stages: series stationarization and non-stationarity effect recovery. The first stage aims at improving the predictability. As for the latter, NSATP extends a state-of-the-art method from one-dimensional to two dimensional based models to capture the hidden periodicity in time series and designs a compensation module of over-stationarization by learning scaling and shifting factors from raw data. 125 days' public transport operational data of Dresden is collected for validation. Experimental results show that compared to baseline methods, the proposed NSATP can reduce RMSE, MAE, and MAPE by 2.37%, 1.22%, and 2.26% for trams and by 1.72%, 0.60%, and 1.17% for buses, respectively.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.06979",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.06979",
+  "id": "PAP-6be98055e41d",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "In this work, to trade off predictability and non-stationarity, a new approach for multi-step ATP, named non-stationary ATP ( NSATP), is proposed.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:48Z"
+  }
+ },
+ {
+  "title": "From Raw GPS to GTFS: A Real-World Open Dataset for Bus Travel Time Prediction",
+  "authors": [
+   "Aigerim Mansurova",
+   "Aigerim Mussina",
+   "Sanzhar Aubakirov",
+   "Aliya Nugumanova",
+   "Didar Yedilkhan"
+  ],
+  "publication_date": "2025-07-23",
+  "abstract": "The data descriptor introduces an open, high-resolution dataset of real-world bus operations in Astana, Kazakhstan, captured from GPS trajectories between July and September 2024. The data covers three high-frequency routes and have been processed into a GTFS format, enabling direct use with existing transit modeling tools. Unlike typical static GTFS feeds, this dataset provides empirically observed dwell times, run times, and travel times, offering a detailed snapshot of operational variability in urban bus systems. The dataset supports applications in machine learning–based travel time prediction, timetable optimization, and transit reliability analysis, especially in settings where live feeds are unavailable. By releasing this dataset publicly, we aim to promote transparent, data-driven transport research in emerging urban contexts.",
+  "doi": "10.3390/data10080119",
+  "url": "https://doi.org/10.3390/data10080119",
+  "venue": "Data",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-30325a7bf42c",
+  "first_seen": "2026-12-06",
+  "analysis_basis": "abstract-only",
+  "objective": "By releasing this dataset publicly, we aim to promote transparent, data-driven transport research in emerging urban contexts.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-06T08:53:50Z"
+  }
+ },
+ {
   "title": "Data Quality Enhancement and Open Government Data Outcomes: Evidence from Commissioned Research and Open Data Practices in Taiwan",
   "authors": [
    "Tzu-Yu Lin",
@@ -36,7 +558,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:29Z"
+   "checked_at": "2026-12-06T09:00:33Z"
   }
  },
  {
@@ -109,14 +631,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:58:49Z"
+   "checked_at": "2026-12-06T08:56:06Z"
   }
  },
  {
@@ -687,7 +1211,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:31Z"
+   "checked_at": "2026-12-06T09:01:40Z"
   }
  },
  {
@@ -804,14 +1328,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:32Z"
+   "checked_at": "2026-12-06T09:02:47Z"
   }
  },
  {
@@ -1216,14 +1742,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:23Z"
+   "checked_at": "2026-12-06T08:59:26Z"
   }
  },
  {
@@ -1462,14 +1990,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:30Z"
+   "checked_at": "2026-12-06T09:01:40Z"
   }
  },
  {
@@ -2012,14 +2542,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:58:54Z"
+   "checked_at": "2026-12-06T08:57:14Z"
   }
  },
  {
@@ -2429,7 +2961,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-05T13:58:50Z"
+   "checked_at": "2026-12-06T08:56:07Z"
   }
  },
  {
@@ -2940,14 +3472,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:33Z"
+   "checked_at": "2026-12-06T09:03:53Z"
   }
  },
  {
@@ -3490,14 +4024,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:58:47Z"
+   "checked_at": "2026-12-06T08:55:00Z"
   }
  },
  {
@@ -3536,7 +4072,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:58:53Z"
+   "checked_at": "2026-12-06T08:56:07Z"
   }
  },
  {
@@ -3868,14 +4404,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:21Z"
+   "checked_at": "2026-12-06T08:58:20Z"
   }
  },
  {
@@ -3955,7 +4493,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:36Z"
+   "checked_at": "2026-12-06T09:03:56Z"
   }
  },
  {
@@ -4120,7 +4658,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:58:46Z"
+   "checked_at": "2026-12-06T08:53:53Z"
   }
  },
  {
@@ -4359,14 +4897,16 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [],
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:24Z"
+   "checked_at": "2026-12-06T09:00:33Z"
   }
  },
  {
@@ -4874,7 +5414,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:33Z"
+   "checked_at": "2026-12-06T09:03:53Z"
   }
  },
  {
@@ -5001,7 +5541,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-05T13:59:35Z"
+   "checked_at": "2026-12-06T09:03:54Z"
   }
  },
  {

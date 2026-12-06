@@ -1,5 +1,15 @@
 [
  {
+  "id": "transit",
+  "name": "Bus arrival information where tracking is sparse",
+  "domain": "Interdisciplinary",
+  "problem": "Passengers in many towns wait without reliable arrival information because vehicle tracking is missing or patchy.",
+  "priority_area": "Transportation",
+  "first_seen": "2026-12-06",
+  "last_searched": "2026-12-06",
+  "paper_count": 10
+ },
+ {
   "id": "web-a11y",
   "name": "Usable public-service web forms",
   "domain": "UI/UX and HCI",
@@ -66,8 +76,8 @@
   "problem": "Smallholder farmers often notice crop disease late and lack timely, local diagnostic help.",
   "priority_area": "Agriculture",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-05",
-  "paper_count": 20
+  "last_searched": "2026-12-06",
+  "paper_count": 21
  },
  {
   "id": "indic-learning",
@@ -76,7 +86,7 @@
   "problem": "Students studying in a regional language have few tools that adapt text difficulty or support reading practice.",
   "priority_area": "Education",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-05",
+  "last_searched": "2026-12-06",
   "paper_count": 20
  },
  {
@@ -86,8 +96,8 @@
   "problem": "Deaf signers face communication barriers at public service counters where no interpreter is available.",
   "priority_area": "Accessibility",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-05",
-  "paper_count": 19
+  "last_searched": "2026-12-06",
+  "paper_count": 20
  },
  {
   "id": "phishing",
@@ -96,7 +106,7 @@
   "problem": "People receive fraudulent messages and payment requests, including in regional and mixed languages, and may not recognise them.",
   "priority_area": "Digital safety",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-05",
+  "last_searched": "2026-12-06",
   "paper_count": 17
  }
 ]

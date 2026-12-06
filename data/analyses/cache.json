@@ -1206,5 +1206,652 @@
    "input_tokens": 786,
    "output_tokens": 2333
   }
+ },
+ "5984d695a7b5": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to explore the applications of smart bus systems, provide an overview of key terms in public transportation within smart cities, and analyze machine learning technologies used for bus arrival prediction.",
+    "quote": "This article aims at exploring the applications of smart bus systems and gives an overview of the main terms related to public transportation systems in smart cities and introduces several relevant technologies."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "Systematic review of 120 academic papers selected from databases such as IEEE Xplore, Google Scholar, and arXiv.",
+     "quote": "by reviewing 120 papers selected from IEEE Xplore, Google Scholar, and arXiv."
+    },
+    {
+     "text": "Statistical analysis of publication trends between 2002 and 2025.",
+     "quote": "Statistical analysis of publication trends from 2002 to 2025, with a peak of 16 papers in 2017, underscores growing interest, offering a valuable reference for advancing intelligent transportation systems."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Categorized research into four key topics showing a balanced distribution across the literature.",
+     "quote": "Key findings categorize research into four areas revealing a balanced distribution as depicted."
+    },
+    {
+     "text": "Traced the progression from traditional GPS-based techniques to integrated data-driven models, which enhance prediction accuracy, urban efficiency, and overall passenger experience.",
+     "quote": "The survey traces the evolution from early GPS-based methods to integrated data-driven approaches, highlighting improvements in prediction accuracy, urban efficiency, and passenger experience, while noting challenges."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Serve as a reference framework for future research in the domain of smart buses and smart cities.",
+     "quote": "It is expected that this review will serve as a useful reference for future research in the fields of smart buses and smart cities."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Machine learning",
+     "quote": "The study explores the application of machine learning and related technologies to enhance bus arrival predictions within smart city frameworks by reviewing 120 papers selected from IEEE Xplore, Google Scholar, and arXiv."
+    },
+    {
+     "text": "GPS-based methods",
+     "quote": "The survey traces the evolution from early GPS-based methods to integrated data-driven approaches, highlighting improvements in prediction accuracy, urban efficiency, and passenger experience, while noting challenges."
+    },
+    {
+     "text": "Data-driven approaches",
+     "quote": "The survey traces the evolution from early GPS-based methods to integrated data-driven approaches, highlighting improvements in prediction accuracy, urban efficiency, and passenger experience, while noting challenges."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:10:17Z",
+   "prompt_version": "1",
+   "input_tokens": 399,
+   "output_tokens": 3331
+  }
+ },
+ "f934c5a1cc43": {
+  "data": {
+   "objective": {
+    "text": "To introduce CANMentor, a large-small model collaboration framework where a cloud-based large language model teacher supervises vehicle-side lightweight intrusion detection systems for CAN bus security.",
+    "quote": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection."
+   },
+   "problem": {
+    "text": "The Controller Area Network bus lacks built-in security mechanisms, but onboard resource constraints limit IDSs to lightweight models that degrade on non-IID data, while cloud inference risks vehicle data privacy.",
+    "quote": "The Controller Area Network (CAN) bus lacks built-in security mechanisms, making real-time intrusion detection necessary. However, resource and latency constraints limit vehicle-side intrusion detection systems (IDSs) to lightweight models, whose detection performance and generalization can degrade under non-independent and identically distributed (non-IID) data. Meanwhile, uploading original CAN messages to the cloud for more powerful model inference risks exposing sensitive vehicle information."
+   },
+   "methodology": [
+    {
+     "text": "Vehicles run local lightweight inference and use a privacy-aware generator to convert original CAN messages into proxies sent to a cloud LLM teacher.",
+     "quote": "Each vehicle first performs local inference, and a privacy-aware generator then produces proxies from the original CAN messages for cloud-side teacher inference to protect data privacy."
+    },
+    {
+     "text": "Local predictions are replaced with teacher predictions if received within a latency threshold, and returned teacher logits are converted to soft targets for periodic knowledge distillation.",
+     "quote": "The vehicle uses the teacher prediction only when the response arrives within a prescribed latency bound and otherwise retains the local prediction; all returned teacher logits are converted into soft targets for periodic knowledge distillation."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "ROAD dataset",
+     "quote": "ROAD dataset"
+    },
+    {
+     "text": "HCRL Car-Hacking dataset",
+     "quote": "HCRL Car-Hacking dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "Knowledge distillation led to maximum relative Macro F1 increases of 25.01% on the ROAD dataset and 20.79% on the HCRL Car-Hacking dataset under non-IID conditions.",
+     "quote": "On non-IID partitions of the ROAD dataset and the HCRL Car-Hacking dataset, knowledge distillation yields maximum relative Macro F1 improvements of 25.01% and 20.79%, respectively."
+    },
+    {
+     "text": "Teacher predictions boosted detection accuracy for CAN messages near local decision boundaries by 38.71 to 42.00 percentage points.",
+     "quote": "Teacher predictions also improve detection accuracy for CAN messages near the local decision boundary by 38.71-42.00 percentage points."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Large Language Model (LLM)",
+     "quote": "large language model (LLM)"
+    },
+    {
+     "text": "Knowledge Distillation",
+     "quote": "knowledge distillation"
+    },
+    {
+     "text": "Privacy-Aware Generator",
+     "quote": "privacy-aware generator"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:10:31Z",
+   "prompt_version": "1",
+   "input_tokens": 399,
+   "output_tokens": 1562
+  }
+ },
+ "369de426dd75": {
+  "data": {
+   "objective": {
+    "text": "The study aims to propose a scalable, proactive transit-control framework that combines deep learning with cooperative multi-agent systems to improve arrival prediction and prevent bus bunching.",
+    "quote": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
+   },
+   "problem": {
+    "text": "Bus bunching reduces transportation efficiency and increases wait times, while current predictive models struggle with sparse GPS data from long polling intervals and rely on centralized dispatching.",
+    "quote": "Bus bunching is a major challenge in urban public transportation because it reduces operational efficiency and increases passenger waiting times. Although transit agencies increasingly use real-time passenger information (RTPI) systems, existing predictive approaches often face limitations caused by sparse historical GPS data, particularly when data are collected at long polling intervals such as 10 minutes."
+   },
+   "methodology": [
+    {
+     "text": "A forward-looking target-imputation mechanism was introduced to handle sparse telemetry data while preserving over 90% of original records.",
+     "quote": "introduces a forward-looking target-imputation mechanism to address data sparsity while retaining more than 90% of the original telemetry."
+    },
+    {
+     "text": "An LSTM neural network with categorical route embeddings was created to predict ETAs across 20 high-frequency bus routes in NYC.",
+     "quote": "A long short-term memory (LSTM) neural network with categorical route embeddings was developed to simultaneously predict estimated times of arrival (ETAs) at stops across New York City’s 20 highest-frequency bus routes."
+    },
+    {
+     "text": "The predictive LSTM model was integrated into autonomous agents inside an MAS simulation to enable decentralized stop-skipping.",
+     "quote": "The predictive model was then embedded directly into autonomous bus agents within an MAS simulation. Through localized communication, the agents could cooperatively implement decentralized stop-skipping, referred to as “EXPRESS” mode, without relying on a central dispatcher."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Metropolitan Transportation Authority (MTA) Service Interface for Real-time Information (SIRI) telemetry data.",
+     "quote": "Metropolitan Transportation Authority (MTA) Service Interface for Real-time Information (SIRI) data"
+    }
+   ],
+   "results": [
+    {
+     "text": "The LSTM model reached an overall MAE of 2.02 minutes, yielding a 28.5% improvement compared to historical baseline models.",
+     "quote": "The LSTM model achieved an overall mean absolute error (MAE) of 2.02 minutes, representing a 28.5% improvement over historical baseline models."
+    },
+    {
+     "text": "The forward-looking imputation method maintained more than 90% of raw telemetry data to handle data sparsity effectively.",
+     "quote": "The forward-looking imputation mechanism preserved more than 90% of the raw telemetry, demonstrating its effectiveness in mitigating data sparsity."
+    },
+    {
+     "text": "The MAS simulation successfully avoided complete bus-bunching collapse across simulation steps.",
+     "quote": "In the MAS simulations, complete bus-bunching collapse, defined as a headway gap approaching zero, did not occur."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Long short-term memory (LSTM) neural networks",
+     "quote": "long short-term memory (LSTM)"
+    },
+    {
+     "text": "Categorical route embeddings",
+     "quote": "categorical route embeddings"
+    },
+    {
+     "text": "Multi-agent systems (MAS)",
+     "quote": "multi-agent systems (MASs)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:10:51Z",
+   "prompt_version": "1",
+   "input_tokens": 657,
+   "output_tokens": 3146
+  }
+ },
+ "8b94f633de15": {
+  "data": {
+   "objective": {
+    "text": "To propose HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models using a meta-learner to achieve robust bus ETA predictions.",
+    "quote": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+   },
+   "problem": {
+    "text": "Existing bus ETA prediction models struggle with nonlinear spatiotemporal dynamics, data sparsity, and environmental factors like weather.",
+    "quote": "existing models falter against nonlinear spatiotemporal dynamics, data sparsity, and factors such as weather."
+   },
+   "methodology": [
+    {
+     "text": "Dynamic fusion of five diverse models (MST-AV, GDRN-DFT, KOOP-NET, FENN, and MGCN) using an adaptive meta-learner attuned to real-time context.",
+     "quote": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "GPS and weather datasets collected from three bus routes in Kolkata, covering over 4,000 trips.",
+     "quote": "GPS and weather data from three Kolkata bus routes comprising more than 4,000 trips"
+    }
+   ],
+   "results": [
+    {
+     "text": "Achieved state-of-the-art accuracy comparable to leading graph neural networks, superior robustness with HYB(2), and balanced trade-offs between stability and efficiency.",
+     "quote": "deliver the superior robustness of HYB(2), state-of-the-art accuracy rivalling leading graph neural networks, and balanced trade-offs in stability and efficiency across prediction horizons and operating conditions."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "HYB(nm) meta-learner adaptive hybrid ensemble framework",
+     "quote": "HYB(nm), an adaptive hybrid ensemble framework"
+    },
+    {
+     "text": "Historical baseline (MST-AV)",
+     "quote": "historical baseline (MST-AV)"
+    },
+    {
+     "text": "Periodical temporal pattern analysis (GDRN-DFT)",
+     "quote": "periodical temporal pattern analysis (GDRN-DFT)"
+    },
+    {
+     "text": "Koopman Neural Operators (KOOP-NET)",
+     "quote": "Koopman Neural Operators for nonlinear dynamics (KOOP-NET)"
+    },
+    {
+     "text": "Weather-integrated feature-engineered neural networks (FENN)",
+     "quote": "weather-integrated feature-engineered neural networks (FENN)"
+    },
+    {
+     "text": "Real-time graph convolutional networks (MGCN)",
+     "quote": "real-time graph convolutional networks (MGCN)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:11:09Z",
+   "prompt_version": "1",
+   "input_tokens": 409,
+   "output_tokens": 2697
+  }
+ },
+ "d94683ca5c55": {
+  "data": {
+   "objective": {
+    "text": "The study aims to develop a dynamic program to calculate tight maximum and minimum headway bounds for a bus route under various holding policies, control points, and vehicle numbers.",
+    "quote": "We assume that dwell times at stops and travel times between stops are bounded and develop a dynamic program that computes the maximum and minimum headway times for a single bus route with an arbitrary number of control points, vehicles, and holding policies."
+   },
+   "problem": {
+    "text": "Vehicle bunching causes inefficient capacity utilization, fuel and financial waste, and extended delays between vehicle arrivals for passengers.",
+    "quote": "When vehicles bunch together, the lead vehicle will service the majority of passenger demand, leaving the following vehicles to operate below capacity, wasting fuel and money. Furthermore, after the last vehicle in the bunch passes, the time before the next vehicle's arrival (headway) will be large."
+   },
+   "methodology": [
+    {
+     "text": "Formulated a dynamic program under the assumption of bounded dwell and travel times to calculate exact headway bounds for routes with multiple control points and holding policies.",
+     "quote": "We assume that dwell times at stops and travel times between stops are bounded and develop a dynamic program that computes the maximum and minimum headway times for a single bus route with an arbitrary number of control points, vehicles, and holding policies."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Transit system data from Nashville, TN.",
+     "quote": "real-world transit system in Nashville, TN"
+    }
+   ],
+   "results": [
+    {
+     "text": "The calculated headway bounds are tight and allow identification of specific event sequences leading to worst-case scenarios, proving useful for analyzing stop placement, holding policies, and transit planning.",
+     "quote": "These bounds are tight in the sense that it is always possible to identify the specific sequence of events that lead to their occurrence. We use these bounds to investigate the effects of different holding policies, stop placement, and number of vehicles on route headways and worst-case bunching."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Dynamic programming",
+     "quote": "dynamic program"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:11:25Z",
+   "prompt_version": "1",
+   "input_tokens": 384,
+   "output_tokens": 1697
+  }
+ },
+ "743b3f921c2e": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to present a boundary-refined DeepLabV3+ model that maintains encoder-decoder efficiency while adding a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate for disease delineation.",
+    "quote": "This paper introduces a boundary-refined DeepLabV3+ model that keeps the encoder-decoder efficiency of the original framework and adds a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate."
+   },
+   "problem": {
+    "text": "Achieving precise pixel-level delineation of crop diseases in greenhouse images is difficult due to weak lesion margins, leaf-vein interference, specular highlights, scale variations, and partial occlusion.",
+    "quote": "Accurate pixel-level delineation of crop disease in greenhouse images is challenging due to weak lesion margins, scale variations, leaf-vein interference, specular highlights and partial occlusion."
+   },
+   "methodology": [
+    {
+     "text": "The authors incorporated a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate into the standard DeepLabV3+ architecture.",
+     "quote": "adds a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate"
+    },
+    {
+     "text": "Mixed-precision optimisation was applied to enable deployment on embedded hardware.",
+     "quote": "mixed-precision optimisation"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset consisting of 6,840 curated greenhouse images covering tomato, cucumber, pepper, and eggplant leaves across 8 disease categories and healthy tissue.",
+     "quote": "a set of 6,840 curated greenhouse images that include leaves of tomatoes, cucumbers, peppers and eggplants, as well as 8 disease categories and healthy tissue."
+    }
+   ],
+   "results": [
+    {
+     "text": "The model achieved a mean intersection over union of 89.7%, a mean F1 score of 94.8%, and a boundary F1 score of 86.9% at a two-pixel tolerance under a fixed split by greenhouse compartment.",
+     "quote": "Under a fixed split by greenhouse compartment, the proposed model has achieved a mean intersection over union of 89.7%, a mean F1 score of 94.8%, and a boundary F1 of 86.9% at a two-pixel tolerance."
+    },
+    {
+     "text": "The model outperformed standard DeepLabV3+ by 3.8, 2.4, and 7.6 percentage points on the respective metrics.",
+     "quote": "The corresponding values are 3.8, 2.4 and 7.6 percentage points higher than those of the standard DeepLabV3+."
+    },
+    {
+     "text": "Ablation analysis demonstrated that boundary supervision drove contour accuracy while uncertainty-aware fusion minimized false lesion growth along leaf veins.",
+     "quote": "Ablation studies show that boundary supervision is responsible for most of the contour improvement, and uncertainty-aware fusion reduces false lesion expansion along veins."
+    },
+    {
+     "text": "The model contains 31.6 million parameters and achieves 18.7 frames per second on an embedded graphics chip after mixed-precision optimization.",
+     "quote": "The model has 31.6 million parameters and, after mixed-precision optimisation, runs at 18.7 frames per second on an embedded graphics chip."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "DeepLabV3+",
+     "quote": "DeepLabV3+"
+    },
+    {
+     "text": "Embedded graphics chip",
+     "quote": "embedded graphics chip"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:11:44Z",
+   "prompt_version": "1",
+   "input_tokens": 470,
+   "output_tokens": 3077
+  }
+ },
+ "8e75ba02107e": {
+  "data": {
+   "objective": {
+    "text": " The goal of the paper is to introduce HybridFusionNet, a real-time Indian Sign Language recognition system using a dual-stream feature-level fusion architecture.",
+    "quote": "To address this problem, this paper presents a real-time Indian Sign Language recognition system based on a dual-stream feature-level fusion architecture, referred to as HybridFusionNet."
+   },
+   "problem": {
+    "text": " A communication gap persists between the deaf and hard-of-hearing community and the general public.",
+    "quote": "There is still a communication gap between the deaf and hard-of-hearing community and the general public."
+   },
+   "methodology": [
+    {
+     "text": " A pretrained EfficientNetV2 backbone extracts visual features while MediaPipe hand landmarks extract geometric hand pose features, combined using a dual-stream feature-level fusion architecture fine-tuned in three stages to reduce catastrophic forgetting.",
+     "quote": "The proposed framework utilizes a pretrained EfficientNetV2 backbone to extract visual features along with geometric hand pose features obtained from MediaPipe hand landmarks. To reduce catastrophic forgetting, the model is fine-tuned in three stages to support adaptation."
+    }
+   ],
+   "datasets": [
+    {
+     "text": " A custom dataset consisting of 12,724 samples covering 35 static Indian Sign Language gestures, collected under real-world conditions including variations in lighting, background, and signer characteristics.",
+     "quote": "The system is trained on a custom dataset comprising 12,724 samples covering 35 static Indian Sign Language gestures, collected under real-world conditions with variations in lighting, background, and signer characteristics."
+    }
+   ],
+   "results": [
+    {
+     "text": " The model achieved a 99.69% validation accuracy, approximately 95% real-time accuracy, and an average inference latency of 140 ms to 160 ms per frame.",
+     "quote": "Experimental results show a validation accuracy of 99.69% and a real-time accuracy of approximately 95%, with an average inference latency ranging from 140 ms to 160 ms per frame."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": " EfficientNetV2",
+     "quote": "pretrained EfficientNetV2 backbone"
+    },
+    {
+     "text": " MediaPipe",
+     "quote": "MediaPipe hand landmarks"
+    },
+    {
+     "text": " HybridFusionNet",
+     "quote": "referred to as HybridFusionNet"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:11:59Z",
+   "prompt_version": "1",
+   "input_tokens": 338,
+   "output_tokens": 1856
+  }
+ },
+ "8e793cf48237": {
+  "data": {
+   "objective": {
+    "text": "Present rt2gtfs, an open-source Python package for reconstructing empirical public transport timetables using high-frequency vehicle location data to improve accessibility analysis.",
+    "quote": "In this paper, we present rt2gtfs, an open-source Python package for reconstructing empirical public transport timetables from high-frequency vehicle location data."
+   },
+   "problem": {
+    "text": "Most accessibility analyses rely on static timetable data that assume public transport operates strictly on schedule, ignoring variability caused by service disruptions and operational conditions.",
+    "quote": "most accessibility analyses rely on static timetable data that assume public transport services operate exactly as scheduled. Such representations overlook the substantial variability in travel times arising from operational conditions and service disruptions."
+   },
+   "methodology": [
+    {
+     "text": "Developing a workflow to collect GTFS-Realtime vehicle position feeds, match observed locations to scheduled trips/stops, infer arrival and departure times, and export corrected GTFS timetable bundles.",
+     "quote": "The package provides a configurable and scalable workflow for collecting GTFS-Realtime vehicle position feeds from the UK Bus Open Data Service (BODS), matching observed vehicle locations to scheduled GTFS trips and stops, inferring stop-level arrival and departure times, and exporting corrected GTFS format timetable bundles."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "National-scale real-time bus data feeds from the UK Bus Open Data Service (BODS).",
+     "quote": "national-scale real-time bus data feeds from BODS"
+    }
+   ],
+   "results": [
+    {
+     "text": "Demonstrated that rt2gtfs successfully creates observed timetables suitable for routing, travel time calculations, and reproducible accessibility analysis.",
+     "quote": "Using national-scale real-time bus data feeds from BODS, we demonstrate how rt2gtfs can be used to generate observed timetables suitable for routing and origin-destination travel time calculation, as well as accessibility analysis."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Python",
+     "quote": "Python"
+    },
+    {
+     "text": "GTFS-Realtime",
+     "quote": "GTFS-Realtime"
+    },
+    {
+     "text": "GTFS",
+     "quote": "GTFS"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:12:15Z",
+   "prompt_version": "1",
+   "input_tokens": 355,
+   "output_tokens": 1991
+  }
+ },
+ "b5e8f7991200": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Testing and Validation on In-Field Smallholder Farm Datasets",
+     "not_addressed": "Model evaluation relies primarily on curated benchmark datasets like PlantVillage rather than direct deployment and testing on diverse smallholder field conditions.",
+     "why_it_matters": "Models trained and tested on laboratory benchmark datasets experience severe performance drops when applied to actual farm field images, reducing their practical efficacy for smallholder triage.",
+     "evidence": [
+      {
+       "paper_id": "PAP-bab5290cfa36",
+       "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+      },
+      {
+       "paper_id": "PAP-3b7f69eeddbe",
+       "quote": "PlantVillage dataset of 38 crop–disease classes"
+      }
+     ]
+    },
+    {
+     "title": "Actionable and Adaptive Field-Ready Treatment Advisory Systems",
+     "not_addressed": "Connecting crop disease diagnosis and severity estimation to automated, real-time treatment guidance relies on static rule-based systems without contextual field adaptation.",
+     "why_it_matters": "Smallholder farmers need reliable, contextualized treatment recommendations integrated into diagnosis frameworks to effectively manage crop loss.",
+     "evidence": [
+      {
+       "paper_id": "PAP-3b7f69eeddbe",
+       "quote": "The predicted disease and severity are then mapped by a rule based knowledge base to organic, chemical and preventive treatment advice."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Models experience performance degradation when moving from centralized/benchmark training distributions to heterogeneous or real-world field conditions.",
+     "evidence": [
+      {
+       "paper_id": "PAP-bab5290cfa36",
+       "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+      },
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Conflict regarding MobileNetV2 classification accuracy cap on the 38-class PlantVillage dataset.",
+     "evidence": [
+      {
+       "paper_id": "PAP-3b7f69eeddbe",
+       "quote": "The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference."
+      },
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:12:45Z",
+   "prompt_version": "1",
+   "input_tokens": 1326,
+   "output_tokens": 4731
+  }
+ },
+ "89f541930ca0": {
+  "data": {
+   "opportunities": [],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:13:01Z",
+   "prompt_version": "1",
+   "input_tokens": 1079,
+   "output_tokens": 1773
+  }
+ },
+ "a17940220642": {
+  "data": {
+   "title": "Field-Validation of Automated Crop Treatment Recommendation Systems",
+   "problem": "Smallholder farmers often notice crop disease late and lack timely, local diagnostic help.",
+   "existing_research": "Existing treatment recommendation frameworks map predicted diseases and severity from benchmark lab datasets without validating decision efficacy or model accuracy on independent real-world field datasets from smallholder farms. PAP-3b7f69eeddbe notes: \"The predicted disease and severity are then mapped by a rule based knowledge base to organic, chemical and preventive treatment advice.\" PAP-bab5290cfa36 reports: \"On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy.\"",
+   "opportunity": "Field-validation of automated crop treatment recommendation systems. Existing treatment recommendation frameworks map predicted diseases and severity from benchmark lab datasets without validating decision efficacy or model accuracy on independent real-world field datasets from smallholder farms.",
+   "proposed_solution": "Conduct field-validation of an automated crop treatment recommendation system that maps predicted disease and severity to organic, chemical, and preventive treatment advice using a rule-based knowledge base to assist smallholder farmers.",
+   "key_innovation": "No claim of novelty made. Field-validation of automated crop treatment recommendation systems on independent real-world field datasets.",
+   "data_collection": "Collection of benchmark lab datasets (PlantVillage) and independent real-world field datasets from smallholder farms.",
+   "hardware": "Not specified in the source text.",
+   "expected_outcome": "Field-validation of decision efficacy and model accuracy for automated crop treatment recommendations on smallholder farm field datasets.",
+   "estimated_cost": "Not specified in the source text.",
+   "target_users": [
+    "Smallholder farmers"
+   ],
+   "objectives": [
+    "Validate model accuracy and decision efficacy of automated crop treatment recommendation systems on independent real-world field datasets from smallholder farms."
+   ],
+   "methodology": [
+    "Map predicted crop disease and severity using a rule based knowledge base to organic, chemical and preventive treatment advice.",
+    "Evaluate prediction accuracy and decision efficacy on PlantVillage and independent real-world field datasets."
+   ],
+   "architecture": [
+    "Rule based knowledge base mapping predicted disease and severity to organic, chemical and preventive treatment advice"
+   ],
+   "datasets": [
+    "PlantVillage",
+    "independent real-world field datasets from smallholder farms"
+   ],
+   "technology_stack": [
+    "Rule based knowledge base"
+   ],
+   "evaluation_metrics": [
+    "training accuracy",
+    "validation accuracy",
+    "test accuracy",
+    "model accuracy",
+    "decision efficacy"
+   ],
+   "limitations": [
+    "Model accuracy drops from 98.66% test accuracy on lab datasets (PlantVillage) to 90.28% accuracy on real-world field datasets.",
+    "Existing frameworks lack validation of decision efficacy on independent field datasets."
+   ],
+   "team": [
+    "Member 1: Machine Learning Lead",
+    "Member 2: Data Engineer",
+    "Member 3: Knowledge Base Specialist",
+    "Member 4: Validation & Field Testing Lead"
+   ],
+   "roadmap": [
+    "Month 1: Dataset acquisition and preprocessing for PlantVillage and field datasets",
+    "Month 2: Implementation of baseline model for disease and severity prediction",
+    "Month 3: Development of rule based knowledge base for treatment advice mapping",
+    "Month 4: Integration of prediction model and rule based knowledge base",
+    "Month 5: Evaluation of model accuracy and decision efficacy across datasets",
+    "Month 6: Field-validation analysis, documentation, and final reporting"
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:13:28Z",
+   "prompt_version": "1",
+   "input_tokens": 278,
+   "output_tokens": 5175
+  }
+ },
+ "7b6e3a352778": {
+  "data": {
+   "unsupported_claims": [
+    "Existing treatment recommendation frameworks map predicted diseases and severity from benchmark lab datasets without validating decision efficacy or model accuracy on independent real-world field datasets from smallholder farms."
+   ],
+   "missing_evidence": [
+    "Evidence that existing treatment recommendation frameworks do not validate model accuracy or decision efficacy on independent real-world field datasets from smallholder farms."
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-06T09:13:40Z",
+   "prompt_version": "1",
+   "input_tokens": 490,
+   "output_tokens": 1044
+  }
  }
 }

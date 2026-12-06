@@ -1,5 +1,379 @@
 [
  {
+  "id": "PRJ-de56a5a513fc",
+  "topic_id": "sign-access",
+  "aspect_id": "lowcost",
+  "gap_id": "GAP-de56a5a513fc",
+  "first_seen": "2026-12-06",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Constrained-vocabulary sign communication aid for service counters (focus: low-cost or resource-constrained use)",
+  "objectives": [
+   "Reproduce a baseline for service-counter communication for deaf users",
+   "Address low-cost or resource-constrained use",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Accessibility Technology",
+  "priority_area": "Accessibility",
+  "problem": "Deaf signers face communication barriers at public service counters where no interpreter is available.",
+  "target_users": [
+   "Deaf and hard-of-hearing people",
+   "Public service staff"
+  ],
+  "existing_approaches": [
+   "Isolated-sign recognisers on research datasets",
+   "Written notes",
+   "Human interpreters"
+  ],
+  "research_gap": "Partly supported by statements in abstracts. 4 of 20 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Potentially differentiated",
+  "proposed_solution": "A two-way aid for a small, co-designed set of counter phrases: sign recognition one way, captions and sign video the other.",
+  "key_innovation": "The design budget is a low-end Android phone or equivalent, enforced by tests. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Camera pose and hand landmark extraction",
+   "Sequence classifier over a fixed phrase set",
+   "Confirmation screen",
+   "Caption and sign-video reply panel"
+  ],
+  "technology_stack": [
+   "Python",
+   "MediaPipe",
+   "PyTorch",
+   "Web or Android client"
+  ],
+  "dataset_requirements": [
+   "Public Indian Sign Language datasets (check terms)",
+   "Consented recordings of the chosen phrases"
+  ],
+  "dataset_search_results": [],
+  "data_collection": "Co-design the vocabulary with deaf users and record several signers with written consent.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Community liaison, consent and recording"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Recognition model"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Two-way interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Signer-independent evaluation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Signer-independent accuracy",
+   "Time to complete a counter task",
+   "Peak memory, latency and recurring cost per user on a low-end device"
+  ],
+  "expected_outcome": "A working prototype for service-counter communication for deaf users with a measured evaluation of low-cost or resource-constrained use.",
+  "risks": [
+   "Sign language is more than isolated gestures",
+   "Needs genuine participation of deaf users",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 5,000–15,000 (participant honoraria, camera) (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-09de491f9a96",
+   "PAP-6545b34ff8db",
+   "PAP-77585a3f43c6",
+   "PAP-5cb7e9a04949",
+   "PAP-f875429a17ca",
+   "PAP-9e9423b31bd5"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "No candidate dataset found automatically; confirm data availability"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-a301f6d52db6",
+  "topic_id": "phishing",
+  "aspect_id": "field",
+  "gap_id": "GAP-a301f6d52db6",
+  "first_seen": "2026-12-06",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Explainable on-device scam warning for code-mixed messages (focus: real-world field evaluation)",
+  "objectives": [
+   "Reproduce a baseline for scam message detection for first-time digital users",
+   "Address real-world field evaluation",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Cybersecurity",
+  "priority_area": "Digital safety",
+  "problem": "People receive fraudulent messages and payment requests, including in regional and mixed languages, and may not recognise them.",
+  "target_users": [
+   "New digital payment users",
+   "Elderly people",
+   "Small merchants"
+  ],
+  "existing_approaches": [
+   "Spam filters",
+   "URL blocklists",
+   "Awareness campaigns"
+  ],
+  "research_gap": "Hypothesis. 0 of 17 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A client that checks text a user chooses to share and explains which signals make it suspicious.",
+  "key_innovation": "A staged field pilot with consenting users is part of the design, with failures logged and published. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Share-to-check input",
+   "URL and text feature extraction",
+   "Compact classifier",
+   "Explanation panel",
+   "Opt-in sample donation"
+  ],
+  "technology_stack": [
+   "Python",
+   "scikit-learn",
+   "ONNX",
+   "Kotlin or Flutter"
+  ],
+  "dataset_requirements": [
+   "Public SMS spam and phishing URL datasets",
+   "Consented, anonymised scam samples"
+  ],
+  "dataset_search_results": [],
+  "data_collection": "Accept voluntary donations of messages after removing personal data on the device.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Dataset curation and anonymisation"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Detection model"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Android client"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Adversarial testing, user study and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Recall at a fixed false-positive rate",
+   "User decision accuracy with and without explanations",
+   "Task completion rate, error types and System Usability Scale score from a pilot"
+  ],
+  "expected_outcome": "A working prototype for scam message detection for first-time digital users with a measured evaluation of real-world field evaluation.",
+  "risks": [
+   "Scammers adapt quickly",
+   "Mishandling private messages",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 1,000–5,000 (planning estimate, not a quotation)",
+  "feasibility": "Medium",
+  "references": [
+   "PAP-39e8e4d87f5a",
+   "PAP-5d90c94c6d80",
+   "PAP-2661196f46de",
+   "PAP-2125ac3497e1",
+   "PAP-a4cc2b53939e",
+   "PAP-5aca46581090"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "No candidate dataset found automatically; confirm data availability",
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "title": "Field-Validation of Automated Crop Treatment Recommendation Systems",
+  "problem": "Smallholder farmers often notice crop disease late and lack timely, local diagnostic help.",
+  "proposed_solution": "Conduct field-validation of an automated crop treatment recommendation system that maps predicted disease and severity to organic, chemical, and preventive treatment advice using a rule-based knowledge base to assist smallholder farmers.",
+  "key_innovation": "No claim of novelty made. Field-validation of automated crop treatment recommendation systems on independent real-world field datasets.",
+  "data_collection": "Collection of benchmark lab datasets (PlantVillage) and independent real-world field datasets from smallholder farms.",
+  "hardware": "Not specified in the source text.",
+  "expected_outcome": "Field-validation of decision efficacy and model accuracy for automated crop treatment recommendations on smallholder farm field datasets.",
+  "objectives": [
+   "Validate model accuracy and decision efficacy of automated crop treatment recommendation systems on independent real-world field datasets from smallholder farms."
+  ],
+  "methodology": [
+   "Map predicted crop disease and severity using a rule based knowledge base to organic, chemical and preventive treatment advice.",
+   "Evaluate prediction accuracy and decision efficacy on PlantVillage and independent real-world field datasets."
+  ],
+  "architecture": [
+   "Rule based knowledge base mapping predicted disease and severity to organic, chemical and preventive treatment advice"
+  ],
+  "technology_stack": [
+   "Rule based knowledge base"
+  ],
+  "evaluation_metrics": [
+   "training accuracy",
+   "validation accuracy",
+   "test accuracy",
+   "model accuracy",
+   "decision efficacy"
+  ],
+  "target_users": [
+   "Smallholder farmers"
+  ],
+  "id": "PRJ-16f598be668c",
+  "origin": "ai",
+  "topic_id": "crop-advisory",
+  "aspect_id": "ai",
+  "gap_id": "GAP-73adf4cd0ab1",
+  "first_seen": "2026-12-06",
+  "domain": "AI/ML",
+  "priority_area": "Agriculture",
+  "generation_method": "Drafted by gemini-3.5-flash from quoted evidence. Check every claim.",
+  "existing_approaches": [
+   "Existing treatment recommendation frameworks map predicted diseases and severity from benchmark lab datasets without validating decision efficacy or model accuracy on independent real-world field datasets from smallholder farms. PAP-3b7f69eeddbe notes: \"The predicted disease and severity are then mapped by a rule based knowledge base to organic, chemical and preventive treatment advice.\" PAP-bab5290cfa36 reports: \"On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy.\""
+  ],
+  "research_gap": "Field-validation of automated crop treatment recommendation systems. Existing treatment recommendation frameworks map predicted diseases and severity from benchmark lab datasets without validating decision efficacy or model accuracy on independent real-world field datasets from smallholder farms.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "dataset_requirements": [
+   "PlantVillage",
+   "independent real-world field datasets from smallholder farms"
+  ],
+  "dataset_search_results": [],
+  "risks": [
+   "Model accuracy drops from 98.66% test accuracy on lab datasets (PlantVillage) to 90.28% accuracy on real-world field datasets.",
+   "Existing frameworks lack validation of decision efficacy on independent field datasets.",
+   "Datasets named by the model must be confirmed to exist."
+  ],
+  "estimated_cost": "Not specified in the source text. (Estimate proposed by an AI model; not a quotation)",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Member 1: Machine Learning Lead"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Member 2: Data Engineer"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Member 3: Knowledge Base Specialist"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Member 4: Validation & Field Testing Lead"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Month 1: Dataset acquisition and preprocessing for PlantVillage and field datasets"
+   },
+   {
+    "month": 2,
+    "milestone": "Month 2: Implementation of baseline model for disease and severity prediction"
+   },
+   {
+    "month": 3,
+    "milestone": "Month 3: Development of rule based knowledge base for treatment advice mapping"
+   },
+   {
+    "month": 4,
+    "milestone": "Month 4: Integration of prediction model and rule based knowledge base"
+   },
+   {
+    "month": 5,
+    "milestone": "Month 5: Evaluation of model accuracy and decision efficacy across datasets"
+   },
+   {
+    "month": 6,
+    "milestone": "Month 6: Field-validation analysis, documentation, and final reporting"
+   }
+  ],
+  "feasibility": "Medium",
+  "references": [
+   "PAP-3b7f69eeddbe",
+   "PAP-bab5290cfa36"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "No candidate dataset found automatically; confirm data availability",
+    "Unsupported claim: Existing treatment recommendation frameworks map predicted diseases and severity from benchmark lab datasets without validating decision efficacy or model accuracy on independent real-world field datasets from smallholder farms.",
+    "Missing evidence: Evidence that existing treatment recommendation frameworks do not validate model accuracy or decision efficacy on independent real-world field datasets from smallholder farms.",
+    "AI-drafted: manual review required"
+   ]
+  }
+ },
+ {
   "id": "PRJ-af937a41edda",
   "topic_id": "deep-compress",
   "aspect_id": "indic",

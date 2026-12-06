@@ -76,5 +76,31 @@
     "last_error": "Semantic Scholar: unreachable or rate limited"
    }
   }
+ },
+ {
+  "run_id": "RUN-2026-12-06T08:53:20Z-5109d3",
+  "date": "2026-12-06",
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  }
  }
 ]

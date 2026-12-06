@@ -5,30 +5,27 @@
   "papers_compared": [
    "PAP-3b7f69eeddbe",
    "PAP-a58182ad4291",
-   "PAP-bab5290cfa36"
+   "PAP-bab5290cfa36",
+   "PAP-007a88e9a2ae"
   ],
   "recurring_limitations": [
    {
-    "summary": "Heavy reliance on the PlantVillage dataset across studies, which does not reflect the operational challenges of real-world smallholder farm environments.",
+    "summary": "Models experience performance degradation when moving from centralized/benchmark training distributions to heterogeneous or real-world field conditions.",
     "evidence": [
      {
-      "paper_id": "PAP-3b7f69eeddbe",
-      "quote": "PlantVillage dataset of 38 crop–disease classes"
+      "paper_id": "PAP-bab5290cfa36",
+      "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
      },
      {
       "paper_id": "PAP-a58182ad4291",
-      "quote": "PlantVillage"
-     },
-     {
-      "paper_id": "PAP-bab5290cfa36",
-      "quote": "2,215 images from the PlantVillage dataset"
+      "quote": "In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training."
      }
     ]
    }
   ],
   "possible_conflicts": [
    {
-    "summary": "Conflicting performance reports on the MobileNetV2 baseline when evaluated on the 38-class PlantVillage dataset.",
+    "summary": "Conflict regarding MobileNetV2 classification accuracy cap on the 38-class PlantVillage dataset.",
     "evidence": [
      {
       "paper_id": "PAP-3b7f69eeddbe",
@@ -53,10 +50,13 @@
    ],
    "Independent field dataset of 247 images collected from potato farms in Banja, Awi Zone, Ethiopia.": [
     "PAP-bab5290cfa36"
+   ],
+   "A dataset consisting of 6,840 curated greenhouse images covering tomato, cucumber, pepper, and eggplant leaves across 8 disease categories and healthy tissue.": [
+    "PAP-007a88e9a2ae"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-05T14:04:20Z"
+  "analysed_at": "2026-12-06T09:12:46Z"
  },
  {
   "id": "phishing",
@@ -121,7 +121,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-05T14:04:44Z"
+  "analysed_at": "2026-12-06T09:12:46Z"
  },
  {
   "id": "open-data-quality",
@@ -142,6 +142,27 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-05T14:05:05Z"
+  "analysed_at": "2026-12-06T09:13:01Z"
+ },
+ {
+  "id": "transit",
+  "name": "Bus arrival information where tracking is sparse",
+  "papers_compared": [
+   "PAP-bd391d756370",
+   "PAP-36aa9fb4090b",
+   "PAP-e04789c0c6fd"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "Metropolitan Transportation Authority (MTA) Service Interface for Real-time Information (SIRI) telemetry data.": [
+    "PAP-36aa9fb4090b"
+   ],
+   "GPS and weather datasets collected from three bus routes in Kolkata, covering over 4,000 trips.": [
+    "PAP-e04789c0c6fd"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-06T09:13:01Z"
  }
 ]
