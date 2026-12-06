@@ -1,6 +1,8 @@
 """Project Finder: joins curated ideas with collected evidence. Deterministic; makes no AI requests."""
 from __future__ import annotations
 
+import re
+
 from .common import CODE_ROOT, read_json, repo_root
 from .relevance import score
 from .verification_agent import UNAVAILABLE
@@ -9,6 +11,31 @@ OPPORTUNITY, EXISTING = "Potential research opportunity", "Existing work found"
 LIMITED, INVESTIGATE = "Limited evidence", "Needs further investigation"
 VALIDATION = "Human validation required"
 MIN_PAPERS = 3
+# Display name -> (words found in a blueprint's stack, official documentation)
+TECH = {
+    "Python": (("python",), "https://docs.python.org/3/"), "Java": (("java", "junit", "spring"), "https://dev.java/learn/"),
+    "Kotlin / Android": (("kotlin", "android"), "https://developer.android.com/docs"), "TypeScript": (("typescript",), "https://www.typescriptlang.org/docs/"),
+    "React": (("react",), "https://react.dev/learn"), "Node.js": (("node.js",), "https://nodejs.org/docs/latest/api/"),
+    "PyTorch": (("pytorch",), "https://pytorch.org/docs/stable/index.html"), "scikit-learn": (("scikit-learn",), "https://scikit-learn.org/stable/"),
+    "pandas": (("pandas",), "https://pandas.pydata.org/docs/"), "ONNX": (("onnx",), "https://onnxruntime.ai/docs/"),
+    "FastAPI": (("fastapi",), "https://fastapi.tiangolo.com/"), "PostgreSQL": (("postgresql",), "https://www.postgresql.org/docs/"),
+    "SQL": (("sql", "sqlite", "postgresql"), ""), "Flutter": (("flutter",), "https://docs.flutter.dev/"),
+    "MediaPipe": (("mediapipe",), ""), "Playwright": (("playwright",), "https://playwright.dev/docs/intro"),
+    "Docker": (("docker",), "https://docs.docker.com/"), "ESP32": (("esp32",), ""), "C++": (("c++",), ""),
+    "Browser storage / PWA": (("indexeddb", "service worker", "progressive web"), "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"),
+}
+
+
+def technologies(stack):
+    text = " ".join(stack).lower()
+    return [name for name, (words, _) in TECH.items()
+            if any(re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", text) for w in words)]
+
+
+def complexity(difficulty, months, modules, hardware):
+    """Transparent estimate: difficulty (0-2) + long duration + 5 or more modules + special hardware."""
+    points = ["Beginner", "Intermediate", "Advanced"].index(difficulty) + (months[1] > 4) + (len(modules) >= 5) + hardware
+    return "Low" if points <= 1 else "Medium" if points <= 2 else "High"
 ETHICS = ["Get consent before collecting data from people and follow your institution's ethics rules.",
           "Check the licence of every dataset and library before use.",
           "Report failures and limits honestly; do not claim the project is unique or complete."]
@@ -69,6 +96,13 @@ def build_ideas(root=None):
             "why": extra["why"], "users": topic["users"], "difficulty": extra["difficulty"], "months": extra["months"],
             "budget": extra["budget"], "cost_estimate": bp["cost"], "categories": extra["categories"],
             "skills": extra["skills"], "individual_ok": extra["individual_ok"], "featured": extra["featured"],
+            "subdomain": extra["subdomain"], "applications": extra["applications"], "future": extra["future"],
+            "summary": bp["solution"], "technologies": technologies(bp["stack"]),
+            "docs": [{"name": t, "url": TECH[t][1]} for t in technologies(bp["stack"]) if TECH[t][1]],
+            "complexity": complexity(extra["difficulty"], extra["months"], bp["architecture"], bp["needs_special_hardware"]),
+            "outcomes": [f"A working prototype: {bp['title'].lower()}", f"A measured evaluation ({'; '.join(bp['metrics']).lower()})",
+                         "A report stating what did not work"],
+            "repositories": list({r["url"]: r for g in gaps for r in (g.get("evidence", {}).get("repositories") or {}).get("examples", [])}.values())[:5],
             "stack": bp["stack"], "existing_approaches": bp["existing_approaches"], "solution": bp["solution"],
             "different": extra["different"], "modules": bp["architecture"], "team_roles": bp["team"],
             "database": extra["database"], "datasets": bp["datasets"], "dataset_links": extra["dataset_links"],

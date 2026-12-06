@@ -33,6 +33,15 @@
     "name": "PlantDoc (field-style leaf images)",
     "url": "https://github.com/pratikkayal/PlantDoc-Dataset"
    }
+  ],
+  "subdomain": "Plant health",
+  "applications": [
+   "Farm advisory services",
+   "Agriculture college field work"
+  ],
+  "future": [
+   "More crops and regions",
+   "Voice guidance in a local language"
   ]
  },
  "indic-learning": {
@@ -68,7 +77,16 @@
    "teacher_ratings",
    "reading_sessions"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Reading support",
+  "applications": [
+   "School reading programmes",
+   "Textbook grading"
+  ],
+  "future": [
+   "More languages",
+   "Adaptive practice"
+  ]
  },
  "sign-access": {
   "domains": [
@@ -103,6 +121,15 @@
     "name": "INCLUDE Indian Sign Language dataset",
     "url": "https://zenodo.org/records/4010759"
    }
+  ],
+  "subdomain": "Sign language access",
+  "applications": [
+   "Bank and government counters",
+   "Hospital reception"
+  ],
+  "future": [
+   "Larger co-designed vocabulary",
+   "Continuous signing"
   ]
  },
  "phishing": {
@@ -141,6 +168,15 @@
     "name": "UCI SMS Spam Collection (English)",
     "url": "https://archive.ics.uci.edu/dataset/228/"
    }
+  ],
+  "subdomain": "Fraud awareness",
+  "applications": [
+   "Mobile safety for new users",
+   "Bank awareness drives"
+  ],
+  "future": [
+   "More languages",
+   "Link analysis"
   ]
  },
  "transit": {
@@ -176,13 +212,23 @@
    "stops",
    "trip_reports"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Public transport",
+  "applications": [
+   "Town bus services",
+   "Campus shuttles"
+  ],
+  "future": [
+   "Occupancy estimates",
+   "SMS access"
+  ]
  },
  "msme-inventory": {
   "domains": [
    "Software Engineering",
    "Cloud Computing",
-   "Data Science"
+   "Data Science",
+   "Web Development"
   ],
   "difficulty": "Beginner",
   "months": [
@@ -212,7 +258,16 @@
    "sales",
    "reorder_rules"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Small business tools",
+  "applications": [
+   "Grocery and pharmacy shops",
+   "Self-help groups"
+  ],
+  "future": [
+   "Supplier ordering",
+   "Multi-device sync"
+  ]
  },
  "air-quality": {
   "domains": [
@@ -250,13 +305,23 @@
     "name": "Real time Air Quality Index (data.gov.in)",
     "url": "https://data.gov.in/catalog/real-time-air-quality-index"
    }
+  ],
+  "subdomain": "Environmental sensing",
+  "applications": [
+   "School campuses",
+   "Neighbourhood groups"
+  ],
+  "future": [
+   "Solar power",
+   "More sensor types"
   ]
  },
  "grievance": {
   "domains": [
    "Natural Language Processing",
    "Artificial Intelligence",
-   "Software Engineering"
+   "Software Engineering",
+   "Web Development"
   ],
   "difficulty": "Intermediate",
   "months": [
@@ -287,7 +352,16 @@
    "departments",
    "decisions"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Civic technology",
+  "applications": [
+   "Municipal help desks",
+   "Campus grievance cells"
+  ],
+  "future": [
+   "Voice complaints",
+   "Status tracking"
+  ]
  },
  "road-damage": {
   "domains": [
@@ -327,12 +401,22 @@
     "name": "Road damage dataset (sekilab)",
     "url": "https://github.com/sekilab/RoadDamageDetector"
    }
+  ],
+  "subdomain": "Road maintenance",
+  "applications": [
+   "Municipal surveys",
+   "Campus roads"
+  ],
+  "future": [
+   "Repair tracking",
+   "Night conditions"
   ]
  },
  "web-a11y": {
   "domains": [
    "Software Engineering",
-   "Accessibility Technology"
+   "Accessibility Technology",
+   "Web Development"
   ],
   "difficulty": "Beginner",
   "months": [
@@ -359,7 +443,16 @@
    "issues",
    "sessions"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Web accessibility",
+  "applications": [
+   "Public-service forms",
+   "College portals"
+  ],
+  "future": [
+   "Screen-reader task tests",
+   "Multilingual checks"
+  ]
  },
  "deep-compress": {
   "domains": [
@@ -388,7 +481,16 @@
   "why": "A model that is fine on average can fail badly for some conditions after compression.",
   "different": "Checks accuracy by condition and device, not only overall.",
   "database": [],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Efficient inference",
+  "applications": [
+   "On-device apps",
+   "Student model deployment"
+  ],
+  "future": [
+   "More compression methods",
+   "Energy measurement"
+  ]
  },
  "water-leak": {
   "domains": [
@@ -427,6 +529,15 @@
     "name": "LeakDB benchmark",
     "url": "https://github.com/KIOS-Research/LeakDB"
    }
+  ],
+  "subdomain": "Water management",
+  "applications": [
+   "Campus facilities",
+   "Apartment associations"
+  ],
+  "future": [
+   "Low-cost flow sensors",
+   "Seasonal baselines"
   ]
  },
  "focus-privacy": {
@@ -456,7 +567,16 @@
    "sessions",
    "interventions"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Study support",
+  "applications": [
+   "College students",
+   "Self-study groups"
+  ],
+  "future": [
+   "iOS version",
+   "More intervention types"
+  ]
  },
  "cloud-cost": {
   "domains": [
@@ -490,7 +610,16 @@
    "limits",
    "load_profiles"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Cloud cost planning",
+  "applications": [
+   "Student projects",
+   "Early startups"
+  ],
+  "future": [
+   "More providers",
+   "Carbon estimates"
+  ]
  },
  "rural-triage": {
   "domains": [
@@ -523,7 +652,16 @@
    "protocol_rules",
    "referrals"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Community health",
+  "applications": [
+   "Home visits",
+   "Primary health centres"
+  ],
+  "future": [
+   "Local languages",
+   "Supervisor analytics"
+  ]
  },
  "open-data-quality": {
   "domains": [
@@ -560,6 +698,15 @@
     "name": "data.gov.in catalogue example",
     "url": "https://data.gov.in/catalog/real-time-air-quality-index"
    }
+  ],
+  "subdomain": "Data quality",
+  "applications": [
+   "Journalism",
+   "Civic research"
+  ],
+  "future": [
+   "Scheduled checks",
+   "Publisher feedback"
   ]
  },
  "txn-anomaly": {
@@ -597,7 +744,16 @@
    "alerts",
    "feedback"
   ],
-  "dataset_links": []
+  "dataset_links": [],
+  "subdomain": "Payment safety",
+  "applications": [
+   "Small merchant ledgers",
+   "Digital payment learners"
+  ],
+  "future": [
+   "Better data simulation",
+   "Feedback learning"
+  ]
  },
  "flaky-tests": {
   "domains": [
@@ -634,6 +790,510 @@
     "name": "iDoFT flaky test records",
     "url": "https://github.com/TestingResearchIllinois/idoft"
    }
+  ],
+  "subdomain": "Software testing",
+  "applications": [
+   "Student team projects",
+   "Small software teams"
+  ],
+  "future": [
+   "More test frameworks",
+   "Fix suggestions"
+  ]
+ },
+ "scholarship-finder": {
+  "domains": [
+   "Web Development",
+   "Education Technology",
+   "Software Engineering"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Full-Stack Application",
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "React",
+   "SQL",
+   "APIs"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "A missed deadline can cost a student a year of support.",
+  "different": "Every match shows the rule, its source and the date it was checked.",
+  "database": [
+   "students",
+   "schemes",
+   "rules",
+   "matches"
+  ],
+  "dataset_links": [],
+  "subdomain": "Civic web applications",
+  "applications": [
+   "College help desks",
+   "Student portals"
+  ],
+  "future": [
+   "Deadline reminders",
+   "Regional languages"
+  ]
+ },
+ "pwa-campus": {
+  "domains": [
+   "Web Development",
+   "Software Engineering"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   1,
+   3
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Full-Stack Application",
+   "Application Development"
+  ],
+  "skills": [
+   "React",
+   "APIs"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Weak networks block access to everyday information.",
+  "different": "Makes freshness visible and measures behaviour on a throttled network.",
+  "database": [
+   "notices",
+   "timetables"
+  ],
+  "dataset_links": [],
+  "subdomain": "Progressive web apps",
+  "applications": [
+   "Department notices",
+   "Event information"
+  ],
+  "future": [
+   "Push notifications",
+   "Role-based editing"
+  ]
+ },
+ "web-vitals": {
+  "domains": [
+   "Web Development",
+   "Software Engineering",
+   "Cloud Computing"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Research-Based Project",
+   "Data Analytics"
+  ],
+  "skills": [
+   "React",
+   "APIs",
+   "Cloud"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Slow pages lose users, especially on cheap phones.",
+  "different": "Handles measurement noise and names the likely cause, not just a score.",
+  "database": [],
+  "dataset_links": [],
+  "subdomain": "Web performance",
+  "applications": [
+   "Student project reviews",
+   "Small web teams"
+  ],
+  "future": [
+   "More browsers",
+   "Trend dashboards"
+  ]
+ },
+ "code-review-aid": {
+  "domains": [
+   "Education Technology",
+   "Software Engineering",
+   "Web Development"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Full-Stack Application",
+   "Application Development",
+   "Research-Based Project"
+  ],
+  "skills": [
+   "Java",
+   "SQL",
+   "React"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Fast, specific feedback helps students learn from mistakes.",
+  "different": "Measures whether hints lead to fixes.",
+  "database": [
+   "users",
+   "submissions",
+   "findings",
+   "hints"
+  ],
+  "dataset_links": [],
+  "subdomain": "Programming education",
+  "applications": [
+   "Programming labs",
+   "Self-study"
+  ],
+  "future": [
+   "More languages",
+   "Instructor analytics"
+  ]
+ },
+ "api-security": {
+  "domains": [
+   "Cybersecurity",
+   "Web Development",
+   "Software Engineering"
+  ],
+  "difficulty": "Advanced",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Research-Based Project"
+  ],
+  "skills": [
+   "Python",
+   "APIs",
+   "SQL"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "One missing permission check can expose many users' data.",
+  "different": "Generates tests from declared roles and is limited to local targets.",
+  "database": [],
+  "dataset_links": [],
+  "subdomain": "Application security",
+  "applications": [
+   "Secure coding courses",
+   "Pre-release testing"
+  ],
+  "future": [
+   "GraphQL support",
+   "CI integration"
+  ]
+ },
+ "password-habits": {
+  "domains": [
+   "Cybersecurity",
+   "Web Development"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   1,
+   3
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Research-Based Project",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "React"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Account takeovers often start with a reused password.",
+  "different": "Tests whether advice changes behaviour and never handles passwords.",
+  "database": [],
+  "dataset_links": [],
+  "subdomain": "Usable security",
+  "applications": [
+   "Digital literacy programmes",
+   "College orientation"
+  ],
+  "future": [
+   "Passkey walkthroughs",
+   "Local languages"
+  ]
+ },
+ "energy-monitor": {
+  "domains": [
+   "IoT",
+   "Data Science",
+   "Machine Learning"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Data Analytics",
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "SQL",
+   "React",
+   "Machine Learning"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Seeing unusual use early helps reduce bills.",
+  "different": "Works without special hardware and reports forecast error honestly.",
+  "database": [
+   "meters",
+   "readings",
+   "alerts"
+  ],
+  "dataset_links": [],
+  "subdomain": "Energy analytics",
+  "applications": [
+   "Hostels",
+   "Households"
+  ],
+  "future": [
+   "Automatic meter reading",
+   "Appliance estimates"
+  ]
+ },
+ "cold-chain": {
+  "domains": [
+   "IoT",
+   "Healthcare Technology",
+   "Agriculture Technology"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   4,
+   6
+  ],
+  "budget": "Low Budget",
+  "categories": [
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "APIs",
+   "Cloud"
+  ],
+  "individual_ok": false,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Spoilage wastes food and income.",
+  "different": "Keeps working and alerting without a network.",
+  "database": [
+   "devices",
+   "readings",
+   "alerts"
+  ],
+  "dataset_links": [],
+  "subdomain": "Supply chain sensing",
+  "applications": [
+   "Milk collection",
+   "Food delivery"
+  ],
+  "future": [
+   "Location tracking",
+   "Battery optimisation"
+  ]
+ },
+ "medical-reminder": {
+  "domains": [
+   "Healthcare Technology",
+   "Accessibility Technology"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Java",
+   "SQL"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Missed doses can harm health.",
+  "different": "Designed with older users, with sharing controlled by them.",
+  "database": [
+   "medicines",
+   "schedules",
+   "doses"
+  ],
+  "dataset_links": [],
+  "subdomain": "Digital health",
+  "applications": [
+   "Home care",
+   "Assisted living"
+  ],
+  "future": [
+   "Voice confirmation",
+   "Refill reminders"
+  ]
+ },
+ "expense-sense": {
+  "domains": [
+   "FinTech",
+   "Web Development",
+   "Data Science"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   1,
+   3
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "Full-Stack Application",
+   "Data Analytics",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "React",
+   "SQL"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Irregular earners need to know what is safe to spend today.",
+  "different": "Shows a range instead of a false exact figure.",
+  "database": [
+   "entries",
+   "categories",
+   "forecasts"
+  ],
+  "dataset_links": [],
+  "subdomain": "Personal finance",
+  "applications": [
+   "Gig workers",
+   "Street vendors"
+  ],
+  "future": [
+   "Voice entry",
+   "Savings goals"
+  ]
+ },
+ "lecture-captions": {
+  "domains": [
+   "Natural Language Processing",
+   "Accessibility Technology",
+   "Education Technology",
+   "Deep Learning",
+   "Artificial Intelligence"
+  ],
+  "difficulty": "Intermediate",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "AI/ML Model",
+   "Full-Stack Application",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "NLP",
+   "React",
+   "APIs"
+  ],
+  "individual_ok": true,
+  "featured": true,
+  "added": "2026-12-06",
+  "why": "Searchable captions help revision and access.",
+  "different": "Measures error on local accents and feeds corrections back.",
+  "database": [
+   "lectures",
+   "segments",
+   "corrections"
+  ],
+  "dataset_links": [],
+  "subdomain": "Speech technology",
+  "applications": [
+   "Online courses",
+   "Accessibility services"
+  ],
+  "future": [
+   "Indian-language captions",
+   "Summaries"
+  ]
+ },
+ "waste-sorting": {
+  "domains": [
+   "Computer Vision",
+   "Deep Learning",
+   "Artificial Intelligence",
+   "Web Development"
+  ],
+  "difficulty": "Beginner",
+  "months": [
+   3,
+   4
+  ],
+  "budget": "Free / Open Source",
+  "categories": [
+   "AI/ML Model",
+   "Application Development",
+   "Social Impact Project"
+  ],
+  "skills": [
+   "Python",
+   "Computer Vision",
+   "Deep Learning",
+   "React"
+  ],
+  "individual_ok": true,
+  "featured": false,
+  "added": "2026-12-06",
+  "why": "Mixed waste is harder to recycle.",
+  "different": "Applies local rules and admits uncertainty.",
+  "database": [],
+  "dataset_links": [],
+  "subdomain": "Environmental vision",
+  "applications": [
+   "Campus waste drives",
+   "Household guidance"
+  ],
+  "future": [
+   "Smart bin prototype",
+   "More item types"
   ]
  }
 }

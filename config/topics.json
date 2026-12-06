@@ -1260,6 +1260,792 @@
     ],
     "cost": "INR 0–3,000"
    }
+  },
+  {
+   "id": "scholarship-finder",
+   "domain": "Interdisciplinary",
+   "name": "Eligibility discovery for student schemes",
+   "query": "scholarship eligibility recommendation system",
+   "must": [
+    [
+     "scholarship",
+     "eligibility"
+    ],
+    [
+     "recommend*",
+     "matching",
+     "system",
+     "student"
+    ]
+   ],
+   "problem": "Students miss scholarships because eligibility rules are scattered and hard to read.",
+   "users": [
+    "Students",
+    "College offices"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Rule-based scholarship eligibility finder",
+    "solution": "A web app that matches a student's details against dated, sourced eligibility rules and shows why each scheme matches.",
+    "existing_approaches": [
+     "Government portals",
+     "Word of mouth",
+     "Notice boards"
+    ],
+    "architecture": [
+     "Profile form",
+     "Rule store with source and date",
+     "Matching engine",
+     "Explanation view",
+     "Admin review"
+    ],
+    "stack": [
+     "React",
+     "Node.js",
+     "PostgreSQL"
+    ],
+    "datasets": [
+     "Published scheme rules entered by the team"
+    ],
+    "collection": "Record each rule with its official source and the date checked.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Rule collection",
+     "Matching engine",
+     "Web interface",
+     "User testing and documentation"
+    ],
+    "metrics": [
+     "Precision of eligibility matches against manual review",
+     "Time for a student to find a scheme"
+    ],
+    "risks": [
+     "Rules change often",
+     "Wrong results could cause a missed deadline"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "pwa-campus",
+   "domain": "Cloud Computing",
+   "name": "Offline-capable campus services",
+   "query": "progressive web application offline performance",
+   "must": [
+    [
+     "progressive web",
+     "web application",
+     "web app"
+    ],
+    [
+     "offline",
+     "performance",
+     "service worker",
+     "caching"
+    ]
+   ],
+   "problem": "Campus information is slow or unavailable on weak networks.",
+   "users": [
+    "Students",
+    "College staff"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Offline-capable campus information web app",
+    "solution": "A progressive web app that caches timetables and notices and shows how old each item is.",
+    "existing_approaches": [
+     "College websites",
+     "Chat groups"
+    ],
+    "architecture": [
+     "Content editor",
+     "Service worker cache",
+     "Sync with staleness labels",
+     "Search"
+    ],
+    "stack": [
+     "TypeScript",
+     "React",
+     "Service workers"
+    ],
+    "datasets": [
+     "Campus notices and timetables with permission"
+    ],
+    "collection": "Obtain permission from the department and use published notices.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Content model",
+     "Offline caching",
+     "Interface",
+     "Performance testing and documentation"
+    ],
+    "metrics": [
+     "Load time on a throttled network",
+     "Cache hit rate"
+    ],
+    "risks": [
+     "Stale information",
+     "Low adoption"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "web-vitals",
+   "domain": "Interdisciplinary",
+   "name": "Front-end performance regressions",
+   "query": "web performance optimization page load measurement",
+   "must": [
+    [
+     "web",
+     "website",
+     "page"
+    ],
+    [
+     "performance",
+     "load time",
+     "latency"
+    ]
+   ],
+   "problem": "Small teams notice slow pages only after users complain.",
+   "users": [
+    "Student developers",
+    "Small web teams"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Performance budget checker for pull requests",
+    "solution": "A tool that measures pages before and after a change and explains which asset caused a regression.",
+    "existing_approaches": [
+     "Browser developer tools",
+     "One-off audits"
+    ],
+    "architecture": [
+     "Page runner",
+     "Metric collector",
+     "Baseline store",
+     "Diff explainer",
+     "Report"
+    ],
+    "stack": [
+     "TypeScript",
+     "Playwright",
+     "Node.js"
+    ],
+    "datasets": [
+     "Measurements from the team's test sites"
+    ],
+    "collection": "Run repeated measurements on fixed network settings.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Measurement harness",
+     "Statistics",
+     "Report interface",
+     "Validation and documentation"
+    ],
+    "metrics": [
+     "Detection rate of injected regressions",
+     "False alarm rate"
+    ],
+    "risks": [
+     "Noisy measurements",
+     "Limited browser coverage"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "code-review-aid",
+   "domain": "Interdisciplinary",
+   "name": "Review support for beginner code",
+   "query": "automated code review programming students feedback",
+   "must": [
+    [
+     "code review",
+     "programming"
+    ],
+    [
+     "feedback",
+     "students",
+     "novice",
+     "education"
+    ]
+   ],
+   "problem": "Beginner programmers wait long for feedback on their code.",
+   "users": [
+    "First-year students",
+    "Lab instructors"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Explainable static feedback for beginner Java code",
+    "solution": "A tool that turns static-analysis findings into plain hints and tracks whether students fix them.",
+    "existing_approaches": [
+     "Compiler errors",
+     "Static analysis tools",
+     "Teaching assistants"
+    ],
+    "architecture": [
+     "Code submission",
+     "Static analyser",
+     "Hint library",
+     "Progress tracking",
+     "Instructor view"
+    ],
+    "stack": [
+     "Java",
+     "Spring Boot",
+     "PostgreSQL"
+    ],
+    "datasets": [
+     "Consented, anonymised lab submissions"
+    ],
+    "collection": "Collect submissions with consent and remove identifiers.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Analysis rules",
+     "Backend",
+     "Interface",
+     "Classroom study and documentation"
+    ],
+    "metrics": [
+     "Share of hints acted on",
+     "Instructor agreement with hints"
+    ],
+    "risks": [
+     "Hints can mislead",
+     "Student data privacy"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "api-security",
+   "domain": "Cybersecurity",
+   "name": "Authorisation mistakes in web APIs",
+   "query": "broken access control web api testing",
+   "must": [
+    [
+     "api",
+     "web application"
+    ],
+    [
+     "access control",
+     "authorization",
+     "authorisation",
+     "vulnerability"
+    ]
+   ],
+   "problem": "Web APIs often let one user read another user's data.",
+   "users": [
+    "Student developers",
+    "Small software teams"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Access-control test generator for your own APIs",
+    "solution": "A tool that builds authorisation tests from an API description and runs them only against a local test instance.",
+    "existing_approaches": [
+     "Manual testing",
+     "General scanners"
+    ],
+    "architecture": [
+     "API description import",
+     "Role matrix",
+     "Test generator",
+     "Local runner",
+     "Findings report"
+    ],
+    "stack": [
+     "Python",
+     "FastAPI",
+     "pytest"
+    ],
+    "datasets": [
+     "Deliberately vulnerable practice apps and the team's own APIs"
+    ],
+    "collection": "Test only systems you own, in an isolated environment.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Parsing and role model",
+     "Test generation",
+     "Reporting",
+     "Evaluation and documentation"
+    ],
+    "metrics": [
+     "Share of seeded flaws found",
+     "False positive rate"
+    ],
+    "risks": [
+     "Must never be run against systems without permission",
+     "Limited API styles"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "password-habits",
+   "domain": "Cybersecurity",
+   "name": "Helping users adopt safer sign-in habits",
+   "query": "password security behaviour users intervention",
+   "must": [
+    [
+     "password",
+     "authentication",
+     "passkey"
+    ],
+    [
+     "user",
+     "behaviour",
+     "behavior",
+     "usability"
+    ]
+   ],
+   "problem": "People reuse passwords and ignore safer sign-in options.",
+   "users": [
+    "Students",
+    "Families"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Sign-in safety coach with a usability study",
+    "solution": "A local-only checklist app that explains safer options and measures whether people adopt them.",
+    "existing_approaches": [
+     "Awareness posters",
+     "Password managers"
+    ],
+    "architecture": [
+     "Onboarding questions",
+     "Local checklist",
+     "Explanations",
+     "Reminder",
+     "Study export"
+    ],
+    "stack": [
+     "React",
+     "IndexedDB"
+    ],
+    "datasets": [
+     "Consented study responses"
+    ],
+    "collection": "Never collect passwords; record only self-reported actions.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Study design",
+     "Application",
+     "Content",
+     "Analysis and documentation"
+    ],
+    "metrics": [
+     "Adoption rate after two weeks",
+     "System Usability Scale score"
+    ],
+    "risks": [
+     "Self-reports may be inaccurate",
+     "Short study window"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "energy-monitor",
+   "domain": "Edge AI/IoT",
+   "name": "Understanding electricity use in hostels and homes",
+   "query": "energy consumption monitoring anomaly detection buildings",
+   "must": [
+    [
+     "energy",
+     "electricity",
+     "power consumption"
+    ],
+    [
+     "monitor*",
+     "anomaly",
+     "forecast*",
+     "load"
+    ]
+   ],
+   "problem": "Residents see a monthly bill but not what caused it.",
+   "users": [
+    "Hostel managers",
+    "Households"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Meter-reading energy dashboard with unusual-use alerts",
+    "solution": "A dashboard that logs readings, forecasts the month and flags unusual days with a reason.",
+    "existing_approaches": [
+     "Utility bills",
+     "Smart plugs"
+    ],
+    "architecture": [
+     "Reading entry",
+     "Baseline model",
+     "Anomaly flags",
+     "Forecast",
+     "Dashboard"
+    ],
+    "stack": [
+     "Python",
+     "PostgreSQL",
+     "React"
+    ],
+    "datasets": [
+     "Meter readings logged with permission"
+    ],
+    "collection": "Log readings at fixed times; use no mains wiring.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data collection",
+     "Models",
+     "Dashboard",
+     "Validation and documentation"
+    ],
+    "metrics": [
+     "Forecast error",
+     "Confirmed share of alerts"
+    ],
+    "risks": [
+     "Manual entry gaps",
+     "Weak baselines with short history"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "cold-chain",
+   "domain": "Edge AI/IoT",
+   "name": "Temperature monitoring for perishable goods",
+   "query": "cold chain temperature monitoring IoT",
+   "must": [
+    [
+     "cold chain",
+     "perishable",
+     "vaccine"
+    ],
+    [
+     "temperature",
+     "monitor*",
+     "iot",
+     "sensor"
+    ]
+   ],
+   "problem": "Perishable goods spoil when temperature problems go unnoticed in transit.",
+   "users": [
+    "Dairy cooperatives",
+    "Small food distributors"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Low-cost temperature logger with offline alerts",
+    "solution": "A sensor node that records temperature, alerts locally and syncs when connected.",
+    "existing_approaches": [
+     "Manual thermometer checks",
+     "Commercial loggers"
+    ],
+    "architecture": [
+     "Sensor node",
+     "Local alert",
+     "Store and forward",
+     "Dashboard"
+    ],
+    "stack": [
+     "ESP32",
+     "C++",
+     "Python"
+    ],
+    "datasets": [
+     "Readings from the team's test runs"
+    ],
+    "collection": "Test with a cool box under controlled conditions.",
+    "hardware": "ESP32 board, temperature sensor, cool box and power bank (needed for measurements).",
+    "needs_special_hardware": true,
+    "team": [
+     "Hardware",
+     "Firmware",
+     "Dashboard",
+     "Testing and documentation"
+    ],
+    "metrics": [
+     "Alert delay",
+     "Data loss after disconnection"
+    ],
+    "risks": [
+     "Sensor accuracy",
+     "Not certified for medical use"
+    ],
+    "cost": "INR 2,000–6,000"
+   }
+  },
+  {
+   "id": "medical-reminder",
+   "domain": "Healthcare Technology",
+   "name": "Medication adherence support",
+   "query": "medication adherence mobile application",
+   "must": [
+    [
+     "medication",
+     "medicine"
+    ],
+    [
+     "adherence",
+     "reminder",
+     "mobile",
+     "app"
+    ]
+   ],
+   "problem": "Older people on several medicines can forget or confuse doses.",
+   "users": [
+    "Elderly people",
+    "Family carers"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Accessible medication reminder with carer summary",
+    "solution": "An app with large, local-language reminders and a summary the user chooses to share.",
+    "existing_approaches": [
+     "Alarms",
+     "Pill boxes",
+     "Commercial apps"
+    ],
+    "architecture": [
+     "Schedule entry",
+     "Reminders",
+     "Dose confirmation",
+     "Consent-based summary"
+    ],
+    "stack": [
+     "Kotlin",
+     "SQLite"
+    ],
+    "datasets": [
+     "Consented usability feedback"
+    ],
+    "collection": "Use invented schedules in testing; involve a clinician for safety wording.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "User research",
+     "Reminder engine",
+     "Accessibility",
+     "Usability study and documentation"
+    ],
+    "metrics": [
+     "Task success for older users",
+     "Missed-reminder rate in tests"
+    ],
+    "risks": [
+     "Not a medical device",
+     "Phone settings can block alarms"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "expense-sense",
+   "domain": "AI/ML",
+   "name": "Making sense of irregular household income",
+   "query": "personal financial management irregular income",
+   "must": [
+    [
+     "financial",
+     "finance",
+     "budget*",
+     "expense"
+    ],
+    [
+     "personal",
+     "household",
+     "informal",
+     "literacy"
+    ]
+   ],
+   "problem": "People with irregular income find monthly budgeting tools unhelpful.",
+   "users": [
+    "Gig workers",
+    "Small vendors"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Cash-flow planner for irregular earnings",
+    "solution": "A local-first web app that forecasts a safe daily spend from irregular entries and shows its uncertainty.",
+    "existing_approaches": [
+     "Spreadsheets",
+     "Budget apps"
+    ],
+    "architecture": [
+     "Entry",
+     "Categorisation",
+     "Cash-flow range",
+     "Warnings",
+     "Export"
+    ],
+    "stack": [
+     "TypeScript",
+     "React",
+     "IndexedDB"
+    ],
+    "datasets": [
+     "Synthetic ledgers and consented entries"
+    ],
+    "collection": "Start with generated data; keep real records on the user's device.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "User research",
+     "Forecasting",
+     "Interface",
+     "Testing and documentation"
+    ],
+    "metrics": [
+     "Forecast range coverage",
+     "Entry time"
+    ],
+    "risks": [
+     "Not financial advice",
+     "Sparse data"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "lecture-captions",
+   "domain": "NLP",
+   "name": "Searchable captions for recorded lectures",
+   "query": "lecture speech recognition captioning students",
+   "must": [
+    [
+     "lecture",
+     "classroom"
+    ],
+    [
+     "speech recognition",
+     "caption*",
+     "transcri*"
+    ]
+   ],
+   "problem": "Students cannot search long recorded lectures, and captions are often missing.",
+   "users": [
+    "Students",
+    "Deaf and hard-of-hearing learners"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Lecture caption and search tool with correction",
+    "solution": "A tool that produces captions with an open speech model, lets users correct them and jumps to searched moments.",
+    "existing_approaches": [
+     "Manual notes",
+     "Platform auto-captions"
+    ],
+    "architecture": [
+     "Audio extraction",
+     "Speech recognition",
+     "Caption editor",
+     "Search index",
+     "Player"
+    ],
+    "stack": [
+     "Python",
+     "Whisper",
+     "FastAPI",
+     "React"
+    ],
+    "datasets": [
+     "Recordings made with speaker consent"
+    ],
+    "collection": "Record sample lectures with permission and transcribe a test set.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Speech pipeline",
+     "Search",
+     "Interface",
+     "Accuracy study and documentation"
+    ],
+    "metrics": [
+     "Word error rate on the team's test set",
+     "Time to find a topic"
+    ],
+    "risks": [
+     "Accents and noise reduce accuracy",
+     "Recording consent"
+    ],
+    "cost": "INR 0–3,000"
+   }
+  },
+  {
+   "id": "waste-sorting",
+   "domain": "Computer Vision",
+   "name": "Waste segregation guidance",
+   "query": "waste classification computer vision recycling",
+   "must": [
+    [
+     "waste",
+     "garbage",
+     "recycl*"
+    ],
+    [
+     "classification",
+     "detection",
+     "segregation",
+     "vision"
+    ]
+   ],
+   "problem": "People are unsure how to separate waste, so recyclables get mixed.",
+   "users": [
+    "Households",
+    "Campus housekeeping"
+   ],
+   "priority": "Personal productivity",
+   "project": {
+    "title": "Camera-based waste sorting guide with local rules",
+    "solution": "A phone web app that suggests a bin using local rules and says when it is unsure.",
+    "existing_approaches": [
+     "Posters",
+     "Colour-coded bins"
+    ],
+    "architecture": [
+     "Camera capture",
+     "Classifier",
+     "Local rule table",
+     "Unsure path",
+     "Feedback"
+    ],
+    "stack": [
+     "Python",
+     "PyTorch",
+     "ONNX",
+     "React"
+    ],
+    "datasets": [
+     "Public waste image sets after licence check, plus campus photos"
+    ],
+    "collection": "Photograph common local items and label them.",
+    "hardware": "Existing laptops and phones; no special hardware.",
+    "needs_special_hardware": false,
+    "team": [
+     "Data",
+     "Model",
+     "Web app",
+     "Evaluation and documentation"
+    ],
+    "metrics": [
+     "Macro-F1 on local photos",
+     "Share correctly marked unsure"
+    ],
+    "risks": [
+     "Look-alike materials",
+     "Local rules differ"
+    ],
+    "cost": "INR 0–3,000"
+   }
   }
  ],
  "optional_sources": [

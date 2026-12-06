@@ -286,6 +286,36 @@ function showStatus() {
   $("#status").classList.toggle("error", db.errors.length > 0);
 }
 
+const INTRO = {
+  research: "Recent papers with their sources and metadata checks.", reviews: "AI-assisted summaries with quoted evidence, and written reviews.",
+  gaps: "Hypotheses worth checking. None is a proven gap.", projects: "Proposals produced alongside the research screening.",
+  domains: "Choose a domain to see its records.", timeline: "When papers were published and when they were added.",
+  compare: "Put two to five papers side by side.", graph: "Follow links between topics, papers and authors.", workspace: "Your saved records and notes.",
+  daily: "Short summaries of each update.", weekly: "A weekly digest, online or as PDF.", monthly: "Monthly totals and summaries.", references: "Citation details for every collected paper.",
+};
+/* Consistent headings; long record views are split into section cards. */
+function present(route, nodes) {
+  const title = nodes.findIndex(n => n.tagName === "H1");
+  if (INTRO[route] && title >= 0 && !search.value.trim()) nodes.splice(title + 1, 0, h("p", { class: "intro" }, INTRO[route]));
+  for (const article of nodes.filter(n => route === "item" && n.matches?.("article.detail"))) {
+    let box = null;
+    for (const child of [...article.childNodes]) {
+      if (child.tagName === "H2") {
+        box = h("section", { class: "block card" });
+        article.insertBefore(box, child);
+      }
+      if (!box) continue;
+      if (box.firstChild?.textContent === "Abstract" && child.tagName === "P") {
+        const wrap = h("details", {}, h("summary", {}, "Read the abstract"));
+        child.replaceWith(wrap);
+        wrap.append(child);
+        box.append(wrap);
+      } else box.append(child);
+    }
+  }
+  return nodes;
+}
+
 async function render() {
   if (!db) return;
   const mine = ++renderId;
@@ -300,8 +330,8 @@ async function render() {
   document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === `#/${["idea", "plan"].includes(route) ? "finder" : route}` ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   const needsAll = search.value.trim() || f.range || f.domain || f.status || f.order === "old" || ["item", "references", "timeline", "domains", "reviews", "compare", "graph", "workspace"].includes(route);
   if (needsAll && !db.complete) { main.replaceChildren(skeleton()); await Data.loadHistory(db); showStatus(); }
-  const nodes = await view(route, arg);
-  if (mine === renderId) main.replaceChildren(...nodes.flat(Infinity).filter(Boolean));
+  const nodes = (await view(route, arg)).flat(Infinity).filter(Boolean);
+  if (mine === renderId) main.replaceChildren(...present(route, nodes));
 }
 
 async function start() {

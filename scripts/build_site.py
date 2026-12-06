@@ -110,6 +110,9 @@ def build(out: Path):
         write_json(out / "data" / name, read_json(root / "data" / name, [] if name == "domains.json" else {}))
 
     ideas = build_ideas(root)
+    titles = [re.sub(r"\W+", "", i["title"].lower()) for i in ideas]
+    if len(set(titles)) != len(titles):
+        raise ValueError("duplicate project titles in the catalogue")
     storage.validate_records("idea", ideas)  # an invalid idea stops the deployment
     known = {p["id"] for f in (out / "data/papers/archive").glob("*.json") for p in read_json(f, [])}
     missing = [r["id"] for i in ideas for r in i["references"] if r["id"] not in known]

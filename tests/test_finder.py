@@ -28,7 +28,7 @@ def node(script, data=None):
 def test_ideas_valid_and_without_evidence_say_so(repo):  # noqa: F811
     ideas = finder.build_ideas()
     storage.validate_records("idea", ideas)
-    assert len(ideas) == 18
+    assert len(ideas) == 30 and len({i["title"] for i in ideas}) == 30
     assert all(i["novelty"]["label"] == finder.LIMITED and i["references"] == [] for i in ideas)
     assert all(i["novelty"]["validation"] == "Human validation required" for i in ideas)
     with pytest.raises(ValueError):
@@ -82,7 +82,7 @@ def test_search_filters_recommendations_and_plan(repo):  # noqa: F811
         sections:plan.map(s=>s[0]),md:F.toMarkdown(d[0],plan),
         empty:F.OPTIONS.domain.filter(x=>!d.some(i=>i.domains.includes(x)))}))""", ideas)
     assert result["search"] == ["IDEA-phishing"]
-    assert result["combo"] == ["IDEA-msme-inventory", "IDEA-open-data-quality"]
+    assert sorted(result["combo"]) == ["IDEA-energy-monitor", "IDEA-expense-sense", "IDEA-msme-inventory", "IDEA-open-data-quality"]
     assert {r[0] for r in result["rec"]} == {"IDEA-flaky-tests", "IDEA-focus-privacy"} and result["rec"][0][1] >= 5
     assert result["none"] == [0, ["domain", "difficulty"]]
     assert "Research references" in result["sections"] and "Draft" in result["md"]
@@ -97,3 +97,29 @@ def test_pages_and_navigation_are_wired():
     for route in ("finder", "idea", "plan"):
         assert f'case "{route}"' in app
     jsonschema.Draft202012Validator.check_schema(json.loads((ROOT / "schemas/idea.schema.json").read_text()))
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="Node.js not installed")
+def test_sorting_related_technology_and_preferences(repo):  # noqa: F811
+    ideas = finder.build_ideas()
+    result = node("""
+      const level=i=>F.OPTIONS.difficulty.indexOf(i.difficulty);
+      const sorted=F.sortIdeas(d,'easiest').map(level);
+      const react=F.filterIdeas(d,{technology:'React',domain:'Web Development'});
+      const rel=F.related(d,d.find(i=>i.id==='IDEA-phishing'));
+      const rec=F.recommend(d,{interests:'lecture',technologies:['Python'],complexity:'Medium'});
+      const none=F.recommend(d,{interests:'zzzz'});
+      console.log(JSON.stringify({ordered:sorted.every((v,n)=>!n||sorted[n-1]<=v),
+        react:react.every(i=>i.technologies.includes('React')&&i.domains.includes('Web Development'))&&react.length>0,
+        related:rel.map(i=>i.id),rec:rec.results.map(r=>r.idea.id),none:[none.results.length,none.relax]}))""", ideas)
+    assert result["ordered"] and result["react"]
+    assert result["related"] and "IDEA-phishing" not in result["related"]
+    assert result["rec"] == ["IDEA-lecture-captions"]
+    assert result["none"] == [0, ["interest words"]]
+
+
+def test_technology_names_and_complexity():
+    assert finder.technologies(["Kotlin or Flutter", "JavaScript"]) == ["Kotlin / Android", "Flutter"]
+    assert "Java" in finder.technologies(["Spring Boot"])
+    assert finder.complexity("Beginner", [1, 3], ["a"], False) == "Low"
+    assert finder.complexity("Advanced", [4, 6], list("abcde"), True) == "High"
