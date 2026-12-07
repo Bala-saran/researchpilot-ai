@@ -10,12 +10,12 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Mohammed Ashraf Aqbal"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-74c89434ec4e",
@@ -28,7 +28,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ephraim Mwangi Kinyua",
    "Macrey Bwalei",
@@ -36,7 +36,7 @@
    "Joseph Muguro"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-775cf563fc4f",
@@ -49,7 +49,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Baiq Sri Handayani",
    "Didik Sugeng Widiarto",
@@ -57,7 +57,7 @@
    "Muhtar Wahyudi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2ea08078f282",
@@ -70,14 +70,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yuhao Zhang",
    "Svetoslav Georgiev",
    "Yang Cao"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-954bc24037a8",
@@ -90,7 +90,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Andrey Soares de Castro",
    "Thiago I. A. Souza",
@@ -99,7 +99,7 @@
    "Bruno Vieira Bertoncini"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-170f9f9dd1cd",
@@ -112,13 +112,13 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Uttkarsh Hiray, Master. Suhas Satdive, Ms. Mansvi Sonje",
    "Mrs. Pramila S. Gaidhani Ms. Tanmayee Patil"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0b427dcb1e77",
@@ -131,7 +131,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jinyong Yun",
    "Seokho Ahn",
@@ -140,7 +140,7 @@
    "Young-Duk Seo"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4670f85388a8",
@@ -153,12 +153,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Katarzyna MACIEJEWSKA"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-817bf575bf63",
@@ -171,12 +171,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Katarzyna MACIEJEWSKA"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-914db6ebebde",
@@ -189,14 +189,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yue Su",
    "Antoine Désir",
    "Axel Parmentier"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-661630b569cf",
@@ -209,13 +209,13 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Anuj Kumar",
    "Syriac Nellikunnel Devasia"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-39930d74a8ea",
@@ -228,13 +228,13 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Tanya Goette",
    "Sean Lynch"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-efaecfa4ef7f",
@@ -247,7 +247,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "R. Mendicino",
    "Syed Farzan Hussain",
@@ -256,7 +256,7 @@
    "Panayiotis Kalkavouras"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b2930e1eff24",
@@ -269,13 +269,13 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Md Monjurul Ahsan Prodhan",
    "Md Nour Hossain"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bc5db9503d26",
@@ -288,7 +288,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Kona Moni",
    "Tanvir Ahmed",
@@ -297,7 +297,7 @@
    "Sajib Kumar Saha"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-dd7f40efb491",
@@ -310,7 +310,7 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Suraj Sharma",
    "Amandeep",
@@ -319,7 +319,7 @@
    "K Sanath Kumar"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5dba3a52827d",
@@ -332,7 +332,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Tiancheng Gao",
    "Xiang Zhang",
@@ -340,7 +340,7 @@
    "Bin Liu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-e135d7d286a8",
@@ -353,7 +353,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dave Mercier",
    "Mishca de Costa",
@@ -362,7 +362,7 @@
    "Issam Hammad"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-775c2c0b16c2",
@@ -375,7 +375,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dilshana Sherin B Dilshana Sherin B",
    "Shahana Sherin P K Shahana Sherin P K",
@@ -384,7 +384,7 @@
    "Shanida T K Shanida T K"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-663b52fd6dbc",
@@ -397,12 +397,12 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Vinu Prasaath S"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-583cf049531c",
@@ -415,12 +415,12 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Javith Kausar M"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bcaa9f0e0cdc",
@@ -433,7 +433,7 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "G. Raphael Benadit",
    "S. Thirumoorthy",
@@ -441,7 +441,7 @@
    "C. Raj Kannan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1e395b68d5a2",
@@ -454,7 +454,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Manavaditya Rathawa",
    "Jawad Roshan",
@@ -463,7 +463,7 @@
    "Chaitanya P. Garware"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-c357409589e5",
@@ -476,7 +476,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Arindam Sengupta",
    "Tony Bush",
@@ -485,7 +485,7 @@
    "Soledad Le Clainche"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b3d9124c184d",
@@ -498,14 +498,14 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "P. Aakash",
    "T. Chandru",
    "Kiruba Wesley"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0e09f11ef0a7",
@@ -518,13 +518,13 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Mohammed Tagelsir M.Elamin",
    "Dr. Almahdi Ibrahim"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5148c3b06509",
@@ -537,12 +537,12 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Vladimir Beskorovainyi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-f3e81693e12c",
@@ -555,7 +555,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Giannis Ioannidis",
    "Vincent Langat",
@@ -564,7 +564,7 @@
    "Prashant Kumar"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b28b22821e0d",
@@ -577,14 +577,14 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Kymbat SADVAKASSOVA",
    "Gulsara JUNUSBEKOVA",
    "Ausra SUKVIETIENE"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-8e9fe9bfd35d",
@@ -597,7 +597,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Meenakshi N",
    "Premkumar C",
@@ -605,7 +605,7 @@
    "Muthukumaran P"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-f2a07371792c",
@@ -618,7 +618,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Prasannaa Kumar D.",
    "Gulshan Kumar",
@@ -626,7 +626,7 @@
    "Seshan Srirangarajan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2f75626bf1e2",
@@ -639,7 +639,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Daivik Naik",
    "Anuj Kanamadi",
@@ -648,7 +648,7 @@
    "Salma Shahapur"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-25e8b0306ec2",
@@ -661,14 +661,14 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Shree Harini T",
    "Sathya RK",
    "K. Johny Elma"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-53f0365fa8bf",
@@ -681,7 +681,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jeevan Bhandary",
    "Shashank Shetty",
@@ -690,7 +690,7 @@
    "Devika Udupa V"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-36d7c614b713",
@@ -703,13 +703,13 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hind Bitar",
    "Sarah Alismail"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-02a1608677f9",
@@ -722,12 +722,12 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Shubha Rao V"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4c01a37b8612",
@@ -740,7 +740,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Richa Kalpesh Saxena",
    "Shivanshi Khandelwal",
@@ -749,7 +749,7 @@
    "Taran Shah"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ea551185bc7e",
@@ -762,14 +762,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yaqi Duan",
    "Yichun Hu",
    "Jiashuo Jiang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-91e200da44d8",
@@ -782,7 +782,7 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Isha Isha",
    "Sanskriti Bhardwaj",
@@ -791,7 +791,7 @@
    "Poonam Kukana"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-7e16282d5ec5",
@@ -804,7 +804,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yacine Mohamed Idir",
    "Olivier Orfila",
@@ -813,7 +813,7 @@
    "Valentin Guaffre"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4855b7640b7b",
@@ -826,14 +826,14 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jean-Michel Poggi",
    "Bruno Portier",
    "Emma Thulliez"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2508b42aa197",
@@ -846,7 +846,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ruifei Ding",
    "Zhe Chen",
@@ -855,7 +855,7 @@
    "Huijuan Xiao"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-97d98a47eb80",
@@ -868,7 +868,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hang Xu",
    "Yubin Ma",
@@ -876,7 +876,7 @@
    "Simon Hu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-3b71943ecd1b",
@@ -889,12 +889,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Catherine G. Mkude"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1f7976e57794",
@@ -907,12 +907,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Baha KHASAWNEH"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-12aa713edc81",
@@ -925,14 +925,14 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yahia Dalbah",
    "Marcel Worring",
    "Yen-Chia Hsu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5ea02cdba56a",
@@ -945,13 +945,13 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zicheng Lin",
    "Weichao Pan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-6da396a83db0",
@@ -964,14 +964,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Qingkai Zhang",
    "L. Jeff Hong",
    "Houmin Yan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ba2ec398f141",
@@ -984,7 +984,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "S M Minhazur Rahman",
    "Md. Amrin Ibna Hasnath",
@@ -993,7 +993,7 @@
    "Mohammad Abdul Qayum"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bd391d756370",
@@ -1006,13 +1006,13 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Song-Kyoo Kim",
    "Yingtong Chen"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d023db2938d4",
@@ -1025,7 +1025,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zhiquan Liu",
    "Haolin Gao",
@@ -1034,7 +1034,7 @@
    "Heng Sun"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-36aa9fb4090b",
@@ -1047,7 +1047,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Seema Rawat",
    "Alyona Abaidullina",
@@ -1056,7 +1056,7 @@
    "Praveen Kumar"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-e04789c0c6fd",
@@ -1069,13 +1069,13 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pratham Payra",
    "Jagadish"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-22932ebd5509",
@@ -1088,7 +1088,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Michael Yuhas",
    "George Gunter",
@@ -1097,7 +1097,7 @@
    "Dan Freudberg"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-007a88e9a2ae",
@@ -1110,13 +1110,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Milorad Vlahović",
    "Gojko Vasiljev"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-70add2104aa3",
@@ -1129,7 +1129,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Anubha Kushwaha",
    "Archana Chaurshiya",
@@ -1138,7 +1138,7 @@
    "Vineeta Shrivastava"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2fcabf4d0756",
@@ -1151,13 +1151,13 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zihao Chen",
    "Federico Botta"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2e4abbb79cae",
@@ -1170,7 +1170,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Simu Liu",
    "Kailin Jiao",
@@ -1179,7 +1179,7 @@
    "Zhe Xue"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-504e23cc735f",
@@ -1192,7 +1192,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zhen Huang",
    "Jiaxin Deng",
@@ -1201,7 +1201,7 @@
    "Haitao Yu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-6be98055e41d",
@@ -1214,14 +1214,14 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zirui Li",
    "Bin Yang",
    "Meng Wang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-30325a7bf42c",
@@ -1234,7 +1234,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Aigerim Mansurova",
    "Aigerim Mussina",
@@ -1243,7 +1243,7 @@
    "Didar Yedilkhan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-f31f52b43e29",
@@ -1256,13 +1256,13 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Tzu-Yu Lin",
    "Pei-Chun Lee"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a366b7b1724f",
@@ -1275,12 +1275,12 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Florian Hahn"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-3b7f69eeddbe",
@@ -1293,14 +1293,14 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Rutuja sambhaji Pawar",
    "Pratiksha Gaikwad",
    "Mrs.Sapna Sharma Mam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-7846fd444acf",
@@ -1313,7 +1313,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yuxuan Zhao",
    "Zhao Yang",
@@ -1322,7 +1322,7 @@
    "Rob van Nieuwpoort"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-233f84566655",
@@ -1335,12 +1335,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Cheryl V. Denuro"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-09de491f9a96",
@@ -1353,13 +1353,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Kakade Yashpal Jagannath, Prof. Y. G. Suryawanshi",
    "Dr. H. B. Jadhav"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-39e8e4d87f5a",
@@ -1372,7 +1372,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Annasaheb M.",
    "Kavita S.",
@@ -1380,7 +1380,7 @@
    "Vishal T."
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a58182ad4291",
@@ -1393,13 +1393,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Kriti Saini",
    "Manikandan P"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d277cc6c4c29",
@@ -1412,13 +1412,13 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ratsuda Sakolkittinapakul",
    "Sotarat Thammaboosadee"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5d90c94c6d80",
@@ -1431,7 +1431,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Annasaheb M. Chougule",
    "Kavita S. Oza",
@@ -1439,7 +1439,7 @@
    "Vishal T. Patil"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0c56686817ae",
@@ -1452,7 +1452,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Murray Mai",
    "Peter Worthy",
@@ -1460,7 +1460,7 @@
    "Sarah J. Wallace"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2661196f46de",
@@ -1473,7 +1473,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "N Suresh Rao",
    "Dr. P Rajeshwari",
@@ -1482,7 +1482,7 @@
    "Maitri Hingu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bab5290cfa36",
@@ -1495,7 +1495,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Haimanot Bitew Alemayehu",
    "Simachew Melaku Ayalew",
@@ -1504,7 +1504,7 @@
    "Anteneh Birhan Yenew"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-905ae84012b6",
@@ -1517,14 +1517,14 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hardi Ashishbhai Desai",
    "Balaji N K",
    "Sourav Kanti Addya"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-3842dc7275c9",
@@ -1537,14 +1537,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Julia Wafiq Azizah",
    "Munir Munir",
    "Auliyanti Sahril Nurfadhilah"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-cd70ece19f3b",
@@ -1557,12 +1557,12 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Roxana Martínez"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-6545b34ff8db",
@@ -1575,14 +1575,14 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pushp Garg",
    "Himangshu Sarma",
    "Mrinmoy Ghorai"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-471f1c8a5f39",
@@ -1595,14 +1595,14 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Preethi Nanjundan",
    "Arushi Sharma",
    "Lijo Thomas"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4dbc7f100576",
@@ -1615,12 +1615,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Aturinda Ronald"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5453bfcb3a32",
@@ -1633,13 +1633,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Foundation Model",
    "Li Auto Inc"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-03c6f578a6eb",
@@ -1652,7 +1652,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dimitrios Amaxilatis",
    "Themistoklis Sarantakos",
@@ -1660,7 +1660,7 @@
    "Ioannis Chatzigiannakis"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-77585a3f43c6",
@@ -1673,14 +1673,14 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Manav Dhamecha",
    "Praveen Kumar Chandaliya",
    "Pruthwik Mishra"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-48640797f377",
@@ -1693,13 +1693,13 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pakorn Nathong",
    "Kunat Pipatanakul"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d681c6a8812d",
@@ -1712,13 +1712,13 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Burak Cesur",
    "Zeki Özen"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-3a3c8cd37b67",
@@ -1731,14 +1731,14 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Chris Schmitz",
    "Lewis Hammond",
    "Alan Chan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-772ebb85ca36",
@@ -1751,7 +1751,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Mohsan Ali",
    "Zoi Lachana",
@@ -1759,7 +1759,7 @@
    "Charalampos Alexopoulos"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-15c8006b878c",
@@ -1772,7 +1772,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sumin Lee",
    "Kyeonghun Kim",
@@ -1781,7 +1781,7 @@
    "Hyunsu Go"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-efb674cb3fe2",
@@ -1794,12 +1794,12 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Davide Serioli"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2125ac3497e1",
@@ -1812,12 +1812,12 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Rishikesh Dhanavde"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-77234ff86ec3",
@@ -1830,13 +1830,13 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jonathan Weekes",
    "Patrick Hosein"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b2e7bb48ece3",
@@ -1849,7 +1849,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Bambang Widoyono",
    "Ristu Saptono",
@@ -1858,7 +1858,7 @@
    "Brilyan Hendrasuryawan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5cb7e9a04949",
@@ -1871,7 +1871,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Soumya N G",
    "Y Vidya",
@@ -1880,7 +1880,7 @@
    "Savitha T"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a4cc2b53939e",
@@ -1893,13 +1893,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Farhan Tariq",
    "Maruf Farhan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-72fda4ef2c32",
@@ -1912,14 +1912,14 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ammy Rakhmiati",
    "Suwandi Sumartias",
    "Priyo Subekti"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-dbb33f6b0032",
@@ -1932,7 +1932,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ascensión López-Vargas",
    "Javier Rodríguez‐Vidal",
@@ -1940,7 +1940,7 @@
    "Pablo Manuel Vigara Gallego"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-f875429a17ca",
@@ -1953,13 +1953,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ramesh Nandipalli",
    "Chandranath Adak"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4a190efaf767",
@@ -1972,7 +1972,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Md Badiuzzaman",
    "Zixi Jiang",
@@ -1980,7 +1980,7 @@
    "Therese M. Cumming"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-c32568ee944e",
@@ -1993,13 +1993,13 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dini Permata",
    "M. Rafi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-9e9423b31bd5",
@@ -2012,7 +2012,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Senthil Arun M.",
    "Suresh P.",
@@ -2021,7 +2021,7 @@
    "Merlin Gethsy D."
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ddb2f1daca88",
@@ -2034,7 +2034,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Komal Kumar Napa",
    "Rajkumar Govindarajan",
@@ -2043,7 +2043,7 @@
    "Nageswari Devana"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1a1673eb50c7",
@@ -2056,12 +2056,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zaynitdinova Nafosat Abdunaimovna"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1bd95d90c874",
@@ -2074,13 +2074,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Beomseok Ko",
    "Hyeryung Jang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-fb27299adc13",
@@ -2093,7 +2093,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Chen Zhao",
    "Parsa Poorsistani",
@@ -2102,7 +2102,7 @@
    "Adel N. Toosi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a483911b2f59",
@@ -2115,7 +2115,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Roxan C. Alolor",
    "Rean S. Bayron",
@@ -2124,7 +2124,7 @@
    "Jessicca G. Yubal"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-aa3da3e7c4f5",
@@ -2137,7 +2137,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Swati Joshi",
    "K. Sapkal",
@@ -2145,7 +2145,7 @@
    "Rupesh Gosavi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-7c4040b60314",
@@ -2158,7 +2158,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "G. Sharmila",
    "Gopika KD",
@@ -2166,7 +2166,7 @@
    "Dinesh Kumar S"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-22daa55a3334",
@@ -2179,14 +2179,14 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hidayatul Fadliah",
    "Riska Meisyi Putri",
    "Mardalena"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-8c7ea7006e89",
@@ -2199,12 +2199,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sridhar Maisa Ananda K.D"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2725c5b3af42",
@@ -2217,14 +2217,14 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yong Shi",
    "Xiannian Deng",
    "Shuyang Peng"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-411aaaf7a775",
@@ -2237,12 +2237,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sarwo Edy"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-998b3d7385e7",
@@ -2255,7 +2255,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ryan Dwi Puspita",
    "Dadang Sunendar",
@@ -2263,7 +2263,7 @@
    "Rully Agung"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5aca46581090",
@@ -2276,13 +2276,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Carl Lochstampfor",
    "Ayan Roy"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1c689ce20ed7",
@@ -2295,14 +2295,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Advait Sarkar",
    "Christian Poelitz",
    "Viktor Kewenig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-7332e508e8b9",
@@ -2315,13 +2315,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Rishabh Gupta",
    "Shravya R. Nalla"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-7b078996c929",
@@ -2334,13 +2334,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Bhavesh N. Khairnar, Vaishnavi V. Chavhan, Kirti S. Sangle",
    "S. P. Morade Himanshi P. Wathore"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-76c199c84c5c",
@@ -2353,7 +2353,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Soufiane Jhilal",
    "Eleonora Pasqua",
@@ -2362,7 +2362,7 @@
    "Martina Galletti"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d26d9fe991cd",
@@ -2375,14 +2375,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Aqsa Shaikh",
    "Mariya Shaikh",
    "Srivaramangai Ramanujam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b083f56c99f3",
@@ -2395,10 +2395,10 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0822e310714b",
@@ -2411,7 +2411,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pei-Fu Guo",
    "Ya-An Tsai",
@@ -2420,7 +2420,7 @@
    "Yun-Da Tsai"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d3d76296f64e",
@@ -2433,7 +2433,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Alice Gasparini",
    "Florian Stern",
@@ -2441,7 +2441,7 @@
    "Andreas Müller"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b3b67d66dc05",
@@ -2454,7 +2454,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jyoti Madake",
    "Aditya Kiran Kshirsagar",
@@ -2462,7 +2462,7 @@
    "Suyog S. Magdum"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b6b2583560de",
@@ -2475,14 +2475,14 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hamza Mooraj",
    "George Pantazopoulos",
    "Alessandro Suglia"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-39f05e9417cd",
@@ -2495,13 +2495,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Adam Dorian Wong",
    "John D. Hastings"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1521296e2b48",
@@ -2514,13 +2514,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Alp Yüksel",
    "Lavdie Rada"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-323e0df9b6f6",
@@ -2533,7 +2533,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sai Vineeth Kandappareddigari",
    "Santhoshkumar Jagadish",
@@ -2542,7 +2542,7 @@
    "Christopher Dignam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ec6b3f8e497f",
@@ -2555,12 +2555,12 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Zhixiang Zeng"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-c1794bb192ab",
@@ -2573,7 +2573,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Fatema Z. Ahmed",
    "Alice M. Noblin",
@@ -2581,7 +2581,7 @@
    "Georgiana Tynes"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-1c1b27106611",
@@ -2594,7 +2594,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Adel ElZemity",
    "Joshua Sylvester",
@@ -2602,7 +2602,7 @@
    "Rogério De Lemos"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a80d1cdefba6",
@@ -2615,7 +2615,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Yue Fu",
    "Joel Wester",
@@ -2623,7 +2623,7 @@
    "Alexis Hiniker"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-9c86a4f78ef8",
@@ -2636,7 +2636,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Marcel E. Plateros",
    "Divine Grace B. Soreño",
@@ -2645,7 +2645,7 @@
    "Romulo L. Bais Jr."
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bd8d656f5abc",
@@ -2658,13 +2658,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ms Gana K V",
    "Mrs. Hemalatha N"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bfe098945f0d",
@@ -2677,14 +2677,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Tasa Salsabilah",
    "Dzul Rachman",
    "Yeni Rahmawati"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-62ae12409a05",
@@ -2697,7 +2697,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Roshan Nepal",
    "Brandon Brown",
@@ -2706,7 +2706,7 @@
    "Norman Zhou"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-c54647a3bc8c",
@@ -2719,14 +2719,14 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Niklas Kowallik",
    "Trever Schirmer",
    "David Bermbach"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-6e289493df05",
@@ -2739,7 +2739,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Qusai Khaled",
    "Pasquale De Marinis",
@@ -2748,7 +2748,7 @@
    "Laura Genga"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5f0f052da549",
@@ -2761,7 +2761,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Spandana N M",
    "Mrs. Sindhu Jain A M",
@@ -2770,7 +2770,7 @@
    "Jayanth N"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0f013a0ec8a6",
@@ -2783,7 +2783,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sanjida Islam Era",
    "Tanjeem Azwad Zaman",
@@ -2792,7 +2792,7 @@
    "Farzin Awsaf Zaman"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4de223fdc97a",
@@ -2805,12 +2805,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "E Laxminarayana"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bd8f0c7bfad7",
@@ -2823,12 +2823,12 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "正奇 林"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-519a096539a9",
@@ -2841,7 +2841,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Cindy D. Dedicatoria",
    "Abegail T. Gonzaga",
@@ -2849,7 +2849,7 @@
    "Jonah L. Antipuesto"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-e9cf0039448e",
@@ -2862,7 +2862,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Abdul Aziz",
    "Mohsan Ali",
@@ -2871,7 +2871,7 @@
    "Francisco Javier Lopez-Pellicer"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-af70d6e55a20",
@@ -2884,12 +2884,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Chiragbhai Darji"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5df70982cf11",
@@ -2902,7 +2902,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dhole Siddharth Dnyaneshwar",
    "N. G. Rokade",
@@ -2910,7 +2910,7 @@
    "S. K. Said"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5957b420bcce",
@@ -2923,12 +2923,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Mirlene Georges Moreau"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a7b71acad0bc",
@@ -2941,13 +2941,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Akshaya N",
    "Prakasam K"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d708bdf8d934",
@@ -2960,7 +2960,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Raikhan Muratkhan",
    "Yedige Radolda",
@@ -2968,7 +2968,7 @@
    "Aigul Kayrulaevna Shaikhanova"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-113dbb735349",
@@ -2981,7 +2981,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "A. R. Pragna",
    "Akki Likitha",
@@ -2990,7 +2990,7 @@
    "Sheela. B. P; Dr. B. Sreepathi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a93e31f2edbb",
@@ -3003,7 +3003,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Wentao Liu",
    "Yuhao Hu",
@@ -3012,7 +3012,7 @@
    "Ne Wang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-11753734dd00",
@@ -3025,13 +3025,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jing Hao",
    "Hezhe Pan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-01b337d2e078",
@@ -3044,12 +3044,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Amrut Nikam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-e84c1bc10ff3",
@@ -3062,13 +3062,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Vipin Kumar",
    "Kakali Chatterjee"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ccd38e088259",
@@ -3081,13 +3081,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "CHOUDHARY, ATUL",
    "Vadhera, Renu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-353b77346a15",
@@ -3100,13 +3100,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Rohan Pandey",
    "Eric Ye"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-b1a1c93642fe",
@@ -3119,13 +3119,13 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dariyono Dariyono",
    "Muhammad Faizal Rizky"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-196e4ad9ddd6",
@@ -3138,7 +3138,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Karthik Vanna",
    "Mosiur Rahaman",
@@ -3147,7 +3147,7 @@
    "Brij B. Gupta"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d0abae91b249",
@@ -3160,7 +3160,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Escarlet Cirujales Navales",
    "Joshua Manaog",
@@ -3168,7 +3168,7 @@
    "Adrian Cahilig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2bbc88978ea6",
@@ -3181,14 +3181,14 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Klara Žnideršič",
    "Matija Marolt",
    "Matevž Pesek"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5d86c3582b9d",
@@ -3201,12 +3201,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Funebi Francis Ijebu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-325590fc08d3",
@@ -3219,12 +3219,12 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sree Vani"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-7f0bb3dce261",
@@ -3237,12 +3237,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Jeanne Sinclair"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d14fcc62ea8e",
@@ -3255,14 +3255,14 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Tanay Kulkarni",
    "Ayush singh",
    "Suchith Goud Arella"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a52b53aafa2c",
@@ -3275,7 +3275,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pragati Bhagat",
    "Shruti Bile",
@@ -3283,7 +3283,7 @@
    "Dr. B. B. Godbole"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-bec4b4085154",
@@ -3296,7 +3296,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pragati Bhagat",
    "Shruti Bile",
@@ -3304,7 +3304,7 @@
    "B. B. Godbole"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-61ac8a408c38",
@@ -3317,13 +3317,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Md. Farhan Shahriyar",
    "Gazi Tanbhir"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-6e6d531f8f5c",
@@ -3336,7 +3336,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Srihari R",
    "Adarsha B",
@@ -3344,7 +3344,7 @@
    "Shweta Singh"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-03036818cf34",
@@ -3357,7 +3357,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Daniele Ugo Leonzio",
    "Paolo Bestagini",
@@ -3365,7 +3365,7 @@
    "Stefano Tubaro"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-aef283bc07f7",
@@ -3378,12 +3378,12 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Michael P. Hasselbeck"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0088141b575e",
@@ -3396,14 +3396,14 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hongfa Yi",
    "Xiaoqin Wu",
    "Xin Liu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-c373efe9200c",
@@ -3416,7 +3416,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Luis Romero-Ben",
    "Paul Irofti",
@@ -3424,7 +3424,7 @@
    "Vicenç Puig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-c1e51d8fcd25",
@@ -3437,7 +3437,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Shyam Jesalpura",
    "Shengda Zhu",
@@ -3446,7 +3446,7 @@
    "Boris Grot"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-a4efd9479db7",
@@ -3459,14 +3459,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ogah Muhammad Usman",
    "Tahir Abdulhakim",
    "Ayinla Munirat Tope"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ff9b0b771a8b",
@@ -3479,7 +3479,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Afrin Mazid",
    "Narendra Nath Samantaray",
@@ -3487,7 +3487,7 @@
    "Manoj Sharma"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-536fa5d96eb6",
@@ -3500,13 +3500,13 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Dania Fareh",
    "Yazan Shaker Almahameed"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-79947c5f254b",
@@ -3519,14 +3519,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Annisa Rahmapuri",
    "Rizka Wakhidatus Sholikah",
    "Hafara Firdausi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-506aa6a5eb35",
@@ -3539,7 +3539,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Rui Li",
    "Zeyu Zhang",
@@ -3548,7 +3548,7 @@
    "Xu Chen"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-59cbb5628679",
@@ -3561,14 +3561,14 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Beom Jin Kang",
    "Namjoon Kim",
    "Hyun Kim"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-209ecfc1da09",
@@ -3581,7 +3581,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Divya Singhal",
    "Ankit Verma",
@@ -3590,7 +3590,7 @@
    "Saroj S. Date"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-2f0e357508d6",
@@ -3603,7 +3603,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Paul Irofti",
    "Luis Romero-Ben",
@@ -3611,7 +3611,7 @@
    "Vicenç Puig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-aade430fdd72",
@@ -3624,7 +3624,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Aulia Agustiani",
    "Triana Ramdha",
@@ -3632,7 +3632,7 @@
    "Sri Nurussima Awani"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-624d7d9b4fbd",
@@ -3645,7 +3645,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Chanti Raju Mylay",
    "Bobin Deng",
@@ -3653,7 +3653,7 @@
    "Honghui Xu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-9d25c4eafa46",
@@ -3666,14 +3666,14 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sara Makenali",
    "Babak Rokh",
    "Ali Azarpeyvand"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-ec7845428bf1",
@@ -3686,7 +3686,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Marco Jensen",
    "Wei Li",
@@ -3695,7 +3695,7 @@
    "Priya Nair"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-d002e8a0ad3a",
@@ -3708,7 +3708,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hanny Hafiar",
    "Yuliani Dewi Risanti",
@@ -3717,7 +3717,7 @@
    "Adzkia Kirana Dipa"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-8f8996a92973",
@@ -3730,12 +3730,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sudhir Saxena"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-4e396cef834c",
@@ -3748,7 +3748,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "John S. O'Meara",
    "Jared Hwang",
@@ -3757,7 +3757,7 @@
    "Jon E. Froehlich"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-26efcbb93c29",
@@ -3770,14 +3770,14 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Ajeet Kumar Yadav",
    "Nishant Kumar",
    "Rathna G N"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-80b507fdd268",
@@ -3790,7 +3790,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Xuting Liu",
    "Spyros Pavlatos",
@@ -3798,7 +3798,7 @@
    "Vincent Liu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-98b53d77d260",
@@ -3811,7 +3811,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "He Xiao",
    "Qingyao Yang",
@@ -3820,7 +3820,7 @@
    "Zunhai Su"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-02d2a67a9241",
@@ -3833,7 +3833,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "James Whitmore",
    "Clara Hastings",
@@ -3841,7 +3841,7 @@
    "Stephany Brody"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-f78c68bfd515",
@@ -3854,14 +3854,14 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Pierre V. Dantas",
    "Lucas Carvalho Cordeiro",
    "S. S. Waldir"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-f0c68ca012c7",
@@ -3874,7 +3874,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Rajat Singhal",
    "Jatin Gupta",
@@ -3883,7 +3883,7 @@
    "Navya Sharma"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-0178e11e6dd8",
@@ -3896,13 +3896,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Sourish Suri",
    "Yifei Shao"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-5b335f1e4bfd",
@@ -3915,7 +3915,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Roshan Nepal",
    "Roozbeh Abbasi",
@@ -3924,7 +3924,7 @@
    "Norman Zhou"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-6e7bfc8a96bf",
@@ -3937,13 +3937,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "S. G. Nishadha",
    "R. Murugeswari"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-3299b8c61368",
@@ -3956,13 +3956,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Vivek Yadav",
    "Anugrah Jain"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-939f24feeae0",
@@ -3975,12 +3975,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Hayk Asatryan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-26e007c54a93",
@@ -3993,7 +3993,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Bosubabu Sambana",
    "Hillary Sunday Nnadi",
@@ -4002,7 +4002,7 @@
    "Claudia Camacho-Zuñiga"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "PAP-81e79d5ec670",
@@ -4015,7 +4015,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "authors": [
    "Saundarya Subramaniam",
    "Shalini Majumdar",
@@ -4023,7 +4023,7 @@
    "Kaustubh Kulkarni"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-13963628835a",
@@ -4036,10 +4036,10 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-f31f52b43e29",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-33cd15074c22",
@@ -4052,10 +4052,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-39e8e4d87f5a",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-d239d2a46e7f",
@@ -4068,10 +4068,10 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-a58182ad4291",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-d64648a3d357",
@@ -4084,10 +4084,10 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-a366b7b1724f",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-9bae280da0dd",
@@ -4100,10 +4100,10 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-233f84566655",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-6b12c19ca949",
@@ -4116,10 +4116,10 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-09de491f9a96",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-f9c43855c6ee",
@@ -4132,10 +4132,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-5d90c94c6d80",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-f09d8bb93038",
@@ -4148,10 +4148,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T05:44:55Z",
+  "collected_at": "2026-12-07T21:11:02Z",
   "paper_id": "PAP-2661196f46de",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "EV-f4ba6446ac62",
@@ -4216,5 +4216,830 @@
   "license": "cc-by-4.0",
   "first_seen": "2026-12-07",
   "last_seen": "2026-12-07"
+ },
+ {
+  "id": "PAP-fb7aeaef3f85",
+  "kind": "paper",
+  "title": "Sensor-Efficient Machine Learning for Leak Detection, Localization, and Loss Estimation in an Experimental Water Distribution Network",
+  "url": "https://doi.org/10.21203/rs.3.rs-11156716/v1",
+  "summary": "Water losses in distribution networks are difficult to identify because pressure and flow variations caused by leakage can be confounded with changes in normal hydraulic operating conditions. This study develops and experimentally evaluates a machine-learning framework for detecting, localizing, and quantifying water leakage under variable valve configurations, including both single and simultaneous leaks. Experiments were conducted on a laboratory-scale hydraulic network instrumented with pressure and flow sensors, generating 2,447 steady-state observations comprising 373 no-leak observations, 576 observations with leakage at location L1, 760 at location L2, and 738 with simultaneous L1 + L2 leakage. Hydraulic measurements and actuator states were used to classify the four operating conditions and estimate total water loss. To reduce information leakage between hydraulically similar observations and provide a more rigorous assessment of generalization, model performance was evaluated using grouped cross-validation. Random Forest achieved a leak-state localization accuracy of 0.974, while Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L m",
+  "source": "OpenAlex",
+  "published": "2026-11-20",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Awni Y. Al-Otoom"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-c50ccb6c425b",
+  "kind": "paper",
+  "title": "Serverless Computing for Small-Scale Applications: A Critical Review of Cost, Performance, and Deployment Trade-offs",
+  "url": "https://doi.org/10.5281/zenodo.24077836",
+  "summary": "Serverless computing lets developers run application code without having to manage the servers directly. Its event-driven design, automatic scaling, and usage-based billing can make it a useful option for small applications whose traffic rises and falls. However, serverless is not always the cheapest or fastest choice. Cold starts, execution limits, data-transfer fees, dependence on provider-specific services, monitoring requirements, and consistently high workloads can all affect the final outcome. This paper reviews research on serverless computing for small-scale applications, focusing on cost, performance, scalability, and operational effort. It uses a focused narrative review of selected surveys and studies on cold starts and cost, mainly published between 2021 and 2026, with earlier foundational work. Based on this literature, the paper develops a qualitative framework for comparing Function-as-a-Service (FaaS), virtual machines (VMs), and container-based services across different workload patterns. No new experiments are reported, and no single platform is presented as the best choice for every application. Instead, the review argues that developers should consider how predi",
+  "source": "OpenAlex",
+  "published": "2026-11-09",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Param Bhosale, Ruchika Surve, Sakshi Patil, Meghendra Gajpal",
+   "Ruchika Surve",
+   "Sakshi Patil",
+   "Meghendra Gajpal"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-b34db780ab25",
+  "kind": "paper",
+  "title": "Machine learning-based leak detection and predefined leak-location classification in water distribution systems using experimental pressure and vibration data",
+  "url": "https://doi.org/10.2166/ws.2026.218",
+  "summary": "ABSTRACT Leakage in water distribution systems can cause substantial water loss, infrastructure deterioration, and operational challenges, motivating data-driven detection and localization methods. This study investigates experimentally acquired pressure and vibration measurements from a laboratory water-distribution pipeline using a unified machine-learning framework. The approximately 6.0-m test loop used nominal 1-inch pipeline sections, a 1.3-kW, 2,700-rpm circulation pump, an inlet valve maintained at approximately 70% open, and an observed no-leak operating pressure of approximately 1 bar. Three artificial leakage locations used 8-mm openings. Three sensing configurations – pressure-only, vibration-only, and pressure–vibration fusion – were evaluated using Random Forest, XGBoost, LightGBM, and Multi-Layer Perceptron models with engineered time- and frequency-domain features. Binary leak detection and predefined single-leak-location classification were evaluated separately using fixed held-out test partitions. The majority-class baseline achieved 85.0% accuracy, demonstrating that accuracy alone can be misleading under class imbalance. Localization was substantially more chall",
+  "source": "Crossref",
+  "published": "2026-11-01",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Ranganathan S",
+   "N Vinothkumar",
+   "M Saravanabalaji"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-7dd578feb73c",
+  "kind": "paper",
+  "title": "Serverless Computing",
+  "url": "https://doi.org/10.5281/zenodo.23528051",
+  "summary": "Description: Serverless Computing – Architecture, Applications, Challenges and Future Research Directions This research paper presents a comparative study of serverless computing based on three survey papers. It explains the basic concepts of serverless computing, including Function-as-a-Service (FaaS) and Backend-as-a-Service (BaaS), along with its architecture, working, applications, advantages, and limitations. The paper discusses applications in web development, Internet of Things (IoT), machine learning, data analytics, video processing, and security services. It also examines major challenges such as cold-start delay, security, cost management, state management, and vendor lock-in. Finally, the paper identifies research gaps and suggests future improvements in performance, scalability, security, energy efficiency, and cost optimization. The aim is to understand how serverless computing can support modern cloud applications and when it is the most suitable deployment model.",
+  "source": "OpenAlex",
+  "published": "2026-10-21",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Deepking Deep"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-0d522639f287",
+  "kind": "paper",
+  "title": "Standardization and Benchmarking of Datasets and Evaluation Protocols for Machine Learning-Based Water Leak Detection: A Systematic Review",
+  "url": "https://doi.org/10.3390/w18182267",
+  "summary": "Despite the increasing use of machine learning (ML) and deep learning (DL) for leak detection and localization in water distribution networks (WDNs), standardized datasets, common evaluation protocols, and consistent reporting practices remain limited, thereby restricting meaningful comparison among studies. In this systematic review, PRISMA 2020 was followed to examine the benchmarking practices, data sources, sensing modalities, and evaluation strategies adopted in recent ML/DL-based leak-detection studies. Scopus was searched in April 2026, and 90 studies were included after screening against predefined eligibility criteria. Substantial variation was identified in dataset generation, model validation, and performance assessment. Thirty studies were assigned to the public-benchmark category, but only 23 used one of the three named water-leak resources tracked in this review; the remainder included topology-only reuse or other heterogeneous public resources. Pressure measurements were the dominant sensing modality, whereas flow, transient, and smart-meter data remained comparatively underexplored. Considerable inconsistency was also observed in performance metrics, validation proc",
+  "source": "Crossref",
+  "published": "2026-09-11",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Elias Farah",
+   "Isam Shahrour"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-3b5c7734315e",
+  "kind": "paper",
+  "title": "Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
+  "url": "https://doi.org/10.1109/ubmk71847.2026.11745124",
+  "summary": "Physical leaks occur during the water distribution process. They are responsible for approximately 44% of clean water loss in Türkiye. They represent one of the largest problems for achieving sustainable water management in water distribution networks. Different conventional methods are being used for addressing this problem: field inspections, acoustic sensors, and wirless sensors. Field inspections and acoustic listening technologies fail in wide area coverage. Wireless sensors that are deployed in large amounts remains to address the issue on the wide coverage aspect; however, this approach requires high capital for deployment, presenting high barriers for implementation. To address these challenges, a leak detection model is proposed. The model aims to detect leaks at an early point in their development, utilizing only the pressure and flow data measured and recorded by the SCADA (Supervisory Control and Data Acquisition) systems. A 48-step sliding window method was used to process the LeakDB Hanoi benchmark dataset. The dataset contains simulated data for 1000 different one year long scenarios. The measurments are taken from 66 pressure and flow channels. Applying the 48-step ",
+  "source": "OpenAlex",
+  "published": "2026-09-01",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Emre Açar",
+   "Emre Olca"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-46e41d1218a8",
+  "kind": "paper",
+  "title": "Low-Rank Quantization and Activation Compression for Resource-Constrained Large Language Model Inference",
+  "url": "https://doi.org/10.66238/j79vtk41",
+  "summary": "The deployment of large language models on resource-constrained devices presents a formidable challenge due to the massive memory footprint and computational requirements inherent in architectures containing billions of parameters. As these models scale, the memory bandwidth required to load parameters during autoregressive inference becomes the primary bottleneck, significantly degrading generation throughput and increasing latency. This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy. By identifying that quantization errors are primarily concentrated in a low-rank subspace, we propose a method that maintains the bulk of the model weights in ultra-low precision formats while utilizing a highly compressed set of low-rank adapters to compensate for precision loss. Furthermore, we address the challenge of outlier features in intermediate activations through an adaptive compression scheme that dynamically scales token-wise numerical ranges, enabling fully quantized matrix multiplications without severe degradation",
+  "source": "Crossref",
+  "published": "2026-08-04",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Claire K. Turner"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-a63d7c5964f8",
+  "kind": "paper",
+  "title": "The chain mediation effect of self-regulation and pre-sleep smartphone use on the relationship between smartphone dependence and bedtime procrastination among college students",
+  "url": "https://doi.org/10.3389/fpubh.2026.1894257",
+  "summary": "Smartphone dependence and bedtime procrastination are prevalent behavioral issues among college students, yet the psychological mechanisms linking them remain underexplored. This study investigated the chain mediating roles of self-regulation and pre-sleep smartphone use in the relationship between smartphone dependence and bedtime procrastination. A sample of 1,482 Chinese college students completed validated measures of smartphone dependence, self-regulation, pre-sleep smartphone use, and bedtime procrastination. Structural equation modeling and bootstrap analyses (5,000 resamples) were employed, controlling for gender and academic year. Results revealed that smartphone dependence positively predicted bedtime procrastination (standardized total effect of 0.56; direct effect of 0.21, p < 0.001). Both self-regulation and pre-sleep smartphone use served as significant independent mediators. More importantly, the serial mediation pathway—smartphone dependence → self-regulation → pre-sleep smartphone use → bedtime procrastination—was also significant, with a total indirect effect; the aggregate total indirect effect across all three mediation pathways was 0.35. Critically, the serial ",
+  "source": "Crossref",
+  "published": "2026-08-04",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Wangqing Liu",
+   "Zhou Yuan",
+   "Shangfu Li",
+   "Yun Chen",
+   "Hangjiang Liu"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-c8df1dde2d6d",
+  "kind": "paper",
+  "title": "Community Health Worker Programs for Chronic Disease Management in Urban Settings: A Scoping Review",
+  "url": "https://doi.org/10.25148/fiuir.32518",
+  "summary": "Objective: To systematically map the existing literature on community health worker programs for chronic disease management in urban settings, identify key program models and implementation strategies, and determine gaps in current research evidence. Using PEO framework: P (urban residents with chronic diseases), E (community health worker interventions and programs), O (chronic disease management outcomes, program implementation, health service utilization). Methods: Search Strategy: Comprehensive electronic search conducted across six databases: MEDLINE (via PubMed), EMBASE, CINAHL, Cochrane Library, Web of Science, and Google Scholar from January 2015 through December 2024. Search strategy developed using Medical Subject Headings (MeSH) terms and keywords including: \"community health worker,\" \"community health aide,\" \"lay health worker,\" \"peer health educator,\" combined with \"chronic disease,\" \"diabetes,\" \"hypertension,\" \"cardiovascular disease,\" \"urban health,\" and \"city.\" Additional searches included reference lists of included studies and consultation with subject matter experts. Eligibility Criteria: Inclusion criteria: (1) studies examining community health worker programs ",
+  "source": "OpenAlex",
+  "published": "2026-07-30",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Hardik Pipalia"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-30aa1b287afc",
+  "kind": "paper",
+  "title": "Aging water distribution networks: a hybrid spatial decision support and machine learning framework for leak detection",
+  "url": "https://doi.org/10.1007/s10669-026-10122-w",
+  "summary": "Leak detection in aging water distribution networks (WDNs) is a complex engineering challenge influenced by nonlinear hydraulic performance, infrastructure deterioration, spatial heterogeneity, and limited confirmed failure data. Purely sensor-based and data-driven approaches often face scalability constraints and rely on simplified assumptions, limiting robustness under real operating conditions. This study proposes a hybrid spatial predictive framework that integrates pressure-driven hydraulic simulation, GIS-based Fuzzy Analytic Hierarchy Process (FAHP), and supervised machine learning to identify leakage-prone nodes in large-scale WDNs. A pressure-driven EPANET model incorporating emitter coefficients and pipe aging effects simulates realistic leakage under diurnal demand patterns. A four-rule screening process identifies 4,699 high-risk nodes from over 39,000 nodes, followed by sensitivity–correlation analysis to determine influential nodes for efficient sensor placement. Spatial and infrastructural characteristics are quantified using Fuzzy AHP through a weighted evaluation of six criteria, with pipe age identified as the dominant factor (0.382). In addition, GIS-based fuzzy ",
+  "source": "OpenAlex",
+  "published": "2026-07-21",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Amir Noori",
+   "Ehsan Roshani",
+   "Hossein Bonakdari"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-ea69ae505580",
+  "kind": "paper",
+  "title": "Self-management of Chinese University students' excessive smartphone use",
+  "url": "https://doi.org/10.21831/pri.v9i1.95130",
+  "summary": "This study investigated whether self-management can successfully reduce excessive smartphone use to improve quality of life. Two experimental conditions were examined: experiment 1 involved self-management components, and experiment two added a goal-setting component to the self-management intervention. Three Chinese university students aimed to develop self-control of their excessive smartphone use by identifying competing behaviors to reduce their phone usage, improve their sleep behaviors, and overall quality of life. A multiple baseline design with repetition across participants was adopted. Treatment effect scores were calculated using Non-Overlap of All Pairs (NAP). Results indicated that the self- management intervention achieved moderate effects, and the additional of a goal- setting component achieved strong treatment effects, for participants who successfully reduced their excessive smartphone use. This study contributes to the literature on the use of self-management to reduce excessive smartphone use amongst Chinese university students. It also contributes to the literature on the relevance and effectiveness of Applied Behavior Analysis (ABA) interventions in China.",
+  "source": "Crossref",
+  "published": "2026-06-10",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Monica E Carr",
+   "Noah D Barsky"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-aff5ef25ddad",
+  "kind": "paper",
+  "title": "Serverless Architectures in Cloud Computing: Performance and Cost Trade-Offs in Enterprise Applications",
+  "url": "https://doi.org/10.64448/myresearchgo.vol.2.issue.5.30",
+  "summary": "Serverless computing represents a paradigm shift in cloud architecture by abstracting infrastructure management and allowing developers to focus solely on application logic. In this model, cloud providers dynamically allocate resources and charge only for the actual execution time, combining Function-as-a-Service (FaaS) and managed Backend-as-aService (BaaS) components. This research explores how serverless architectures impact performance and cost in enterprise-level applications, where scalability, reliability, and predictable expenses are critical. The study analyzes major performance factors such as cold starts, tail latency, and concurrency limits, along with cost dimensions including payper-execution billing, provisioned concurrency overhead, and data egress charges. Through literature review and controlled experimentation, we evaluate how workload characteristics—steady versus burst traffic—affect both latency and cost efficiency compared to container-based deployments. Results indicate that serverless architectures offer significant benefits for irregular or event-driven workloads due to their elasticity and operational simplicity. However, for sustained high-throughput or ",
+  "source": "Crossref",
+  "published": "2026-05-30",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Mr. Piyush Shinde"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-d820cf37bbc2",
+  "kind": "paper",
+  "title": "AI-Driven Cost Optimization Frameworks for Snowflake Native Applications",
+  "url": "https://doi.org/10.58425/ajt.v5i6.541",
+  "summary": "Aim: This study aimed to propose and evaluate a four-capability framework for cloud cost governance in Snowflake Native Applications by integrating workload segmentation, AI-powered forecasting and anomaly detection, query intelligence, and continuous FinOps-aligned monitoring across provider and consumer account boundaries. Methods: Telemetry was collected from Snowflake operational metadata over a 180–365-day observation window spanning eight primary data sources, including warehouse metering history, query attribution history, and native application event tables. The framework incorporated workload segmentation, AI-powered forecasting and anomaly detection, query intelligence, and continuous monitoring for cost governance. Results: The findings showed a reduction in monthly credit consumption from 12,480 to 9,210 credits and a decrease in idle-cost ratio from 27.0% to 13.7%. Median query latency reduced from 4.8 seconds to 3.1 seconds, while bytes scanned per query reduced by 31%. The framework achieved a weekly credit demand forecast MAPE of 8.9%, anomaly detection precision of 0.88 and recall of 0.81, and prevented six budget overruns through preemptive intervention. These out",
+  "source": "Crossref",
+  "published": "2026-05-18",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Sagar Patade"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-2e3cc53ff257",
+  "kind": "paper",
+  "title": "QuantFT-VL: Harmonizing Quantization and LoRA for Efficient Mobile Vision–Language Model Fine-Tuning",
+  "url": "https://doi.org/10.3390/a19050364",
+  "summary": "Vision–language models (VLMs) are increasingly deployed in resource-constrained environments, yet efficient fine-tuning remains challenging because post-training quantization often degrades the effectiveness of low-rank adaptation. This paper revisits that mismatch in the context of MobileVLM1.7B and presents QuantFT-VL, a novel initialization strategy following the quantization phase to seamlessly align with the LoRA technique. The key idea is to initialize LoRA using a low-rank approximation of the quantization residual instead of the default zero-initialization used in QLoRA-style pipelines. After quantizing a pretrained weight matrix W into Q, we compute the residual W − Q and use truncated singular value decomposition to initialize the LoRA factors (A and B) so that the starting adapted weight Q + ABT better matches the full-precision model. This residual-aware initialization reduces the discrepancy introduced by quantization and leads to faster and more stable optimization. Experiments on six standard VLM benchmarks show that QuantFT-VL consistently improves over QLoRA and recovers performance close to or better than full-precision LoRA in the best setting. On two RTX 3090 GP",
+  "source": "Crossref",
+  "published": "2026-05-04",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Fangyuan Jin",
+   "Hui Lin",
+   "Lu Zhang",
+   "Yiwei Chen"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-e4c9fe0777b1",
+  "kind": "paper",
+  "title": "Attention Crisis in Learning: Declining Student Focus in the Digital Distraction Era",
+  "url": "https://doi.org/10.62872/p86z8343",
+  "summary": "The increasing integration of digital technology in education has transformed learning environments but also contributed to an emerging attention crisis among students. The widespread use of smartphones, social media, and online platforms has intensified digital distraction, leading to reduced focus and fragmented cognitive engagement. This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings. The research employs a qualitative approach using a systematic literature review (SLR), drawing on peer-reviewed journal articles and academic sources. Data collection follows structured stages of identification, screening, eligibility, and inclusion, while analysis is conducted through thematic and content analysis to identify patterns related to distraction types, causes, and effects. The findings reveal that multitasking, device-based interruptions, and internal cognitive distractions significantly reduce sustained attention and increase cognitive load, resulting in lower academic performance and superficial learning. Additionally, digital distraction negatively affects classroom interaction and instructio",
+  "source": "OpenAlex",
+  "published": "2026-04-30",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Aziizah Kumala Shanti"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-56af27778570",
+  "kind": "paper",
+  "title": "A Mobile-Based Decision Support Tool for Preliminary Eye Anomaly Detection in Community Health Practice",
+  "url": "https://doi.org/10.55518/fjpas.duox7216",
+  "summary": "It has been predicted that about 2.2 billion people globally have visual impairment, where half of these cases remain preventable or treatable in resource-constrained regions. Existing mobile health(mHealth) tools are fragmented. They focus on isolated diagnostic functions and require constant internet connectivity. This study presents an integrated, offline-capable mobile decision support tool that combines Snellen visual acuity, Ishihara color, and symptom-based AI analysis into a single application. The proposed tools used the Flutter framework and TensorFlow Lite and utilize a Convolutional Neural Network for on-device inference. These ensure data privacy and functionality in remote areas. A curated dataset of 1,200 clinical records from three different hospitals was used for model development with a pilot evaluation with 50 participants was conducted to validate performance. The study's diagnostic results show a high accuracy of 94%, with a precision of 95.6%, recall of 91.7%, and an F1-score of 93.6%. The Benchmark against existing solutions (Peek Acuity and IDx-DR) illustrates the proposed system's unique multi-modal capabilities and low-cost accessibility. The proposed stud",
+  "source": "Crossref, OpenAlex",
+  "published": "2026-04-29",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Mutiat A. Ogunrinde",
+   "T.R. Adejumo"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-5442b56e5725",
+  "kind": "paper",
+  "title": "Design Guidelines for Game-Based Refresher Training of Community Health Workers in Low-Resource Contexts",
+  "url": "https://arxiv.org/abs/2604.04671",
+  "summary": "Community Health Workers (CHWs) play a critical role in delivering primary healthcare services in low-resource settings, yet sustaining their training and performance remains a persistent challenge. Prior research has explored digital and game-based approaches for CHW training. However, limited work has synthesized longitudinal design insights into generalizable guidelines for interactive health interventions. Building on a four-year design-based research program involving multiple game-based refresher training systems, including quiz-based mobile apps, physical and augmented reality games, card-based games, and location-based games, we examine which design guidelines support sustained engagement, learning transfer, and contextual appropriateness in CHW training. We conducted a mixed-methods analysis across deployments with Accredited Social Health Activists and Anganwadi Workers in India, including interviews, field observations, and usage logs. Through thematic synthesis, we derive eight design guidelines addressing contextual realism, adaptive learning, hybrid interaction, social motivation, explainability, professional identity, and ethical considerations. Our findings contribu",
+  "source": "arXiv",
+  "published": "2026-04-06",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Arka Majhi",
+   "Aparajita Mondal",
+   "Satish B. Agnihotri"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-b50f46f73790",
+  "kind": "paper",
+  "title": "Understanding vision transformer quantization robustness through the lens of out-of-distribution detection",
+  "url": "https://doi.org/10.15353/jcvis.v11i1.10004",
+  "summary": "Vision transformers have shown remarkable performance in computer vision tasks. Enabling powerful models for accessible, real-time use likely requires quantization to compress the model, opening the risk for loss in performance. Works typically seek to understand model behaviour at lower precision with respect to classification, but the attention mechanism leads us to believe that we can gain insight by including behaviour in out-of-distribution (OOD) situations. We investigate the behaviour of quantized small-variant popular vision transformers (DeiT, DeiT3, and ViT) using common OOD datasets such as OpenImage-O and iNaturalist. In-distribution (ID) analyses show the initial instabilities of 4-bit models, particularly of those trained on the larger ImageNet-22k, as the strongest FP32 model in our experiment, DeiT3, sharply drops 17% from 4-bit quantization error to be one of the weakest 4-bit models. While ViT shows reasonable quantization robustness for ID calibration, OOD detection reveals more: ViT and DeiT3 pretrained on ImageNet-22k respectively experienced a 15.0% and 19.2% average quantization delta in AUPR-out between full precision to 4-bit while the same models trained o",
+  "source": "Crossref",
+  "published": "2026-04-01",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Joey Kuang",
+   "Alexander Wong"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-458d4413e371",
+  "kind": "paper",
+  "title": "SQ-LoRA: Memory-Efficient Language Model Compression Through Stable-Rank-Guided Quantization for Edge Computing Applications",
+  "url": "https://doi.org/10.3390/app16042113",
+  "summary": "The deployment of transformer-based language models on resource-constrained edge devices presents fundamental challenges in computational efficiency and memory utilization. We introduce SQ-LoRA (Stable-rank Quantized Low-Rank Adaptation), a theoretically grounded compression framework that achieves unprecedented efficiency through the synergistic integration of adaptive low-rank decomposition, hardware-accelerated structured sparsity, and intelligent hybrid quantization. Our primary contribution establishes the first rigorous mathematical connection between the matrix stable rank and optimal LoRA rank selection, formalized in Theorem I, which provides bounded approximation guarantees. SQ-LoRA implements: (1) adaptive rank allocation via stable-rank analysis to automatically determine layer-wise compression ratios; (2) 4:8 structured sparsity patterns, enabling 2× hardware acceleration on modern edge processors; and (3) a three-tier quantization scheme that combines 4-bit NormalFloat storage with selective 3-bit/8-bit precision to preserve outliers. A comprehensive evaluation on four diverse natural language processing (NLP) benchmarks demonstrates that SQ-LoRA achieves a 320 MB mem",
+  "source": "Crossref",
+  "published": "2026-02-21",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Seda Bayat Toksöz",
+   "Gültekin Işik"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-996c760d5141",
+  "kind": "paper",
+  "title": "Lay community health worker-led care with mobile decision support for uncontrolled hypertension: a cluster-randomized trial",
+  "url": "https://doi.org/10.1038/s41591-026-04208-w",
+  "summary": "Access to hypertension care remains insufficient, particularly in remote rural areas in resource-limited settings. Community health workers (CHWs), lay providers living in the communities they serve, may help close this gap, but the effectiveness and safety of lay CHW-led hypertension care-including independent initiation and titration of medication-remain uncertain. We conducted a 1:1 cluster-randomized trial nested within the Community-Based Chronic Care Lesotho (ComBaCaL) cohort study in 103 rural villages in Lesotho. Following community-based hypertension screening, 547 nonpregnant adults with blood pressure (BP) ≥140/90 mm Hg were enrolled (274 control and 273 intervention). In intervention clusters, lay CHWs independently prescribed and titrated a fixed-dose combination of amlodipine and hydrochlorothiazide, guided by a mobile clinical decision support system. In control clusters, participants were referred to health facilities for standard care. The primary objective was to assess the effectiveness and safety of lay CHW-led care, with the primary outcome defined as BP <140/90 mm Hg at 12 months. In the intention-to-treat analysis (543 participants with 4 exclusions owing to ",
+  "source": "OpenAlex",
+  "published": "2026-02-12",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Felix Gerber",
+   "Giuliana Sanchez-Samaniego",
+   "Ravi Gupta",
+   "Thabo Ishmael Lejone",
+   "Thesar Tahirsylaj"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-db408a0d5abb",
+  "kind": "paper",
+  "title": "Implementation and evaluation of a community health workers-led digital integrated diseases screening system to provide healthcare for patients at community level in Rwanda",
+  "url": "https://doi.org/10.1016/j.ebiom.2026.106168",
+  "summary": "BACKGROUND: Community health workers (CHWs) play a vital role in identifying patients within the community. To enhance their decision-making and reduce unnecessary referrals, Rwanda introduced a digital integrated disease screening tool (d-IDS), embedded within the national community Electronic Medical Records (cEMR) system. This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up. METHODS: This study employed a pre-post effectiveness-implementation hybrid design to implement the d-IDS and evaluate its effectiveness in improving patient management at the community level in five districts during April-July 2024. The d-IDS was designed into a single decision-support workflow embedded within the cEMR platform, and deployed on CHWs' smartphones. The workflow automatically guides CHWs through case registration, symptom assessment, diagnostic testing, and treatment or referral decisions. The d-IDS tool consolidated the screening processes for tuberculosis, malaria, pneumonia, and diarrhoeal diseases. Referral data extracted from the cEMR following d-IDS implementation and retrospective data from similar period (April-July 2023) collected unde",
+  "source": "OpenAlex",
+  "published": "2026-02-12",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Jean Claude Semuto Ngabonziza",
+   "Khairunisa Suleiman",
+   "Nouh Saad Mohamed",
+   "Gilbert Rukundo",
+   "Marie Fidele Muremba"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-7b2909a22a99",
+  "kind": "paper",
+  "title": "Strategi Supervisi Suportif dalam Meningkatkan Kinerja Community Health Worker (CHW): A Scoping Review",
+  "url": "https://doi.org/10.30590/joh.v13n1.53",
+  "summary": "Background, Community Health Workers (CHWs) play a crucial role in delivering health services, particularly in hard-to-reach areas; however, their performance is often hindered by excessive workloads, limited training, and inadequate supervision, thus supportive supervision is needed to provide guidance, emotional support, and continuous training in a conducive work environment. Objective of this study was to identify effective supportive supervision strategies to improve CHW performance through a scoping review. Methods involved article selection based on the PCC framework (Population: CHWs; Concept: supportive supervision strategies; Context: no geographical limitation), with data searches conducted in PubMed and Scopus databases using relevant Boolean search strings. Screening was performed according to inclusion criteria (relevant keywords, published within the last five years, full text, English language, aligned with PCC) and exclusion criteria (inaccessible, duplicates, or review articles), resulting in six articles analyzed using the PRISMA diagram. Results revealed that effective supportive supervision strategies include needs-based training, provision of motivation and mo",
+  "source": "Crossref",
+  "published": "2026-01-30",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Nurhidayati Ningsih",
+   "Nyoman Anita Damayanti"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-d553f4474850",
+  "kind": "paper",
+  "title": "Strategic sensor placement using centrality metrics and machine learning techniques for leak localization in water distribution networks",
+  "url": "https://doi.org/10.2166/ws.2026.110",
+  "summary": "ABSTRACT A significant volume of water is lost in water distribution networks due to undetected underground leaks. Traditional leak detection methods are often inefficient, labor-intensive, and time-consuming. To address these challenges, this study investigates the utility of machine learning (ML) techniques for leak localization. However, the effectiveness of ML-based methods is highly dependent on the strategic placement of sensors. The proposed methodology employs spectral clustering to form clusters and integrates network topology with sensitivity-based centrality metrics to identify sensor locations within each cluster based on centrality scores. A multi-layer perceptron neural network framework is trained using pressure and flow data from these sensor locations to localize leaks. Incorporating 3D coordinates led to more spatially diverse and topographically optimized sensor placements, improving network coverage compared to 2D-based clustering. Leak localization accuracy varied significantly, from 31.62 to 84.79% at zero tolerance and from 47.27 to 92.82% at 100 m tolerance, highlighting the critical role of optimal sensor placement and data quality in determining the effect",
+  "source": "Crossref",
+  "published": "2026-01-28",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Priyanshu Jain",
+   "Manne Janga Reddy"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-5299780b75bf",
+  "kind": "paper",
+  "title": "A Hybrid Machine Learning Algorithm for Pipeline Leak Detection and Localisation in Water Distribution Networks",
+  "url": "https://doi.org/10.14569/ijacsa.2026.0170374",
+  "summary": "Water Distribution Networks (WDNs) frequently experience significant water losses due to pipeline leakages. These losses not only create economic challenges for water utilities but also intensify global concerns regarding water scarcity. This study aims to enhance the accuracy and reliability of leak detection and localisation within WDN infrastructures. Traditional leak detection techniques often exhibit limitations such as high operational costs, inefficient detection processes, and susceptibility to false alarms, particularly when sensors are deployed randomly across the network. Furthermore, detecting concealed or low-intensity leaks remains a difficult task. To address these challenges, this study introduces a hybrid supervised machine learning framework that combines Support Vector Machines (SVM), Artificial Neural Networks (ANN), and Graph Theory (GT). The integration of these techniques enables the proposed model to analyse multiple parameters influencing leak behaviour and improve the reliability of detection outcomes. The hybrid model, referred to as the SVM-ANN-GT algorithm, is evaluated using the EPANET hydraulic simulation environment and compared with conventional mac",
+  "source": "Crossref, OpenAlex",
+  "published": "2026-01-01",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Giresse M. Komba",
+   "Topside Ehleketani Mathonsi",
+   "Pius Adewale Owolawi"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-a018c33bc810",
+  "kind": "paper",
+  "title": "The Effectiveness of Community Health Worker Support Versus Standard Care on Exclusive Breastfeeding Duration: Systematic Review and Meta‐Analysis",
+  "url": "https://doi.org/10.1155/adph/1346709",
+  "summary": "Background Exclusive breastfeeding (EBF) during the first 6 months of life provides a lot of benefits for both mother and child. Community health worker (CHW) play an important role in gaining the good clinical signs in home‐based care. Objective This review focused on evaluating the effectiveness of CHW support intervention versus standard care on EBF duration in postpartum women. Methods The Joanna Briggs Institute (JBI) guidelines of reporting were followed for the searching of nine databases and one search engine and screening following eligibility criteria. The search was limited to articles published in English between January 2012 and October 2022. The index of this systematic review was EBF duration. The meta‐analysis has been conducted via SPSS Version 18. The JBI critical appraisal tool has been used. Results Of the 2279 articles screened from 10 databases. Sixty full texts were screened for eligibility, of which eight studies met the inclusion criteria. Most of studies were randomized controlled trials (RCTs). The studies were published between 2012 and 2021. According to meta‐analysis, the statistical significance of the 6‐month EBF duration of CHW intervention has been",
+  "source": "Crossref",
+  "published": "2026-01-01",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Nittaya Panngam",
+   "Thiwawan Thepha",
+   "Somjit Muangpin"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-ab191149efea",
+  "kind": "paper",
+  "title": "Reimagining Cloud Data Warehousing Through Serverless Orchestration: A Redshift-Centric Framework For Elastic, Cost-Optimized Analytics",
+  "url": "https://theamericanjournals.com/index.php/tajet/article/view/7335",
+  "summary": "Modern organizations increasingly confront a dual imperative: to extract high-value analytical insight from exponentially growing data volumes while simultaneously containing the spiraling operational and capital expenditures associated with cloud infrastructure. This tension has produced a new generation of data-intensive architectures that merge cloud data warehousing, serverless computing, and event-driven orchestration. Among these, Amazon Redshift–centered ecosystems have emerged as a dominant paradigm for large-scale analytics, yet their economic, architectural, and performance implications remain under-theorized when integrated with contemporary serverless platforms. Building on the design patterns, optimization strategies, and practical recipes documented in Amazon Redshift Cookbook (Worlikar, Patel, & Challa, 2025), this article develops a comprehensive analytical framework that situates Redshift within the broader scholarly discourse on cloud-native and function-as-a-service (FaaS) systems. By synthesizing insights from virtualization research, cost-optimization studies, auto-scaling theory, and stateful serverless architectures, the paper argues that Redshift is no longe",
+  "source": "OpenAlex",
+  "published": "2025-12-31",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Oscar Villareal"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-d435fcef0f58",
+  "kind": "paper",
+  "title": "Psychometric properties of the smartphone use and distraction questionnaire in Spanish and Portuguese nursing students",
+  "url": "https://doi.org/10.18502/npt.v13i1.20600",
+  "summary": "Background & Aim: Smartphone use in nursing education offers both learning benefits and risks of distraction, influenced by cultural and institutional norms. The Nursing Students’ Smartphone Use and Distraction Questionnaire, originally developed in Spanish but never psychometrically validated, was formally validated among Spanish nursing students and simultaneously translated, culturally adapted, and validated for Portuguese nursing students. Methods & Materials: A psychometric study was conducted among 543 Portuguese and 480 Spanish nursing students enrolled in their second year or higher. The questionnaire was translated and culturally adapted into Portuguese following International Society for Pharmacoeconomics and Outcomes Research guidelines. Psychometric evaluation included exploratory factor analysis with varimax rotation, Kaiser-Meyer-Olkin measure, Bartlett’s test of sphericity, and internal consistency analysis using Cronbach’s alpha, conducted with IBM SPSS Statistics version 29. Results: The analysis extracted 26 items across six factors: Clinical Practice Use, Regulatory Policy, Unprofessional Personal Use, Observed Unprofessional Use, Student’s Distraction, and Ethic",
+  "source": "Crossref",
+  "published": "2025-12-20",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Isabel de Jesus Oliveira",
+   "Pedro Lopes Ferreira",
+   "Jagoba Zarandona",
+   "Paulo Azevedo",
+   "Itziar Hoyos Cillero"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-fa081d211717",
+  "kind": "paper",
+  "title": "SaludIA: community health worker perceptions and implementation of AI-enabled integrated health-environment screening in rural Colombia",
+  "url": "https://doi.org/10.21203/rs.3.rs-8356820/v1",
+  "summary": "Background: Recent advances in Artificial Intelligence (AI) suggest that AI applications could transform healthcare delivery in resource-limited settings. However, little is known about community health workers’ (CHWs) knowledge, perceptions, and concerns regarding AI-enabled health applications when combined with environmental interventions. Objective: To examine CHWs’ knowledge, perceptions, understanding of AI, and anticipated benefits and challenges when integrating AI-enabled health-environment screening in rural Colombia. Methods: Empirical study conducted September-November 2025 with a purposively sampled cohort of 50 community health workers (54% female, mean age 46.8 years, mean experience 11.6 years) in Vereda El Manantial, Guadalajara de Buga, Colombia. Following a systematic two-condition video provocation protocol (positive scenario n=25, negative scenario n=25), participants engaged in semi-structured interviews averaging 45 minutes each, yielding a comprehensive qualitative dataset of 112 hours of audio-recorded material. Transcripts underwent dual-coded thematic analysis generating 156 initial codes synthesized through iterative consensus into 12 major themes. Strat",
+  "source": "OpenAlex",
+  "published": "2025-12-16",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Joseph Javier"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-1ba9c1bb34c7",
+  "kind": "paper",
+  "title": "Enhance the Effectiveness of Leak Detection in Water Distribution Networks (WDNs) Using Machine Learning (ML) and Pressure Transducers",
+  "url": "https://doi.org/10.31763/ijrcs.v5i4.1931",
+  "summary": "Water distribution systems (WDS) are critical infrastructure that supply water to communities, but leaks often occur in these systems and can lead to significant water losses and operational inefficiencies. Traditional leak detection methods often struggle with environmental noise and limited scalability. This research proposes a data-driven approach for leak detection using pressure transducers and machine learning (ML). The research contribution is the design of a low-cost, noise-resistant leak detection framework and a comparative analysis of multiple ML classifiers based on experimental data. To facilitate data acquisition, we constructed a prototype PEHD hydraulic circuit that measures 100 meters in length and 40 mm in diameter, on which two pressure transmitters were installed. Data were collected via a dSPACE acquisition system during both normal and leak-induced conditions. Six ML models—support vector machine (SVM), decision tree (DT), random forest (RF), naïve Bayes (NB), logistic regression (LR), and k-nearest neighbors (KNN)—were trained and evaluated using standard classification metrics. LR outperformed all other models, achieving 100% across accuracy, precision, reca",
+  "source": "Crossref, OpenAlex",
+  "published": "2025-11-08",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Chaima Chabira",
+   "Haddi Bakhti",
+   "Miloud Bentoumi",
+   "Ibraheem Abdullah Mohammed Shayea",
+   "Riyadh Benyettou"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-d4e244178cd5",
+  "kind": "paper",
+  "title": "Leveraging clinical decision support to improve depression screening and follow-up: insights from a quality improvement case study",
+  "url": "https://doi.org/10.1136/fmch-2025-003426",
+  "summary": "Objective The primary objective was to evaluate the impact of clinical decision support (CDS) tool integration into primary care visits on depression screening and follow-up rates and to assess whether CDS use improves adherence to Health Resources and Services Administration (HRSA) guidelines for depression screening and follow-up. Design This quality improvement evaluation study employed quantitative and qualitative components conducted in parallel to provide complementary insights. Modified Poisson regression with generalised estimating equation (GEE) was used to assess the association between CDS tool use and meeting HRSA criteria for depression screening and follow-up. In addition, semi-structured interviews explored perspectives on the implementation and utility of CDS tools. Setting This study was conducted at a federally qualified health centre in Minnesota. Participant The dataset included 12 338 patient encounters attributed to 8647 unique patients, covering 2 years of data. Five care providers were recruited through purposive sampling for the semi-structured interviews. Result CDS use was significantly associated with an increased likelihood of meeting HRSA depression sc",
+  "source": "Crossref",
+  "published": "2025-11-01",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Dongwook Kim",
+   "Andre Peri",
+   "Natalie Marker"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-ead9059ee803",
+  "kind": "paper",
+  "title": "Optimizing Cost and Performance in Serverless Databases: A Practical Framework for DynamoDB IA Mode Migration",
+  "url": "https://ijisae.org/index.php/IJISAE/article/view/7904",
+  "summary": "The paper examines the ways of minimising cost and maintaining good performance in the Amazon DynamoDB when the Infrequent Access (IA) mode is used. Most firms end up paying a great deal in serverless databases since data are being stored even when it is not frequently utilized. In response to this, the paper develops a simple framework that would be used to transfer such data into IA mode. In the study, the quantitative approach is used and two setups are compared, namely standard mode and IA mode, at the same workloads. The logs of latency, throughput and cost are sampled in seven days time. It is demonstrated that with IA mode, it is possible to reduce the cost of storage and operation by approximately 40 percent without increasing the average latency more than 10 milliseconds. The framework involves well defined steps such as the analysis of access pattern, capacity planning and latency testing. The results confirm that this way of migration is able to cost-effectively save performance without damaging it. The study can assist developers, cloud architects, and DevOps, to design intelligent cost-reduction in serverless database platforms.",
+  "source": "OpenAlex",
+  "published": "2025-10-31",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Sindhu Gopakumar Nair"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-13b3e49cac22",
+  "kind": "paper",
+  "title": "SERVERLESS DATABASES: FUTURE TRENDS IN CLOUD DATABASE MANAGEMENT AND COST OPTIMIZATION",
+  "url": "https://doi.org/10.70102/afts.2025.1833.307",
+  "summary": "The cloud data management infrastructure is being transformed by serverless databases because of their operational simplicity, usage-based pricing, and elastic scalability. However, their performance in realworld workloads analysis is still unexplored. This paper presents an in-depth analysis of serverless database systems using simulation-based benchmarks evaluating Aurora Serverless and FaunaDB against RDS PostgreSQL. We simulate cold start latencies, dynamic cost settlement, autoscaling behaviors, transaction throughput, and various cost per transaction efficiencies. Our findings reveal up to 45% cost saving in burst-heavy workload scenarios while exposing the latency costs stemming from cold starts and storage rehydration during recovery. Throughput and stream-level metrics are evaluated highlighting IOPS, CPU consumption, query drop rates revealing the critical Elapsed Time benchmarks and operational choke point windows. This work provides direct guidance for system designers and cloud served database users seeking to shift from provisioned static architectures, fueling upcoming research addressing surge anticipation, data processing, and distributed multi-cloud frameworks for",
+  "source": "Crossref",
+  "published": "2025-10-30",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Harsha Vardhan Reddy Kavuluri"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-1f9f60cf2fb7",
+  "kind": "paper",
+  "title": "AI-Powered Autoscaling, Serverless Computing, and Workload Optimization in AWS",
+  "url": "https://doi.org/10.59573/emsj.9(5).2025.87",
+  "summary": "Enterprise IT has been transformed due to cloud computing, but organizations have never stopped wrestling with maximizing performance, cost, and scalability. Amazon Web Services has been the first to incorporate the application of artificial intelligence and machine learning technologies to solve these issues on its platform. The article performs an in-depth analysis that analyzes how AWS uses AI to improve three essential aspects that including autoscaling desktops, serverless computing frameworks, and workload optimization approaches. AWS is reinventing legacy resource management strategies using such ideas as Predictive Scaling, Compute Optimizer, Karpenter, Lambda cold start optimization, and DevOps Guru, which are creating smarter, self-optimizing systems. The technologies are used to analyze historical and real-time data, which can be used to make predictive decisions, identify optimization opportunities, and automatically adjust resources according to fluctuating demands. In the article, it is revealed how these AI-intensified services bring meaningful advantages in the form of resource utilization, application performance, operational efficiency, and environmental sustainab",
+  "source": "Crossref",
+  "published": "2025-10-01",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Dharmendra Ahuja"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-96b9dc313458",
+  "kind": "paper",
+  "title": "Resource-Aware Serverless Computing: Leveraging Stateless Paradigms for Cost-Optimized Cloud Applications",
+  "url": "https://doi.org/10.47363/jmca/techworld2025/2025(4)6",
+  "summary": "Resource-Aware Serverless Computing: Leveraging Stateless Paradigms for Cost-Optimized Cloud Applications. As cloud adoption continues to grow, so does the need for cost-effective and scalable application design. This talk explores how stateless paradigms, including serverless computing, stateless databases, and event-driven architectures, are being increasingly adopted to address performance, scalability, and cost challenges in modern cloud environments.We discuss how resource-aware design helps match application components to the appropriate compute, memory, and bandwidth resources. The focus is on stateless application design, which avoids persistent state within compute components, enabling seamless scaling and distributed execution.While stateless services offer many advantages, they also introduce challenges such as cold starts, repeated dependency uploads, and limited runtime control. To address these issues, we explore several optimization strategies, including code refactoring, reducing unnecessary complexity, and batch processing to minimize invocation overhead. We also examine how to orchestrate services efficiently in stateless environments using workflows and state coo",
+  "source": "Crossref",
+  "published": "2025-08-26",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Amine Barrak"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-3854a162f9a6",
+  "kind": "paper",
+  "title": "Leak detection in water distribution networks using micro-electromechanical systems-based accelerometers: a machine learning approach",
+  "url": "https://doi.org/10.2166/wpt.2025.109",
+  "summary": "Water distribution networks (WDNs) worldwide are plagued with water losses. These losses cause massive financial damage of US$39 billion per year and further aggravate the existing water scarcity situation faced by half a billion people throughout the year. To curb the damage, our research provides a machine learning-based approach for early detection of leaks in WDNs, constituting a substantial portion of water losses in most WDNs. Experiments were conducted for more than 10 months on real networks using micro-electromechanical system (MEMS) accelerometers. Leak and no-leak signals were collected from metal and non-metal pipes of different sizes. Seventeen time-domain and frequency-domain-based features were extracted using signal processing methods. The most appropriate features were ranked and selected. The selected features were then used to develop an artificial neural network (ANN) and gene expression programming (GEP) based on intelligent models for metal and non-metal pipes. Both ANN and GEP models showed an accuracy of over 99% for leak detection in metal pipes. In contrast, the accuracy in non-metal pipes reached around 89%. Our study represents one of the very few attemp",
+  "source": "Crossref, OpenAlex",
+  "published": "2025-08-22",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Rongsheng Liu",
+   "Salman Tariq",
+   "Ibrahim A. Tijani",
+   "Harris K. H. Fan",
+   "Sherif Abdelmageed"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-fb27566fec4d",
+  "kind": "paper",
+  "title": "Comparative Analysis of Machine Learning Techniques in Enhancing Acoustic Noise Loggers’ Leak Detection",
+  "url": "https://doi.org/10.3390/w17162427",
+  "summary": "Urban areas face a significant challenge with water pipeline leaks, resulting in resource wastage and economic consequences. The application of noise logger sensors, integrated with ensemble machine learning, emerges as a promising real-time monitoring solution, enhancing efficiency in Water Distribution Networks (WDNs) and mitigating environmental impacts. The paper investigates the integrated use of Noise Loggers with machine learning models, including Support Vector Machines (SVMs), Random Forest (RF), Naïve Bayes (NB), K-Nearest Neighbors (KNN), Decision Tree (DT), Logistic Regression (LogR), Multi-Layer Perceptron (MLP), and YamNet, along with ensemble models, for effective leak detection. The study utilizes a dataset comprising 2110 sound signals collected from various locations in Hong Kong through wireless acoustic Noise Loggers. RF model stands out with 93.68% accuracy, followed closely by KNN at 93.40%, and MLP with 92.15%, demonstrating machine learning’s potential in scrutinizing acoustic signals. The ensemble model, combining these diverse models, achieves an impressive 94.40% accuracy, surpassing individual models and YamNet. The comparison of various machine learning",
+  "source": "Crossref",
+  "published": "2025-08-17",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Samer El-Zahab",
+   "Eslam Mohammed Abdelkader",
+   "Ali Fares",
+   "Tarek Zayed"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-6f70dd0c5909",
+  "kind": "paper",
+  "title": "ORPTQ: An Improved Large Model Quantization Method Based on Optimal Quantization Range",
+  "url": "https://doi.org/10.5755/j01.itc.54.2.40573",
+  "summary": "Quantization reduces model storage by representing model in low bits. It can help to improve the application capability of transformer-based large models and make them possible to be deployed on resource-limited systems such as PCs and mobile devices. The best weight-only quantization method currently is to use second-order information to fine-tune the weight step by step during the quantization process, compensating for the quantization errors that have occurred. The method can minimize the functional loss of weight due to quantization by adjusting the remaining elements through algebraic transformations in each step. However, the performance of this quantization method will deteriorate rapidly when the adjustment for weight deviates too far from the starting point, especially in low-bit quantization (e.g. 4 bits or fewer). To meet the mathematical prerequisite of this method in the quantization, this paper introduces two parameters α, β to adjust the quantization range based on the second-order method, and presents three approaches to seek their optimal values. The experimental results show that the performance of the proposed method significantly outperforms the original second-",
+  "source": "Crossref",
+  "published": "2025-07-14",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Shicen Tian",
+   "Kejie Huang"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-535fd661e8cd",
+  "kind": "paper",
+  "title": "Data Quality Assessment in mUzima-OpenMRS: A Mobile Application Used by Community Health Workers for Screening Hypertension and Diabetes in Rwanda",
+  "url": "https://doi.org/10.3233/shti250744",
+  "summary": "Data quality remains a critical issue in the adoption and use of electronic medical records (EMR) systems, particularly in low-resource settings. The mUzima-OpenMRS application was introduced in Rwanda to support community-based screening and management of non-communicable diseases, particularly hypertension and diabetes. This study assessed the completeness and uniqueness of data recorded in the mUzima application by community health workers (CHWs) in three districts. We used a cross-sectional study design and extracted 231,799 patient records entered between April 1, 2023, and March 31, 2024. Data completeness was measured as the proportion of fully recorded variables, while uniqueness was assessed as the proportion of patients uniquely identified. We found that 88.8% of all records were uniquely identified, and all variables were completed at a rate of 81.1%. These findings suggest that data quality in the mUzima application is high in terms of uniqueness and completeness. However, strengthening data quality controls within the application could further improve completeness and uniqueness of patient data.",
+  "source": "OpenAlex",
+  "published": "2025-06-26",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Melissa Uwase",
+   "Isaac Ntakirutimana",
+   "Dieudonné Kayiranga",
+   "Emmy Mugisha",
+   "Célestin Twizere"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-e429ac351aa7",
+  "kind": "paper",
+  "title": "Preview of Auto scaling and Cost prediction in Serverless Computing Applications",
+  "url": "https://doi.org/10.31305/rrijm.2025.v10.n6.042",
+  "summary": "Server less computing is emerging as a new and compelling paradigm for the deployment of cloud applications, largely due to the recent shift of enterprise application architectures to containers and micro services. Using server less gives pay-as-you-go without additional work to start and stop server and is closer to original expectations for cloud computing to be treated like as a utility. Developers using server less computing can get cost savings and scalability without needing to have a high level of cloud computing expertise that is time-consuming to acquire. Server less computing is a platform that hides server usage from developers and runs code on-demand automatically scaled and billed only for the time the code is running. A study has been conducted by us about the various techniques of auto scaling in serverless applications. Also, the cost prediction methods are discussed in detail in the report. In cloud computing applications, the cost prediction for usage and auto scaling is also studied by the team. The detail about the pricing models, various types of costs and methods of auto scaling is elaborated here. The objective and conclusion of the study is also mentioned.",
+  "source": "Crossref",
+  "published": "2025-06-16",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "authors": [
+   "Pooja Kumari Jha",
+   "Deepika Pathak"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "EV-7f213e72d4bd",
+  "kind": "limitation",
+  "title": "Limitation reported in: Serverless Computing for Small-Scale Applications: A Critical Review of Cost, Performance, and Deployment Trade-offs",
+  "url": "https://doi.org/10.5281/zenodo.24077836",
+  "summary": "The framework is an initial guide for the students and developers; before production use, it should be checked against the selected provider, current prices, and the application's actual requirements.",
+  "source": "OpenAlex",
+  "published": "2026-11-09",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "paper_id": "PAP-c50ccb6c425b",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "EV-aa8f20870e30",
+  "kind": "limitation",
+  "title": "Limitation reported in: Machine learning-based leak detection and predefined leak-location classification in water distribution systems using experimental pressure and vibration data",
+  "url": "https://doi.org/10.2166/ws.2026.218",
+  "summary": "The study provides an offline experimental proof-of-concept requiring independent-run and field-scale validation.",
+  "source": "Crossref",
+  "published": "2026-11-01",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "paper_id": "PAP-b34db780ab25",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "EV-74cf18657170",
+  "kind": "limitation",
+  "title": "Limitation reported in: Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
+  "url": "https://doi.org/10.1109/ubmk71847.2026.11745124",
+  "summary": "Despite its similar performance to RF, XGBoost showed significantly higher false positive rates than Random Forest.",
+  "source": "OpenAlex",
+  "published": "2026-09-01",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "collected_at": "2026-12-07T21:11:02Z",
+  "paper_id": "PAP-3b5c7734315e",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "EV-110461b9b7af",
+  "kind": "dataset",
+  "title": "Supplementary materials for Exploring Reach Measurements in Complex Healthcare Interventions in LMICs: A systematic Review",
+  "url": "https://zenodo.org/records/17525245",
+  "summary": "Extended materials accompanying the article “Defining and Measuring Reach in Complex Healthcare Interventions: A Systematic Review”. This includes the search strategy flow diagram, search terms, inclusion and exlusion criteria, data extraction tables, conceptual matrix, coding framework, analysis tables, PRISMA flow diagram, and PRISMA checklist",
+  "source": "Zenodo",
+  "published": "2025-10-15",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "collected_at": "2026-12-07T21:11:43Z",
+  "license": "cc-zero",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
  }
 ]

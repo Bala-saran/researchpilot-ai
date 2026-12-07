@@ -1,5 +1,276 @@
 [
  {
+  "id": "PRJ-64ed7635b80f",
+  "topic_id": "focus-privacy",
+  "aspect_id": "explain",
+  "gap_id": "GAP-64ed7635b80f",
+  "first_seen": "2026-12-08",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Local-only study companion with testable interventions (focus: explanations and uncertainty shown to users)",
+  "objectives": [
+   "Reproduce a baseline for private study-time and distraction support",
+   "Address explanations and uncertainty shown to users",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "UI/UX and HCI",
+  "priority_area": "Personal productivity",
+  "problem": "Students struggle to manage phone distraction, and many tracking tools collect detailed personal data.",
+  "target_users": [
+   "College students"
+  ],
+  "existing_approaches": [
+   "Screen-time dashboards",
+   "App blockers",
+   "Timers"
+  ],
+  "research_gap": "Hypothesis. 0 of 13 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "An application that keeps usage data on the phone and lets users compare which gentle interventions help their own study sessions.",
+  "key_innovation": "Every output carries a calibrated confidence and a reason, with an explicit 'not sure' path. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Local usage collection",
+   "Intervention scheduler",
+   "Self-experiment analysis",
+   "Export under user control"
+  ],
+  "technology_stack": [
+   "Kotlin",
+   "Android usage APIs",
+   "Local storage",
+   "Python for offline analysis"
+  ],
+  "dataset_requirements": [
+   "Opt-in, self-exported study logs"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "MAKTABLARDA MOBIL TELEFON VA SMARTFONLARDAN FOYDALANISHNING HUQUQIY VA IJTIMOIY JIHATLARI",
+    "url": "https://zenodo.org/records/24577664"
+   },
+   {
+    "name": "THE INFLUENCE OF DIGITAL DISTRACTION ON UNIVERSITY STUDENTS' ENGLISH LEARNING",
+    "url": "https://zenodo.org/records/23211585"
+   }
+  ],
+  "data_collection": "Run a consented study with institutional approval.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Study design and ethics"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Android data layer"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Intervention interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Analysis and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Planned versus completed study minutes",
+   "Retention over four weeks",
+   "Expected calibration error and user agreement with explanations"
+  ],
+  "expected_outcome": "A working prototype for private study-time and distraction support with a measured evaluation of explanations and uncertainty shown to users.",
+  "risks": [
+   "Self-selection bias",
+   "Platform permission limits",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-a63d7c5964f8",
+   "PAP-ea69ae505580",
+   "PAP-a483911b2f59",
+   "PAP-e4c9fe0777b1",
+   "PAP-22daa55a3334",
+   "PAP-d3d76296f64e"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-623c8d29e61b",
+  "topic_id": "cloud-cost",
+  "aspect_id": "indic",
+  "gap_id": "GAP-623c8d29e61b",
+  "first_seen": "2026-12-08",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Pre-deployment resource and free-tier budget simulator (focus: Indian languages and Indian context)",
+  "objectives": [
+   "Reproduce a baseline for predictable cloud use for student and small teams",
+   "Address Indian languages and Indian context",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Cloud Computing",
+  "priority_area": "Small businesses",
+  "problem": "Small teams can exceed free tiers or waste resources because cost behaviour is hard to predict before deployment.",
+  "target_users": [
+   "Student teams",
+   "Small software businesses"
+  ],
+  "existing_approaches": [
+   "Provider calculators",
+   "Post-deployment billing alerts"
+  ],
+  "research_gap": "Hypothesis. 0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A simulator that replays load profiles against declared service limits and warns where a design will exceed a budget.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Architecture description file",
+   "Local load measurement",
+   "Limit and price tables with dates",
+   "Simulation and report"
+  ],
+  "technology_stack": [
+   "Python",
+   "Docker",
+   "k6 or Locust",
+   "React"
+  ],
+  "dataset_requirements": [
+   "Published provider limits (dated)",
+   "Load traces from the team's test apps"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Supplementary data and code for \"When Does Serverless Pay Off for AI Workloads? A Systematic Mapping, an Optimization Taxonomy, and Cost and Carbon Break-Even Analysis\"",
+    "url": "https://zenodo.org/records/23983714"
+   },
+   {
+    "name": "Reproducibility package: Perbandingan Komprehensif Model Kecerdasan Buatan untuk Klasifikasi Kode HS: Sebuah Tinjauan Sistematis tentang Kinerja, Tantangan, dan Penerapan",
+    "url": "https://zenodo.org/records/21695601"
+   }
+  ],
+  "data_collection": "Measure sample applications locally; record the date of every price entry.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Measurement harness"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Simulation engine"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Validation against real deployments and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Prediction error against measured usage",
+   "Share of limit breaches predicted",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for predictable cloud use for student and small teams with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Provider prices change",
+   "Local tests differ from cloud",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–2,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-7846fd444acf",
+   "PAP-c50ccb6c425b",
+   "PAP-7dd578feb73c",
+   "PAP-905ae84012b6",
+   "PAP-48640797f377",
+   "PAP-aff5ef25ddad"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-8b1daaed2d0b",
   "topic_id": "air-quality",
   "aspect_id": "offline",

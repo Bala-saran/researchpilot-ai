@@ -518,5 +518,185 @@
   "date": "2026-12-07",
   "run_id": "DISC-2026-12-07-4ed99a",
   "status": "published"
+ },
+ {
+  "id": "UPD-c3cc99df368e",
+  "idea_id": "IDEA-deep-compress",
+  "kind": "reference",
+  "text": "New related paper: Low-Rank Quantization and Activation Compression for Resource-Constrained Large Language Model Inference",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (deep-compress).",
+  "quote": "",
+  "source": {
+   "id": "PAP-46e41d1218a8",
+   "title": "Low-Rank Quantization and Activation Compression for Resource-Constrained Large Language Model Inference",
+   "url": "https://doi.org/10.66238/j79vtk41",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7dc5b0e8c2ba",
+  "idea_id": "IDEA-deep-compress",
+  "kind": "reference",
+  "text": "New related paper: ORPTQ: An Improved Large Model Quantization Method Based on Optimal Quantization Range",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (deep-compress).",
+  "quote": "",
+  "source": {
+   "id": "PAP-6f70dd0c5909",
+   "title": "ORPTQ: An Improved Large Model Quantization Method Based on Optimal Quantization Range",
+   "url": "https://doi.org/10.5755/j01.itc.54.2.40573",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-4237af96369e",
+  "idea_id": "IDEA-water-leak",
+  "kind": "reference",
+  "text": "New related paper: Standardization and Benchmarking of Datasets and Evaluation Protocols for Machine Learning-Based Water Leak Detection: A Systematic Review",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (water-leak).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0d522639f287",
+   "title": "Standardization and Benchmarking of Datasets and Evaluation Protocols for Machine Learning-Based Water Leak Detection: A Systematic Review",
+   "url": "https://doi.org/10.3390/w18182267",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-82f9e643b05a",
+  "idea_id": "IDEA-water-leak",
+  "kind": "reference",
+  "text": "New related paper: Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (water-leak).",
+  "quote": "",
+  "source": {
+   "id": "PAP-3b5c7734315e",
+   "title": "Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
+   "url": "https://doi.org/10.1109/ubmk71847.2026.11745124",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7bac88dcfbe5",
+  "idea_id": "IDEA-water-leak",
+  "kind": "reference",
+  "text": "New related paper: Enhance the Effectiveness of Leak Detection in Water Distribution Networks (WDNs) Using Machine Learning (ML) and Pressure Transducers",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (water-leak).",
+  "quote": "",
+  "source": {
+   "id": "PAP-1ba9c1bb34c7",
+   "title": "Enhance the Effectiveness of Leak Detection in Water Distribution Networks (WDNs) Using Machine Learning (ML) and Pressure Transducers",
+   "url": "https://doi.org/10.31763/ijrcs.v5i4.1931",
+   "kind": "paper",
+   "origin": "Crossref, OpenAlex"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-52c81c967c9d",
+  "idea_id": "IDEA-cloud-cost",
+  "kind": "reference",
+  "text": "New related paper: Serverless Computing",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cloud-cost).",
+  "quote": "",
+  "source": {
+   "id": "PAP-7dd578feb73c",
+   "title": "Serverless Computing",
+   "url": "https://doi.org/10.5281/zenodo.23528051",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-bcf71b041d6d",
+  "idea_id": "IDEA-cloud-cost",
+  "kind": "reference",
+  "text": "New related paper: AI-Driven Cost Optimization Frameworks for Snowflake Native Applications",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cloud-cost).",
+  "quote": "",
+  "source": {
+   "id": "PAP-d820cf37bbc2",
+   "title": "AI-Driven Cost Optimization Frameworks for Snowflake Native Applications",
+   "url": "https://doi.org/10.58425/ajt.v5i6.541",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-533d9dca6de0",
+  "idea_id": "IDEA-cloud-cost",
+  "kind": "reference",
+  "text": "New related paper: Preview of Auto scaling and Cost prediction in Serverless Computing Applications",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cloud-cost).",
+  "quote": "",
+  "source": {
+   "id": "PAP-e429ac351aa7",
+   "title": "Preview of Auto scaling and Cost prediction in Serverless Computing Applications",
+   "url": "https://doi.org/10.31305/rrijm.2025.v10.n6.042",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-ac7fe62a5c9c",
+  "idea_id": "IDEA-rural-triage",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Supplementary materials for Exploring Reach Measurements in Complex Healthcare Interventions in LMICs: A systematic Review",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (rural-triage).",
+  "quote": "",
+  "source": {
+   "id": "EV-110461b9b7af",
+   "title": "Supplementary materials for Exploring Reach Measurements in Complex Healthcare Interventions in LMICs: A systematic Review",
+   "url": "https://zenodo.org/records/17525245",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-07T21:11:47Z",
+  "date": "2026-12-08",
+  "run_id": "DISC-2026-12-08-75721a",
+  "status": "published"
  }
 ]

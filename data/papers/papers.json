@@ -1,5 +1,1658 @@
 [
  {
+  "title": "Sensor-Efficient Machine Learning for Leak Detection, Localization, and Loss Estimation in an Experimental Water Distribution Network",
+  "authors": [
+   "Awni Y. Al-Otoom"
+  ],
+  "publication_date": "2026-11-20",
+  "abstract": "Water losses in distribution networks are difficult to identify because pressure and flow variations caused by leakage can be confounded with changes in normal hydraulic operating conditions. This study develops and experimentally evaluates a machine-learning framework for detecting, localizing, and quantifying water leakage under variable valve configurations, including both single and simultaneous leaks. Experiments were conducted on a laboratory-scale hydraulic network instrumented with pressure and flow sensors, generating 2,447 steady-state observations comprising 373 no-leak observations, 576 observations with leakage at location L1, 760 at location L2, and 738 with simultaneous L1 + L2 leakage. Hydraulic measurements and actuator states were used to classify the four operating conditions and estimate total water loss. To reduce information leakage between hydraulically similar observations and provide a more rigorous assessment of generalization, model performance was evaluated using grouped cross-validation. Random Forest achieved a leak-state localization accuracy of 0.974, while Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L min⁻¹. A reduced-input analysis using only four pressure measurements retained substantial diagnostic capability, achieving a localization accuracy of 0.859. Matched operating-condition analysis further demonstrated that leaks produced spatially differentiated pressure responses across the network, supporting the physical basis of the learned classification patterns. The results demonstrate that single and simultaneous leaks can be distinguished from normal hydraulic variations and that leakage magnitude can be estimated accurately using a relatively small sensor set. The proposed approach provides an experimentally validated basis for sensor-efficient, data-driven monitoring of water losses and supports the development of scalable leak-detection systems for water distribution networks.",
+  "doi": "10.21203/rs.3.rs-11156716/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11156716/v1",
+  "venue": "Research Square",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-fb7aeaef3f85",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study develops and experimentally evaluates a machine-learning framework for detecting, localizing, and quantifying water leakage under variable valve configurations, including both single and simultaneous leaks.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:40Z"
+  }
+ },
+ {
+  "title": "Serverless Computing for Small-Scale Applications: A Critical Review of Cost, Performance, and Deployment Trade-offs",
+  "authors": [
+   "Param Bhosale, Ruchika Surve, Sakshi Patil, Meghendra Gajpal",
+   "Ruchika Surve",
+   "Sakshi Patil",
+   "Meghendra Gajpal"
+  ],
+  "publication_date": "2026-11-09",
+  "abstract": "Serverless computing lets developers run application code without having to manage the servers directly. Its event-driven design, automatic scaling, and usage-based billing can make it a useful option for small applications whose traffic rises and falls. However, serverless is not always the cheapest or fastest choice. Cold starts, execution limits, data-transfer fees, dependence on provider-specific services, monitoring requirements, and consistently high workloads can all affect the final outcome. This paper reviews research on serverless computing for small-scale applications, focusing on cost, performance, scalability, and operational effort. It uses a focused narrative review of selected surveys and studies on cold starts and cost, mainly published between 2021 and 2026, with earlier foundational work. Based on this literature, the paper develops a qualitative framework for comparing Function-as-a-Service (FaaS), virtual machines (VMs), and container-based services across different workload patterns. No new experiments are reported, and no single platform is presented as the best choice for every application. Instead, the review argues that developers should consider how predictable the workload is, how often functions run, how much delay users can tolerate, whether the application needs persistent state, and what the supporting services cost. The framework is an initial guide for the students and developers; before production use, it should be checked against the selected provider, current prices, and the application's actual requirements.",
+  "doi": "10.5281/zenodo.24077836",
+  "url": "https://doi.org/10.5281/zenodo.24077836",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c50ccb6c425b",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper reviews research on serverless computing for small-scale applications, focusing on cost, performance, scalability, and operational effort.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-07T20:57:55Z"
+  }
+ },
+ {
+  "title": "Machine learning-based leak detection and predefined leak-location classification in water distribution systems using experimental pressure and vibration data",
+  "authors": [
+   "Ranganathan S",
+   "N Vinothkumar",
+   "M Saravanabalaji"
+  ],
+  "publication_date": "2026-11-01",
+  "abstract": "ABSTRACT Leakage in water distribution systems can cause substantial water loss, infrastructure deterioration, and operational challenges, motivating data-driven detection and localization methods. This study investigates experimentally acquired pressure and vibration measurements from a laboratory water-distribution pipeline using a unified machine-learning framework. The approximately 6.0-m test loop used nominal 1-inch pipeline sections, a 1.3-kW, 2,700-rpm circulation pump, an inlet valve maintained at approximately 70% open, and an observed no-leak operating pressure of approximately 1 bar. Three artificial leakage locations used 8-mm openings. Three sensing configurations – pressure-only, vibration-only, and pressure–vibration fusion – were evaluated using Random Forest, XGBoost, LightGBM, and Multi-Layer Perceptron models with engineered time- and frequency-domain features. Binary leak detection and predefined single-leak-location classification were evaluated separately using fixed held-out test partitions. The majority-class baseline achieved 85.0% accuracy, demonstrating that accuracy alone can be misleading under class imbalance. Localization was substantially more challenging, with a maximum accuracy of 40.0% and macro-F1 of 38.89%. Statistical comparisons did not identify significant pairwise differences after correction. The study provides an offline experimental proof-of-concept requiring independent-run and field-scale validation.",
+  "doi": "10.2166/ws.2026.218",
+  "url": "https://doi.org/10.2166/ws.2026.218",
+  "venue": "Water Supply",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b34db780ab25",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates experimentally acquired pressure and vibration measurements from a laboratory water-distribution pipeline using a unified machine-learning framework.",
+  "methodology": [
+   "random forest",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:44Z"
+  }
+ },
+ {
+  "title": "Serverless Computing",
+  "authors": [
+   "Deepking Deep"
+  ],
+  "publication_date": "2026-10-21",
+  "abstract": "Description: Serverless Computing – Architecture, Applications, Challenges and Future Research Directions This research paper presents a comparative study of serverless computing based on three survey papers. It explains the basic concepts of serverless computing, including Function-as-a-Service (FaaS) and Backend-as-a-Service (BaaS), along with its architecture, working, applications, advantages, and limitations. The paper discusses applications in web development, Internet of Things (IoT), machine learning, data analytics, video processing, and security services. It also examines major challenges such as cold-start delay, security, cost management, state management, and vendor lock-in. Finally, the paper identifies research gaps and suggests future improvements in performance, scalability, security, energy efficiency, and cost optimization. The aim is to understand how serverless computing can support modern cloud applications and when it is the most suitable deployment model.",
+  "doi": "10.5281/zenodo.23528051",
+  "url": "https://doi.org/10.5281/zenodo.23528051",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7dd578feb73c",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Description: Serverless Computing – Architecture, Applications, Challenges and Future Research Directions This research paper presents a comparative study of serverless computing based on three survey papers.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "Description: Serverless Computing – Architecture, Applications, Challenges and Future Research Directions This research paper presents a comparative study of serverless computing based on three survey papers.",
+   "It explains the basic concepts of serverless computing, including Function-as-a-Service (FaaS) and Backend-as-a-Service (BaaS), along with its architecture, working, applications, advantages, and limitations."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-07T20:57:53Z"
+  }
+ },
+ {
+  "title": "Standardization and Benchmarking of Datasets and Evaluation Protocols for Machine Learning-Based Water Leak Detection: A Systematic Review",
+  "authors": [
+   "Elias Farah",
+   "Isam Shahrour"
+  ],
+  "publication_date": "2026-09-11",
+  "abstract": "Despite the increasing use of machine learning (ML) and deep learning (DL) for leak detection and localization in water distribution networks (WDNs), standardized datasets, common evaluation protocols, and consistent reporting practices remain limited, thereby restricting meaningful comparison among studies. In this systematic review, PRISMA 2020 was followed to examine the benchmarking practices, data sources, sensing modalities, and evaluation strategies adopted in recent ML/DL-based leak-detection studies. Scopus was searched in April 2026, and 90 studies were included after screening against predefined eligibility criteria. Substantial variation was identified in dataset generation, model validation, and performance assessment. Thirty studies were assigned to the public-benchmark category, but only 23 used one of the three named water-leak resources tracked in this review; the remainder included topology-only reuse or other heterogeneous public resources. Pressure measurements were the dominant sensing modality, whereas flow, transient, and smart-meter data remained comparatively underexplored. Considerable inconsistency was also observed in performance metrics, validation procedures, and leak-scenario definitions, preventing fair comparison of detection and localization performance. Based on these findings, a practical reporting framework is proposed to improve transparency, reproducibility, and comparability. The principal recommendations include standardized dataset documentation, consistent evaluation protocols, expanded community benchmarks, uncertainty quantification, and model interpretability to support operational deployment.",
+  "doi": "10.3390/w18182267",
+  "url": "https://doi.org/10.3390/w18182267",
+  "venue": "Water",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0d522639f287",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:44Z"
+  }
+ },
+ {
+  "title": "Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
+  "authors": [
+   "Emre Açar",
+   "Emre Olca"
+  ],
+  "publication_date": "2026-09-01",
+  "abstract": "Physical leaks occur during the water distribution process. They are responsible for approximately 44% of clean water loss in Türkiye. They represent one of the largest problems for achieving sustainable water management in water distribution networks. Different conventional methods are being used for addressing this problem: field inspections, acoustic sensors, and wirless sensors. Field inspections and acoustic listening technologies fail in wide area coverage. Wireless sensors that are deployed in large amounts remains to address the issue on the wide coverage aspect; however, this approach requires high capital for deployment, presenting high barriers for implementation. To address these challenges, a leak detection model is proposed. The model aims to detect leaks at an early point in their development, utilizing only the pressure and flow data measured and recorded by the SCADA (Supervisory Control and Data Acquisition) systems. A 48-step sliding window method was used to process the LeakDB Hanoi benchmark dataset. The dataset contains simulated data for 1000 different one year long scenarios. The measurments are taken from 66 pressure and flow channels. Applying the 48-step sliding window method on the LeakDB data produced a 466-dimensional statistical feature vector. These feature vectors were used for three machine learning models (Random Forest, XGBoost and LSTM). The model performances were conducted identically across six performance metrics: Recall, Specificity, Precision, F1-Score, Accuracy, and AUC-ROC. Random Forest performed best across performance metrics by achieving an accuracy of 90.00% and an AUC-ROC of 0.9507. Despite its similar performance to RF, XGBoost showed significantly higher false positive rates than Random Forest. LSTM had an AUC of 0.5426. This result indicates that a recurrent neural-network model provides no advantages relative to the application of tree-based methods in structured sensor data configured as described above. The results indicate that structured sensor data configurations like that used in this study result in better generalization properties for ensemble tree-methods than for deep-learning architectures.",
+  "doi": "10.1109/ubmk71847.2026.11745124",
+  "url": "https://doi.org/10.1109/ubmk71847.2026.11745124",
+  "venue": "International Conference on Computer Science and Engineering (UBMK)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3b5c7734315e",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "The results indicate that structured sensor data configurations like that used in this study result in better generalization properties for ensemble tree-methods than for deep-learning architectures.",
+  "methodology": [
+   "random forest",
+   "XGBoost",
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:41Z"
+  }
+ },
+ {
+  "title": "Low-Rank Quantization and Activation Compression for Resource-Constrained Large Language Model Inference",
+  "authors": [
+   "Claire K. Turner"
+  ],
+  "publication_date": "2026-08-04",
+  "abstract": "The deployment of large language models on resource-constrained devices presents a formidable challenge due to the massive memory footprint and computational requirements inherent in architectures containing billions of parameters. As these models scale, the memory bandwidth required to load parameters during autoregressive inference becomes the primary bottleneck, significantly degrading generation throughput and increasing latency. This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy. By identifying that quantization errors are primarily concentrated in a low-rank subspace, we propose a method that maintains the bulk of the model weights in ultra-low precision formats while utilizing a highly compressed set of low-rank adapters to compensate for precision loss. Furthermore, we address the challenge of outlier features in intermediate activations through an adaptive compression scheme that dynamically scales token-wise numerical ranges, enabling fully quantized matrix multiplications without severe degradation in downstream tasks. Through extensive empirical evaluation across multiple model families and deployment environments, the proposed joint optimization methodology demonstrates substantial improvements in both latency and memory utilization. The results indicate that the integration of low-rank error compensation and structural activation clipping yields a robust deployment paradigm for pervasive artificial intelligence applications at the edge.",
+  "doi": "10.66238/j79vtk41",
+  "url": "https://doi.org/10.66238/j79vtk41",
+  "venue": "International Journal of Machine Learning and Engineering",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-46e41d1218a8",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy.",
+  "methodology": [
+   "large language model",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:36Z"
+  }
+ },
+ {
+  "title": "The chain mediation effect of self-regulation and pre-sleep smartphone use on the relationship between smartphone dependence and bedtime procrastination among college students",
+  "authors": [
+   "Wangqing Liu",
+   "Zhou Yuan",
+   "Shangfu Li",
+   "Yun Chen",
+   "Hangjiang Liu"
+  ],
+  "publication_date": "2026-08-04",
+  "abstract": "Smartphone dependence and bedtime procrastination are prevalent behavioral issues among college students, yet the psychological mechanisms linking them remain underexplored. This study investigated the chain mediating roles of self-regulation and pre-sleep smartphone use in the relationship between smartphone dependence and bedtime procrastination. A sample of 1,482 Chinese college students completed validated measures of smartphone dependence, self-regulation, pre-sleep smartphone use, and bedtime procrastination. Structural equation modeling and bootstrap analyses (5,000 resamples) were employed, controlling for gender and academic year. Results revealed that smartphone dependence positively predicted bedtime procrastination (standardized total effect of 0.56; direct effect of 0.21, p &lt; 0.001). Both self-regulation and pre-sleep smartphone use served as significant independent mediators. More importantly, the serial mediation pathway—smartphone dependence → self-regulation → pre-sleep smartphone use → bedtime procrastination—was also significant, with a total indirect effect; the aggregate total indirect effect across all three mediation pathways was 0.35. Critically, the serial indirect pathway—smartphone dependence → self-regulation → pre-sleep smartphone use → bedtime procrastination—was statistically significant with a modest standardized coefficient of 0.07. Robustness checks supported the stability of the model. Multi-group analyses further showed that the path from smartphone dependence to pre-sleep smartphone use was stronger among female students than among male students (β = 0.55 vs. β = 0.42), whereas the effects of smartphone dependence on self-regulation (β = −0.35 vs. β = −0.15) and pre-sleep smartphone use (β = 0.60 vs. β = 0.40) were stronger among lower-grade students than among higher-grade students. These findings clarify the multi-path behavioral mechanism from smartphone dependence to bedtime procrastination, highlighting self-regulation and pre-sleep smartphone use as critical intervention targets. Limitations include cross-sectional design and self-report data, warranting future longitudinal and objective assessments.",
+  "doi": "10.3389/fpubh.2026.1894257",
+  "url": "https://doi.org/10.3389/fpubh.2026.1894257",
+  "venue": "Frontiers in Public Health",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a63d7c5964f8",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigated the chain mediating roles of self-regulation and pre-sleep smartphone use in the relationship between smartphone dependence and bedtime procrastination.",
+  "methodology": [],
+  "limitations": [
+   "Limitations include cross-sectional design and self-report data, warranting future longitudinal and objective assessments."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:50Z"
+  }
+ },
+ {
+  "title": "Community Health Worker Programs for Chronic Disease Management in Urban Settings: A Scoping Review",
+  "authors": [
+   "Hardik Pipalia"
+  ],
+  "publication_date": "2026-07-30",
+  "abstract": "Objective: To systematically map the existing literature on community health worker programs for chronic disease management in urban settings, identify key program models and implementation strategies, and determine gaps in current research evidence. Using PEO framework: P (urban residents with chronic diseases), E (community health worker interventions and programs), O (chronic disease management outcomes, program implementation, health service utilization). Methods: Search Strategy: Comprehensive electronic search conducted across six databases: MEDLINE (via PubMed), EMBASE, CINAHL, Cochrane Library, Web of Science, and Google Scholar from January 2015 through December 2024. Search strategy developed using Medical Subject Headings (MeSH) terms and keywords including: \"community health worker,\" \"community health aide,\" \"lay health worker,\" \"peer health educator,\" combined with \"chronic disease,\" \"diabetes,\" \"hypertension,\" \"cardiovascular disease,\" \"urban health,\" and \"city.\" Additional searches included reference lists of included studies and consultation with subject matter experts. Eligibility Criteria: Inclusion criteria: (1) studies examining community health worker programs or interventions; (2) focus on chronic disease management including diabetes, hypertension, cardiovascular disease, COPD, or multiple chronic conditions; (3) participants residing in urban areas or metropolitan regions; (4) any study design including experimental, quasi-experimental, observational, qualitative, and mixed-methods studies; (5) published in English language; (6) peer-reviewed journal articles and relevant gray literature reports. Exclusion criteria: rural-only populations, acute care interventions, pediatric populations under 18 years, conference abstracts without full methodology description, studies published before 2015. Information Sources: Electronic databases with specified date ranges, final search completed January 2025. Additional sources included clinical trial registries (ClinicalTrials.gov), organizational websites of major public health agencies (CDC, WHO, NIH), and manual searching of reference lists from systematic reviews and key articles identified during screening process. Selection of Sources: Two independent reviewers conducted title and abstract screening using predetermined inclusion and exclusion criteria. Full-text screening performed independently with disagreements resolved through discussion and consensus. When consensus could not be reached, third reviewer consultation was used for final decision-making. Risk of Bias: Consistent with scoping review methodology, formal quality assessment was not conducted as the objective focused on mapping available evidence rather than synthesizing study effectiveness or quality. Results: Included Studies: From 2,847 records initially identified through database searches, 1,156 underwent title and abstract screening, 284 proceeded to full-text review, and 89 studies met final inclusion criteria",
+  "doi": "10.25148/fiuir.32518",
+  "url": "https://doi.org/10.25148/fiuir.32518",
+  "venue": "Florida International University Digital Commons (Florida International University)",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c8df1dde2d6d",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:16Z"
+  }
+ },
+ {
+  "title": "Aging water distribution networks: a hybrid spatial decision support and machine learning framework for leak detection",
+  "authors": [
+   "Amir Noori",
+   "Ehsan Roshani",
+   "Hossein Bonakdari"
+  ],
+  "publication_date": "2026-07-21",
+  "abstract": "Leak detection in aging water distribution networks (WDNs) is a complex engineering challenge influenced by nonlinear hydraulic performance, infrastructure deterioration, spatial heterogeneity, and limited confirmed failure data. Purely sensor-based and data-driven approaches often face scalability constraints and rely on simplified assumptions, limiting robustness under real operating conditions. This study proposes a hybrid spatial predictive framework that integrates pressure-driven hydraulic simulation, GIS-based Fuzzy Analytic Hierarchy Process (FAHP), and supervised machine learning to identify leakage-prone nodes in large-scale WDNs. A pressure-driven EPANET model incorporating emitter coefficients and pipe aging effects simulates realistic leakage under diurnal demand patterns. A four-rule screening process identifies 4,699 high-risk nodes from over 39,000 nodes, followed by sensitivity–correlation analysis to determine influential nodes for efficient sensor placement. Spatial and infrastructural characteristics are quantified using Fuzzy AHP through a weighted evaluation of six criteria, with pipe age identified as the dominant factor (0.382). In addition, GIS-based fuzzy AHP enables the development of a spatial leakage risk map, indicating that more than 30% of the network falls within high (20.98%) and very high (11.06%) risk categories, reflecting significant vulnerability concentrated in aging infrastructure. These features are used to train multiple classifiers, among which Extreme Gradient Boosting (XGBoost) achieves the best performance (accuracy = 0.961; ROC–AUC = 0.989). Application to a full-scale urban WDN in southern Ontario demonstrates that the framework improves leak detection reliability and supports scalable, data-driven infrastructure management.",
+  "doi": "10.1007/s10669-026-10122-w",
+  "url": "https://doi.org/10.1007/s10669-026-10122-w",
+  "venue": "Environment Systems & Decisions",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-30aa1b287afc",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposes a hybrid spatial predictive framework that integrates pressure-driven hydraulic simulation, GIS-based Fuzzy Analytic Hierarchy Process (FAHP), and supervised machine learning to identify leakage-prone nodes in large-scale WDNs.",
+  "methodology": [
+   "gradient boosting",
+   "XGBoost",
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:43Z"
+  }
+ },
+ {
+  "title": "Self-management of Chinese University students' excessive smartphone use",
+  "authors": [
+   "Monica E Carr",
+   "Noah D Barsky"
+  ],
+  "publication_date": "2026-06-10",
+  "abstract": "This study investigated whether self-management can successfully reduce excessive smartphone use to improve quality of life. Two experimental conditions were examined: experiment 1 involved self-management components, and experiment two added a goal-setting component to the self-management intervention. Three Chinese university students aimed to develop self-control of their excessive smartphone use by identifying competing behaviors to reduce their phone usage, improve their sleep behaviors, and overall quality of life. A multiple baseline design with repetition across participants was adopted. Treatment effect scores were calculated using Non-Overlap of All Pairs (NAP). Results indicated that the self- management intervention achieved moderate effects, and the additional of a goal- setting component achieved strong treatment effects, for participants who successfully reduced their excessive smartphone use. This study contributes to the literature on the use of self-management to reduce excessive smartphone use amongst Chinese university students. It also contributes to the literature on the relevance and effectiveness of Applied Behavior Analysis (ABA) interventions in China.",
+  "doi": "10.21831/pri.v9i1.95130",
+  "url": "https://doi.org/10.21831/pri.v9i1.95130",
+  "venue": "Psychological Research and Intervention",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ea69ae505580",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigated whether self-management can successfully reduce excessive smartphone use to improve quality of life.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:49Z"
+  }
+ },
+ {
+  "title": "Serverless Architectures in Cloud Computing: Performance and Cost Trade-Offs in Enterprise Applications",
+  "authors": [
+   "Mr. Piyush Shinde"
+  ],
+  "publication_date": "2026-05-30",
+  "abstract": "Serverless computing represents a paradigm shift in cloud architecture by abstracting infrastructure management and allowing developers to focus solely on application logic. In this model, cloud providers dynamically allocate resources and charge only for the actual execution time, combining Function-as-a-Service (FaaS) and managed Backend-as-aService (BaaS) components. This research explores how serverless architectures impact performance and cost in enterprise-level applications, where scalability, reliability, and predictable expenses are critical. The study analyzes major performance factors such as cold starts, tail latency, and concurrency limits, along with cost dimensions including payper-execution billing, provisioned concurrency overhead, and data egress charges. Through literature review and controlled experimentation, we evaluate how workload characteristics—steady versus burst traffic—affect both latency and cost efficiency compared to container-based deployments. Results indicate that serverless architectures offer significant benefits for irregular or event-driven workloads due to their elasticity and operational simplicity. However, for sustained high-throughput or latency-sensitive enterprise systems, performance unpredictability and hidden costs can outweigh these advantages. The paper concludes by proposing a decision framework to help enterprises identify suitable workloads for serverless adoption and mitigate cost-performance tradeoffs through hybrid deployment strategies. The findings contribute to a clearer understanding of when serverless computing delivers genuine value and when traditional approaches remain more effective “This study contributes a reproducible evaluation framework and comparative analysis that can guide enterprise architects in cost-performance optimization.” Keywords — Serverless Computing; FaaS; Cold Start; Performance; Cost Optimization; Enterprise Applications.",
+  "doi": "10.64448/myresearchgo.vol.2.issue.5.30",
+  "url": "https://doi.org/10.64448/myresearchgo.vol.2.issue.5.30",
+  "venue": "myresearchgo",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-aff5ef25ddad",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This research explores how serverless architectures impact performance and cost in enterprise-level applications, where scalability, reliability, and predictable expenses are critical.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:59Z"
+  }
+ },
+ {
+  "title": "AI-Driven Cost Optimization Frameworks for Snowflake Native Applications",
+  "authors": [
+   "Sagar Patade"
+  ],
+  "publication_date": "2026-05-18",
+  "abstract": "Aim: This study aimed to propose and evaluate a four-capability framework for cloud cost governance in Snowflake Native Applications by integrating workload segmentation, AI-powered forecasting and anomaly detection, query intelligence, and continuous FinOps-aligned monitoring across provider and consumer account boundaries. Methods: Telemetry was collected from Snowflake operational metadata over a 180–365-day observation window spanning eight primary data sources, including warehouse metering history, query attribution history, and native application event tables. The framework incorporated workload segmentation, AI-powered forecasting and anomaly detection, query intelligence, and continuous monitoring for cost governance. Results: The findings showed a reduction in monthly credit consumption from 12,480 to 9,210 credits and a decrease in idle-cost ratio from 27.0% to 13.7%. Median query latency reduced from 4.8 seconds to 3.1 seconds, while bytes scanned per query reduced by 31%. The framework achieved a weekly credit demand forecast MAPE of 8.9%, anomaly detection precision of 0.88 and recall of 0.81, and prevented six budget overruns through preemptive intervention. These outcomes demonstrated that sustainable cost reduction was achieved without degrading query performance or service reliability. Conclusion: The study concludes that the proposed framework provides an effective operational model for cloud cost governance in Snowflake Native Applications by extending optimization beyond warehouse-level tuning to include the full Native Application lifecycle, from build and deployment through observability and governance. Recommendation: Future research should focus on reinforcement learning for dynamic warehouse policy adaptation and real-time anomaly detection at sub-minute telemetry granularity.",
+  "doi": "10.58425/ajt.v5i6.541",
+  "url": "https://doi.org/10.58425/ajt.v5i6.541",
+  "venue": "American Journal of Technology",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d820cf37bbc2",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Aim: This study aimed to propose and evaluate a four-capability framework for cloud cost governance in Snowflake Native Applications by integrating workload segmentation, AI-powered forecasting and anomaly detection, query intelligence, and continuous FinOps-aligned monitoring across provider and consumer account boundaries.",
+  "methodology": [
+   "reinforcement learning"
+  ],
+  "limitations": [
+   "Recommendation: Future research should focus on reinforcement learning for dynamic warehouse policy adaptation and real-time anomaly detection at sub-minute telemetry granularity."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:09Z"
+  }
+ },
+ {
+  "title": "QuantFT-VL: Harmonizing Quantization and LoRA for Efficient Mobile Vision–Language Model Fine-Tuning",
+  "authors": [
+   "Fangyuan Jin",
+   "Hui Lin",
+   "Lu Zhang",
+   "Yiwei Chen"
+  ],
+  "publication_date": "2026-05-04",
+  "abstract": "Vision–language models (VLMs) are increasingly deployed in resource-constrained environments, yet efficient fine-tuning remains challenging because post-training quantization often degrades the effectiveness of low-rank adaptation. This paper revisits that mismatch in the context of MobileVLM1.7B and presents QuantFT-VL, a novel initialization strategy following the quantization phase to seamlessly align with the LoRA technique. The key idea is to initialize LoRA using a low-rank approximation of the quantization residual instead of the default zero-initialization used in QLoRA-style pipelines. After quantizing a pretrained weight matrix W into Q, we compute the residual W − Q and use truncated singular value decomposition to initialize the LoRA factors (A and B) so that the starting adapted weight Q + ABT better matches the full-precision model. This residual-aware initialization reduces the discrepancy introduced by quantization and leads to faster and more stable optimization. Experiments on six standard VLM benchmarks show that QuantFT-VL consistently improves over QLoRA and recovers performance close to or better than full-precision LoRA in the best setting. On two RTX 3090 GPUs, QuantFT-VL improves the average benchmark score by 3.27 percentage points over QLoRA while preserving the memory and speed advantages of quantized fine-tuning.",
+  "doi": "10.3390/a19050364",
+  "url": "https://doi.org/10.3390/a19050364",
+  "venue": "Algorithms",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2e3cc53ff257",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper revisits that mismatch in the context of MobileVLM1.7B and presents QuantFT-VL, a novel initialization strategy following the quantization phase to seamlessly align with the LoRA technique.",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:34Z"
+  }
+ },
+ {
+  "title": "Attention Crisis in Learning: Declining Student Focus in the Digital Distraction Era",
+  "authors": [
+   "Aziizah Kumala Shanti"
+  ],
+  "publication_date": "2026-04-30",
+  "abstract": "The increasing integration of digital technology in education has transformed learning environments but also contributed to an emerging attention crisis among students. The widespread use of smartphones, social media, and online platforms has intensified digital distraction, leading to reduced focus and fragmented cognitive engagement. This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings. The research employs a qualitative approach using a systematic literature review (SLR), drawing on peer-reviewed journal articles and academic sources. Data collection follows structured stages of identification, screening, eligibility, and inclusion, while analysis is conducted through thematic and content analysis to identify patterns related to distraction types, causes, and effects. The findings reveal that multitasking, device-based interruptions, and internal cognitive distractions significantly reduce sustained attention and increase cognitive load, resulting in lower academic performance and superficial learning. Additionally, digital distraction negatively affects classroom interaction and instructional effectiveness. Effective strategies such as attentional literacy, self-regulation, instructional design improvements, and mindfulness-based interventions show potential in mitigating these effects. In conclusion, digital distraction is a major challenge in modern education, requiring integrated and adaptive approaches to enhance student focus and support meaningful learning in the digital era.",
+  "doi": "10.62872/p86z8343",
+  "url": "https://doi.org/10.62872/p86z8343",
+  "venue": "Journal of Pedagogi",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e4c9fe0777b1",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:47Z"
+  }
+ },
+ {
+  "title": "A Mobile-Based Decision Support Tool for Preliminary Eye Anomaly Detection in Community Health Practice",
+  "authors": [
+   "Mutiat A. Ogunrinde",
+   "T.R. Adejumo"
+  ],
+  "publication_date": "2026-04-29",
+  "abstract": "It has been predicted that about 2.2 billion people globally have visual impairment, where half of these cases remain preventable or treatable in resource-constrained regions. Existing mobile health(mHealth) tools are fragmented. They focus on isolated diagnostic functions and require constant internet connectivity. This study presents an integrated, offline-capable mobile decision support tool that combines Snellen visual acuity, Ishihara color, and symptom-based AI analysis into a single application. The proposed tools used the Flutter framework and TensorFlow Lite and utilize a Convolutional Neural Network for on-device inference. These ensure data privacy and functionality in remote areas. A curated dataset of 1,200 clinical records from three different hospitals was used for model development with a pilot evaluation with 50 participants was conducted to validate performance. The study's diagnostic results show a high accuracy of 94%, with a precision of 95.6%, recall of 91.7%, and an F1-score of 93.6%. The Benchmark against existing solutions (Peek Acuity and IDx-DR) illustrates the proposed system's unique multi-modal capabilities and low-cost accessibility. The proposed study application for the community health workers is to bridge the gap between preliminary screening and clinical referral. These offer a scalable solution for eye care in low-resource settings.",
+  "doi": "10.55518/fjpas.duox7216",
+  "url": "https://doi.org/10.55518/fjpas.duox7216",
+  "venue": "FUOYE Journal of Pure and Applied Sciences (FJPAS)",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-56af27778570",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an integrated, offline-capable mobile decision support tool that combines Snellen visual acuity, Ishihara color, and symptom-based AI analysis into a single application.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:12Z"
+  }
+ },
+ {
+  "title": "Design Guidelines for Game-Based Refresher Training of Community Health Workers in Low-Resource Contexts",
+  "authors": [
+   "Arka Majhi",
+   "Aparajita Mondal",
+   "Satish B. Agnihotri"
+  ],
+  "publication_date": "2026-04-06",
+  "abstract": "Community Health Workers (CHWs) play a critical role in delivering primary healthcare services in low-resource settings, yet sustaining their training and performance remains a persistent challenge. Prior research has explored digital and game-based approaches for CHW training. However, limited work has synthesized longitudinal design insights into generalizable guidelines for interactive health interventions. Building on a four-year design-based research program involving multiple game-based refresher training systems, including quiz-based mobile apps, physical and augmented reality games, card-based games, and location-based games, we examine which design guidelines support sustained engagement, learning transfer, and contextual appropriateness in CHW training. We conducted a mixed-methods analysis across deployments with Accredited Social Health Activists and Anganwadi Workers in India, including interviews, field observations, and usage logs. Through thematic synthesis, we derive eight design guidelines addressing contextual realism, adaptive learning, hybrid interaction, social motivation, explainability, professional identity, and ethical considerations. Our findings contribute actionable design knowledge for researchers and practitioners developing interactive health interventions in low-resource healthcare contexts.",
+  "doi": "10.1145/3786579.3804932",
+  "url": "https://arxiv.org/abs/2604.04671",
+  "venue": "arXiv preprint",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.04671",
+  "id": "PAP-5442b56e5725",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Building on a four-year design-based research program involving multiple game-based refresher training systems, including quiz-based mobile apps, physical and augmented reality games, card-based games, and location-based games, we examine which design guidelines support sustained engagement, learning transfer, and contextual appropriateness in CHW training.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:09Z"
+  }
+ },
+ {
+  "title": "Understanding vision transformer quantization robustness through the lens of out-of-distribution detection",
+  "authors": [
+   "Joey Kuang",
+   "Alexander Wong"
+  ],
+  "publication_date": "2026-04-01",
+  "abstract": "Vision transformers have shown remarkable performance in computer vision tasks. Enabling powerful models for accessible, real-time use likely requires quantization to compress the model, opening the risk for loss in performance. Works typically seek to understand model behaviour at lower precision with respect to classification, but the attention mechanism leads us to believe that we can gain insight by including behaviour in out-of-distribution (OOD) situations. We investigate the behaviour of quantized small-variant popular vision transformers (DeiT, DeiT3, and ViT) using common OOD datasets such as OpenImage-O and iNaturalist. In-distribution (ID) analyses show the initial instabilities of 4-bit models, particularly of those trained on the larger ImageNet-22k, as the strongest FP32 model in our experiment, DeiT3, sharply drops 17% from 4-bit quantization error to be one of the weakest 4-bit models. While ViT shows reasonable quantization robustness for ID calibration, OOD detection reveals more: ViT and DeiT3 pretrained on ImageNet-22k respectively experienced a 15.0% and 19.2% average quantization delta in AUPR-out between full precision to 4-bit while the same models trained only on ImageNet-1k experienced a 9.5% and 12.0% delta. Overall, our results suggest pretraining on large scale datasets may hinder low-bit quantization robustness in OOD detection and that data augmentation may be a more beneficial option.",
+  "doi": "10.15353/jcvis.v11i1.10004",
+  "url": "https://doi.org/10.15353/jcvis.v11i1.10004",
+  "venue": "Journal of Computational Vision and Imaging Systems",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b50f46f73790",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "We investigate the behaviour of quantized small-variant popular vision transformers (DeiT, DeiT3, and ViT) using common OOD datasets such as OpenImage-O and iNaturalist.",
+  "methodology": [
+   "transformer",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:39Z"
+  }
+ },
+ {
+  "title": "SQ-LoRA: Memory-Efficient Language Model Compression Through Stable-Rank-Guided Quantization for Edge Computing Applications",
+  "authors": [
+   "Seda Bayat Toksöz",
+   "Gültekin Işik"
+  ],
+  "publication_date": "2026-02-21",
+  "abstract": "The deployment of transformer-based language models on resource-constrained edge devices presents fundamental challenges in computational efficiency and memory utilization. We introduce SQ-LoRA (Stable-rank Quantized Low-Rank Adaptation), a theoretically grounded compression framework that achieves unprecedented efficiency through the synergistic integration of adaptive low-rank decomposition, hardware-accelerated structured sparsity, and intelligent hybrid quantization. Our primary contribution establishes the first rigorous mathematical connection between the matrix stable rank and optimal LoRA rank selection, formalized in Theorem I, which provides bounded approximation guarantees. SQ-LoRA implements: (1) adaptive rank allocation via stable-rank analysis to automatically determine layer-wise compression ratios; (2) 4:8 structured sparsity patterns, enabling 2× hardware acceleration on modern edge processors; and (3) a three-tier quantization scheme that combines 4-bit NormalFloat storage with selective 3-bit/8-bit precision to preserve outliers. A comprehensive evaluation on four diverse natural language processing (NLP) benchmarks demonstrates that SQ-LoRA achieves a 320 MB memory footprint (96.7% reduction) and a 10 ms inference latency (91.7% improvement), and maintains 82.0% average accuracy (within 0.15% of the full model). Statistical significance testing (p < 0.001) confirms its superiority over state-of-the-art methods. This framework enables the deployment of sophisticated language models on devices with 2 GB of RAM, advancing practical edge-AI applications.",
+  "doi": "10.3390/app16042113",
+  "url": "https://doi.org/10.3390/app16042113",
+  "venue": "Applied Sciences",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-458d4413e371",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce SQ-LoRA (Stable-rank Quantized Low-Rank Adaptation), a theoretically grounded compression framework that achieves unprecedented efficiency through the synergistic integration of adaptive low-rank decomposition, hardware-accelerated structured sparsity, and intelligent hybrid quantization.",
+  "methodology": [
+   "transformer",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:34Z"
+  }
+ },
+ {
+  "title": "Lay community health worker-led care with mobile decision support for uncontrolled hypertension: a cluster-randomized trial",
+  "authors": [
+   "Felix Gerber",
+   "Giuliana Sanchez-Samaniego",
+   "Ravi Gupta",
+   "Thabo Ishmael Lejone",
+   "Thesar Tahirsylaj",
+   "Fabian Raeber",
+   "Mamakhala Chitja",
+   "Malebona Mathulise",
+   "Thuso Kabi",
+   "Mosoetsi Mokaeane",
+   "Malehloa Maphenchane",
+   "Manthabiseng Molulela",
+   "Makhebe Khomolishoele",
+   "Mota Mota",
+   "Sesale Masike",
+   "Matumaole Bane",
+   "Manthati Mofokeng",
+   "Mamoronts’ane Pauline Sematle",
+   "Retsélisitsoe Makabateng",
+   "Madavida Mphunyane",
+   "Lebohang Sao",
+   "Mosa Tlahali",
+   "Malitaba Litaba",
+   "Dave Brian Basler",
+   "Kevin Kindler"
+  ],
+  "publication_date": "2026-02-12",
+  "abstract": "Access to hypertension care remains insufficient, particularly in remote rural areas in resource-limited settings. Community health workers (CHWs), lay providers living in the communities they serve, may help close this gap, but the effectiveness and safety of lay CHW-led hypertension care-including independent initiation and titration of medication-remain uncertain. We conducted a 1:1 cluster-randomized trial nested within the Community-Based Chronic Care Lesotho (ComBaCaL) cohort study in 103 rural villages in Lesotho. Following community-based hypertension screening, 547 nonpregnant adults with blood pressure (BP) ≥140/90 mm Hg were enrolled (274 control and 273 intervention). In intervention clusters, lay CHWs independently prescribed and titrated a fixed-dose combination of amlodipine and hydrochlorothiazide, guided by a mobile clinical decision support system. In control clusters, participants were referred to health facilities for standard care. The primary objective was to assess the effectiveness and safety of lay CHW-led care, with the primary outcome defined as BP <140/90 mm Hg at 12 months. In the intention-to-treat analysis (543 participants with 4 exclusions owing to intercurrent pregnancy), BP control was achieved by 156/271 (58%) versus 130/272 (48%) in intervention and control arms, respectively (adjusted odds ratio 1.52, 95% confidence interval 1.01 to 2.29, P = 0.046). A predefined complete case analysis yielded consistent results. No relevant differences in safety outcomes were observed. Among people with uncontrolled hypertension, lay CHW-led, CDSS-supported care was safe and more effective than referral to facility-based professional care. These findings support expanding first-line hypertension management by lay CHWs in remote, resource-limited settings. Clinicaltrials.gov registration: NCT05684055 .",
+  "doi": "10.1038/s41591-026-04208-w",
+  "url": "https://doi.org/10.1038/s41591-026-04208-w",
+  "venue": "Nature Medicine",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-996c760d5141",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:10Z"
+  }
+ },
+ {
+  "title": "Implementation and evaluation of a community health workers-led digital integrated diseases screening system to provide healthcare for patients at community level in Rwanda",
+  "authors": [
+   "Jean Claude Semuto Ngabonziza",
+   "Khairunisa Suleiman",
+   "Nouh Saad Mohamed",
+   "Gilbert Rukundo",
+   "Marie Fidele Muremba",
+   "James Kagame",
+   "Jean Claude Mugisha",
+   "Hervé Rutebuka",
+   "Eric Remera",
+   "Emmanuel Edwar Siddig",
+   "Schifra Uwamungu",
+   "Emery Hezagira",
+   "Sylvere Mugumya",
+   "Benjamin Niyitegeka",
+   "Baptiste Byiringiro",
+   "Patrick Migambi",
+   "Manasseh Wandera Gihana",
+   "Sarah J. Girdwood",
+   "Jean Baptiste Mazarati",
+   "Nick Banks",
+   "Aurélien Macé",
+   "Rita Makabayi Mugabe",
+   "Richard Todd Lester",
+   "Albert Tuyishime",
+   "Ayman Ahmed"
+  ],
+  "publication_date": "2026-02-12",
+  "abstract": "BACKGROUND: Community health workers (CHWs) play a vital role in identifying patients within the community. To enhance their decision-making and reduce unnecessary referrals, Rwanda introduced a digital integrated disease screening tool (d-IDS), embedded within the national community Electronic Medical Records (cEMR) system. This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up. METHODS: This study employed a pre-post effectiveness-implementation hybrid design to implement the d-IDS and evaluate its effectiveness in improving patient management at the community level in five districts during April-July 2024. The d-IDS was designed into a single decision-support workflow embedded within the cEMR platform, and deployed on CHWs' smartphones. The workflow automatically guides CHWs through case registration, symptom assessment, diagnostic testing, and treatment or referral decisions. The d-IDS tool consolidated the screening processes for tuberculosis, malaria, pneumonia, and diarrhoeal diseases. Referral data extracted from the cEMR following d-IDS implementation and retrospective data from similar period (April-July 2023) collected under the paper-based approach; Standard of Care (SOC), were analysed using Chi-square tests. Qualitative feedback from CHWs were gathered through structured interviews to assess acceptability and feasibility. FINDINGS: The implementation of d-IDS led to a statistically significant 24.2% reduction in overall referrals to health facilities (p < 0.0001) when compared to the SOC period. Of the 3060 individuals screened using the d-IDS, 45.6% triggered further assessment, and 1687 (55.1%) were successfully managed by CHWs at the community level. Notably, in Rwamagana district, referral rates dropped from 79.8% to 32.5%, a 59.2% reduction (p < 0.0001). CHWs reported that d-IDS improved workflow efficiency, data accuracy, and decision-making compared to the paper-based approach, especially with features like offline functionality and symptom-guided screening protocols. INTERPRETATION: The findings confirm that d-IDS is both feasible and acceptable for CHW use in community settings. It improves community-based patient management and reduces the burden on health facilities. However, close follow-up mechanisms are necessary to ensure early detection of any worsening conditions. These promising results support the future national rollout of d-IDS as a scalable solution to strengthen primary healthcare and CHW-led service delivery. FUNDING: The study received financial support from the United Kingdom (FCDO 40105983), Canada (DFATD 7429348) and Germany (BMZ ACT Accelerator support 25.04.2022).",
+  "doi": "10.1016/j.ebiom.2026.106168",
+  "url": "https://doi.org/10.1016/j.ebiom.2026.106168",
+  "venue": "EBioMedicine",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-db408a0d5abb",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:14Z"
+  }
+ },
+ {
+  "title": "Strategi Supervisi Suportif dalam Meningkatkan Kinerja Community Health Worker (CHW): A Scoping Review",
+  "authors": [
+   "Nurhidayati Ningsih",
+   "Nyoman Anita Damayanti"
+  ],
+  "publication_date": "2026-01-30",
+  "abstract": "Background, Community Health Workers (CHWs) play a crucial role in delivering health services, particularly in hard-to-reach areas; however, their performance is often hindered by excessive workloads, limited training, and inadequate supervision, thus supportive supervision is needed to provide guidance, emotional support, and continuous training in a conducive work environment. Objective of this study was to identify effective supportive supervision strategies to improve CHW performance through a scoping review. Methods involved article selection based on the PCC framework (Population: CHWs; Concept: supportive supervision strategies; Context: no geographical limitation), with data searches conducted in PubMed and Scopus databases using relevant Boolean search strings. Screening was performed according to inclusion criteria (relevant keywords, published within the last five years, full text, English language, aligned with PCC) and exclusion criteria (inaccessible, duplicates, or review articles), resulting in six articles analyzed using the PRISMA diagram. Results revealed that effective supportive supervision strategies include needs-based training, provision of motivation and moral support, structured performance monitoring and evaluation, constructive feedback, and strengthened communication and collaboration with stakeholders. The application of these strategies was found to improve CHW productivity, service quality, job satisfaction, and loyalty, while fostering a harmonious and sustainable work environment that ultimately supports the success of community health programs.",
+  "doi": "10.30590/joh.v13n1.53",
+  "url": "https://doi.org/10.30590/joh.v13n1.53",
+  "venue": "Journal of Health",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7b2909a22a99",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Objective of this study was to identify effective supportive supervision strategies to improve CHW performance through a scoping review.",
+  "methodology": [],
+  "limitations": [
+   "Methods involved article selection based on the PCC framework (Population: CHWs; Concept: supportive supervision strategies; Context: no geographical limitation), with data searches conducted in PubMed and Scopus databases using relevant Boolean search strings."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:19Z"
+  }
+ },
+ {
+  "title": "Strategic sensor placement using centrality metrics and machine learning techniques for leak localization in water distribution networks",
+  "authors": [
+   "Priyanshu Jain",
+   "Manne Janga Reddy"
+  ],
+  "publication_date": "2026-01-28",
+  "abstract": "ABSTRACT A significant volume of water is lost in water distribution networks due to undetected underground leaks. Traditional leak detection methods are often inefficient, labor-intensive, and time-consuming. To address these challenges, this study investigates the utility of machine learning (ML) techniques for leak localization. However, the effectiveness of ML-based methods is highly dependent on the strategic placement of sensors. The proposed methodology employs spectral clustering to form clusters and integrates network topology with sensitivity-based centrality metrics to identify sensor locations within each cluster based on centrality scores. A multi-layer perceptron neural network framework is trained using pressure and flow data from these sensor locations to localize leaks. Incorporating 3D coordinates led to more spatially diverse and topographically optimized sensor placements, improving network coverage compared to 2D-based clustering. Leak localization accuracy varied significantly, from 31.62 to 84.79% at zero tolerance and from 47.27 to 92.82% at 100 m tolerance, highlighting the critical role of optimal sensor placement and data quality in determining the effectiveness of ML-based leak localization. The study concludes that zone-based leak localization maintains high accuracy even under noisy conditions, highlighting its field applicability.",
+  "doi": "10.2166/ws.2026.110",
+  "url": "https://doi.org/10.2166/ws.2026.110",
+  "venue": "Water Supply",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d553f4474850",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these challenges, this study investigates the utility of machine learning (ML) techniques for leak localization.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:46Z"
+  }
+ },
+ {
+  "title": "A Hybrid Machine Learning Algorithm for Pipeline Leak Detection and Localisation in Water Distribution Networks",
+  "authors": [
+   "Giresse M. Komba",
+   "Topside Ehleketani Mathonsi",
+   "Pius Adewale Owolawi"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Water Distribution Networks (WDNs) frequently experience significant water losses due to pipeline leakages. These losses not only create economic challenges for water utilities but also intensify global concerns regarding water scarcity. This study aims to enhance the accuracy and reliability of leak detection and localisation within WDN infrastructures. Traditional leak detection techniques often exhibit limitations such as high operational costs, inefficient detection processes, and susceptibility to false alarms, particularly when sensors are deployed randomly across the network. Furthermore, detecting concealed or low-intensity leaks remains a difficult task. To address these challenges, this study introduces a hybrid supervised machine learning framework that combines Support Vector Machines (SVM), Artificial Neural Networks (ANN), and Graph Theory (GT). The integration of these techniques enables the proposed model to analyse multiple parameters influencing leak behaviour and improve the reliability of detection outcomes. The hybrid model, referred to as the SVM-ANN-GT algorithm, is evaluated using the EPANET hydraulic simulation environment and compared with conventional machine learning approaches. Experimental results indicate that the proposed hybrid model significantly improves leak detection performance. The model achieves an average detection accuracy of approximately 96%, outperforming standalone SVM and ANN models, which achieved accuracies of 85% and 80%, respectively. The improved performance is primarily attributed to the integration of graph-theoretic optimisation for sensor placement, which enhances monitoring coverage and reduces redundancy within the network.",
+  "doi": "10.14569/ijacsa.2026.0170374",
+  "url": "https://doi.org/10.14569/ijacsa.2026.0170374",
+  "venue": "International Journal of Advanced Computer Science and Applications",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5299780b75bf",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to enhance the accuracy and reliability of leak detection and localisation within WDN infrastructures.",
+  "methodology": [
+   "support vector machine",
+   "simulation"
+  ],
+  "limitations": [
+   "Traditional leak detection techniques often exhibit limitations such as high operational costs, inefficient detection processes, and susceptibility to false alarms, particularly when sensors are deployed randomly across the network."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:40Z"
+  }
+ },
+ {
+  "title": "The Effectiveness of Community Health Worker Support Versus Standard Care on Exclusive Breastfeeding Duration: Systematic Review and Meta‐Analysis",
+  "authors": [
+   "Nittaya Panngam",
+   "Thiwawan Thepha",
+   "Somjit Muangpin"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Background Exclusive breastfeeding (EBF) during the first 6 months of life provides a lot of benefits for both mother and child. Community health worker (CHW) play an important role in gaining the good clinical signs in home‐based care. Objective This review focused on evaluating the effectiveness of CHW support intervention versus standard care on EBF duration in postpartum women. Methods The Joanna Briggs Institute (JBI) guidelines of reporting were followed for the searching of nine databases and one search engine and screening following eligibility criteria. The search was limited to articles published in English between January 2012 and October 2022. The index of this systematic review was EBF duration. The meta‐analysis has been conducted via SPSS Version 18. The JBI critical appraisal tool has been used. Results Of the 2279 articles screened from 10 databases. Sixty full texts were screened for eligibility, of which eight studies met the inclusion criteria. Most of studies were randomized controlled trials (RCTs). The studies were published between 2012 and 2021. According to meta‐analysis, the statistical significance of the 6‐month EBF duration of CHW intervention has been found (OR = 1.65, 95% CI = 1.05–2.61), with the high degree of heterogeneity ( I 2 = 0.96%). However, the 1‐month EBF duration was significantly different (OR = 2.03, 95% CI = 1.13–3.63). Conclusion These findings highlight the effectiveness of CHW support in promoting longer EBF duration.",
+  "doi": "10.1155/adph/1346709",
+  "url": "https://doi.org/10.1155/adph/1346709",
+  "venue": "Advances in Public Health",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a018c33bc810",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:17Z"
+  }
+ },
+ {
+  "title": "Reimagining Cloud Data Warehousing Through Serverless Orchestration: A Redshift-Centric Framework For Elastic, Cost-Optimized Analytics",
+  "authors": [
+   "Oscar Villareal"
+  ],
+  "publication_date": "2025-12-31",
+  "abstract": "Modern organizations increasingly confront a dual imperative: to extract high-value analytical insight from exponentially growing data volumes while simultaneously containing the spiraling operational and capital expenditures associated with cloud infrastructure. This tension has produced a new generation of data-intensive architectures that merge cloud data warehousing, serverless computing, and event-driven orchestration. Among these, Amazon Redshift–centered ecosystems have emerged as a dominant paradigm for large-scale analytics, yet their economic, architectural, and performance implications remain under-theorized when integrated with contemporary serverless platforms. Building on the design patterns, optimization strategies, and practical recipes documented in Amazon Redshift Cookbook (Worlikar, Patel, & Challa, 2025), this article develops a comprehensive analytical framework that situates Redshift within the broader scholarly discourse on cloud-native and function-as-a-service (FaaS) systems. By synthesizing insights from virtualization research, cost-optimization studies, auto-scaling theory, and stateful serverless architectures, the paper argues that Redshift is no longer merely a static analytical warehouse but a dynamic, programmable analytical substrate capable of being orchestrated through ephemeral compute units. The results of this synthesis demonstrate that Redshift-based serverless analytics pipelines can significantly reduce idle resource costs and improve operational agility, but they also introduce new forms of architectural fragility related to orchestration complexity and state management. The discussion section situates these findings within longstanding debates on cloud efficiency, the limits of auto-scaling, and the future of data-centric computing. It concludes that Redshift’s evolution into a serverless-friendly analytical core represents a paradigmatic shift in how data warehouses are conceptualized, transforming them from monolithic systems into flexible participants in distributed, event-driven ecosystems. This shift has profound implications for both researchers and practitioners seeking to design sustainable, high-performance cloud data platforms.",
+  "doi": "",
+  "url": "https://theamericanjournals.com/index.php/tajet/article/view/7335",
+  "venue": "The American Journal of Engineering And Technology",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ab191149efea",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Building on the design patterns, optimization strategies, and practical recipes documented in Amazon Redshift Cookbook (Worlikar, Patel, & Challa, 2025), this article develops a comprehensive analytical framework that situates Redshift within the broader scholarly discourse on cloud-native and function-as-a-service (FaaS) systems.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-07T20:57:58Z"
+  }
+ },
+ {
+  "title": "Psychometric properties of the smartphone use and distraction questionnaire in Spanish and Portuguese nursing students",
+  "authors": [
+   "Isabel de Jesus Oliveira",
+   "Pedro Lopes Ferreira",
+   "Jagoba Zarandona",
+   "Paulo Azevedo",
+   "Itziar Hoyos Cillero"
+  ],
+  "publication_date": "2025-12-20",
+  "abstract": "Background & Aim: Smartphone use in nursing education offers both learning benefits and risks of distraction, influenced by cultural and institutional norms. The Nursing Students’ Smartphone Use and Distraction Questionnaire, originally developed in Spanish but never psychometrically validated, was formally validated among Spanish nursing students and simultaneously translated, culturally adapted, and validated for Portuguese nursing students. Methods & Materials: A psychometric study was conducted among 543 Portuguese and 480 Spanish nursing students enrolled in their second year or higher. The questionnaire was translated and culturally adapted into Portuguese following International Society for Pharmacoeconomics and Outcomes Research guidelines. Psychometric evaluation included exploratory factor analysis with varimax rotation, Kaiser-Meyer-Olkin measure, Bartlett’s test of sphericity, and internal consistency analysis using Cronbach’s alpha, conducted with IBM SPSS Statistics version 29. Results: The analysis extracted 26 items across six factors: Clinical Practice Use, Regulatory Policy, Unprofessional Personal Use, Observed Unprofessional Use, Student’s Distraction, and Ethics, explaining 57.8% of the variance in Portugal and 61.8% in Spain. Kaiser-Meyer-Olkin values were 0.747 and 0.818, with Bartlett’s test significant in both samples (p < 0.001). Cronbach’s alpha coefficients for the total scale were 0.717 (Portugal) and 0.740 (Spain), with subscale values ranging from moderate to good reliability. Conclusion: The Smartphone Use and Distraction Questionnaire showed valid structural properties and acceptable reliability in two distinct cultural settings. Its adaptability supports use across health professions and diverse countries and cultures, informing evidence-based policies that promote professional smartphone use and reduce distraction in clinical education.",
+  "doi": "10.18502/npt.v13i1.20600",
+  "url": "https://doi.org/10.18502/npt.v13i1.20600",
+  "venue": "Nursing Practice Today",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d435fcef0f58",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:52Z"
+  }
+ },
+ {
+  "title": "SaludIA: community health worker perceptions and implementation of AI-enabled integrated health-environment screening in rural Colombia",
+  "authors": [
+   "Joseph Javier"
+  ],
+  "publication_date": "2025-12-16",
+  "abstract": "Background: Recent advances in Artificial Intelligence (AI) suggest that AI applications could transform healthcare delivery in resource-limited settings. However, little is known about community health workers’ (CHWs) knowledge, perceptions, and concerns regarding AI-enabled health applications when combined with environmental interventions. Objective: To examine CHWs’ knowledge, perceptions, understanding of AI, and anticipated benefits and challenges when integrating AI-enabled health-environment screening in rural Colombia. Methods: Empirical study conducted September-November 2025 with a purposively sampled cohort of 50 community health workers (54% female, mean age 46.8 years, mean experience 11.6 years) in Vereda El Manantial, Guadalajara de Buga, Colombia. Following a systematic two-condition video provocation protocol (positive scenario n=25, negative scenario n=25), participants engaged in semi-structured interviews averaging 45 minutes each, yielding a comprehensive qualitative dataset of 112 hours of audio-recorded material. Transcripts underwent dual-coded thematic analysis generating 156 initial codes synthesized through iterative consensus into 12 major themes. Stratified analysis examined response patterns across video conditions and demographic stratification by gender, age, CHW experience, and smartphone access. Results: Drawing on 112 hours of qualitative interview data from 50 CHWs, analysis reveals the Gender Paradox in technology adoption: male CHWs demonstrated skepticism-then-utopianism (65%→70%), while female CHWs maintained pragmatic gradualism. Key findings: (1) CHWs did not perceive AI as a threat (86%); (2) anticipated benefits—improved efficiency (92%), enhanced community respect (86%), upskilling (80%); (3) trust in AI (80%) alongside concerns about misdiagnosis (74%); (4) diverse data governance perspectives (58% government support); (5) limited privacy concerns (33%) despite vulnerabilities; (6) perceptual stability across scenarios demonstrated structural resilience of technological optimism in low-resource contexts. Conclusions: CHWs view AI-enabled health-environment integration as beneficial. This study contributes: (1) the Gender Paradox framework documenting differentiated adoption pathways with implications for gender-differentiated deployment; (2) structural resilience of technological optimism grounded in rational cost-benefit evaluation under scarcity. Deployment requires: algorithm transparency; gender-differentiated training; sustained technical support; and engagement with diverse values regarding privacy and community benefit.",
+  "doi": "10.21203/rs.3.rs-8356820/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-8356820/v1",
+  "venue": "Research Square",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-fa081d211717",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study contributes: (1) the Gender Paradox framework documenting differentiated adoption pathways with implications for gender-differentiated deployment; (2) structural resilience of technological optimism grounded in rational cost-benefit evaluation under scarcity.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:15Z"
+  }
+ },
+ {
+  "title": "Enhance the Effectiveness of Leak Detection in Water Distribution Networks (WDNs) Using Machine Learning (ML) and Pressure Transducers",
+  "authors": [
+   "Chaima Chabira",
+   "Haddi Bakhti",
+   "Miloud Bentoumi",
+   "Ibraheem Abdullah Mohammed Shayea",
+   "Riyadh Benyettou"
+  ],
+  "publication_date": "2025-11-08",
+  "abstract": "Water distribution systems (WDS) are critical infrastructure that supply water to communities, but leaks often occur in these systems and can lead to significant water losses and operational inefficiencies. Traditional leak detection methods often struggle with environmental noise and limited scalability. This research proposes a data-driven approach for leak detection using pressure transducers and machine learning (ML). The research contribution is the design of a low-cost, noise-resistant leak detection framework and a comparative analysis of multiple ML classifiers based on experimental data. To facilitate data acquisition, we constructed a prototype PEHD hydraulic circuit that measures 100 meters in length and 40 mm in diameter, on which two pressure transmitters were installed. Data were collected via a dSPACE acquisition system during both normal and leak-induced conditions. Six ML models—support vector machine (SVM), decision tree (DT), random forest (RF), naïve Bayes (NB), logistic regression (LR), and k-nearest neighbors (KNN)—were trained and evaluated using standard classification metrics. LR outperformed all other models, achieving 100% across accuracy, precision, recall, and F1-score. This result may be attributed to the linear separability of the leak signatures in the experimental setup. However, further validation is necessary to assess model generalizability under real-world conditions with varying pipe materials, flow rates, and noise levels. The study demonstrates that integrating pressure transducers with ML can enable reliable leak detection in WDNs, offering a scalable, hardware-efficient monitoring solution. Future work will focus on expanding the dataset and evaluating system performance in live environments.",
+  "doi": "10.31763/ijrcs.v5i4.1931",
+  "url": "https://doi.org/10.31763/ijrcs.v5i4.1931",
+  "venue": "International Journal of Robotics and Control Systems",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1ba9c1bb34c7",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This research proposes a data-driven approach for leak detection using pressure transducers and machine learning (ML).",
+  "methodology": [
+   "random forest",
+   "support vector machine"
+  ],
+  "limitations": [
+   "Future work will focus on expanding the dataset and evaluating system performance in live environments."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:44Z"
+  }
+ },
+ {
+  "title": "Leveraging clinical decision support to improve depression screening and follow-up: insights from a quality improvement case study",
+  "authors": [
+   "Dongwook Kim",
+   "Andre Peri",
+   "Natalie Marker"
+  ],
+  "publication_date": "2025-11-01",
+  "abstract": "Objective The primary objective was to evaluate the impact of clinical decision support (CDS) tool integration into primary care visits on depression screening and follow-up rates and to assess whether CDS use improves adherence to Health Resources and Services Administration (HRSA) guidelines for depression screening and follow-up. Design This quality improvement evaluation study employed quantitative and qualitative components conducted in parallel to provide complementary insights. Modified Poisson regression with generalised estimating equation (GEE) was used to assess the association between CDS tool use and meeting HRSA criteria for depression screening and follow-up. In addition, semi-structured interviews explored perspectives on the implementation and utility of CDS tools. Setting This study was conducted at a federally qualified health centre in Minnesota. Participant The dataset included 12 338 patient encounters attributed to 8647 unique patients, covering 2 years of data. Five care providers were recruited through purposive sampling for the semi-structured interviews. Result CDS use was significantly associated with an increased likelihood of meeting HRSA depression screening and follow-up criteria (relative risk 1.44, 95% CI 1.34 to 1.55; p Conclusion Integrating CDS tools into primary care workflows can enhance adherence to depression screening and follow-up guidelines. However, their effectiveness relies on supportive person-centred approaches, including collaboration and previsit preparation. These findings highlight the need for a balanced approach that integrates technological interventions with human interaction to enhance clinical practices. Future research should investigate how CDS tools are used in practice, address barriers to their adoption and develop strategies to promote their broader use while fostering continued learning among providers.",
+  "doi": "10.1136/fmch-2025-003426",
+  "url": "https://doi.org/10.1136/fmch-2025-003426",
+  "venue": "Family Medicine and Community Health",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d4e244178cd5",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Setting This study was conducted at a federally qualified health centre in Minnesota.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [
+   "Future research should investigate how CDS tools are used in practice, address barriers to their adoption and develop strategies to promote their broader use while fostering continued learning among providers."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:17Z"
+  }
+ },
+ {
+  "title": "Optimizing Cost and Performance in Serverless Databases: A Practical Framework for DynamoDB IA Mode Migration",
+  "authors": [
+   "Sindhu Gopakumar Nair"
+  ],
+  "publication_date": "2025-10-31",
+  "abstract": "The paper examines the ways of minimising cost and maintaining good performance in the Amazon DynamoDB when the Infrequent Access (IA) mode is used. Most firms end up paying a great deal in serverless databases since data are being stored even when it is not frequently utilized. In response to this, the paper develops a simple framework that would be used to transfer such data into IA mode. In the study, the quantitative approach is used and two setups are compared, namely standard mode and IA mode, at the same workloads. The logs of latency, throughput and cost are sampled in seven days time. It is demonstrated that with IA mode, it is possible to reduce the cost of storage and operation by approximately 40 percent without increasing the average latency more than 10 milliseconds. The framework involves well defined steps such as the analysis of access pattern, capacity planning and latency testing. The results confirm that this way of migration is able to cost-effectively save performance without damaging it. The study can assist developers, cloud architects, and DevOps, to design intelligent cost-reduction in serverless database platforms.",
+  "doi": "",
+  "url": "https://ijisae.org/index.php/IJISAE/article/view/7904",
+  "venue": "International Journal of Intelligent Systems and Applications in Engineering",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ead9059ee803",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-07T20:57:57Z"
+  }
+ },
+ {
+  "title": "SERVERLESS DATABASES: FUTURE TRENDS IN CLOUD DATABASE MANAGEMENT AND COST OPTIMIZATION",
+  "authors": [
+   "Harsha Vardhan Reddy Kavuluri"
+  ],
+  "publication_date": "2025-10-30",
+  "abstract": "The cloud data management infrastructure is being transformed by serverless databases because of their operational simplicity, usage-based pricing, and elastic scalability. However, their performance in realworld workloads analysis is still unexplored. This paper presents an in-depth analysis of serverless database systems using simulation-based benchmarks evaluating Aurora Serverless and FaunaDB against RDS PostgreSQL. We simulate cold start latencies, dynamic cost settlement, autoscaling behaviors, transaction throughput, and various cost per transaction efficiencies. Our findings reveal up to 45% cost saving in burst-heavy workload scenarios while exposing the latency costs stemming from cold starts and storage rehydration during recovery. Throughput and stream-level metrics are evaluated highlighting IOPS, CPU consumption, query drop rates revealing the critical Elapsed Time benchmarks and operational choke point windows. This work provides direct guidance for system designers and cloud served database users seeking to shift from provisioned static architectures, fueling upcoming research addressing surge anticipation, data processing, and distributed multi-cloud frameworks for real-time replication in data-centered systems.",
+  "doi": "10.70102/afts.2025.1833.307",
+  "url": "https://doi.org/10.70102/afts.2025.1833.307",
+  "venue": "Archives for Technical Sciences",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-13b3e49cac22",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an in-depth analysis of serverless database systems using simulation-based benchmarks evaluating Aurora Serverless and FaunaDB against RDS PostgreSQL.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:01Z"
+  }
+ },
+ {
+  "title": "AI-Powered Autoscaling, Serverless Computing, and Workload Optimization in AWS",
+  "authors": [
+   "Dharmendra Ahuja"
+  ],
+  "publication_date": "2025-10-01",
+  "abstract": "Enterprise IT has been transformed due to cloud computing, but organizations have never stopped wrestling with maximizing performance, cost, and scalability. Amazon Web Services has been the first to incorporate the application of artificial intelligence and machine learning technologies to solve these issues on its platform. The article performs an in-depth analysis that analyzes how AWS uses AI to improve three essential aspects that including autoscaling desktops, serverless computing frameworks, and workload optimization approaches. AWS is reinventing legacy resource management strategies using such ideas as Predictive Scaling, Compute Optimizer, Karpenter, Lambda cold start optimization, and DevOps Guru, which are creating smarter, self-optimizing systems. The technologies are used to analyze historical and real-time data, which can be used to make predictive decisions, identify optimization opportunities, and automatically adjust resources according to fluctuating demands. In the article, it is revealed how these AI-intensified services bring meaningful advantages in the form of resource utilization, application performance, operational efficiency, and environmental sustainability. They are witnessing the evolution of such systems towards cross-service optimization, sustainability intelligence, intent-based computing, and fleet-wide learning, thus presenting a paradigm shift in cloud infrastructure management that is redefining how firms look at their cloud computing strategy.",
+  "doi": "10.59573/emsj.9(5).2025.87",
+  "url": "https://doi.org/10.59573/emsj.9(5).2025.87",
+  "venue": "European Modern Studies Journal",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1f9f60cf2fb7",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:05Z"
+  }
+ },
+ {
+  "title": "Resource-Aware Serverless Computing: Leveraging Stateless Paradigms for Cost-Optimized Cloud Applications",
+  "authors": [
+   "Amine Barrak"
+  ],
+  "publication_date": "2025-08-26",
+  "abstract": "Resource-Aware Serverless Computing: Leveraging Stateless Paradigms for Cost-Optimized Cloud Applications. As cloud adoption continues to grow, so does the need for cost-effective and scalable application design. This talk explores how stateless paradigms, including serverless computing, stateless databases, and event-driven architectures, are being increasingly adopted to address performance, scalability, and cost challenges in modern cloud environments.We discuss how resource-aware design helps match application components to the appropriate compute, memory, and bandwidth resources. The focus is on stateless application design, which avoids persistent state within compute components, enabling seamless scaling and distributed execution.While stateless services offer many advantages, they also introduce challenges such as cold starts, repeated dependency uploads, and limited runtime control. To address these issues, we explore several optimization strategies, including code refactoring, reducing unnecessary complexity, and batch processing to minimize invocation overhead. We also examine how to orchestrate services efficiently in stateless environments using workflows and state coordination.The talk concludes with a case study on distributed machine learning training using serverless computing, illustrating how stateless, resource-aware strategies can significantly reduce infrastructure costs while maintaining performance.",
+  "doi": "10.47363/jmca/techworld2025/2025(4)6",
+  "url": "https://doi.org/10.47363/jmca/techworld2025/2025(4)6",
+  "venue": "Journal of Mathematical & Computer Applications",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-96b9dc313458",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these issues, we explore several optimization strategies, including code refactoring, reducing unnecessary complexity, and batch processing to minimize invocation overhead.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:03Z"
+  }
+ },
+ {
+  "title": "Leak detection in water distribution networks using micro-electromechanical systems-based accelerometers: a machine learning approach",
+  "authors": [
+   "Rongsheng Liu",
+   "Salman Tariq",
+   "Ibrahim A. Tijani",
+   "Harris K. H. Fan",
+   "Sherif Abdelmageed",
+   "Ali Issa Fares",
+   "Tarek M. Zayed"
+  ],
+  "publication_date": "2025-08-22",
+  "abstract": "Water distribution networks (WDNs) worldwide are plagued with water losses. These losses cause massive financial damage of US$39 billion per year and further aggravate the existing water scarcity situation faced by half a billion people throughout the year. To curb the damage, our research provides a machine learning-based approach for early detection of leaks in WDNs, constituting a substantial portion of water losses in most WDNs. Experiments were conducted for more than 10 months on real networks using micro-electromechanical system (MEMS) accelerometers. Leak and no-leak signals were collected from metal and non-metal pipes of different sizes. Seventeen time-domain and frequency-domain-based features were extracted using signal processing methods. The most appropriate features were ranked and selected. The selected features were then used to develop an artificial neural network (ANN) and gene expression programming (GEP) based on intelligent models for metal and non-metal pipes. Both ANN and GEP models showed an accuracy of over 99% for leak detection in metal pipes. In contrast, the accuracy in non-metal pipes reached around 89%. Our study represents one of the very few attempts made on leak detection in real WDNs, which will open new avenues of research in this domain.",
+  "doi": "10.2166/wpt.2025.109",
+  "url": "https://doi.org/10.2166/wpt.2025.109",
+  "venue": "Water Practice & Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3854a162f9a6",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:43Z"
+  }
+ },
+ {
+  "title": "Comparative Analysis of Machine Learning Techniques in Enhancing Acoustic Noise Loggers’ Leak Detection",
+  "authors": [
+   "Samer El-Zahab",
+   "Eslam Mohammed Abdelkader",
+   "Ali Fares",
+   "Tarek Zayed"
+  ],
+  "publication_date": "2025-08-17",
+  "abstract": "Urban areas face a significant challenge with water pipeline leaks, resulting in resource wastage and economic consequences. The application of noise logger sensors, integrated with ensemble machine learning, emerges as a promising real-time monitoring solution, enhancing efficiency in Water Distribution Networks (WDNs) and mitigating environmental impacts. The paper investigates the integrated use of Noise Loggers with machine learning models, including Support Vector Machines (SVMs), Random Forest (RF), Naïve Bayes (NB), K-Nearest Neighbors (KNN), Decision Tree (DT), Logistic Regression (LogR), Multi-Layer Perceptron (MLP), and YamNet, along with ensemble models, for effective leak detection. The study utilizes a dataset comprising 2110 sound signals collected from various locations in Hong Kong through wireless acoustic Noise Loggers. RF model stands out with 93.68% accuracy, followed closely by KNN at 93.40%, and MLP with 92.15%, demonstrating machine learning’s potential in scrutinizing acoustic signals. The ensemble model, combining these diverse models, achieves an impressive 94.40% accuracy, surpassing individual models and YamNet. The comparison of various machine learning models provides researchers with valuable insights into the use of machine learning for leak detection applications. Additionally, this paper introduces a novel method to develop a robust ensemble leak detection model by selecting the most performing machine learning models.",
+  "doi": "10.3390/w17162427",
+  "url": "https://doi.org/10.3390/w17162427",
+  "venue": "Water",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-fb27566fec4d",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "Additionally, this paper introduces a novel method to develop a robust ensemble leak detection model by selecting the most performing machine learning models.",
+  "methodology": [
+   "random forest",
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:45Z"
+  }
+ },
+ {
+  "title": "ORPTQ: An Improved Large Model Quantization Method Based on Optimal Quantization Range",
+  "authors": [
+   "Shicen Tian",
+   "Kejie Huang"
+  ],
+  "publication_date": "2025-07-14",
+  "abstract": "Quantization reduces model storage by representing model in low bits. It can help to improve the application capability of transformer-based large models and make them possible to be deployed on resource-limited systems such as PCs and mobile devices. The best weight-only quantization method currently is to use second-order information to fine-tune the weight step by step during the quantization process, compensating for the quantization errors that have occurred. The method can minimize the functional loss of weight due to quantization by adjusting the remaining elements through algebraic transformations in each step. However, the performance of this quantization method will deteriorate rapidly when the adjustment for weight deviates too far from the starting point, especially in low-bit quantization (e.g. 4 bits or fewer). To meet the mathematical prerequisite of this method in the quantization, this paper introduces two parameters α, β to adjust the quantization range based on the second-order method, and presents three approaches to seek their optimal values. The experimental results show that the performance of the proposed method significantly outperforms the original second-order method in low-bit quantization. The code of this paper is available on github.com/t-scen/ORPTQ.",
+  "doi": "10.5755/j01.itc.54.2.40573",
+  "url": "https://doi.org/10.5755/j01.itc.54.2.40573",
+  "venue": "Information Technology and Control",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6f70dd0c5909",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "To meet the mathematical prerequisite of this method in the quantization, this paper introduces two parameters α, β to adjust the quantization range based on the second-order method, and presents three approaches to seek their optimal values.",
+  "methodology": [
+   "transformer",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:57:38Z"
+  }
+ },
+ {
+  "title": "Data Quality Assessment in mUzima-OpenMRS: A Mobile Application Used by Community Health Workers for Screening Hypertension and Diabetes in Rwanda",
+  "authors": [
+   "Melissa Uwase",
+   "Isaac Ntakirutimana",
+   "Dieudonné Kayiranga",
+   "Emmy Mugisha",
+   "Célestin Twizere",
+   "David Kabagema Tumusiime",
+   "Michael Mugisha"
+  ],
+  "publication_date": "2025-06-26",
+  "abstract": "Data quality remains a critical issue in the adoption and use of electronic medical records (EMR) systems, particularly in low-resource settings. The mUzima-OpenMRS application was introduced in Rwanda to support community-based screening and management of non-communicable diseases, particularly hypertension and diabetes. This study assessed the completeness and uniqueness of data recorded in the mUzima application by community health workers (CHWs) in three districts. We used a cross-sectional study design and extracted 231,799 patient records entered between April 1, 2023, and March 31, 2024. Data completeness was measured as the proportion of fully recorded variables, while uniqueness was assessed as the proportion of patients uniquely identified. We found that 88.8% of all records were uniquely identified, and all variables were completed at a rate of 81.1%. These findings suggest that data quality in the mUzima application is high in terms of uniqueness and completeness. However, strengthening data quality controls within the application could further improve completeness and uniqueness of patient data.",
+  "doi": "10.3233/shti250744",
+  "url": "https://doi.org/10.3233/shti250744",
+  "venue": "Studies in health technology and informatics",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-535fd661e8cd",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "This study assessed the completeness and uniqueness of data recorded in the mUzima application by community health workers (CHWs) in three districts.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:13Z"
+  }
+ },
+ {
+  "title": "Preview of Auto scaling and Cost prediction in Serverless Computing Applications",
+  "authors": [
+   "Pooja Kumari Jha",
+   "Deepika Pathak"
+  ],
+  "publication_date": "2025-06-16",
+  "abstract": "Server less computing is emerging as a new and compelling paradigm for the deployment of cloud applications, largely due to the recent shift of enterprise application architectures to containers and micro services. Using server less gives pay-as-you-go without additional work to start and stop server and is closer to original expectations for cloud computing to be treated like as a utility. Developers using server less computing can get cost savings and scalability without needing to have a high level of cloud computing expertise that is time-consuming to acquire. Server less computing is a platform that hides server usage from developers and runs code on-demand automatically scaled and billed only for the time the code is running. A study has been conducted by us about the various techniques of auto scaling in serverless applications. Also, the cost prediction methods are discussed in detail in the report. In cloud computing applications, the cost prediction for usage and auto scaling is also studied by the team. The detail about the pricing models, various types of costs and methods of auto scaling is elaborated here. The objective and conclusion of the study is also mentioned.",
+  "doi": "10.31305/rrijm.2025.v10.n6.042",
+  "url": "https://doi.org/10.31305/rrijm.2025.v10.n6.042",
+  "venue": "RESEARCH REVIEW International Journal of Multidisciplinary",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e429ac351aa7",
+  "first_seen": "2026-12-08",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T20:58:04Z"
+  }
+ },
+ {
   "title": "AI-Driven Demand Forecasting and Inventory Optimization in Saudi Arabia's Frozen Poultry Industry",
   "authors": [
    "Mohammed Ashraf Aqbal"
@@ -625,7 +2278,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:35:52Z"
+   "checked_at": "2026-12-07T20:58:23Z"
   }
  },
  {
@@ -1379,7 +3032,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:35:43Z"
+   "checked_at": "2026-12-07T20:58:21Z"
   }
  },
  {
@@ -2619,7 +4272,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:36Z"
+   "checked_at": "2026-12-07T20:58:33Z"
   }
  },
  {
@@ -2699,7 +4352,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:30Z"
+   "checked_at": "2026-12-07T20:58:28Z"
   }
  },
  {
@@ -3270,7 +4923,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:39Z"
+   "checked_at": "2026-12-07T20:58:37Z"
   }
  },
  {
@@ -3394,7 +5047,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:41Z"
+   "checked_at": "2026-12-07T20:58:40Z"
   }
  },
  {
@@ -3806,7 +5459,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:36Z"
+   "checked_at": "2026-12-07T20:58:35Z"
   }
  },
  {
@@ -4052,7 +5705,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:40Z"
+   "checked_at": "2026-12-07T20:58:39Z"
   }
  },
  {
@@ -4602,7 +6255,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:32Z"
+   "checked_at": "2026-12-07T20:58:31Z"
   }
  },
  {
@@ -5012,7 +6665,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-07T05:38:31Z"
+   "checked_at": "2026-12-07T20:58:29Z"
   }
  },
  {
@@ -5530,7 +7183,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:43Z"
+   "checked_at": "2026-12-07T20:58:42Z"
   }
  },
  {
@@ -6080,7 +7733,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:28Z"
+   "checked_at": "2026-12-07T20:58:26Z"
   }
  },
  {
@@ -6119,7 +7772,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:31Z"
+   "checked_at": "2026-12-07T20:58:29Z"
   }
  },
  {
@@ -6458,7 +8111,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:34Z"
+   "checked_at": "2026-12-07T20:58:32Z"
   }
  },
  {
@@ -6538,7 +8191,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:45Z"
+   "checked_at": "2026-12-07T20:58:55Z"
   }
  },
  {
@@ -6703,7 +8356,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:27Z"
+   "checked_at": "2026-12-07T20:58:24Z"
   }
  },
  {
@@ -6949,7 +8602,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:38Z"
+   "checked_at": "2026-12-07T20:58:36Z"
   }
  },
  {
@@ -7457,7 +9110,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:43Z"
+   "checked_at": "2026-12-07T20:58:42Z"
   }
  },
  {
@@ -7584,7 +9237,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T05:38:44Z"
+   "checked_at": "2026-12-07T20:58:43Z"
   }
  },
  {

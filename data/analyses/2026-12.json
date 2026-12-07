@@ -1591,5 +1591,497 @@
   "input_tokens": 355,
   "output_tokens": 1991,
   "first_seen": "2026-12-06"
+ },
+ {
+  "id": "ANA-486a7d25b17e",
+  "paper_id": "PAP-fb7aeaef3f85",
+  "relevance": "high",
+  "content_hash": "797b44197140",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": " develop and experimentally evaluate a machine-learning framework to detect, localize, and quantify water leaks under variable valve configurations for single and simultaneous leaks.",
+    "quote": "This study develops and experimentally evaluates a machine-learning framework for detecting, localizing, and quantifying water leakage under variable valve configurations, including both single and simultaneous leaks."
+   },
+   "problem": {
+    "text": "Identifying water losses in distribution networks is difficult because leak-induced pressure and flow changes are easily confused with normal operational variations.",
+    "quote": "Water losses in distribution networks are difficult to identify because pressure and flow variations caused by leakage can be confounded with changes in normal hydraulic operating conditions."
+   },
+   "methodology": [
+    {
+     "text": "Laboratory-scale hydraulic network experiments were conducted under four operating conditions with pressure and flow sensors, using grouped cross-validation to evaluate model performance and generalization.",
+     "quote": "Experiments were conducted on a laboratory-scale hydraulic network instrumented with pressure and flow sensors, generating 2,447 steady-state observations comprising 373 no-leak observations, 576 observations with leakage at location L1, 760 at location L2, and 738 with simultaneous L1 + L2 leakage."
+    },
+    {
+     "text": "A reduced-input analysis was conducted using a minimal set of four pressure sensors to test diagnostic capability under limited sensing conditions.",
+     "quote": "A reduced-input analysis using only four pressure measurements retained substantial diagnostic capability, achieving a localization accuracy of 0.859."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A laboratory dataset of 2,447 steady-state observations across no-leak, single leak, and simultaneous leak scenarios.",
+     "quote": "generating 2,447 steady-state observations comprising 373 no-leak observations, 576 observations with leakage at location L1, 760 at location L2, and 738 with simultaneous L1 + L2 leakage."
+    }
+   ],
+   "results": [
+    {
+     "text": "Random Forest achieved 0.974 localization accuracy, and Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L min⁻¹.",
+     "quote": "Random Forest achieved a leak-state localization accuracy of 0.974, while Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L min⁻¹."
+    },
+    {
+     "text": "Using only four pressure measurements yielded a localization accuracy of 0.859.",
+     "quote": "A reduced-input analysis using only four pressure measurements retained substantial diagnostic capability, achieving a localization accuracy of 0.859."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Random Forest",
+     "quote": "Random Forest achieved a leak-state localization accuracy of 0.974"
+    },
+    {
+     "text": "Extra Trees",
+     "quote": "Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L min⁻¹."
+    },
+    {
+     "text": "Pressure and flow sensors",
+     "quote": "instrumented with pressure and flow sensors"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:00:38Z",
+  "input_tokens": 495,
+  "output_tokens": 2619,
+  "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-b3d99cc31a36",
+  "paper_id": "PAP-c50ccb6c425b",
+  "relevance": "high",
+  "content_hash": "b68efa324abb",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to review research on serverless computing for small-scale applications, focusing on cost, performance, scalability, and operational effort, and to provide a decision-making framework.",
+    "quote": "This paper reviews research on serverless computing for small-scale applications, focusing on cost, performance, scalability, and operational effort."
+   },
+   "problem": {
+    "text": "Serverless computing is not always optimal for cost or performance due to cold starts, execution limits, data-transfer fees, vendor lock-in, and unpredictable costs under continuous workloads.",
+    "quote": "However, serverless is not always the cheapest or fastest choice. Cold starts, execution limits, data-transfer fees, dependence on provider-specific services, monitoring requirements, and consistently high workloads can all affect the final outcome."
+   },
+   "methodology": [
+    {
+     "text": "Conducted a narrative review of selected literature published mostly between 2021 and 2026 to create a qualitative framework comparing FaaS, VMs, and container-based options.",
+     "quote": "It uses a focused narrative review of selected surveys and studies on cold starts and cost, mainly published between 2021 and 2026, with earlier foundational work."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The paper establishes that platform choice should be guided by factors including workload predictability, invocation frequency, latency tolerance, state persistence, and supporting service costs.",
+     "quote": "Instead, the review argues that developers should consider how predictable the workload is, how often functions run, how much delay users can tolerate, whether the application needs persistent state, and what the supporting services cost."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "No new empirical experiments were performed, and the conceptual framework must be validated against current pricing and application requirements before production deployment.",
+     "quote": "The framework is an initial guide for the students and developers; before production use, it should be checked against the selected provider, current prices, and the application's actual requirements."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Function-as-a-Service (FaaS)",
+     "quote": "Function-as-a-Service (FaaS)"
+    },
+    {
+     "text": "Virtual Machines (VMs)",
+     "quote": "virtual machines (VMs)"
+    },
+    {
+     "text": "Container-based services",
+     "quote": "container-based services"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:00:59Z",
+  "input_tokens": 425,
+  "output_tokens": 2178,
+  "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-ce2490109f5f",
+  "paper_id": "PAP-b34db780ab25",
+  "relevance": "high",
+  "content_hash": "f446c0e8c956",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "This study aims to evaluate leak detection and location classification in a laboratory water distribution pipeline using machine learning applied to pressure and vibration measurements.",
+    "quote": "This study investigates experimentally acquired pressure and vibration measurements from a laboratory water-distribution pipeline using a unified machine-learning framework."
+   },
+   "problem": {
+    "text": "Water leakage in distribution systems leads to significant water loss, infrastructure damage, and operational difficulties.",
+    "quote": "Leakage in water distribution systems can cause substantial water loss, infrastructure deterioration, and operational challenges, motivating data-driven detection and localization methods."
+   },
+   "methodology": [
+    {
+     "text": "The study evaluated three sensing configurations (pressure-only, vibration-only, and pressure-vibration fusion) using engineered time- and frequency-domain features.",
+     "quote": "Three sensing configurations – pressure-only, vibration-only, and pressure–vibration fusion – were evaluated using Random Forest, XGBoost, LightGBM, and Multi-Layer Perceptron models with engineered time- and frequency-domain features."
+    },
+    {
+     "text": "Binary leak detection and single-leak localization were evaluated using fixed held-out test partitions.",
+     "quote": "Binary leak detection and predefined single-leak-location classification were evaluated separately using fixed held-out test partitions."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Experimentally gathered pressure and vibration data from an approximately 6.0-meter laboratory pipeline test loop.",
+     "quote": "This study investigates experimentally acquired pressure and vibration measurements from a laboratory water-distribution pipeline"
+    }
+   ],
+   "results": [
+    {
+     "text": "The baseline majority-class achieved an accuracy of 85.0%, highlighting the issue of class imbalance when assessing performance.",
+     "quote": "The majority-class baseline achieved 85.0% accuracy, demonstrating that accuracy alone can be misleading under class imbalance."
+    },
+    {
+     "text": "Leak localization proved difficult, attaining a top accuracy of 40.0% and a macro-F1 score of 38.89%.",
+     "quote": "Localization was substantially more challenging, with a maximum accuracy of 40.0% and macro-F1 of 38.89%."
+    },
+    {
+     "text": "Post-correction statistical comparisons showed no significant pairwise differences among models.",
+     "quote": "Statistical comparisons did not identify significant pairwise differences after correction."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The research serves only as an offline experimental proof-of-concept.",
+     "quote": "The study provides an offline experimental proof-of-concept requiring independent-run and field-scale validation."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Validation using independent experimental runs and field-scale testing is required.",
+     "quote": "requiring independent-run and field-scale validation."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Random Forest",
+     "quote": "Random Forest"
+    },
+    {
+     "text": "XGBoost",
+     "quote": "XGBoost"
+    },
+    {
+     "text": "LightGBM",
+     "quote": "LightGBM"
+    },
+    {
+     "text": "Multi-Layer Perceptron",
+     "quote": "Multi-Layer Perceptron"
+    },
+    {
+     "text": "Pressure sensors",
+     "quote": "pressure"
+    },
+    {
+     "text": "Vibration sensors",
+     "quote": "vibration"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:04:00Z",
+  "input_tokens": 420,
+  "output_tokens": 2191,
+  "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-69be6becbf8a",
+  "paper_id": "PAP-7dd578feb73c",
+  "relevance": "medium",
+  "content_hash": "fc291c2e75e3",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to understand how serverless computing supports modern cloud applications and determine when it serves as the most suitable deployment model.",
+    "quote": "The aim is to understand how serverless computing can support modern cloud applications and when it is the most suitable deployment model."
+   },
+   "problem": {
+    "text": "Serverless computing faces critical challenges including cold-start delay, security, cost management, state management, and vendor lock-in.",
+    "quote": "It also examines major challenges such as cold-start delay, security, cost management, state management, and vendor lock-in."
+   },
+   "methodology": [
+    {
+     "text": "The authors conducted a comparative study of serverless computing based on three survey papers.",
+     "quote": "This research paper presents a comparative study of serverless computing based on three survey papers."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "The paper identifies gaps and proposes future improvements across performance, scalability, security, energy efficiency, and cost optimization.",
+     "quote": "Finally, the paper identifies research gaps and suggests future improvements in performance, scalability, security, energy efficiency, and cost optimization."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Function-as-a-Service (FaaS)",
+     "quote": "Function-as-a-Service (FaaS)"
+    },
+    {
+     "text": "Backend-as-a-Service (BaaS)",
+     "quote": "Backend-as-a-Service (BaaS)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:04:45Z",
+  "input_tokens": 298,
+  "output_tokens": 1426,
+  "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-0981609e11bb",
+  "paper_id": "PAP-0d522639f287",
+  "relevance": "medium",
+  "content_hash": "228d611c7faf",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to evaluate benchmarking practices, data sources, sensing modalities, and evaluation strategies in ML/DL-based water leak detection research and propose a framework to improve reproducibility and comparability.",
+    "quote": "In this systematic review, PRISMA 2020 was followed to examine the benchmarking practices, data sources, sensing modalities, and evaluation strategies adopted in recent ML/DL-based leak-detection studies."
+   },
+   "problem": {
+    "text": "A lack of standardized datasets, common evaluation protocols, and consistent reporting practices in ML/DL water leak detection hinders meaningful performance comparison across studies.",
+    "quote": "Despite the increasing use of machine learning (ML) and deep learning (DL) for leak detection and localization in water distribution networks (WDNs), standardized datasets, common evaluation protocols, and consistent reporting practices remain limited, thereby restricting meaningful comparison among studies."
+   },
+   "methodology": [
+    {
+     "text": "Conducted a PRISMA 2020 systematic review searching Scopus in April 2026, selecting 90 studies based on predefined eligibility criteria to analyze data sources, sensing modalities, and evaluation procedures.",
+     "quote": "PRISMA 2020 was followed to examine the benchmarking practices, data sources, sensing modalities, and evaluation strategies adopted in recent ML/DL-based leak-detection studies. Scopus was searched in April 2026, and 90 studies were included after screening against predefined eligibility criteria."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Three named public water-leak benchmarks along with heterogeneous public resources and topology-only datasets.",
+     "quote": "Thirty studies were assigned to the public-benchmark category, but only 23 used one of the three named water-leak resources tracked in this review; the remainder included topology-only reuse or other heterogeneous public resources."
+    }
+   ],
+   "results": [
+    {
+     "text": "Identified significant variation across dataset generation, validation techniques, and performance assessment metrics.",
+     "quote": "Substantial variation was identified in dataset generation, model validation, and performance assessment."
+    },
+    {
+     "text": "Pressure sensing is the primary modality used, whereas flow, transient, and smart-meter data are underutilized.",
+     "quote": "Pressure measurements were the dominant sensing modality, whereas flow, transient, and smart-meter data remained comparatively underexplored."
+    },
+    {
+     "text": "Inconsistencies in performance metrics, validation procedures, and leak scenario definitions hamper direct evaluation of detection and localization performance.",
+     "quote": "Considerable inconsistency was also observed in performance metrics, validation procedures, and leak-scenario definitions, preventing fair comparison of detection and localization performance."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Adopt standardized dataset documentation, consistent evaluation protocols, expanded community benchmarks, model interpretability, and uncertainty quantification for practical deployment.",
+     "quote": "The principal recommendations include standardized dataset documentation, consistent evaluation protocols, expanded community benchmarks, uncertainty quantification, and model interpretability to support operational deployment."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Machine Learning (ML)",
+     "quote": "machine learning (ML)"
+    },
+    {
+     "text": "Deep Learning (DL)",
+     "quote": "deep learning (DL)"
+    },
+    {
+     "text": "Pressure measurements",
+     "quote": "Pressure measurements"
+    },
+    {
+     "text": "Smart-meter data",
+     "quote": "smart-meter data"
+    },
+    {
+     "text": "PRISMA 2020 framework",
+     "quote": "PRISMA 2020"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:06:33Z",
+  "input_tokens": 414,
+  "output_tokens": 2789,
+  "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-d6393eca6a99",
+  "paper_id": "PAP-3b5c7734315e",
+  "relevance": "medium",
+  "content_hash": "c890f5d00c0d",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to propose a leak detection model capable of identifying leaks early using pressure and flow data measured and recorded by SCADA systems.",
+    "quote": "To address these challenges, a leak detection model is proposed. The model aims to detect leaks at an early point in their development, utilizing only the pressure and flow data measured and recorded by the SCADA (Supervisory Control and Data Acquisition) systems."
+   },
+   "problem": {
+    "text": "Physical leaks in water distribution networks lead to substantial clean water loss, but conventional detection methods like field inspections and acoustic sensors lack wide area coverage, while extensive wireless sensor deployments are cost-prohibitive.",
+    "quote": "Physical leaks occur during the water distribution process. They are responsible for approximately 44% of clean water loss in Türkiye. They represent one of the largest problems for achieving sustainable water management in water distribution networks. Different conventional methods are being used for addressing this problem: field inspections, acoustic sensors, and wirless sensors. Field inspections and acoustic listening technologies fail in wide area coverage. Wireless sensors that are deployed in large amounts remains to address the issue on the wide coverage aspect; however, this approach requires high capital for deployment, presenting high barriers for implementation."
+   },
+   "methodology": [
+    {
+     "text": "Applied a 48-step sliding window method to the LeakDB dataset to extract a 466-dimensional statistical feature vector.",
+     "quote": "A 48-step sliding window method was used to process the LeakDB Hanoi benchmark dataset."
+    },
+    {
+     "text": "Evaluated three machine learning models—Random Forest, XGBoost, and LSTM—across six metrics (Recall, Specificity, Precision, F1-Score, Accuracy, AUC-ROC).",
+     "quote": "These feature vectors were used for three machine learning models (Random Forest, XGBoost and LSTM)."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "LeakDB Hanoi benchmark dataset containing simulated data for 1000 one-year-long scenarios across 66 pressure and flow channels.",
+     "quote": "The dataset contains simulated data for 1000 different one year long scenarios. The measurments are taken from 66 pressure and flow channels."
+    }
+   ],
+   "results": [
+    {
+     "text": "Random Forest achieved the best overall performance with 90.00% accuracy and an AUC-ROC of 0.9507.",
+     "quote": "Random Forest performed best across performance metrics by achieving an accuracy of 90.00% and an AUC-ROC of 0.9507."
+    },
+    {
+     "text": "XGBoost demonstrated performance similar to Random Forest but had significantly higher false positive rates.",
+     "quote": "Despite its similar performance to RF, XGBoost showed significantly higher false positive rates than Random Forest."
+    },
+    {
+     "text": "LSTM yielded an AUC of 0.5426, demonstrating that recurrent neural networks offer no advantage over tree-based methods on this structured sensor data configuration.",
+     "quote": "LSTM had an AUC of 0.5426. This result indicates that a recurrent neural-network model provides no advantages relative to the application of tree-based methods in structured sensor data configured as described above."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "XGBoost produces significantly higher false positive rates compared to Random Forest.",
+     "quote": "Despite its similar performance to RF, XGBoost showed significantly higher false positive rates than Random Forest."
+    },
+    {
+     "text": "Deep-learning architectures show weaker generalization properties than ensemble tree-methods when applied to structured sensor data configured with sliding window features.",
+     "quote": "The results indicate that structured sensor data configurations like that used in this study result in better generalization properties for ensemble tree-methods than for deep-learning architectures."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "SCADA systems",
+     "quote": "SCADA (Supervisory Control and Data Acquisition) systems"
+    },
+    {
+     "text": "Random Forest",
+     "quote": "Random Forest"
+    },
+    {
+     "text": "XGBoost",
+     "quote": "XGBoost"
+    },
+    {
+     "text": "LSTM",
+     "quote": "LSTM"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:07:50Z",
+  "input_tokens": 543,
+  "output_tokens": 3129,
+  "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-bda63974be14",
+  "paper_id": "PAP-46e41d1218a8",
+  "relevance": "low",
+  "content_hash": "8fa713677b7c",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to present a framework that synergistically combines low-rank quantization and dynamic activation compression to alleviate hardware constraints during LLM inference while maintaining near-original predictive accuracy.",
+    "quote": "This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy."
+   },
+   "problem": {
+    "text": "Deploying large language models on resource-constrained devices is challenging due to high memory and compute requirements, where memory bandwidth required for loading parameters during autoregressive inference creates bottlenecks in latency and throughput.",
+    "quote": "The deployment of large language models on resource-constrained devices presents a formidable challenge due to the massive memory footprint and computational requirements inherent in architectures containing billions of parameters. As these models scale, the memory bandwidth required to load parameters during autoregressive inference becomes the primary bottleneck, significantly degrading generation throughput and increasing latency."
+   },
+   "methodology": [
+    {
+     "text": "Maintaining the majority of model weights in ultra-low precision formats and compensating for precision loss using a compressed set of low-rank adapters.",
+     "quote": "By identifying that quantization errors are primarily concentrated in a low-rank subspace, we propose a method that maintains the bulk of the model weights in ultra-low precision formats while utilizing a highly compressed set of low-rank adapters to compensate for precision loss."
+    },
+    {
+     "text": "Utilizing an adaptive compression scheme that dynamically scales token-wise numerical ranges to handle outlier features in activations.",
+     "quote": "Furthermore, we address the challenge of outlier features in intermediate activations through an adaptive compression scheme that dynamically scales token-wise numerical ranges, enabling fully quantized matrix multiplications without severe degradation in downstream tasks."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The joint optimization approach significantly improves latency and memory utilization across multiple model families and deployment environments.",
+     "quote": "Through extensive empirical evaluation across multiple model families and deployment environments, the proposed joint optimization methodology demonstrates substantial improvements in both latency and memory utilization."
+    },
+    {
+     "text": "Integrating low-rank error compensation with structural activation clipping yields a robust paradigm for edge AI deployment.",
+     "quote": "The results indicate that the integration of low-rank error compensation and structural activation clipping yields a robust deployment paradigm for pervasive artificial intelligence applications at the edge."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Low-rank quantization",
+     "quote": "low-rank quantization"
+    },
+    {
+     "text": "Dynamic activation compression",
+     "quote": "dynamic activation compression"
+    },
+    {
+     "text": "Low-rank adapters",
+     "quote": "low-rank adapters"
+    },
+    {
+     "text": "Structural activation clipping",
+     "quote": "structural activation clipping"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-07T21:09:40Z",
+  "input_tokens": 366,
+  "output_tokens": 1944,
+  "first_seen": "2026-12-08"
  }
 ]
