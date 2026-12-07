@@ -128,7 +128,9 @@ export async function handle(request, env) {
   } catch (e) {
     const err = e instanceof GenError ? e : new GenError("upstream_error", 502, "The AI service could not be reached.");
     await recordUsage(kv, day, { requests: e?.attempts || 1, failures: 1 }).catch(() => {});
-    return fail(err.code, err.status, err.message, origin);
+    // Safe diagnostics for Workers Logs: codes only, never the key, the prompt, the topic or Google's free-text message.
+    console.error(JSON.stringify({ event: "generator_upstream_failure", code: err.code, http: e?.upstream?.http ?? null, reason: e?.upstream?.reason ?? "", model }));
+    return fail(err.code, err.status, err.message, origin, e?.upstream ? { upstream_http: e.upstream.http, upstream_reason: e.upstream.reason } : {});
   }
   const used = { requests: result.attempts, input_tokens: result.inputTokens, output_tokens: result.outputTokens };
   let idea;

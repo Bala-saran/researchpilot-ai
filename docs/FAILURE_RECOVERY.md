@@ -20,6 +20,7 @@
 | Failure | Behaviour |
 |---|---|
 | Worker/endpoint unset or down | Button disabled/"not available"; search of the catalogue still works |
+| Gemini 4xx (502 `upstream_rejected`) | Response carries `upstream_http` and `upstream_reason` (Google error identifiers only); same codes in Workers Logs; diagnose with `node worker/diagnose-gemini.mjs` (see SECURE_BACKEND_SETUP.md) |
 | Gemini timeout/error/invalid JSON | Safe generic error, retry offered, no partial idea shown or saved |
 | Evidence source down | Generation continues; the idea carries no verified items from that source |
 | Rate/daily limit hit | `too_many_requests` message with when to retry |

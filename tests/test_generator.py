@@ -131,8 +131,11 @@ def test_similar_project_detection_and_safe_parsing(site):
 def test_generator_endpoint_setting_and_csp(tmp_path, monkeypatch):
     html = (ROOT / "index.html").read_text()
     assert "connect-src" not in html
-    assert build_site.generator_settings() == {"enabled": False, "endpoint": ""}
     cfg = json.loads((ROOT / "config/generator.json").read_text())
+    real = build_site.read_json   # the shipped config now holds the real Worker URL, so every case below sets its own endpoint
+    monkeypatch.setattr(build_site, "read_json", lambda p, d: {**cfg, "endpoint": ""} if str(p).endswith("generator.json") else real(p, d))
+    assert build_site.generator_settings() == {"enabled": False, "endpoint": ""}
+    monkeypatch.setattr(build_site, "read_json", real)
     for bad in ("http://x.workers.dev/generate", "https://user:pw@x.dev/generate", "https://x.dev/other", "https://x.dev/generate?key=1"):
         monkeypatch.setattr(build_site, "read_json", lambda p, d, bad=bad, cfg=cfg: {**cfg, "endpoint": bad} if str(p).endswith("generator.json") else d)
         with pytest.raises(ValueError):

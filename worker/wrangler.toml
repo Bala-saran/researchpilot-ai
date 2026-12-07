@@ -4,6 +4,10 @@ main = "src/index.js"
 compatibility_date = "2026-01-01"
 workers_dev = true
 
+# Workers Logs: without this the dashboard shows invocations but no console output and an empty trace.
+[observability]
+enabled = true
+
 [vars]
 GEMINI_MODEL = "gemini-3.5-flash"       # must be a free-tier model listed in config/ai.json
 ALLOWED_ORIGINS = "https://bala-saran.github.io"

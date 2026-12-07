@@ -28,3 +28,13 @@ Key only as a Worker secret; strict origin allow-list; body-size and query-lengt
 
 ## Known limits
 KV is not atomic, so limits are best-effort under bursts (Durable Objects would be stricter but are a heavier setup). Free KV allows about 1,000 writes/day; one generation uses about 4, so plan for roughly 200 generations/day maximum — the default global cap (40/day) stays well inside that. Disabling: set `GENERATOR_ENABLED=false` or clear `endpoint`.
+
+## Troubleshooting: the generator answers 502 "The AI service rejected the request"
+That exact message means the Worker reached Gemini and Gemini answered with a 4xx other than 429 (typically 400, 401, 403 or 404). The Worker does not return Google's message, but it now returns Google's **error identifiers** in the response (`upstream_http`, `upstream_reason`, for example `400` and `INVALID_ARGUMENT,API_KEY_INVALID`) and writes the same codes, nothing else, to Workers Logs (`[observability]` is enabled in `wrangler.toml`; without it the dashboard shows an empty trace). To test the exact payload from your own computer without exposing the key: set `GEMINI_API_KEY` in your environment, then run `node worker/diagnose-gemini.mjs`; it prints a small table of HTTP codes and identifiers and a plain-language reading.
+| Identifier | Meaning |
+|---|---|
+| `API_KEY_INVALID` | wrong, rotated or revoked key in the Worker secret: re-run "Deploy generator backend" after fixing the GitHub secret |
+| `FAILED_PRECONDITION` | free tier or billing not available for this project, region or model |
+| `PERMISSION_DENIED` | key restrictions or the Generative Language API is not enabled |
+| `NOT_FOUND` | model name not available to this key: change `GEMINI_MODEL` to another model in `config/ai.json` |
+| `INVALID_ARGUMENT` without `API_KEY_INVALID` | the request or structured-output schema was rejected |
