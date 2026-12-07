@@ -24,5 +24,18 @@
   "estimated_list_price_usd": 0.298596,
   "limit_status": "ok",
   "updated_at": "2026-12-06T09:13:40Z"
+ },
+ {
+  "id": "2026-12-07:gemini-3.5-flash",
+  "date": "2026-12-07",
+  "model": "gemini-3.5-flash",
+  "requests": 4,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cached": 0,
+  "failed": 4,
+  "estimated_list_price_usd": 0.0,
+  "limit_status": "blocked",
+  "updated_at": "2026-12-07T05:45:40Z"
  }
 ]

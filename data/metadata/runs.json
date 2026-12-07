@@ -196,5 +196,57 @@
    "status": "ok",
    "pending": 128
   }
+ },
+ {
+  "id": "RUN-2026-12-07T05:33:39Z-261b95",
+  "date": "2026-12-07",
+  "started_at": "2026-12-07T05:33:39Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "msme-inventory",
+   "air-quality",
+   "grievance",
+   "road-damage",
+   "web-a11y"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-07T05:39:48Z",
+  "new_papers": 49,
+  "duplicates_skipped": 15,
+  "new_gaps": 8,
+  "new_projects": 2,
+  "report": "reports/daily/2026-12-07.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 0,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "Gemini unavailable",
+   "pending": 177
+  }
  }
 ]

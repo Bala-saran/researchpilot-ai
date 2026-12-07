@@ -1,5 +1,885 @@
 [
  {
+  "id": "GAP-c29018223fc1",
+  "topic_id": "msme-inventory",
+  "aspect_id": "field",
+  "domain": "Cloud Computing",
+  "title": "Offline-first stock keeping for small shops: limited attention to real-world field evaluation",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-385a8fafb9ab",
+    "title": "AI-Driven Demand Forecasting and Inventory Optimization in Saudi Arabia's Frozen Poultry Industry",
+    "statement": "This paper reviews how artificial intelligence (AI) can improve demand forecasting and inventory decisions for frozen poultry in the Kingdom."
+   },
+   {
+    "paper_id": "PAP-2ea08078f282",
+    "title": "From Predict-Then-Optimize to End-to-End: A Systematic Review of AI Architectures in Demand Forecasting–Inventory Management Integration",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-914db6ebebde",
+    "title": "Scalable Dynamic Pricing of Substitutable Products through Structure-Guided Policy Learning",
+    "statement": "Problem definition: We study dynamic pricing of substitutable products with finite, product-specific inventories."
+   },
+   {
+    "paper_id": "PAP-5dba3a52827d",
+    "title": "Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation",
+    "statement": "To resolve this unlabeled-data dilemma, we develop a multi-agent semi-supervised inference framework that reframes the label-scarcity problem as a structured, collaborative task distributed across specialized agents."
+   },
+   {
+    "paper_id": "PAP-e135d7d286a8",
+    "title": "AI-Assisted Knowledge Access for Legacy Enterprise Asset Management in Energy Operations: A Practical Retrieval System",
+    "statement": "This paper presents a retrieval assistant that improves day-to-day knowledge access across three operational modes: vendor documentation question answering, operational data store (ODS) schema question answering, and user interface usage and how-to question answering."
+   },
+   {
+    "paper_id": "PAP-02a1608677f9",
+    "title": "A COMPREHENSIVE STUDY ON INTELLIGENT INVENTORY MANAGEMENT AND PRODUCT DEMAND FORECASTING USING MACHINE LEARNING TECHNIQUES",
+    "statement": "This paper presents an intelligent inventory management system designed for In-dian retailers which integrates real time stock monitoring demand fore-casting and automated decision support."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-4c01a37b8612",
+    "quote": "Future research should assess forecasting methods using both predictive accuracy and operational outcomes, including inventory costs, stock-outs and service levels."
+   },
+   {
+    "paper_id": "PAP-ea551185bc7e",
+    "quote": "Inventory management remains a challenge for many small and medium-sized businesses that lack the expertise to deploy advanced optimization methods."
+   },
+   {
+    "paper_id": "PAP-2508b42aa197",
+    "quote": "To address these limitations, we introduce WHU-STree, a cross-city, richly annotated, and multi-modal urban street tree dataset."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'inventory management small field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "inventory management small field study",
+   "openalex_matches": 1097,
+   "repositories": {
+    "count": 1,
+    "query": "inventory management small field study",
+    "examples": [
+     {
+      "name": "TheImpals/ASRS-Systems",
+      "url": "https://github.com/TheImpals/ASRS-Systems",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 49,
+    "query": "inventory AND management AND small",
+    "examples": [
+     {
+      "name": "Smart Inventory Monitoring System for MSMEs Using IoT and Real-Time Notification",
+      "url": "https://zenodo.org/records/21907151"
+     },
+     {
+      "name": "Fault Detection and Inventory Management in Manufacturing with Plastic Bricks: A Dataset",
+      "url": "https://zenodo.org/records/10394284"
+     },
+     {
+      "name": "Alaska Heritage Resources Survey",
+      "url": "https://zenodo.org/records/23508219"
+     },
+     {
+      "name": "Supply Chain Transaction and Inventory Tabulation Dataset for Predictive Analytics in Small and Medium Enterprises",
+      "url": "https://zenodo.org/records/23566427"
+     },
+     {
+      "name": "Logistics Management Practices and Performance of Pharmaceutical Manufacturing Firms in Nairobi City County, Kenya",
+      "url": "https://zenodo.org/records/14084096"
+     }
+    ]
+   },
+   "checked_at": "2026-12-07T05:38:47Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-385a8fafb9ab",
+   "PAP-2ea08078f282",
+   "PAP-914db6ebebde",
+   "PAP-5dba3a52827d",
+   "PAP-e135d7d286a8",
+   "PAP-02a1608677f9"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-72f1c599f9a1",
+  "topic_id": "msme-inventory",
+  "aspect_id": "lowcost",
+  "domain": "Cloud Computing",
+  "title": "Offline-first stock keeping for small shops: limited attention to low-cost or resource-constrained use",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-385a8fafb9ab",
+    "title": "AI-Driven Demand Forecasting and Inventory Optimization in Saudi Arabia's Frozen Poultry Industry",
+    "statement": "This paper reviews how artificial intelligence (AI) can improve demand forecasting and inventory decisions for frozen poultry in the Kingdom."
+   },
+   {
+    "paper_id": "PAP-2ea08078f282",
+    "title": "From Predict-Then-Optimize to End-to-End: A Systematic Review of AI Architectures in Demand Forecasting–Inventory Management Integration",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-914db6ebebde",
+    "title": "Scalable Dynamic Pricing of Substitutable Products through Structure-Guided Policy Learning",
+    "statement": "Problem definition: We study dynamic pricing of substitutable products with finite, product-specific inventories."
+   },
+   {
+    "paper_id": "PAP-5dba3a52827d",
+    "title": "Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation",
+    "statement": "To resolve this unlabeled-data dilemma, we develop a multi-agent semi-supervised inference framework that reframes the label-scarcity problem as a structured, collaborative task distributed across specialized agents."
+   },
+   {
+    "paper_id": "PAP-e135d7d286a8",
+    "title": "AI-Assisted Knowledge Access for Legacy Enterprise Asset Management in Energy Operations: A Practical Retrieval System",
+    "statement": "This paper presents a retrieval assistant that improves day-to-day knowledge access across three operational modes: vendor documentation question answering, operational data store (ODS) schema question answering, and user interface usage and how-to question answering."
+   },
+   {
+    "paper_id": "PAP-02a1608677f9",
+    "title": "A COMPREHENSIVE STUDY ON INTELLIGENT INVENTORY MANAGEMENT AND PRODUCT DEMAND FORECASTING USING MACHINE LEARNING TECHNIQUES",
+    "statement": "This paper presents an intelligent inventory management system designed for In-dian retailers which integrates real time stock monitoring demand fore-casting and automated decision support."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-4c01a37b8612",
+    "quote": "Future research should assess forecasting methods using both predictive accuracy and operational outcomes, including inventory costs, stock-outs and service levels."
+   },
+   {
+    "paper_id": "PAP-ea551185bc7e",
+    "quote": "Inventory management remains a challenge for many small and medium-sized businesses that lack the expertise to deploy advanced optimization methods."
+   },
+   {
+    "paper_id": "PAP-2508b42aa197",
+    "quote": "To address these limitations, we introduce WHU-STree, a cross-city, richly annotated, and multi-modal urban street tree dataset."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'inventory management small low-cost'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "inventory management small low-cost",
+   "openalex_matches": 608,
+   "repositories": {
+    "count": 1,
+    "query": "inventory management small low-cost",
+    "examples": [
+     {
+      "name": "Venugopal1999/inventary_management",
+      "url": "https://github.com/Venugopal1999/inventary_management",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 49,
+    "query": "inventory AND management AND small",
+    "examples": [
+     {
+      "name": "Smart Inventory Monitoring System for MSMEs Using IoT and Real-Time Notification",
+      "url": "https://zenodo.org/records/21907151"
+     },
+     {
+      "name": "Fault Detection and Inventory Management in Manufacturing with Plastic Bricks: A Dataset",
+      "url": "https://zenodo.org/records/10394284"
+     },
+     {
+      "name": "Alaska Heritage Resources Survey",
+      "url": "https://zenodo.org/records/23508219"
+     },
+     {
+      "name": "Supply Chain Transaction and Inventory Tabulation Dataset for Predictive Analytics in Small and Medium Enterprises",
+      "url": "https://zenodo.org/records/23566427"
+     },
+     {
+      "name": "Logistics Management Practices and Performance of Pharmaceutical Manufacturing Firms in Nairobi City County, Kenya",
+      "url": "https://zenodo.org/records/14084096"
+     }
+    ]
+   },
+   "checked_at": "2026-12-07T05:38:54Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-385a8fafb9ab",
+   "PAP-2ea08078f282",
+   "PAP-914db6ebebde",
+   "PAP-5dba3a52827d",
+   "PAP-e135d7d286a8",
+   "PAP-02a1608677f9"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-1c68dc305ad1",
+  "topic_id": "air-quality",
+  "aspect_id": "indic",
+  "domain": "Edge AI/IoT",
+  "title": "Neighbourhood air-quality sensing: limited attention to Indian languages and Indian context",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-954bc24037a8",
+    "title": "Calibration of Low-Cost Air Quality Sensors Using Machine Learning Models",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-0b427dcb1e77",
+    "title": "Low-Cost Sensor Calibration for Indoor Air Quality Monitoring: A Dataset, Evaluation Scenarios, and a Lightweight Model",
+    "statement": "To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations."
+   },
+   {
+    "paper_id": "PAP-efaecfa4ef7f",
+    "title": "Edge-Deployable Machine Learning Calibration for Low-Cost Air Quality Sensors with Transfer Learning",
+    "statement": "This paper presents a complete end-to-end machine learning (ML) calibration framework designed for edge deployment on resource-constrained microcontrollers."
+   },
+   {
+    "paper_id": "PAP-c357409589e5",
+    "title": "A temporal deep learning framework for calibration of low-cost air quality sensors",
+    "statement": "This work presents a deep learning framework for calibrating LCS measurements of PM$_{2.5}$, PM$_{10}$, and NO$_2$ using a Long Short-Term Memory (LSTM) network, trained on co-located reference data from the OxAria network in Oxford, UK."
+   },
+   {
+    "paper_id": "PAP-f3e81693e12c",
+    "title": "Machine Learning Calibration of Low-Cost Air Quality Gas Sensors",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-f2a07371792c",
+    "title": "Design and Development of Low-Cost Datalogger for Indoor and Outdoor Air Quality Monitoring",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-0b427dcb1e77",
+    "quote": "To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'low-cost air quality india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "low-cost air quality india",
+   "openalex_matches": 498,
+   "repositories": {
+    "count": 2,
+    "query": "low-cost air quality india",
+    "examples": [
+     {
+      "name": "spcl20/ELECTRIC-ACTUATED-VALVE-MANUFACTURER-IN-INDIA.",
+      "url": "https://github.com/spcl20/ELECTRIC-ACTUATED-VALVE-MANUFACTURER-IN-INDIA.",
+      "stars": 0
+     },
+     {
+      "name": "sujanaservice/Whirlpool-Airconditioner-Service-center-in-Khardanda-Mumbai",
+      "url": "https://github.com/sujanaservice/Whirlpool-Airconditioner-Service-center-in-Khardanda-Mumbai",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 165,
+    "query": "low-cost AND air AND quality",
+    "examples": [
+     {
+      "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
+      "url": "https://zenodo.org/records/3691933"
+     },
+     {
+      "name": "Characterisation and calibration of low-cost PM sensors at high temporal resolution to reference grade performances - dataset",
+      "url": "https://zenodo.org/records/7198378"
+     },
+     {
+      "name": "DiY Sensor Dataset for Air Pollution Monitoring",
+      "url": "https://zenodo.org/records/13887798"
+     },
+     {
+      "name": "iSCAPE Low Cost Sensor Development Data",
+      "url": "https://zenodo.org/records/3570688"
+     },
+     {
+      "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
+      "url": "https://zenodo.org/records/10037781"
+     }
+    ]
+   },
+   "checked_at": "2026-12-07T05:39:01Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-954bc24037a8",
+   "PAP-0b427dcb1e77",
+   "PAP-efaecfa4ef7f",
+   "PAP-c357409589e5",
+   "PAP-f3e81693e12c",
+   "PAP-f2a07371792c"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-8b1daaed2d0b",
+  "topic_id": "air-quality",
+  "aspect_id": "offline",
+  "domain": "Edge AI/IoT",
+  "title": "Neighbourhood air-quality sensing: limited attention to offline or on-device operation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-954bc24037a8",
+    "title": "Calibration of Low-Cost Air Quality Sensors Using Machine Learning Models",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-0b427dcb1e77",
+    "title": "Low-Cost Sensor Calibration for Indoor Air Quality Monitoring: A Dataset, Evaluation Scenarios, and a Lightweight Model",
+    "statement": "To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations."
+   },
+   {
+    "paper_id": "PAP-efaecfa4ef7f",
+    "title": "Edge-Deployable Machine Learning Calibration for Low-Cost Air Quality Sensors with Transfer Learning",
+    "statement": "This paper presents a complete end-to-end machine learning (ML) calibration framework designed for edge deployment on resource-constrained microcontrollers."
+   },
+   {
+    "paper_id": "PAP-c357409589e5",
+    "title": "A temporal deep learning framework for calibration of low-cost air quality sensors",
+    "statement": "This work presents a deep learning framework for calibrating LCS measurements of PM$_{2.5}$, PM$_{10}$, and NO$_2$ using a Long Short-Term Memory (LSTM) network, trained on co-located reference data from the OxAria network in Oxford, UK."
+   },
+   {
+    "paper_id": "PAP-f3e81693e12c",
+    "title": "Machine Learning Calibration of Low-Cost Air Quality Gas Sensors",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-f2a07371792c",
+    "title": "Design and Development of Low-Cost Datalogger for Indoor and Outdoor Air Quality Monitoring",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-0b427dcb1e77",
+    "quote": "To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'low-cost air quality offline'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "low-cost air quality offline",
+   "openalex_matches": 73,
+   "repositories": {
+    "count": 0,
+    "query": "low-cost air quality offline",
+    "examples": []
+   },
+   "datasets": {
+    "count": 165,
+    "query": "low-cost AND air AND quality",
+    "examples": [
+     {
+      "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
+      "url": "https://zenodo.org/records/3691933"
+     },
+     {
+      "name": "Characterisation and calibration of low-cost PM sensors at high temporal resolution to reference grade performances - dataset",
+      "url": "https://zenodo.org/records/7198378"
+     },
+     {
+      "name": "DiY Sensor Dataset for Air Pollution Monitoring",
+      "url": "https://zenodo.org/records/13887798"
+     },
+     {
+      "name": "iSCAPE Low Cost Sensor Development Data",
+      "url": "https://zenodo.org/records/3570688"
+     },
+     {
+      "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
+      "url": "https://zenodo.org/records/10037781"
+     }
+    ]
+   },
+   "checked_at": "2026-12-07T05:39:07Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-954bc24037a8",
+   "PAP-0b427dcb1e77",
+   "PAP-efaecfa4ef7f",
+   "PAP-c357409589e5",
+   "PAP-f3e81693e12c",
+   "PAP-f2a07371792c"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-0aa037ce8d29",
+  "topic_id": "grievance",
+  "aspect_id": "explain",
+  "domain": "NLP",
+  "title": "Routing civic complaints to the right office: limited attention to explanations and uncertainty shown to users",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-661630b569cf",
+    "title": "Mobile AI Chatbots for Citizen Grievance Redressal in Public Service Delivery : A Systematic Literature Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-dd7f40efb491",
+    "title": "Fine-Tuning of a LLM for Public Complaint Classification and Routing for Resolution",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-663b52fd6dbc",
+    "title": "AI-Driven Smart City Grievance Management and Automated Complaint Escalation System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-583cf049531c",
+    "title": "NLP-Enhanced Intelligent Complaint Management System for Municipal Services",
+    "statement": "This paper presents an NLP-Enhanced Intelligent Complaint Management System for Municipal Services that leverages Natural Language Processing (NLP) and machine learning techniques to automate the classification, prioritization, and routing of citizen complaints."
+   },
+   {
+    "paper_id": "PAP-bcaa9f0e0cdc",
+    "title": "Grievassist: AI-Powered Public Grievance Redressal System",
+    "statement": "This paper proposes GrievAssist, an Artificial Intelligence (AI) driven framework designed to automate grievance handling using Natural Language Processing (NLP) and machine learning techniques."
+   },
+   {
+    "paper_id": "PAP-b3d9124c184d",
+    "title": "CivicSense: AI-Based Citizen Complaint Analyzer",
+    "statement": "This paper will solve these problems by proposing CivicSense, an AIbased platform that applies Generative AI and sophisticated Natural Language Processing (NLP) to identify, rank, and summarize massive amounts of citizen complaints automatically."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'citizen complaint classification explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "citizen complaint classification explainable",
+   "openalex_matches": 27,
+   "repositories": {
+    "count": 2,
+    "query": "citizen complaint classification explainable",
+    "examples": [
+     {
+      "name": "rishitachappa0722/CitizenNet-AI-Framework",
+      "url": "https://github.com/rishitachappa0722/CitizenNet-AI-Framework",
+      "stars": 0
+     },
+     {
+      "name": "Anshuman042005/smart-city-grievance-router",
+      "url": "https://github.com/Anshuman042005/smart-city-grievance-router",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 0,
+    "query": "citizen AND complaint AND classification",
+    "examples": []
+   },
+   "checked_at": "2026-12-07T05:39:14Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-661630b569cf",
+   "PAP-dd7f40efb491",
+   "PAP-663b52fd6dbc",
+   "PAP-583cf049531c",
+   "PAP-bcaa9f0e0cdc",
+   "PAP-b3d9124c184d"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-c723b8f2fe58",
+  "topic_id": "grievance",
+  "aspect_id": "offline",
+  "domain": "NLP",
+  "title": "Routing civic complaints to the right office: limited attention to offline or on-device operation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-661630b569cf",
+    "title": "Mobile AI Chatbots for Citizen Grievance Redressal in Public Service Delivery : A Systematic Literature Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-dd7f40efb491",
+    "title": "Fine-Tuning of a LLM for Public Complaint Classification and Routing for Resolution",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-663b52fd6dbc",
+    "title": "AI-Driven Smart City Grievance Management and Automated Complaint Escalation System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-583cf049531c",
+    "title": "NLP-Enhanced Intelligent Complaint Management System for Municipal Services",
+    "statement": "This paper presents an NLP-Enhanced Intelligent Complaint Management System for Municipal Services that leverages Natural Language Processing (NLP) and machine learning techniques to automate the classification, prioritization, and routing of citizen complaints."
+   },
+   {
+    "paper_id": "PAP-bcaa9f0e0cdc",
+    "title": "Grievassist: AI-Powered Public Grievance Redressal System",
+    "statement": "This paper proposes GrievAssist, an Artificial Intelligence (AI) driven framework designed to automate grievance handling using Natural Language Processing (NLP) and machine learning techniques."
+   },
+   {
+    "paper_id": "PAP-b3d9124c184d",
+    "title": "CivicSense: AI-Based Citizen Complaint Analyzer",
+    "statement": "This paper will solve these problems by proposing CivicSense, an AIbased platform that applies Generative AI and sophisticated Natural Language Processing (NLP) to identify, rank, and summarize massive amounts of citizen complaints automatically."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'citizen complaint classification offline'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "citizen complaint classification offline",
+   "openalex_matches": 2,
+   "repositories": {
+    "count": 0,
+    "query": "citizen complaint classification offline",
+    "examples": []
+   },
+   "datasets": {
+    "count": 0,
+    "query": "citizen AND complaint AND classification",
+    "examples": []
+   },
+   "checked_at": "2026-12-07T05:39:21Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-661630b569cf",
+   "PAP-dd7f40efb491",
+   "PAP-663b52fd6dbc",
+   "PAP-583cf049531c",
+   "PAP-bcaa9f0e0cdc",
+   "PAP-b3d9124c184d"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-5ca67c882c3b",
+  "topic_id": "road-damage",
+  "aspect_id": "explain",
+  "domain": "Computer Vision",
+  "title": "Road damage mapping from phones: limited attention to explanations and uncertainty shown to users",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-74c89434ec4e",
+    "title": "A Comparative Evaluation of YOLO Architectures for Pothole Detection Using Multi-National Road Damage Datasets",
+    "statement": "This paper presents a comparative evaluation of deep learning-based pothole detection using multiple YOLO object detection architectures."
+   },
+   {
+    "paper_id": "PAP-170f9f9dd1cd",
+    "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-b2930e1eff24",
+    "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
+    "statement": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement."
+   },
+   {
+    "paper_id": "PAP-bc5db9503d26",
+    "title": "Multi-class Road-Surface Condition Dataset for Automated Pothole and Road-Damage Classification",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-1e395b68d5a2",
+    "title": "Real-Time Road Pothole Detection System Using YOLOv8 to Detect Road Anomalies",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-8e9fe9bfd35d",
+    "title": "SMARTVISION - Road Pothole Detection",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-97d98a47eb80",
+    "quote": "However, existing smartphone-based detection methods have limitations."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'road damage pothole explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "road damage pothole explainable",
+   "openalex_matches": 25,
+   "repositories": {
+    "count": 7,
+    "query": "road damage pothole explainable",
+    "examples": [
+     {
+      "name": "CR2509/Explainable-Potholes-Analyzer-Rule-Based-Road-Surface-Damage-Assessment",
+      "url": "https://github.com/CR2509/Explainable-Potholes-Analyzer-Rule-Based-Road-Surface-Damage-Assessment",
+      "stars": 0
+     },
+     {
+      "name": "shahriar-tamjid/road-damage-xai",
+      "url": "https://github.com/shahriar-tamjid/road-damage-xai",
+      "stars": 0
+     },
+     {
+      "name": "Kani170207/ROAD-DAMAGE-DETECTION-AI",
+      "url": "https://github.com/Kani170207/ROAD-DAMAGE-DETECTION-AI",
+      "stars": 1
+     },
+     {
+      "name": "Kutta-26/infravision-ai-road-damage-detection",
+      "url": "https://github.com/Kutta-26/infravision-ai-road-damage-detection",
+      "stars": 0
+     },
+     {
+      "name": "siganithin/RoadSense-AI",
+      "url": "https://github.com/siganithin/RoadSense-AI",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 17,
+    "query": "road AND damage AND pothole",
+    "examples": [
+     {
+      "name": "NYC Pothole Claims — Roadway-Defect Claims Filed by Year, Borough and Month, and FY2023 Payouts (FY2016–FY2023)",
+      "url": "https://zenodo.org/records/23275540"
+     },
+     {
+      "name": "Urban Community Issues Object Detection Dataset",
+      "url": "https://zenodo.org/records/18871460"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #34",
+      "url": "https://zenodo.org/records/23478555"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #75",
+      "url": "https://zenodo.org/records/23667464"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #74",
+      "url": "https://zenodo.org/records/23667114"
+     }
+    ]
+   },
+   "checked_at": "2026-12-07T05:39:28Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-74c89434ec4e",
+   "PAP-170f9f9dd1cd",
+   "PAP-b2930e1eff24",
+   "PAP-bc5db9503d26",
+   "PAP-1e395b68d5a2",
+   "PAP-8e9fe9bfd35d"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
+  "id": "GAP-e5e3aac9a7b7",
+  "topic_id": "road-damage",
+  "aspect_id": "privacy",
+  "domain": "Computer Vision",
+  "title": "Road damage mapping from phones: limited attention to privacy protection",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-74c89434ec4e",
+    "title": "A Comparative Evaluation of YOLO Architectures for Pothole Detection Using Multi-National Road Damage Datasets",
+    "statement": "This paper presents a comparative evaluation of deep learning-based pothole detection using multiple YOLO object detection architectures."
+   },
+   {
+    "paper_id": "PAP-170f9f9dd1cd",
+    "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-b2930e1eff24",
+    "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
+    "statement": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement."
+   },
+   {
+    "paper_id": "PAP-bc5db9503d26",
+    "title": "Multi-class Road-Surface Condition Dataset for Automated Pothole and Road-Damage Classification",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-1e395b68d5a2",
+    "title": "Real-Time Road Pothole Detection System Using YOLOv8 to Detect Road Anomalies",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-8e9fe9bfd35d",
+    "title": "SMARTVISION - Road Pothole Detection",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-97d98a47eb80",
+    "quote": "However, existing smartphone-based detection methods have limitations."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'road damage pothole privacy'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "road damage pothole privacy",
+   "openalex_matches": 17,
+   "repositories": {
+    "count": 0,
+    "query": "road damage pothole privacy",
+    "examples": []
+   },
+   "datasets": {
+    "count": 17,
+    "query": "road AND damage AND pothole",
+    "examples": [
+     {
+      "name": "NYC Pothole Claims — Roadway-Defect Claims Filed by Year, Borough and Month, and FY2023 Payouts (FY2016–FY2023)",
+      "url": "https://zenodo.org/records/23275540"
+     },
+     {
+      "name": "Urban Community Issues Object Detection Dataset",
+      "url": "https://zenodo.org/records/18871460"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #34",
+      "url": "https://zenodo.org/records/23478555"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #75",
+      "url": "https://zenodo.org/records/23667464"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #74",
+      "url": "https://zenodo.org/records/23667114"
+     }
+    ]
+   },
+   "checked_at": "2026-12-07T05:39:35Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-74c89434ec4e",
+   "PAP-170f9f9dd1cd",
+   "PAP-b2930e1eff24",
+   "PAP-bc5db9503d26",
+   "PAP-1e395b68d5a2",
+   "PAP-8e9fe9bfd35d"
+  ],
+  "first_seen": "2026-12-07",
+  "last_assessed": "2026-12-07"
+ },
+ {
   "id": "GAP-de56a5a513fc",
   "topic_id": "sign-access",
   "aspect_id": "lowcost",
@@ -371,47 +1251,58 @@
   "domain": "UI/UX and HCI",
   "title": "Usable public-service web forms: limited attention to explanations and uncertainty shown to users",
   "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-775cf563fc4f",
+    "title": "SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
+    "statement": "This study aimed to analyze the implementation of SIDeKaNG as a government communication platform in supporting digital village development and enhancing community digital literacy."
+   },
    {
     "paper_id": "PAP-0c56686817ae",
     "title": "Examining the digital divide for persons with aphasia: an evaluation of the accessibility of Australian health and government websites",
     "statement": "This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability)."
    },
    {
+    "paper_id": "PAP-4670f85388a8",
+    "title": "Consistency of Browser-Based Accessibility Evaluation Tools: An Empirical Study Across EU Healthcare Websites Using a Weighted Accessibility Metric",
+    "statement": "This study compares three browser-based automated accessibility evaluation tools, WAVE, Accessibility Insights for Web, and QualWeb, applied to the homepages of 20 healthcare-related websites from five European Union countries."
+   },
+   {
+    "paper_id": "PAP-817bf575bf63",
+    "title": "Accessibility Declarations vs. Automated Audit Results: A Cross-Country Study of Government Websites in Six EU Member States",
+    "statement": "This study examines the declaration–audit gap between self-declared and measured accessibility for 24 government websites across six EU member states: Poland, Germany, Sweden, Finland, Romania, and Italy."
+   },
+   {
+    "paper_id": "PAP-39930d74a8ea",
+    "title": "Twenty Years Later: Measuring the Accessibility of the U.S. State Government Websites",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-3a3c8cd37b67",
     "title": "Characterizing Agentic Flooding of Government Services",
     "statement": "We develop a risk matrix to analyze a service's exposure, and suggest that near-term risk is highest for financially attractive, but complex services."
-   },
-   {
-    "paper_id": "PAP-72fda4ef2c32",
-    "title": "INFORMATION LITERACY, DIGITAL LITERACY, AND BEHAVIOURAL INTENTION: STUDY OF DIGITAL TECHNOLOGY ADOPTION BY CIVIL SERVANTS IN GOVERNMENT WORKPLACES",
-    "statement": "The low level of digital technology adoption by local governments to support public services and performance prompted this study."
-   },
-   {
-    "paper_id": "PAP-4a190efaf767",
-    "title": "Accessible for all? A longitudinal evaluation of the digital accessibility of all Australian university websites",
-    "statement": "This study addresses these gaps by conducting a two-phase accessibility evaluation (2022–2024) of 42 Australian university websites, employing a multi-method approach integrating automated tools and manual auditing."
-   },
-   {
-    "paper_id": "PAP-c1794bb192ab",
-    "title": "Evaluating the Readability, Accessibility, and Quality of Online Health Information on Opioid Use Disorder: A Comparative Analysis of Government and Non-Government Websites",
-    "statement": "This study aims to evaluate and compare the readability, accessibility, and quality of OUD-related information on government and non-government websites to identify areas for improvement."
-   },
-   {
-    "paper_id": "PAP-0f013a0ec8a6",
-    "title": "Beyond Checklist Compliance: A Tale of the Accessibility-Usability Dilemma across Government and Non-Government Web Systems in Bangladesh",
-    "statement": ""
    }
   ],
   "documented_limitations": [
    {
-    "paper_id": "PAP-4a190efaf767",
-    "quote": "Additionally, we examine reasons behind the persistence of specific accessibility barriers and highlight the limitations of solely automated evaluations, illustrating why a hybrid evaluation approach is essential."
+    "paper_id": "PAP-775cf563fc4f",
+    "quote": "However, the Integrated Village and Subdistrict Information System (SIDeKaNG), developed by the Central Lombok Regency Government to support digital village development, has not been optimally utilized due to disparities in village government officials' technological competencies, infrequent content updates, and uneven levels of digital literacy among community members."
+   },
+   {
+    "paper_id": "PAP-4670f85388a8",
+    "quote": "However, these tools use different underlying engines and rule sets, and it remains unclear whether they produce consistent results when applied to the same websites."
+   },
+   {
+    "paper_id": "PAP-817bf575bf63",
+    "quote": "However, it remains unclear whether self-declared statements reflect actual accessibility levels."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -419,10 +1310,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government explainable",
-   "openalex_matches": 861,
+   "openalex_matches": 862,
    "repositories": {
     "count": 2,
     "query": "accessibility evaluation government explainable",
@@ -465,19 +1356,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-05T06:48:29Z"
+   "checked_at": "2026-12-07T05:39:42Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-775cf563fc4f",
    "PAP-0c56686817ae",
-   "PAP-3a3c8cd37b67",
-   "PAP-72fda4ef2c32",
-   "PAP-4a190efaf767",
-   "PAP-c1794bb192ab",
-   "PAP-0f013a0ec8a6"
+   "PAP-4670f85388a8",
+   "PAP-817bf575bf63",
+   "PAP-39930d74a8ea",
+   "PAP-3a3c8cd37b67"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-05"
+  "last_assessed": "2026-12-07"
  },
  {
   "id": "GAP-d7b6844e5a34",
@@ -486,47 +1377,58 @@
   "domain": "UI/UX and HCI",
   "title": "Usable public-service web forms: limited attention to real-world field evaluation",
   "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-775cf563fc4f",
+    "title": "SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
+    "statement": "This study aimed to analyze the implementation of SIDeKaNG as a government communication platform in supporting digital village development and enhancing community digital literacy."
+   },
    {
     "paper_id": "PAP-0c56686817ae",
     "title": "Examining the digital divide for persons with aphasia: an evaluation of the accessibility of Australian health and government websites",
     "statement": "This study aimed to investigate whether high-use Australian health and government websites meet: (1) minimum (WCAG 2.2 Level AA) and comprehensive (WCAG 2.2 Level AAA) web accessibility standards, and (2) Novel Level of Success Criteria for persons with aphasia (communication disability)."
    },
    {
+    "paper_id": "PAP-4670f85388a8",
+    "title": "Consistency of Browser-Based Accessibility Evaluation Tools: An Empirical Study Across EU Healthcare Websites Using a Weighted Accessibility Metric",
+    "statement": "This study compares three browser-based automated accessibility evaluation tools, WAVE, Accessibility Insights for Web, and QualWeb, applied to the homepages of 20 healthcare-related websites from five European Union countries."
+   },
+   {
+    "paper_id": "PAP-817bf575bf63",
+    "title": "Accessibility Declarations vs. Automated Audit Results: A Cross-Country Study of Government Websites in Six EU Member States",
+    "statement": "This study examines the declaration–audit gap between self-declared and measured accessibility for 24 government websites across six EU member states: Poland, Germany, Sweden, Finland, Romania, and Italy."
+   },
+   {
+    "paper_id": "PAP-39930d74a8ea",
+    "title": "Twenty Years Later: Measuring the Accessibility of the U.S. State Government Websites",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-3a3c8cd37b67",
     "title": "Characterizing Agentic Flooding of Government Services",
     "statement": "We develop a risk matrix to analyze a service's exposure, and suggest that near-term risk is highest for financially attractive, but complex services."
-   },
-   {
-    "paper_id": "PAP-72fda4ef2c32",
-    "title": "INFORMATION LITERACY, DIGITAL LITERACY, AND BEHAVIOURAL INTENTION: STUDY OF DIGITAL TECHNOLOGY ADOPTION BY CIVIL SERVANTS IN GOVERNMENT WORKPLACES",
-    "statement": "The low level of digital technology adoption by local governments to support public services and performance prompted this study."
-   },
-   {
-    "paper_id": "PAP-4a190efaf767",
-    "title": "Accessible for all? A longitudinal evaluation of the digital accessibility of all Australian university websites",
-    "statement": "This study addresses these gaps by conducting a two-phase accessibility evaluation (2022–2024) of 42 Australian university websites, employing a multi-method approach integrating automated tools and manual auditing."
-   },
-   {
-    "paper_id": "PAP-c1794bb192ab",
-    "title": "Evaluating the Readability, Accessibility, and Quality of Online Health Information on Opioid Use Disorder: A Comparative Analysis of Government and Non-Government Websites",
-    "statement": "This study aims to evaluate and compare the readability, accessibility, and quality of OUD-related information on government and non-government websites to identify areas for improvement."
-   },
-   {
-    "paper_id": "PAP-0f013a0ec8a6",
-    "title": "Beyond Checklist Compliance: A Tale of the Accessibility-Usability Dilemma across Government and Non-Government Web Systems in Bangladesh",
-    "statement": ""
    }
   ],
   "documented_limitations": [
    {
-    "paper_id": "PAP-4a190efaf767",
-    "quote": "Additionally, we examine reasons behind the persistence of specific accessibility barriers and highlight the limitations of solely automated evaluations, illustrating why a hybrid evaluation approach is essential."
+    "paper_id": "PAP-775cf563fc4f",
+    "quote": "However, the Integrated Village and Subdistrict Information System (SIDeKaNG), developed by the Central Lombok Regency Government to support digital village development, has not been optimally utilized due to disparities in village government officials' technological competencies, infrequent content updates, and uneven levels of digital literacy among community members."
+   },
+   {
+    "paper_id": "PAP-4670f85388a8",
+    "quote": "However, these tools use different underlying engines and rule sets, and it remains unclear whether they produce consistent results when applied to the same websites."
+   },
+   {
+    "paper_id": "PAP-817bf575bf63",
+    "quote": "However, it remains unclear whether self-declared statements reflect actual accessibility levels."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -534,7 +1436,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government field study",
    "openalex_matches": 1458,
@@ -569,19 +1471,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-05T06:48:36Z"
+   "checked_at": "2026-12-07T05:39:48Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-775cf563fc4f",
    "PAP-0c56686817ae",
-   "PAP-3a3c8cd37b67",
-   "PAP-72fda4ef2c32",
-   "PAP-4a190efaf767",
-   "PAP-c1794bb192ab",
-   "PAP-0f013a0ec8a6"
+   "PAP-4670f85388a8",
+   "PAP-817bf575bf63",
+   "PAP-39930d74a8ea",
+   "PAP-3a3c8cd37b67"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-05"
+  "last_assessed": "2026-12-07"
  },
  {
   "id": "GAP-cbe255206f65",

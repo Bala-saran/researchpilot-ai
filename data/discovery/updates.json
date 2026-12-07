@@ -1,0 +1,522 @@
+[
+ {
+  "id": "UPD-c301f65d263d",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: Boundary-Refined DeepLabV3+ for Crop Disease Detection in Greenhouse Vegetable Images",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-007a88e9a2ae",
+   "title": "Boundary-Refined DeepLabV3+ for Crop Disease Detection in Greenhouse Vegetable Images",
+   "url": "https://doi.org/10.64972/dea.2026.v5i2.2997d:87-100",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-891ca6a7de46",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: AI-Powered Crop Disease Detection And Smart Recommendation Systems: A Review Of Deep Learning, Mobile Deployment And Decision Support For Farmers",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-5df70982cf11",
+   "title": "AI-Powered Crop Disease Detection And Smart Recommendation Systems: A Review Of Deep Learning, Mobile Deployment And Decision Support For Farmers",
+   "url": "https://doi.org/10.5281/zenodo.24220234",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-5a18524bb8ca",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: Crop Disease Detection Using Deep Learning and Transfer Learning Techniques",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-01b337d2e078",
+   "title": "Crop Disease Detection Using Deep Learning and Transfer Learning Techniques",
+   "url": "https://doi.org/10.36948/ijfmr.2025.v07i06.63503",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-4aff6a79bb61",
+  "idea_id": "IDEA-indic-learning",
+  "kind": "reference",
+  "text": "New related paper: Effectiveness of Enhanced Reading Comprehension Through Active Reading Strategy (ERCARS) for Reading Comprehension among Grade 10 Students",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (indic-learning).",
+  "quote": "",
+  "source": {
+   "id": "PAP-233f84566655",
+   "title": "Effectiveness of Enhanced Reading Comprehension Through Active Reading Strategy (ERCARS) for Reading Comprehension among Grade 10 Students",
+   "url": "https://doi.org/10.65339/ijggsd.v1.i1.122",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-b01e466bbb99",
+  "idea_id": "IDEA-indic-learning",
+  "kind": "reference",
+  "text": "New related paper: LEXIC: Lightweight On-Device Decoding of Reading Comprehension from Eye Movements",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (indic-learning).",
+  "quote": "",
+  "source": {
+   "id": "PAP-15c8006b878c",
+   "title": "LEXIC: Lightweight On-Device Decoding of Reading Comprehension from Eye Movements",
+   "url": "https://arxiv.org/abs/2607.08152",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-3ffc7dc6d31d",
+  "idea_id": "IDEA-indic-learning",
+  "kind": "reference",
+  "text": "New related paper: From Binary Groundedness to Support Relations: Towards a Reader-Centred Taxonomy for Comprehension of AI Output",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (indic-learning).",
+  "quote": "",
+  "source": {
+   "id": "PAP-1c689ce20ed7",
+   "title": "From Binary Groundedness to Support Relations: Towards a Reader-Centred Taxonomy for Comprehension of AI Output",
+   "url": "https://arxiv.org/abs/2604.08082",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-3d557b1f184b",
+  "idea_id": "IDEA-sign-access",
+  "kind": "reference",
+  "text": "New related paper: Bridging Communication Gaps: A CNN-RNN Powered System for Real-Time Indian Sign Language Recognition and Full Sentence Translation",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "PAP-5f0f052da549",
+   "title": "Bridging Communication Gaps: A CNN-RNN Powered System for Real-Time Indian Sign Language Recognition and Full Sentence Translation",
+   "url": "https://doi.org/10.47392/irjaeh.2026.0005",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-d94d64b26731",
+  "idea_id": "IDEA-sign-access",
+  "kind": "reference",
+  "text": "New related paper: Bridging Vision and Language: A Review of Context-Aware Indian Sign Language Recognition and Regional Language Integration",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "PAP-a7b71acad0bc",
+   "title": "Bridging Vision and Language: A Review of Context-Aware Indian Sign Language Recognition and Regional Language Integration",
+   "url": "https://doi.org/10.1051/itmconf/20268503005",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-ea81f1f90959",
+  "idea_id": "IDEA-sign-access",
+  "kind": "reference",
+  "text": "New related paper: Indian Sign Language Recognition System",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "PAP-113dbb735349",
+   "title": "Indian Sign Language Recognition System",
+   "url": "https://doi.org/10.64388/irev9i6-1712873",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-c3c05292413a",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: Comparative Analysis of Text Classification Techniques for Phishing and Smishing Detection Using Term Frequency–Inverse Document Frequency and Gemini Sentence Embeddings",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-5d90c94c6d80",
+   "title": "Comparative Analysis of Text Classification Techniques for Phishing and Smishing Detection Using Term Frequency–Inverse Document Frequency and Gemini Sentence Embeddings",
+   "url": "https://doi.org/10.5772/acrt.20250154",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-b1a83496f8c7",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-2661196f46de",
+   "title": "Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
+   "url": "https://doi.org/10.1922/comdem.v3i6s.18892",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-da9b875cd4e5",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-39f05e9417cd",
+   "title": "Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing",
+   "url": "https://arxiv.org/abs/2603.03270",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7b3a4549d54f",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-d023db2938d4",
+   "title": "CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection",
+   "url": "https://arxiv.org/abs/2611.07853",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-c7d85541f34b",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: Computing Headway Bounds under Worst-Case Bunching in Fixed-Line Transit Systems",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-22932ebd5509",
+   "title": "Computing Headway Bounds under Worst-Case Bunching in Fixed-Line Transit Systems",
+   "url": "https://arxiv.org/abs/2606.12855",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-e756d8c710bf",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: rt2gtfs: A scalable framework for correcting public transport timetables using real-time data for accessibility analysis",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-2fcabf4d0756",
+   "title": "rt2gtfs: A scalable framework for correcting public transport timetables using real-time data for accessibility analysis",
+   "url": "https://arxiv.org/abs/2603.11477",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-235c4994659a",
+  "idea_id": "IDEA-air-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Hardware-Rooted Protected Execution-Finality Using Scoped Non-Bearer Capabilities and Fail-Closed Finality Sinks",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-f4ba6446ac62",
+   "title": "Hardware-Rooted Protected Execution-Finality Using Scoped Non-Bearer Capabilities and Fail-Closed Finality Sinks",
+   "url": "https://zenodo.org/records/22888529",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-9312eb7918c2",
+  "idea_id": "IDEA-air-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): IMMORTAL TEK: The Sovereign Node — Bio-Sovereign Infrastructure & The Post-Silicon Paradigm (2025–2028)",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-a011dbf4916b",
+   "title": "IMMORTAL TEK: The Sovereign Node — Bio-Sovereign Infrastructure & The Post-Silicon Paradigm (2025–2028)",
+   "url": "https://zenodo.org/records/17625734",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-31c87de25fdd",
+  "idea_id": "IDEA-air-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Stadestér 1.0 - A Global Database of 41000+ Cities From 3000BC to the Present",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-45b679e2f843",
+   "title": "Stadestér 1.0 - A Global Database of 41000+ Cities From 3000BC to the Present",
+   "url": "https://zenodo.org/records/17180328",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-f27a5de6b303",
+  "idea_id": "IDEA-road-damage",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): BR-AsPavDam - Brazilian Asphalt Pavement Damage Dataset",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (road-damage).",
+  "quote": "",
+  "source": {
+   "id": "EV-dec0e39ddb7b",
+   "title": "BR-AsPavDam - Brazilian Asphalt Pavement Damage Dataset",
+   "url": "https://zenodo.org/records/16291115",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-a50738d2d2f6",
+  "idea_id": "IDEA-web-a11y",
+  "kind": "reference",
+  "text": "New related paper: SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-a11y).",
+  "quote": "",
+  "source": {
+   "id": "PAP-775cf563fc4f",
+   "title": "SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
+   "url": "https://doi.org/10.46799/adv.v4i11.777",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-2661f822f24c",
+  "idea_id": "IDEA-web-a11y",
+  "kind": "reference",
+  "text": "New related paper: Oru Koottu: A Survey on Floating UI-Based Digital Assistants for Elderly and Low-Literacy Users",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-a11y).",
+  "quote": "",
+  "source": {
+   "id": "PAP-775c2c0b16c2",
+   "title": "Oru Koottu: A Survey on Floating UI-Based Digital Assistants for Elderly and Low-Literacy Users",
+   "url": "https://doi.org/10.55041/ijcope.v2i5.309",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7acb2c69b9a3",
+  "idea_id": "IDEA-web-a11y",
+  "kind": "reference",
+  "text": "New related paper: Accessibility Analysis of e-Government Websites in Tanzania using Web Content Accessibility Guidelines 2.2",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-a11y).",
+  "quote": "",
+  "source": {
+   "id": "PAP-3b71943ecd1b",
+   "title": "Accessibility Analysis of e-Government Websites in Tanzania using Web Content Accessibility Guidelines 2.2",
+   "url": "https://doi.org/10.61538/huria.v32i1.1737",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-8ca4c8588ee1",
+  "idea_id": "IDEA-cloud-cost",
+  "kind": "reference",
+  "text": "New related paper: Stable Token-level Scheduling for Serverless LLM Inference",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cloud-cost).",
+  "quote": "",
+  "source": {
+   "id": "PAP-905ae84012b6",
+   "title": "Stable Token-level Scheduling for Serverless LLM Inference",
+   "url": "https://arxiv.org/abs/2610.17689",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-80f51b38cc56",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "reference",
+  "text": "New related paper: A, The To What Extent has the Local Government Optimized Open Government Data through the “Satu Data” Platform in Pekanbaru City?",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-c32568ee944e",
+   "title": "A, The To What Extent has the Local Government Optimized Open Government Data through the “Satu Data” Platform in Pekanbaru City?",
+   "url": "https://doi.org/10.33701/jipsk.v11i1.6001",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-025cfc5a7a8e",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "reference",
+  "text": "New related paper: Air Quality Assessment and AQI Prediction Using Machine Learning: A Comparative Study of Major Indian Cities",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-aa3da3e7c4f5",
+   "title": "Air Quality Assessment and AQI Prediction Using Machine Learning: A Comparative Study of Major Indian Cities",
+   "url": "https://www.semanticscholar.org/paper/18e9d611fd4e6ddeb8fa52b1efef522703267664",
+   "kind": "paper",
+   "origin": "Semantic Scholar"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-ef6fc4735acb",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "reference",
+  "text": "New related paper: A framework for the automated thematic annotation of open government data",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-e9cf0039448e",
+   "title": "A framework for the automated thematic annotation of open government data",
+   "url": "https://doi.org/10.2298/csis251029022a",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-07T05:45:38Z",
+  "date": "2026-12-07",
+  "run_id": "DISC-2026-12-07-4ed99a",
+  "status": "published"
+ }
+]

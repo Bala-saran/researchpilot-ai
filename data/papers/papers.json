@@ -1,5 +1,2066 @@
 [
  {
+  "title": "AI-Driven Demand Forecasting and Inventory Optimization in Saudi Arabia's Frozen Poultry Industry",
+  "authors": [
+   "Mohammed Ashraf Aqbal"
+  ],
+  "publication_date": "2026-11-19",
+  "abstract": "Frozen poultry is a staple protein in Saudi Arabia and a large share of it is imported, so distributors must order months ahead, hold stock in energy-intensive cold stores and respond to sudden swings in demand and supply. Errors in either direction are costly: shortages damage availability, while excess stock ties up freezer capacity and adds to food loss, which one national estimate puts at 29.1% for poultry. This paper reviews how artificial intelligence (AI) can improve demand forecasting and inventory decisions for frozen poultry in the Kingdom. Its evidence base comprises 30 refereed journal studies from 2020 to 2025, identified by systematic integrative review methods and covering machine learning and deep learning forecasting, forecasting for perishable and fresh food, deep reinforcement learning and optimisation for inventory control, broiler supply chain planning, cold storage and halal frozen meat logistics, the effects of animal disease outbreaks on demand and prices, and Saudi food security. The evidence shows that tree-based ensembles, long short-term memory networks and Transformer models usually outperform statistical baselines, that segmentation and explainable methods add accuracy and transparency, and that reinforcement learning can match strong inventory heuristics. Most studies, however, concern fresh products in Europe, North America or Asia, and none models frozen poultry in Saudi Arabia, so the Saudi-specific evidence is thin. The paper proposes a four-layer framework that links data, forecasting, inventory policy and governance, and sets out testable propositions for importers, processors and retailers. No new data were collected, and no models were estimated for this study.",
+  "doi": "10.64388/ire1725446",
+  "url": "https://doi.org/10.64388/ire1725446",
+  "venue": "Iconic Research and Engineering Journals",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-385a8fafb9ab",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper reviews how artificial intelligence (AI) can improve demand forecasting and inventory decisions for frozen poultry in the Kingdom.",
+  "methodology": [
+   "transformer",
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:30Z"
+  }
+ },
+ {
+  "title": "A Comparative Evaluation of YOLO Architectures for Pothole Detection Using Multi-National Road Damage Datasets",
+  "authors": [
+   "Ephraim Mwangi Kinyua",
+   "Macrey Bwalei",
+   "Alvin Kihia",
+   "Joseph Muguro"
+  ],
+  "publication_date": "2026-11-16",
+  "abstract": "Potholes represent a persistent road safety and infrastructure maintenance challenge, particularly in regions where manual inspection is costly, slow, and geographically limited. This paper presents a comparative evaluation of deep learning-based pothole detection using multiple YOLO object detection architectures. A locally collected Kenyan pothole dataset (Chepalungu) is augmented with pothole-labeled images extracted from the multinational RDD2020 road damage dataset, spanning Japan, India, and the Czech Republic, in order to improve model generalization across varying road surfaces, lighting conditions, and camera viewpoints. Only the pothole annotation class is retained from RDD2020, and the merged dataset is subjected to integrity verification, negative-sample subsampling, and bounding-box statistical analysis prior to training. YOLOv8s is first evaluated at three input resolutions (640, 800, 960 pixels) to establish a suitable operating resolution. Then, the three YOLO architectures (YOLOv8s, YOLO11s, and YOLO26s) are trained and compared against each other at that resolution under identical training conditions. Model performance is assessed using precision, recall, mAP50, mAP50-95, and inference time. Experimental results indicate that increasing input resolution from 640 to 960 pixels improves detection performance, and that YOLO26s achieves the highest detection accuracy among the compared architectures while achieving inference speed comparable to YOLO11s and faster than YOLOv8s. These findings offer practical guidance for selecting YOLO configurations for efficient, resource-constrained pothole detection deployments in low-infrastructure road networks.",
+  "doi": "10.33803/rz2hvp.2",
+  "url": "https://doi.org/10.33803/rz2hvp.2",
+  "venue": "Journal of Applied Science, Engineering and Technology for Development",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-74c89434ec4e",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a comparative evaluation of deep learning-based pothole detection using multiple YOLO object detection architectures.",
+  "methodology": [
+   "object detection",
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:37:09Z"
+  }
+ },
+ {
+  "title": "SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
+  "authors": [
+   "Baiq Sri Handayani",
+   "Didik Sugeng Widiarto",
+   "Nurannafi Farni Syam Maella",
+   "Muhtar Wahyudi"
+  ],
+  "publication_date": "2026-11-16",
+  "abstract": "Digital transformation in government has encouraged the adoption of technology-based communication platforms to expand public access to information and improve public service delivery. However, the Integrated Village and Subdistrict Information System (SIDeKaNG), developed by the Central Lombok Regency Government to support digital village development, has not been optimally utilized due to disparities in village government officials' technological competencies, infrequent content updates, and uneven levels of digital literacy among community members. This study aimed to analyze the implementation of SIDeKaNG as a government communication platform in supporting digital village development and enhancing community digital literacy. The study was grounded in the theoretical premise that digital government platforms can facilitate two-way communication, promote transparency and public participation, improve service accessibility, and strengthen reciprocal relationships between village governments and local communities. A qualitative research approach employing a case study design was adopted. Data were collected through in-depth interviews, observations, document analysis, and a literature review, and were analyzed using the interactive qualitative data analysis model developed by Miles, Huberman, and Saldaña. The findings revealed that SIDeKaNG implementation remained suboptimal, as information updates were inconsistent and content management relied heavily on designated system operators. These challenges highlighted the need to strengthen village government officials' digital competencies, provide continuous technical assistance and institutional support, and conduct systematic community outreach and digital literacy initiatives. Overall, the study emphasized that the effectiveness of SIDeKaNG as a government communication platform depended not only on technological infrastructure but also on institutional capacity, sustainable content management, and active community engagement.",
+  "doi": "10.46799/adv.v4i11.777",
+  "url": "https://doi.org/10.46799/adv.v4i11.777",
+  "venue": "Advances In Social Humanities Research",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-775cf563fc4f",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aimed to analyze the implementation of SIDeKaNG as a government communication platform in supporting digital village development and enhancing community digital literacy.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [
+   "However, the Integrated Village and Subdistrict Information System (SIDeKaNG), developed by the Central Lombok Regency Government to support digital village development, has not been optimally utilized due to disparities in village government officials' technological competencies, infrequent content updates, and uneven levels of digital literacy among community members."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:37:14Z"
+  }
+ },
+ {
+  "title": "From Predict-Then-Optimize to End-to-End: A Systematic Review of AI Architectures in Demand Forecasting–Inventory Management Integration",
+  "authors": [
+   "Yuhao Zhang",
+   "Svetoslav Georgiev",
+   "Yang Cao"
+  ],
+  "publication_date": "2026-11-03",
+  "abstract": "Demand forecasting and inventory management have evolved as parallel bodies of literature, despite their operational interdependence, and the resulting disconnect between prediction and decision has been diagnosed as a standing gap in operational research. Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020) protocol, this review systematically codes 46 studies published between 2010 and 2023 in journals listed by the Australian Business Deans Council, operationalizing an established prediction–inventory integration hierarchy to evaluate how modern artificial intelligence architectures couple prediction with decision-making. We find that predict-then-optimize (PtO) and end-to-end or joint learning (E2E) architectures co-evolve rather than succeed one another. Crucially, integration level is orthogonal to model class: seven of the seventeen E2E studies use no neural network, so decision-focused coupling does not inherently require the opacity of deep learning. Instead, architecture performance is highly contingent on a domain’s data regime and cost structure rather than algorithmic sophistication alone. We provide a contingency framework equipping academic researchers, analytics practitioners, and supply chain managers with actionable architecture-selection guidance, identifying hybrid PtO–E2E designs, which remain absent within this corpus, as the unresolved structural frontier of the predictive AI era.",
+  "doi": "10.3390/systems14111399",
+  "url": "https://doi.org/10.3390/systems14111399",
+  "venue": "Systems",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2ea08078f282",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:29Z"
+  }
+ },
+ {
+  "title": "Calibration of Low-Cost Air Quality Sensors Using Machine Learning Models",
+  "authors": [
+   "Andrey Soares de Castro",
+   "Thiago I. A. Souza",
+   "Jairo I. C. Brito",
+   "Danielo G. Gomes",
+   "Bruno Vieira Bertoncini"
+  ],
+  "publication_date": "2026-10-19",
+  "abstract": "Sensores de baixo custo para monitoramento da qualidade do ar têm se destacado como alternativa acessível às estações de referência, porém apresentam limitações de precisão devido à influência de variáveis ambientais. Este trabalho propõe uma abordagem baseada em aprendizado de máquina para a calibração de sensores de material particulado (PM2.5 e PM10), utilizando dados reais coletados em uma cidade do nordeste do Brasil. Foram avaliados os modelos Ridge Regression, Random Forest, XGBoost e Redes Neurais por meio de validação cruzada com cinco dobras. Os resultados indicam que modelos ensemble, especialmente o XGBoost, apresentam melhor desempenho, com R2 de 0,4480 para PM2.5 e 0,6320 para PM10. A abordagem proposta melhora a confiabilidade dos dados e contribui para o monitoramento ambiental de baixo custo em áreas urbanas.",
+  "doi": "10.5753/eniac.2026.31497",
+  "url": "https://doi.org/10.5753/eniac.2026.31497",
+  "venue": "",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-954bc24037a8",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:40Z"
+  }
+ },
+ {
+  "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
+  "authors": [
+   "Uttkarsh Hiray, Master. Suhas Satdive, Ms. Mansvi Sonje",
+   "Mrs. Pramila S. Gaidhani Ms. Tanmayee Patil"
+  ],
+  "publication_date": "2026-10-12",
+  "abstract": "Potholes and other road-surface defects are persistent transportation-safety and infrastructure-maintenance problems. Conventional inspection methods can be labour-intensive, periodic and expensive, while isolated sensing approaches may detect a road anomaly without providing sufficient visual context, accurate location or timely warning to road users. This literature survey reviews research on automated pothole and road-damage detection using computer vision, deep learning, smartphone sensors, GPS, crowdsensing and integrated real-time systems. The reviewed studies show a progression from vibration-based and sensor-based detection toward image-based object detection and, more recently, systems that combine detection with geographic mapping and driver-oriented warning. The literature also indicates that model accuracy depends on dataset diversity, environmental conditions, camera quality and deployment constraints. Smartphone-based approaches offer low-cost sensing, whereas deep-learning approaches provide stronger visual identification but can require greater computational resources and representative training data. Based on the comparison, a practical gap remains in integrating low-cost automatic detection, location tagging, continuous road-condition mapping and timely hazard warning within one deployable workflow. The survey therefore establishes the research basis for Pothoscape, a proposed road intelligence system intended to detect potholes automatically, warn approaching users and maintain a continuously updated road-condition database for future maintenance support.",
+  "doi": "10.48175/ijarsct-38812",
+  "url": "https://doi.org/10.48175/ijarsct-38812",
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-170f9f9dd1cd",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "object detection",
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:37:00Z"
+  }
+ },
+ {
+  "title": "Low-Cost Sensor Calibration for Indoor Air Quality Monitoring: A Dataset, Evaluation Scenarios, and a Lightweight Model",
+  "authors": [
+   "Jinyong Yun",
+   "Seokho Ahn",
+   "Hyungjin Kim",
+   "Sungbok Shin",
+   "Young-Duk Seo"
+  ],
+  "publication_date": "2026-10-08",
+  "abstract": "Low-cost sensors enable scalable indoor air quality monitoring but require calibration because of nonlinear distortions, noise, and temporal drift. The conventional strict pairwise calibration setting requires a co-located reference sensor at each deployment location and does not account for spatial and temporal heterogeneity. To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations. Using this dataset, we define four evaluation scenarios. The reference-efficient and location-transfer scenarios evaluate spatial generalization, whereas the long-term drift and event-conditioned scenarios assess robustness to gradual and abrupt distribution shifts. Based on these scenarios, we derive design requirements and propose a lightweight temporal model that combines input-window compression with residual temporal and feature fusion. Experiments show strong calibration performance across all four scenarios with low edge-inference cost.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2610.11236",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2610.11236",
+  "id": "PAP-0b427dcb1e77",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations.",
+  "methodology": [],
+  "limitations": [
+   "To address these limitations, we introduce a six-month dataset comprising multivariate indoor air-quality measurements from low-cost and reference sensors with contextual metadata collected at five locations."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "Consistency of Browser-Based Accessibility Evaluation Tools: An Empirical Study Across EU Healthcare Websites Using a Weighted Accessibility Metric",
+  "authors": [
+   "Katarzyna MACIEJEWSKA"
+  ],
+  "publication_date": "2026-09-25",
+  "abstract": "Automated browser-based tools are widely used to evaluate web accessibility compliance with the Web Content Accessibility Guidelines (WCAG). However, these tools use different underlying engines and rule sets, and it remains unclear whether they produce consistent results when applied to the same websites. This study compares three browser-based automated accessibility evaluation tools, WAVE, Accessibility Insights for Web, and QualWeb, applied to the homepages of 20 healthcare-related websites from five European Union countries. The countries were selected to represent a range of accessibility maturity based on the Digital Economy and Society Index (DESI, European Commission, 2024). To enable systematic cross-tool comparison, this study proposes the Weighted Accessibility Concern Index (WACI), a weighted composite metric that aggregates detected errors, contrast failures, and alerts by severity. The absence of a standardised output format across tools was a key finding of this study. It also motivated the development of replicable extraction procedures that enabled the application of a single WACI formula across all three tools. Results indicate moderate but statistically significant rank agreement between tools (Kendall’s τ = 0.343–0.516, all p < 0.05), while substantial differences in absolute WACI scores were observed. Sweden and Finland achieved the lowest mean WACI scores, Romania recorded the highest burden across all tools. Germany showed unexpectedly high scores despite its digital maturity ranking. The study contributes a replicable methodology for browser-based tool comparison in a European regulatory context, following the entry into force of the European Accessibility Act, whose accessibility requirements apply from June 2025.",
+  "doi": "10.5171/2026.4730126",
+  "url": "https://doi.org/10.5171/2026.4730126",
+  "venue": "Communications of International Proceedings",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4670f85388a8",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study compares three browser-based automated accessibility evaluation tools, WAVE, Accessibility Insights for Web, and QualWeb, applied to the homepages of 20 healthcare-related websites from five European Union countries.",
+  "methodology": [],
+  "limitations": [
+   "However, these tools use different underlying engines and rule sets, and it remains unclear whether they produce consistent results when applied to the same websites."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:23Z"
+  }
+ },
+ {
+  "title": "Accessibility Declarations vs. Automated Audit Results: A Cross-Country Study of Government Websites in Six EU Member States",
+  "authors": [
+   "Katarzyna MACIEJEWSKA"
+  ],
+  "publication_date": "2026-09-25",
+  "abstract": "This is the second study in a research series investigating digital accessibility through complementary measurement and governance perspectives. It builds on the Weighted Accessibility Concern Index (WACI) introduced by Maciejewska (2026a) and applies the index to government websites to examine whether self-declared accessibility statements correspond to measured accessibility levels. The Web Accessibility Directive (WAD, 2016/2102) requires EU public sector bodies to publish accessibility statements declaring WCAG 2.1 AA conformance. The European Accessibility Act (EAA), applicable from June 2025, complements this framework by extending comparable obligations to selected private sector services. However, it remains unclear whether self-declared statements reflect actual accessibility levels. This study examines the declaration–audit gap between self-declared and measured accessibility for 24 government websites across six EU member states: Poland, Germany, Sweden, Finland, Romania, and Italy. Four service types were audited using WAVE and the Weighted Accessibility Concern Index (WACI): patient portals, farmer portals, citizen portals, and national WCAG supervisory body websites. Results show that Romania is the only country where all four websites lack any WAD-compliant accessibility statement. Mean WACI scores range from 9.25 (Finland) to 131 (Romania), showing that a high Enforcement Maturity Index score is necessary but insufficient to guarantee low WACI. A key governance finding is that the national supervisory bodies in Sweden, Finland, and Italy all declare Partial conformance on their own websites and explicitly acknowledge they cannot supervise themselves. The study contributes cross-country evidence on EU accessibility statement credibility in the post-EAA regulatory context.",
+  "doi": "10.5171/2026.4731426",
+  "url": "https://doi.org/10.5171/2026.4731426",
+  "venue": "Communications of International Proceedings",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-817bf575bf63",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines the declaration–audit gap between self-declared and measured accessibility for 24 government websites across six EU member states: Poland, Germany, Sweden, Finland, Romania, and Italy.",
+  "methodology": [],
+  "limitations": [
+   "However, it remains unclear whether self-declared statements reflect actual accessibility levels."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:25Z"
+  }
+ },
+ {
+  "title": "Scalable Dynamic Pricing of Substitutable Products through Structure-Guided Policy Learning",
+  "authors": [
+   "Yue Su",
+   "Antoine Désir",
+   "Axel Parmentier"
+  ],
+  "publication_date": "2026-09-21",
+  "abstract": "Problem definition: We study dynamic pricing of substitutable products with finite, product-specific inventories. Customer substitution couples pricing decisions across products, while the inventory state makes exact dynamic programming intractable at realistic scale. Methodology / results: We develop two MNL-guided policy-learning approaches that replace the dynamic program with a statistical mapping from inventory states to pricing decisions. The first learns prices directly, while the second learns inventory opportunity costs and converts them into prices using the optimal MNL pricing rule. Both policies are trained using decision-focused learning. We also propose an efficient method to generate anticipative customer-choice targets to train our policies. Managerial implications: We conduct an extensive numerical evaluation of our approaches. On small instances for which the optimal dynamic program can be computed, the learned policies achieve average optimality gaps below 0.4%. On larger airline-motivated instances, they consistently improve on the tested revenue-management benchmarks. The comparison between the two architectures also highlights the role of model structure: using the MNL pricing characterization is particularly effective when demand is well described by MNL, while directly learning prices provides greater flexibility under heterogeneous mixed-MNL demand.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.24605",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.24605",
+  "id": "PAP-914db6ebebde",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "Problem definition: We study dynamic pricing of substitutable products with finite, product-specific inventories.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:28Z"
+  }
+ },
+ {
+  "title": "Mobile AI Chatbots for Citizen Grievance Redressal in Public Service Delivery : A Systematic Literature Review",
+  "authors": [
+   "Anuj Kumar",
+   "Syriac Nellikunnel Devasia"
+  ],
+  "publication_date": "2026-09-15",
+  "abstract": "Purpose : The study examined when mobile-accessible artificial intelligence chatbots created public value in citizen grievance redressal and public-service delivery, with particular attention to interaction quality, inclusion, trust, institutional integration, and human escalation. Design/Methodology/Approach : A systematic literature review of studies published between 2015 and 2026 was conducted using Scopus and Web of Science. Study selection followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses framework. Thirteen eligible studies were retained after Critical Appraisal Skills Programme-aligned quality assessment and were synthesized through open, axial, and selective coding. Findings : Three interconnected themes emerged: (a) Digital access creates public value only when interaction produces usable service outcomes; (b) Inclusive use depends on interaction quality, flexibility, and citizen trust; and (c) Responsible automation requires institutional capacity, accountability, and human escalation. Together, the findings established an access–interaction–resolution continuum. Practical Implications : Public managers were advised to evaluate chatbots through service progression, successful routing, interactional flexibility, and escalation quality rather than response speed alone, while connecting conversational interfaces with language infrastructure and accountable administrative processes. Originality/Value : The study contributed an integrated access–interaction–resolution perspective that connected chatbot accessibility, interactional inclusion, and administrative responsibility within one public-service process.",
+  "doi": "10.17010/pijom/2026/v19i9/175112",
+  "url": "https://doi.org/10.17010/pijom/2026/v19i9/175112",
+  "venue": "Prabandhan: Indian Journal of Management",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-661630b569cf",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:50Z"
+  }
+ },
+ {
+  "title": "Twenty Years Later: Measuring the Accessibility of the U.S. State Government Websites",
+  "authors": [
+   "Tanya Goette",
+   "Sean Lynch"
+  ],
+  "publication_date": "2026-09-12",
+  "abstract": "Web accessibility remains an important issue as individuals rely on Internet access and web site accessibility for daily functions. It is an unwritten rule that people should access an organization’s website to search for answers before calling to ask a human (or a bot). Over twenty years ago, in 2005, a study (White, Goette, & Young) was conducted to analyze the accessibility of state government web sites. The assumption was made that state governments should be setting an example of following accessibility guidelines. The study found that about a third of the home pages did not meet basic accessibility guidelines. In February 2026, the home sites of all 50 states and the District of Columbia were evaluated again. This time, using the Axe browser extension, 12 states had no errors. Using a Python program as a checker, 13 states had no errors. Putting the results of the two methods together, seven sites had 0 errors. This resulted in 86.27% of the 51 sites not meeting the April 2026 requirements. Because the deadline was April 26, 2026, the sites were tested again on Monday, April 27, 2026. Two states had corrected their errors, resulting in nine states with no errors. Amazingly, 17 states still had more than five issues with 15 additional states still having one to three issues.",
+  "doi": "10.58729/1941-6687.1497",
+  "url": "https://doi.org/10.58729/1941-6687.1497",
+  "venue": "Communications of the IIMA",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-39930d74a8ea",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:24Z"
+  }
+ },
+ {
+  "title": "Edge-Deployable Machine Learning Calibration for Low-Cost Air Quality Sensors with Transfer Learning",
+  "authors": [
+   "R. Mendicino",
+   "Syed Farzan Hussain",
+   "Simone Tritini",
+   "Jacopo Corona",
+   "Panayiotis Kalkavouras",
+   "Georgios Grivas",
+   "Nikos Mihalopoulos"
+  ],
+  "publication_date": "2026-09-01",
+  "abstract": "Low-cost air quality sensors (LCSs) enable high-density environmental monitoring but suffer from cross-sensitivity, drift, and environmental variability. This paper presents a complete end-to-end machine learning (ML) calibration framework designed for edge deployment on resource-constrained microcontrollers. The proposed pipeline integrates time-series preprocessing with Facebook Prophet-based outlier detection, feature selection combining statistical and ensemble methods, supervised neural calibration models, transfer learning across sensor units, and TensorFlow Lite optimization for ESP32 deployment. Experiments conducted using two co-located sensor nodes at the National Observatory of Athens (NOA), an urban background supersite in central Athens, Greece demonstrate substantial performance improvements. For PM2.5, PM5and PM10, R2increased from negative values to up to 0.90. Environmental variables (e.g., temperature, humidity) reached R2above 0.88. Model compression reduced memory footprint by over 90%, enabling real-time inference at low power consumption. Results confirm the feasibility of scalable, edge-based calibration for dense monitoring networks.",
+  "doi": "10.1109/swc69865.2026.11763916",
+  "url": "https://doi.org/10.1109/swc69865.2026.11763916",
+  "venue": "IEEE Smart World Congress (SWC)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-efaecfa4ef7f",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a complete end-to-end machine learning (ML) calibration framework designed for edge deployment on resource-constrained microcontrollers.",
+  "methodology": [
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:37Z"
+  }
+ },
+ {
+  "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
+  "authors": [
+   "Md Monjurul Ahsan Prodhan",
+   "Md Nour Hossain"
+  ],
+  "publication_date": "2026-08-27",
+  "abstract": "Pothole detection and its severity measurement is still an important challenges in urban infrastructure management, where late maintenance directly contributes to vehicle damage, road accidents, and escalating repair costs. Existing automated approaches depend on 2D RGB images and cannot measure physical depth of potholes. In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement. A custom offline augmentation pipeline is used here to simulate adverse road monitoring conditions. All models are trained on the PothRGBD dataset with an 80% training and 20% validation split and evaluated using Precision, Recall, mAP@50, and mAP@50_95. Before measuring the depth data, all depth maps are corrected for camera tilt using RANSAC ground-plane orthorectification and all zero-valued sensor pixels are cast to NaN before any statistic is computed. YOLOv8nSeg achieves the highest mAP@50 of 0.9556 and mAP@50_95 of 0.6758 with the most accurate depth estimate of 2.96 cm with the pixel-precise Dseg algorithm. YOLOv8n achieves the fastest inference at 3.6ms. RTDETRX achieves the highest detection confidence at 92.70%. An important finding is that even after full RANSAC orthorectification, bounding box models overestimate pothole depth by 0.16 to 0.21 cm compared to pixel precise segmentation masks. This confirms that the pavement inclusion bias is structural rather than a calibration artifact.",
+  "doi": "10.1109/mipr70517.2026.00026",
+  "url": "https://arxiv.org/abs/2608.27633",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2608.27633",
+  "id": "PAP-b2930e1eff24",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:50Z"
+  }
+ },
+ {
+  "title": "Multi-class Road-Surface Condition Dataset for Automated Pothole and Road-Damage Classification",
+  "authors": [
+   "Kona Moni",
+   "Tanvir Ahmed",
+   "Niloy Das",
+   "Most. Tasruba Akter Ripa",
+   "Sajib Kumar Saha",
+   "Sumya Jannat Supti",
+   "Jannatun Noor"
+  ],
+  "publication_date": "2026-08-12",
+  "abstract": "### Dataset Description This dataset is a multi-class road-surface image dataset developed for automated **road damage detection and classification in Bangladesh**. It contains **7,489 RGB crop images** derived from **3,154 original road images**. The source images were collected through two complementary approaches: **Google Earth imagery**, which provided broader coverage of road conditions, and **smartphone camera photographs** captured from real-world roads to represent practical and diverse surface conditions. Each visible road-damage region was annotated using **smart polygon-based instance segmentation**, providing detailed boundaries of individual damage regions. The polygon annotations were used to isolate each damage area from the original image, and the extracted regions were resized to **224 × 224 pixels** and stored as RGB images. This process produced one crop for each annotated damage instance. The dataset consists of **five road-damage categories and one background category**: * **Cracks:** Linear or irregular fractures appearing on the road surface. * **Damaged Asphalt:** Broken, worn, deteriorated, or spalled asphalt pavement. * **Open Manhole:** Exposed or uncovered manholes present on the road surface. * **Potholes:** Depressed or bowl-shaped holes resulting from pavement deterioration. * **Water-Filled Potholes:** Potholes containing standing water, which may partially obscure the damaged region. * **Background:** Clean and defect-free road-surface regions used as a rejection class. The dataset contains **1,689 Cracks, 1,830 Damaged Asphalt, 126 Open Manhole, 1,324 Potholes, 1,272 Water-Filled Potholes, and 1,248 Background samples**, totaling **7,489 images**. The dataset was designed to support **deep-learning-based road damage classification**, including individual CNN/transformer backbones and **multi-backbone ensemble models**. It can also be used for research on road-condition assessment, automated infrastructure monitoring, road damage severity analysis, and intelligent route recommendation systems.",
+  "doi": "10.17632/c43y93xswd",
+  "url": "https://doi.org/10.17632/c43y93xswd",
+  "venue": "Mendeley Data",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bc5db9503d26",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-07T05:35:52Z"
+  }
+ },
+ {
+  "title": "Fine-Tuning of a LLM for Public Complaint Classification and Routing for Resolution",
+  "authors": [
+   "Suraj Sharma",
+   "Amandeep",
+   "Dharmender Kumar",
+   "Ankit",
+   "K Sanath Kumar"
+  ],
+  "publication_date": "2026-07-27",
+  "abstract": "The tremendous growth of digital governance platforms has significantly increased the number of complaints being lodged in the online Public Grievance Redressal Management System like CPGRAMS. These complaints are often processed and routed manually, which results in delays and inconsistency in categorization and administrative workload. In response to these challenges, the research proposes an intelligent public complaint classification and routing framework based on the Mistral-7B-Instruct-v0.2 large language model (LLM) with fine-tuning using the Quantized Low-Rank Adaptation (QLoRA) technique. The framework will automatically classify multilingual complaints to government service categories (Electricity, Water Supply, Roads and Transport, Health, Education, Banking, Telecom, E-Commerce) while, predicting a three-level priority (High, Medium, Low) and routing the complaint to the department based on confidence mechanism. Our methodology calls for data generation with CPGRAMS, data preprocessing, instruction prompt formatting in Mistral chat format, and parameter-efficient fine-tuning with the help of Hugging Face Transformers, TRL, PEFT, and BitsAndBytes libraries. The model was loaded in 4-bit NF4 quantized format with LoRA adapters (rank = 16, alpha = 32) injected into projection layers of the transformer, allowing tuning of the 7B model on 1 NVIDIA Tesla T4 (16 GB). During the training, only 41.9 million parameters (0.58%) were updated, which led to reduced GPU memory and computational cost while maintaining the pretrained linguistic knowledge. Our model delivers a Category Classification Accuracy of 93.7% (Macro F1 ≈ 0.85) and Complaint Routing Accuracy of 96.2% on a held-out set of multilingual complaints. That said, the performance already outperforms classical ML, and DL, and baselines of generic transformers/LLMs reported in the literature. The suggested method was tested against other NLP pipelines and grievance-classification studies and it is shown that instruction-tuned LLMs adapted through parameter-efficient methods provide better contextual understanding of informal, multilingual citizen complaints over feature-engineered or fully fine-tuned alternatives and can be deployed on low-end single-GPU hardware which is compatible with government infrastructure. The system was deployed using a Streamlit dashboard that provides real-time predictions. Only low-confidence predictions are escalated to human officers. There is human oversight even in automation. According to the study, the combination of open-source LLMs and parameter-efficient fine-tuning will offer scalable, resource-efficient & sovereign-deployable intelligent grievance management of e-Governance applications with future scope of continual learning, multilingual extension and integration with resolution-support systems.",
+  "doi": "10.64388/irev10i1-1720173",
+  "url": "https://doi.org/10.64388/irev10i1-1720173",
+  "venue": "Iconic Research and Engineering Journals",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-dd7f40efb491",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer",
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:42Z"
+  }
+ },
+ {
+  "title": "Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation",
+  "authors": [
+   "Tiancheng Gao",
+   "Xiang Zhang",
+   "Wei Lan",
+   "Bin Liu"
+  ],
+  "publication_date": "2026-07-12",
+  "abstract": "Supply-demand mismatch represents a fundamental challenge in supply chain management, yet its direct measurement remains particularly elusive for small and medium-sized enterprises (SMEs).These firms typically lack systematic inventory records, leaving labeled training data critically scarce. Conventional supervised learning methods rely heavily on labeled samples, rendering them ill-equipped to reliably validate firm-level predictions under such data-scarce conditions. To resolve this unlabeled-data dilemma, we develop a multi-agent semi-supervised inference framework that reframes the label-scarcity problem as a structured, collaborative task distributed across specialized agents. We first construct a production-function-constrained graph machine learning model that infers firm-level inventory changes directly from supply chain network topology. A dedicated econometric validation agent then concurrently loads five econometric models (spanning spatial spillovers, dynamic persistence, causal direction, shock transmission, and supply-demand forecasting) to generates structured economic evidence from complementary dimensions. An expert review agent synthesizes the structured econometric evidence and produces a unified consistency assessment by resolving cross-agent inconsistencies. Empirical results demonstrate stable predictive performance on inventory-change forecasting tasks. Multi-agent econometric validation further confirms that predicted inventory dynamics align closely with established economic theory in terms of causal structure and network transmission mechanisms. Critically, the proposed agent framework enables effective prediction verification even when ground-truth observations are unavailable.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.10642",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.10642",
+  "id": "PAP-5dba3a52827d",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "To resolve this unlabeled-data dilemma, we develop a multi-agent semi-supervised inference framework that reframes the label-scarcity problem as a structured, collaborative task distributed across specialized agents.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:28Z"
+  }
+ },
+ {
+  "title": "AI-Assisted Knowledge Access for Legacy Enterprise Asset Management in Energy Operations: A Practical Retrieval System",
+  "authors": [
+   "Dave Mercier",
+   "Mishca de Costa",
+   "Muhammad Anwar",
+   "Mark Randall",
+   "Issam Hammad"
+  ],
+  "publication_date": "2026-06-28",
+  "abstract": "Energy utilities still run engineering work management, engineering procurement, and inventory processes on long-lived enterprise asset management platforms. Replacing these platforms is often cost prohibitive and operationally disruptive, so practical improvement layers are required. This paper presents a retrieval assistant that improves day-to-day knowledge access across three operational modes: vendor documentation question answering, operational data store (ODS) schema question answering, and user interface usage and how-to question answering. The runtime method combines intent understanding, query rewriting, hybrid semantic and vector retrieval, context engineering under token limits, grounded answer generation, and deterministic hyperlink conversion for panel identifiers and cited documentation. The data preparation pipeline emphasizes semantic enrichment as the primary quality lever by adding table and field descriptions, normalizing acronyms across sources, and indexing representative row-level context when useful. A measured pilot shows consistent gains in retrieval quality and user outcomes. Precision at five improved from 0.56 to 0.72, mean reciprocal rank from 0.43 to 0.58, and normalized discounted cumulative gain (nDCG) at five from 0.51 to 0.66. Median task completion time dropped from 14.2 to 8.3 minutes, while usefulness and confidence both increased to 4.0 on a five-point scale. Results are based on a small sample and are reported as pilot findings, but they indicate that intent understanding and semantic enrichment can deliver meaningful operational value in legacy environments while also establishing reusable foundations for future analytics and automation tools.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.24792",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.24792",
+  "id": "PAP-e135d7d286a8",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a retrieval assistant that improves day-to-day knowledge access across three operational modes: vendor documentation question answering, operational data store (ODS) schema question answering, and user interface usage and how-to question answering.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:28Z"
+  }
+ },
+ {
+  "title": "Oru Koottu: A Survey on Floating UI-Based Digital Assistants for Elderly and Low-Literacy Users",
+  "authors": [
+   "Dilshana Sherin B Dilshana Sherin B",
+   "Shahana Sherin P K Shahana Sherin P K",
+   "Aleesha P Aleesha P",
+   "Riya Fathima K P Riya Fathima K P",
+   "Shanida T K Shanida T K"
+  ],
+  "publication_date": "2026-05-12",
+  "abstract": "Digital services have become integral to everyday life; however, elderly and low-literacy users continue to face sig-nificant barriers in accessing and understanding modern mobile interfaces. Prior research has independently explored Optical Character Recognition (OCR), machine translation for low-resource languages, speech-based interaction, and accessibility-oriented user interface design. Despite notable advancements, existing solutions largely remain application-specific, document-centric, or require explicit user actions, limiting their effective-ness in dynamic mobile environments [1], [2]. This paper presents a comprehensive literature survey and comparative analysis of enabling technologies relevant to accessibility-driven digital assistants. Based on identified research gaps, the paper conceptually proposes Oru Koottu, a floating user interface-based digital assistant designed to function as a persistent, system-level accessibility layer. The proposed frame-work integrates on-screen content capture, OCR-based text extraction, contextual translation, text simplification, Malayalam voice output, speech-driven input assistance, intent-aware content classification, malicious link detection, and guided accessibility interaction to support elderly and low-literacy users without disrupting their interaction flow. By synthesizing insights across multiple research domains, this survey highlights the need for unified, real-time assistive systems that operate across applications. The findings establish a struc-tured foundation for future research on integrated accessibility solutions aimed at bridging the digital divide and promoting inclusive access to digital services. Index Terms—Floating user interface, optical character recog-nition, text simplification, machine translation, speech-to-text, digital accessibility",
+  "doi": "10.55041/ijcope.v2i5.309",
+  "url": "https://doi.org/10.55041/ijcope.v2i5.309",
+  "venue": "International Journal of Creative and Open Research in Engineering and Management",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-775c2c0b16c2",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a comprehensive literature survey and comparative analysis of enabling technologies relevant to accessibility-driven digital assistants.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "The findings establish a struc-tured foundation for future research on integrated accessibility solutions aimed at bridging the digital divide and promoting inclusive access to digital services."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:37:12Z"
+  }
+ },
+ {
+  "title": "AI-Driven Smart City Grievance Management and Automated Complaint Escalation System",
+  "authors": [
+   "Vinu Prasaath S"
+  ],
+  "publication_date": "2026-04-30",
+  "abstract": "Thispaperpresentsacomprehensiveand intelligent Smart city Grievance Management System aimed at transforming the traditional complainthandling process into an automated, efficient, and transparent workflow. The system integrates advanced technologies such as Natural language processing (NLP), Machine Learning -based classification, Cosine similarity-based duplicate detection, and service level Agreement (SLA) driven escalation mechanism. Citizens can register complaints related to civic issues including road damage, drainage blockage, water leakage, streetlight failures, and sanitation concerns. The proposed system automatically categorizes complaints, assign priorities, detects duplicates, and forwardthem to appropriate departments. Experiment evaluation demonstrates improved efficiency, reduced redundancy, and enhanced citizen satisfaction.",
+  "doi": "10.22214/ijraset.2026.79419",
+  "url": "https://doi.org/10.22214/ijraset.2026.79419",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-663b52fd6dbc",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:45Z"
+  }
+ },
+ {
+  "title": "NLP-Enhanced Intelligent Complaint Management System for Municipal Services",
+  "authors": [
+   "Javith Kausar M"
+  ],
+  "publication_date": "2026-04-30",
+  "abstract": "Municipal complaint management systems traditionally rely on manual processes that are inefficient, error-prone, and lack real-time transparency. This paper presents an NLP-Enhanced Intelligent Complaint Management System for Municipal Services that leverages Natural Language Processing (NLP) and machine learning techniques to automate the classification, prioritization, and routing of citizen complaints. The proposed system processes complaints submitted via web platforms and applies text preprocessing, feature extraction using TF-IDF and word embeddings, complaint classification, sentiment analysis, and automated routing to the appropriate departments. The system provides officers with a dashboard to track and update complaint statuses, while citizens receive real-time notifications. Experimental evaluation demonstrates that the proposed system significantly reduces manual processing time, improves classification accuracy, and enhances citizen satisfaction. The work draws inspiration from the Traffic Urgency Model (TUM) proposed for Indonesian traffic complaints and extends the concept to a broader municipal services domain using a robust NLP pipeline.",
+  "doi": "10.22214/ijraset.2026.79776",
+  "url": "https://doi.org/10.22214/ijraset.2026.79776",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-583cf049531c",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an NLP-Enhanced Intelligent Complaint Management System for Municipal Services that leverages Natural Language Processing (NLP) and machine learning techniques to automate the classification, prioritization, and routing of citizen complaints.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:48Z"
+  }
+ },
+ {
+  "title": "Grievassist: AI-Powered Public Grievance Redressal System",
+  "authors": [
+   "G. Raphael Benadit",
+   "S. Thirumoorthy",
+   "N.B. Vinoth Kanna",
+   "C. Raj Kannan"
+  ],
+  "publication_date": "2026-04-29",
+  "abstract": "Efficient grievance redressal plays a vital role in improving transparency and citizen satisfaction in modern digital governance systems. However, existing public grievance platforms largely depend on manual processing, resulting in delayed responses, improper complaint routing, and lack of prioritization. This paper proposes GrievAssist, an Artificial Intelligence (AI) driven framework designed to automate grievance handling using Natural Language Processing (NLP) and machine learning techniques. The proposed system processes unstructured citizen complaints submitted through a web-based interface and performs automated semantic classification, urgency detection, and intelligent prioritization of reported issues. The framework integrates automated departmental routing, real-time notification services, and role-based administrative dashboards to enable efficient interaction between citizens and government authorities. A scalable AI-supported architecture is employed to ensure reliable data management, continuous system learning, and improved adaptability for handling large volumes of complaints. By analyzing contextual patterns within complaint descriptions, the system assists in identifying relevant service departments and assigning appropriate urgency levels for faster response. Experimental evaluation demonstrates that the proposed approach achieves high classification performance while reducing complaint processing delays compared to conventional manual systems. The results highlight the potential of AI-enabled grievance management platforms in enhancing operational efficiency and supporting transparent, citizen-centric governance in modern smart city environments.",
+  "doi": "10.47392/irjaeh.2026.0312",
+  "url": "https://doi.org/10.47392/irjaeh.2026.0312",
+  "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bcaa9f0e0cdc",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes GrievAssist, an Artificial Intelligence (AI) driven framework designed to automate grievance handling using Natural Language Processing (NLP) and machine learning techniques.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:41Z"
+  }
+ },
+ {
+  "title": "Real-Time Road Pothole Detection System Using YOLOv8 to Detect Road Anomalies",
+  "authors": [
+   "Manavaditya Rathawa",
+   "Jawad Roshan",
+   "Sonal Fatangare",
+   "Haribhau R. Bhapkar",
+   "Chaitanya P. Garware"
+  ],
+  "publication_date": "2026-04-24",
+  "abstract": "Potholes are the most common issue that causes of vehicle damage and road accidents especially in development areas where road maintenance is delayed. The study introduces a real time pothole detection and warning system based on the YOLOv8 (You Only Look Once version 8) deep learning model. The model was trained on a Road Pothole Dataset of$\\mathbf{1 2 0 0} \\boldsymbol{+}$highresolution images of pothole and plain road surfaces that were taken in Pune, India. The dataset is accessible at https://data.mendeley.com/datasets/fbhdy3bxgv/2. The trained system identifies the potholes in live camera feeds and sends a warning to the driver instantly, thus minimizing the possibility of accidents and vehicle damage. YOLOv8 model has a mean Average Precision (mAP) of 94.2, which indicates that it is a reliable model in various road and lighting conditions. The work is a contribution to smart transportation, which combines realtime detection with proactive safety warnings to be deployed on smartphones, dashcams, and IoT-based vehicles.",
+  "doi": "10.1109/icsft67370.2026.11566367",
+  "url": "https://doi.org/10.1109/icsft67370.2026.11566367",
+  "venue": "International Conference on Sustainable and Futuristic Technologies (ICSFT)",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1e395b68d5a2",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:51Z"
+  }
+ },
+ {
+  "title": "A temporal deep learning framework for calibration of low-cost air quality sensors",
+  "authors": [
+   "Arindam Sengupta",
+   "Tony Bush",
+   "Ben Marner",
+   "Jose Miguel Pérez",
+   "Soledad Le Clainche"
+  ],
+  "publication_date": "2026-04-23",
+  "abstract": "Low-cost air quality sensors (LCS) provide a practical alternative to expensive regulatory-grade instruments, making dense urban monitoring networks possible. Yet their adoption is limited by calibration challenges, including sensor drift, environmental cross-sensitivity, and variability in performance from device to device. This work presents a deep learning framework for calibrating LCS measurements of PM$_{2.5}$, PM$_{10}$, and NO$_2$ using a Long Short-Term Memory (LSTM) network, trained on co-located reference data from the OxAria network in Oxford, UK. Unlike the Random Forest (RF) baseline, which treats each observation independently, the proposed approach captures temporal dependencies and delayed environmental effects through sequence-based learning, achieving higher $R^2$ values across training, validation, and test sets for all three pollutants. A feature set is constructed combining time-lagged parameters, harmonic encodings, and interaction terms to improve generalization on unseen temporal windows. Validation of unseen calibrated values against the Equivalence Spreadsheet Tool 3.1 demonstrates regulatory compliance with expanded uncertainties of 22.11% for NO$_2$, 12.42% for PM$_{10}$, and 9.1% for PM$_{2.5}$.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.21527",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.21527",
+  "id": "PAP-c357409589e5",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents a deep learning framework for calibrating LCS measurements of PM$_{2.5}$, PM$_{10}$, and NO$_2$ using a Long Short-Term Memory (LSTM) network, trained on co-located reference data from the OxAria network in Oxford, UK.",
+  "methodology": [
+   "random forest",
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "CivicSense: AI-Based Citizen Complaint Analyzer",
+  "authors": [
+   "P. Aakash",
+   "T. Chandru",
+   "Kiruba Wesley"
+  ],
+  "publication_date": "2026-04-23",
+  "abstract": "The issues of infrastructure and other public services like roads, electricity, water supply, and waste management are some of the common causes of complaints by citizens that are experienced by municipalities all over the world. Paperbased systems of complaint handling can cause delays, record duplicate, poor categorization and prioritization. This paper will solve these problems by proposing CivicSense, an AIbased platform that applies Generative AI and sophisticated Natural Language Processing (NLP) to identify, rank, and summarize massive amounts of citizen complaints automatically. The system transforms unstructured textual information into structured actionable insights that can help authorities make a decision. An example of this is that of CivicSense, which can automatically produce weekly analytical reports like; Ward 5 has 42 road-related complaints this week - High Priority. This automated intelligence allows redressing of grievances promptly, provides better transparency and facilitates datadriven urban governance. Finally, CivicSense is expected to enhance the effectiveness of the municipalities through providing prompt responses and enhanced allocation of resources, depending on the trend of complaints in real-time.",
+  "doi": "10.2991/978-94-6239-654-8_43",
+  "url": "https://doi.org/10.2991/978-94-6239-654-8_43",
+  "venue": "Advances in engineering research/Advances in Engineering Research",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b3d9124c184d",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper will solve these problems by proposing CivicSense, an AIbased platform that applies Generative AI and sophisticated Natural Language Processing (NLP) to identify, rank, and summarize massive amounts of citizen complaints automatically.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:46Z"
+  }
+ },
+ {
+  "title": "Digital Accessibility Assessment of Sudanese Websites: A Multi-Tool Evaluation Across Governmental, Academic, and Service Sectors",
+  "authors": [
+   "Mohammed Tagelsir M.Elamin",
+   "Dr. Almahdi Ibrahim"
+  ],
+  "publication_date": "2026-04-21",
+  "abstract": "Despite global progress in digital accessibility, the extent to which websites in developing countries comply with international accessibility standards remains largely underexplored. This study presents an exploratory baseline assessment of digital accessibility across seven high-impact Sudanese websites representing academic, governmental, and service sectors. The evaluation employs a multi-tool triangulation approach using WAVE, axe DevTools, and Lighthouse to assess compliance with WCAG 2.1 AA guidelines.The results reveal substantial variability in accessibility performance, with Lighthouse scores ranging from 76 to 88. However, deeper inspection uncovers critical accessibility barriers across all sites, including insufficient color contrast, missing alternative text, ambiguous link labels, and non-semantic HTML structures. Notably, discrepancies between tool outputs highlight the limitations of relying on a single evaluation method, as some sites achieved relatively high scores despite significant structural deficiencies. The findings establish the first empirical baseline for digital accessibility in Sudan and demonstrate that the primary barriers are not technical limitations but rather institutional awareness and implementation gaps. The study concludes with targeted recommendations for policy, institutional governance, and developer practices aligned with WCAG 2.1 AA.",
+  "doi": "10.56961/mejeit.v5i1.1442",
+  "url": "https://doi.org/10.56961/mejeit.v5i1.1442",
+  "venue": "مجلة منار الشرق للتربية و تكنولوجيا التعليم",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0e09f11ef0a7",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an exploratory baseline assessment of digital accessibility across seven high-impact Sudanese websites representing academic, governmental, and service sectors.",
+  "methodology": [],
+  "limitations": [
+   "Notably, discrepancies between tool outputs highlight the limitations of relying on a single evaluation method, as some sites achieved relatively high scores despite significant structural deficiencies.",
+   "The findings establish the first empirical baseline for digital accessibility in Sudan and demonstrate that the primary barriers are not technical limitations but rather institutional awareness and implementation gaps."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:22Z"
+  }
+ },
+ {
+  "title": "AI Appeals Processor: A Deep Learning Approach to Automated Classification of Citizen Appeals in Government Services",
+  "authors": [
+   "Vladimir Beskorovainyi"
+  ],
+  "publication_date": "2026-04-04",
+  "abstract": "Government agencies must register, classify and route every citizen appeal within statutory time limits, and much of this work is still done by hand. We describe AI Appeals Processor, a classification and routing component deployed in a CPU-only government environment, and report what its evaluation and deployment taught us. On 10,000 real Russian-language appeals from a cross-domain dataset, we compare Bag-of-Words and TF-IDF with SVM, fastText, Word2Vec+LSTM and multilingual BERT on a three-way appeal-type task. On a held-out test set of 1,500 appeals, BERT reaches 82% accuracy and Word2Vec+LSTM 78%, against 67% for individual operators measured on an expert-adjudicated gold standard. We deployed the LSTM: in a workflow where an operator verifies every prediction, its lower training cost made frequent retraining on operator-verified labels practical, while the four-point accuracy gap did not change the operator's task. End-to-end handling time fell by 53-56% across four appeal-length bands (unweighted mean 22.5 to 10.25 minutes); model inference takes under two seconds of this. Most residual errors trace to the label taxonomy rather than the model: the statutory definitions of complaints and applications overlap, and many appeals carry two intents. A post-deployment audit of production classifications, made after several retraining cycles by operators who saw the assigned category, judged more than 95% correct; we explain why this figure is not comparable with the test-set result.",
+  "doi": "10.5281/zenodo.19393274",
+  "url": "https://arxiv.org/abs/2604.03672",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.03672",
+  "id": "PAP-5148c3b06509",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "Government agencies must register, classify and route every citizen appeal within statutory time limits, and much of this work is still done by hand.",
+  "methodology": [
+   "LSTM",
+   "BERT"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:40Z"
+  }
+ },
+ {
+  "title": "Machine Learning Calibration of Low-Cost Air Quality Gas Sensors",
+  "authors": [
+   "Giannis Ioannidis",
+   "Vincent Langat",
+   "Roubina Papaconstantinou",
+   "Spyros Bezantakos",
+   "Prashant Kumar",
+   "George Biskos"
+  ],
+  "publication_date": "2026-04-01",
+  "abstract": "Low cost sensors (LCSs) for measuring the concentrations of gaseous pollutants hold great promises for air quality monitoring (AQM) as they can improve the spatio-temporal resolution of observational networks. However, the performance of LCSs is affected by a number of factors including temperature and relative humidity of ambient air, as well as cross-sensitivities with gaseous species other than the target gas, thereby deteriorating the quality of their measurements. To address these issues, data from LCSs can be calibrated against reference instruments using machine learning (ML) algorithms. Here, we have evaluated the performance of a number of ML algorithms for calibrating measurements from CO, NO2, O3 and SO2 LCSs against respective reference measurements. The best model is then used to determine (1) the influence of temporal resolution of the measurements to the calibration performance, (2) the minimum fraction of data needed for model training while maintaining the quality of calibrated measurements within acceptable levels, and (3) the ideal calibration frequency with collocated reference measurements. We found that the quality of LCS measurements improve significantly for all sensors after ML calibration, with Random Forest (RF) being the best performing algorithm, corroborating previous works. By varying the temporal resolution of the training data from 1 h to 2 min, the performance of the RF model in terms of the normalized root mean squared error and the relative expanded uncertainty calculated at maximum observed concentration improves by 11–21 %. The results also suggest that the minimum fraction of data required for training the ML models depends on the frequency of carrying out collocated measurements with reference instruments and using the resulting datasets for training the calibration model. If the calibrations are carried out on a monthly basis, ca. 50 % of the period is needed for collecting data to train the RF algorithm and qualify the LCSs for indicative measurements as defined by the EU directive (2008/50/EC). If the training is carried out every 3 or 6 months by sampling the training data continuously, then ca. 60 % of the measuring period is required for collecting training data. In those cases, if the sampling of the training data is made over specific periods every month, but the entire training dataset is used to calibrate the measurements over 3 or 6 months, the amount of data required for qualifying the LCSs for indicative measurements can significantly reduce to 22 %. However, this would require that the measurements from the LCSs be calibrated retrospectively, which for specific applications is not such of a problem.",
+  "doi": "10.5194/egusphere-2026-897",
+  "url": "https://doi.org/10.5194/egusphere-2026-897",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f3e81693e12c",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:37Z"
+  }
+ },
+ {
+  "title": "COMPARATIVE ANALYSIS OF CITIZEN COMPLAINT HANDLING: KAZAKHSTAN FOREIGN COUNTRIES",
+  "authors": [
+   "Kymbat SADVAKASSOVA",
+   "Gulsara JUNUSBEKOVA",
+   "Ausra SUKVIETIENE"
+  ],
+  "publication_date": "2026-03-30",
+  "abstract": "The study is aims to develop scientifically based proposals for the modernization of the system for considering citizens' appeals in the Republic of Kazakhstan based on a comparative analysis of international experience in digital public administration. The purpose of the study is to determine organizational, legal and technological mechanisms that can increase the efficiency of processing appeals, transparency of procedures, and the level of citizens' confidence in state institutions in the context of digital transformation. The analysis finds that successful models are based on the “only once” principle, unified digital identification, interagency data exchange, process standardization and the use of intelligent solutions. For Kazakhstan, measures have been proposed to further debureaucratize the system, including the introduction of a single mobile identifier, the development of a secure data exchange platform, the transition to proactive services for life scenarios, the integration of AI tools and increased transparency of access to personal data through the citizen's personal account. The implementation of these steps requires an update of the digital government strategy with clear KPIs and an architecture of intersystem compatibility. Keywords: e-Government, public complaintsdigital government services, comparative study, Republic of Kazakhstan, public administration, digitalization.",
+  "doi": "10.52123/1994-2370-2026-1694",
+  "url": "https://doi.org/10.52123/1994-2370-2026-1694",
+  "venue": "Public Administration and Civil Service",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b28b22821e0d",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "The purpose of the study is to determine organizational, legal and technological mechanisms that can increase the efficiency of processing appeals, transparency of procedures, and the level of citizens' confidence in state institutions in the context of digital transformation.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:49Z"
+  }
+ },
+ {
+  "title": "SMARTVISION - Road Pothole Detection",
+  "authors": [
+   "Meenakshi N",
+   "Premkumar C",
+   "Swaminathan B",
+   "Muthukumaran P"
+  ],
+  "publication_date": "2026-03-28",
+  "abstract": "Road potholes are one of the primary causes of traffic accidents, vehicle damage, and congestion, especially in developing areas. The situation becomes more critical during monsoon seasons when puddled water completely hides potholes from visual observation. Conventional methods for detecting potholes depend on either manual inspection or basic image processing techniques which require lengthy time periods for their implementation and produce less precise results which cannot be used in expansive operational settings. The research introduces SMARTVISION which functions as a hybrid system for detecting potholes under both dry and flooded road conditions. A vehicle-mounted camera captures real-time road images which the system processes using the YOLOv8 deep learning model to detect potholes through visual features that include edges and texture and irregular shapes. The system uses underwater SONAR sensors to measure road depth changes through ultrasonic wave reflection principles because visual detection has become unreliable in flooded environments. The proposed system achieves better detection performance through its combination of computer vision technology and sensor-based depth analysis which works across different environmental conditions. The experimental results show that the system achieves better accuracy and real-time performance and stronger performance than traditional methods. The system enhances transportation safety while it helps develop intelligent transportation systems and smart city infrastructure development",
+  "doi": "10.15662/ijeetr.2026.0802098",
+  "url": "https://doi.org/10.15662/ijeetr.2026.0802098",
+  "venue": "International Journal of Engineering & Extended Technologies Research",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8e9fe9bfd35d",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:36:58Z"
+  }
+ },
+ {
+  "title": "Design and Development of Low-Cost Datalogger for Indoor and Outdoor Air Quality Monitoring",
+  "authors": [
+   "Prasannaa Kumar D.",
+   "Gulshan Kumar",
+   "Jay Dhariwal",
+   "Seshan Srirangarajan"
+  ],
+  "publication_date": "2026-03-22",
+  "abstract": "The rising demand for low-cost air quality monitors stems from increased public awareness and interest within the research community. These monitors play a pivotal role in empowering citizens and scientists to comprehend spatiotemporal variations in air quality parameters, aiding in the formulation of effective mitigation policies. The primary challenge lies in the diverse array of application scenarios these monitors encounter. The developed data logging device is exceptionally well-suited for air quality monitoring applications, offering exceptional versatility by seamlessly operating on a range of power sources, including solar energy, batteries, and direct electrical supply. The integration of a built-in battery charger enhances its applicability for deployment in regions with solar power or intermittent electricity availability. To ensure strong network connectivity, the advanced datalogger seamlessly integrates with WiFi, Bluetooth, and LoRaWAN networks. A notable feature is its adaptable MCU system, enabling users to swap the MCU based on specific connectivity, power, and computational requirements. Importantly, the system carefully identifies key parameters crucial for both indoor and outdoor air quality assessment, customizing sensor selection accordingly. Furthermore, optimization efforts have prioritized energy efficiency, enabling the system to function with minimal power consumption while maintaining data integrity. Additional I2C and UART ports facilitate the monitoring of supplementary parameters.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2603.21266",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2603.21266",
+  "id": "PAP-f2a07371792c",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "Pothole and Road Damage Detection using Supervised Machine Learning",
+  "authors": [
+   "Daivik Naik",
+   "Anuj Kanamadi",
+   "Simrin Banu",
+   "Ishwari Kamble",
+   "Salma Shahapur",
+   "Tabassum Jahagirdar"
+  ],
+  "publication_date": "2026-03-14",
+  "abstract": "Road networks deterioration has come to be a highly critical problem in the control of urban infrastructure that has led to accidents, high maintenance cost, and low transportation safety. Traditional road inspection tools, such as manual survey and visual inspection are slow, labor-intensive and subject to human error and thus cannot be reliable in monitoring long distances. Recent research has found that automated machine-learning-based detection systems are faster, more comprehensive, and consistent than the manual inspection when using real-time sensor or image data. There is also some research emphasizing the usefulness of adding smartphone sensor data, where patterns of vibration detected by the accelerator and gyroscope can be well trusted to detect potholes with very high accuracy, which shows the potential of multi-modal analysis of the road. This work is a proposal of an automated road damage detection system that uses AI based on recent deep learning architecture models like YOLOv8, YOLOv11, ResNet, and MobileNet. A wide range of data, which included potholes, cracks and other road defects, were collectively captured under different lighting, weather and road surfaces and were annotated, preprocessed and trained on. The transfer learning, fine-tuning, and hyperparameter optimization of the models were performed and their performance measured by precision, recall, and mAP. YOLOv11 recorded the best result of 86%mAP@0.5 and 94%accuracy. The trained system was installed on a real-time pipeline which could process live video feeds of a camera mounted on the vehicle and map out identified defects using GPS. It is a wide improvement in efficiency, speed, and reliability of the road condition assessment, which contributes to the creation of safer roads and smarter urban infrastructure. The future enhancements involve the severity estimation and the automated mapping of the area to improve the maintenance planning through improved GPS positioning.",
+  "doi": "10.1109/i3ctcon68242.2026.11508101",
+  "url": "https://doi.org/10.1109/i3ctcon68242.2026.11508101",
+  "venue": "IEEE International Conference for Convergence in Computing Technology (I3CTCON)",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2f75626bf1e2",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This work is a proposal of an automated road damage detection system that uses AI based on recent deep learning architecture models like YOLOv8, YOLOv11, ResNet, and MobileNet.",
+  "methodology": [
+   "transfer learning",
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:51Z"
+  }
+ },
+ {
+  "title": "NLP-Based Grievance Management System with Code-Mixed Speech Analysis",
+  "authors": [
+   "Shree Harini T",
+   "Sathya RK",
+   "K. Johny Elma"
+  ],
+  "publication_date": "2026-03-08",
+  "abstract": "The paper proposes a Public Grievance Redressal Platform to Indian citizens, which is specifically dedicated to assisting the audience belonging to the bilingual speech community, namely Tamil-English code-mixed speakers who often cannot help speaking with both languages daily. The majority of existing grievance systems presuppose that users would make complaints in monolingual, text-based format and heavily base their complaint triaging on manual reviews. This tends to lead to the high rate of transcription mistakes, irregular rating and reduces the prioritizing speed, especially in low-literacy and at-risk groups that lack an easy access to official digital routes of complaints. In solving these issues, the intended system deploys an end-to-end Natural Language Processing (NLP)-based grievance management architecture, coupled with code-mixed speech input Tamil-English Automatic Speech Recognition (ASR), to solve the issues. Through voice-based complaints, users can post their grievances, which are automatically translated to text using domain adapted ASR models that are also trained in Tamil-English bilingual datasets of complaints. Code-mixed speech of ASR model has a Word Error Rate (WER) of 0.13. The complaints are transcribed and fed through a multistage pipeline based on the NLP process that consists of Language Identification, Tokenization, Normalization, and Semantic Classification. They are classified into the relevant sectors of services to the public through a model which uses multilingual transformer and the accuracy values are 91%. The system dynamically scores the priority using learned urgency indicators and complaint type and directs the complaint to one of the government departments by applying semantic similarity measures. The site also supports the use of role based individual log in system by both the users and departmental officials. Through the user interface, the citizens may register and submit grievances, the department officials are subjected to a special administrative dashboard whereby they see, process, and act on the complaints allocated to them. The system offers real time grievance status reporting where the citizens can see where their complaints are in terms of their progress through the departments with their issues being reviewed, updated and resolved through department officials. Also the workflow automation and escalation processes take care of the unresolved grievance or the severe grievance take priority automatically and submitted to the higher authorities should the need be. An experimental implementation with 2,847 actual grievance records established excellent system behavior, with an end-to-end routing error of 94.3 percent, average automated assignment delay of 22 seconds, and 4.2/5 user satisfaction score of the bilingual interface. This system has greatly saved on manpower through combination of code-mixed speech recognition, multilingual transformer models, and automated grievance routing and incr",
+  "doi": "10.5281/zenodo.18908794",
+  "url": "https://doi.org/10.5281/zenodo.18908794",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-25e8b0306ec2",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-07T05:35:43Z"
+  }
+ },
+ {
+  "title": "Evaluation of Object Detection Models on Indian Road Scenarios for Pothole Detection",
+  "authors": [
+   "Jeevan Bhandary",
+   "Shashank Shetty",
+   "Bharath Bhat",
+   "Gurunandan G R",
+   "Devika Udupa V",
+   "S Vijaya Shetty"
+  ],
+  "publication_date": "2026-02-05",
+  "abstract": "Degradation of the road surface, especially potholes, is one of the main reasons for traffic hazards, vehicle damage, and accidents in India. Automated detection systems are being adopted since manual inspection methods are labor-intensive, subjective, and slow. Realtime pothole recognition using object detection models has showed potential thanks to recent developments in deep learning and computer vision. The effectiveness of three popular detection models like YOLOv8, Faster R-CNN, and MobileNet SSD—in identifying potholes in Indian road conditions is assessed in this study. A curated dataset of 200–300 road photos taken with smartphone cameras, as well as publically accessible datasets like the Indian Pothole Dataset (IPD) and Pothole-600, are used to evaluate the algorithms. Mean Average Precision (mAP), Precision, Recall, F1 Score, and inference speed in frames per second (FPS) are evaluation measures. The findings allow for a comparative assessment of the models’ applicability for practical implementation in intelligent transportation systems by highlighting trade-offs between detection accuracy and processing efficiency.",
+  "doi": "10.1109/aide69088.2026.11544444",
+  "url": "https://doi.org/10.1109/aide69088.2026.11544444",
+  "venue": "International Conference on Artificial Intelligence and Data Engineering (AIDE)",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-53f0365fa8bf",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "The effectiveness of three popular detection models like YOLOv8, Faster R-CNN, and MobileNet SSD—in identifying potholes in Indian road conditions is assessed in this study.",
+  "methodology": [
+   "object detection"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:50Z"
+  }
+ },
+ {
+  "title": "A five-dimension evaluation of Arabic-language health websites providing information about HPV and cervical cancer in the arab world: Readability, engagement, usability, accessibility, and quality",
+  "authors": [
+   "Hind Bitar",
+   "Sarah Alismail"
+  ],
+  "publication_date": "2026-02-01",
+  "abstract": "Background Seeking online health information has become a widespread practice, with many individuals relying on freely available online resources to improve their health knowledge. Cervical cancer, which is primarily caused by persistent human papillomavirus (HPV) infection, remains a major public health concern and has prompted many individuals, including those in the Arab world, to seek health information online. However, the quality of Arabic-language websites providing information on HPV and cervical cancer remains largely unknown. Objectives To evaluate the readability, engagement, usability, accessibility, and quality of Arabic-language websites providing information on HPV and cervical cancer. Methods A cross-sectional study was conducted using Google Trends to identify the most frequently searched Arabic keywords related to HPV and cervical cancer in selected Arab Gulf countries. These keywords were used to retrieve websites from three search engines (Google, Yahoo, and Bing). Readability, engagement, usability, and accessibility were assessed using automated evaluation tools, while website quality was independently assessed by two experts using the JAMA benchmark. Results Ten Arabic-language websites met the eligibility criteria and were included in the analysis. Although 80% of the evaluated websites achieved the recommended FKGL threshold, only one website met the recommended thresholds for all three readability measures (FKGL, SMOG, and FRE). User engagement was generally low, with an average bounce rate of 63.12%, 2.34 pages per visit, and an average visit duration of 1.97 minutes. Extensive usability issues were identified in 70% of the evaluated websites; accessibility compliance was limited, 90% failed to meet at least one JAMA quality criterion. Conclusion Arabic-language websites providing information on HPV and cervical cancer demonstrated important deficiencies in readability, engagement, usability, accessibility, and quality. Improving these dimensions may enhance the quality of online health information, support informed health decision-making, and strengthen HPV prevention and cervical cancer awareness among Arabic-speaking populations.",
+  "doi": "10.1177/20552076261495631",
+  "url": "https://doi.org/10.1177/20552076261495631",
+  "venue": "DIGITAL HEALTH",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-36d7c614b713",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:20Z"
+  }
+ },
+ {
+  "title": "A COMPREHENSIVE STUDY ON INTELLIGENT INVENTORY MANAGEMENT AND PRODUCT DEMAND FORECASTING USING MACHINE LEARNING TECHNIQUES",
+  "authors": [
+   "Shubha Rao V"
+  ],
+  "publication_date": "2026-01-04",
+  "abstract": "In the rapidly evolving Indian retail ecosystem efficient inventory management has become critical to maintaining product avail-ability while minimizing overstocking and understocking losses. Tradi-tional inventory control methods often fail to adapt to the complexity of local consumer behavior shaped by regional diversity seasonal demand shifts and culturally significant events such as festivals. This paper presents an intelligent inventory management system designed for In-dian retailers which integrates real time stock monitoring demand fore-casting and automated decision support. The proposed system lever-ages machine learning algorithms to analyze historical sales data pricing trends and temporal factors including weekdays seasons and festivals to generate predictive insights that guide stock replenishment.",
+  "doi": "10.12732/ijam.v39i1s.1613",
+  "url": "https://doi.org/10.12732/ijam.v39i1s.1613",
+  "venue": "International Journal of Apllied Mathematics",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-02a1608677f9",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an intelligent inventory management system designed for In-dian retailers which integrates real time stock monitoring demand fore-casting and automated decision support.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:29Z"
+  }
+ },
+ {
+  "title": "THE APPLICATIONS OF OPERATIONS RESEARCH IN DEMAND FORECASTING",
+  "authors": [
+   "Richa Kalpesh Saxena",
+   "Shivanshi Khandelwal",
+   "Siddhi Darekar",
+   "Sujaag Luthra",
+   "Taran Shah",
+   "Vama Sanghvi"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Demand forecasting plays an important role in inventory management, production planning, resource allocation and supply chain optimization. Recent developments in artificial intelligence (AI), machine learning and deep learning have expanded the ability to identify complex demand patterns. However, accurate forecasts do not always result in better operational decisions. Based on a bibliometric analysis of 1613 Scopus records published between 2016 and 2026. This research agenda identifies important opportunities for future investigation. These include integrating forecasting with optimization models, expanding research into retail and consumer demand, developing hybrid forecasting techniques, improving model explainability and incorporating demand uncertainty into operational planning. Greater attention is also required to evaluate emerging technologies through real-world applications. Future research should assess forecasting methods using both predictive accuracy and operational outcomes, including inventory costs, stock-outs and service levels. This would help establish how Operations Research can convert demand predictions into practical decisions that improve efficiency and supply chain resilience",
+  "doi": "10.35409/ijbmer.2026.3818",
+  "url": "https://doi.org/10.35409/ijbmer.2026.3818",
+  "venue": "International journal of business management and economic review",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4c01a37b8612",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This research agenda identifies important opportunities for future investigation.",
+  "methodology": [],
+  "limitations": [
+   "Future research should assess forecasting methods using both predictive accuracy and operational outcomes, including inventory costs, stock-outs and service levels."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "Ask, Clarify, Optimize: Human-LLM Agent Collaboration for Smarter Inventory Control",
+  "authors": [
+   "Yaqi Duan",
+   "Yichun Hu",
+   "Jiashuo Jiang"
+  ],
+  "publication_date": "2025-12-31",
+  "abstract": "Inventory management remains a challenge for many small and medium-sized businesses that lack the expertise to deploy advanced optimization methods. This paper investigates whether Large Language Models (LLMs) can help bridge this gap. We show that employing LLMs as direct, end-to-end solvers incurs a significant \"hallucination tax\": a performance gap arising from the model's inability to perform grounded stochastic reasoning. To address this, we propose a hybrid agentic framework that strictly decouples semantic reasoning from mathematical calculation. In this architecture, the LLM functions as an intelligent interface, eliciting parameters from natural language and interpreting results while automatically calling rigorous algorithms to build the optimization engine. To evaluate this interactive system against the ambiguity and inconsistency of real-world managerial dialogue, we introduce the Human Imitator, a fine-tuned \"digital twin\" of a boundedly rational manager that enables scalable, reproducible stress-testing. Our empirical analysis reveals that the hybrid agentic framework reduces total inventory costs by 32.1% relative to an interactive baseline using GPT-4o as an end-to-end solver. Moreover, we find that providing perfect ground-truth information alone is insufficient to improve GPT-4o's performance, confirming that the bottleneck is fundamentally computational rather than informational. Our results position LLMs not as replacements for operations research, but as natural-language interfaces that make rigorous, solver-based policies accessible to non-experts.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.00121",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.00121",
+  "id": "PAP-ea551185bc7e",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates whether Large Language Models (LLMs) can help bridge this gap.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [
+   "Inventory management remains a challenge for many small and medium-sized businesses that lack the expertise to deploy advanced optimization methods."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:28Z"
+  }
+ },
+ {
+  "title": "Analysing Urban Grievances on X (Formerly Twitter) Using NLP: A Framework for Civic Action",
+  "authors": [
+   "Isha Isha",
+   "Sanskriti Bhardwaj",
+   "Swati Kumari",
+   "Unnati Srivastva",
+   "Poonam Kukana",
+   "Kaustubh"
+  ],
+  "publication_date": "2025-11-28",
+  "abstract": "The rapid evolution of social media platforms has transformed them into de facto public forums where citizens voice complaints and grievances about urban services. This volume of unstructured data is a significant barrier to municipalities efficiently monitoring and acting upon public sentiment. This study outlines a processing framework which utilizes Natural Language Processing (NLP) techniques to produce an AI-based method of evaluating urban citizen complaints related to municipal issues, as expressed through Twitter (now X) [1]. This process and framework utilizes a multi-stage pipeline, beginning using social media specific pre-processing techniques for data, later proceeding through the application of advanced NLP techniques including Named Entity Recognition, sentiment analysis, and multi-label text classification, applied to categories defined by an urban grievance taxonomy [3]. This framework has the capability of automatically retrieving, sorting and processing complaints by citizens, reducing unstructured, noisy text into understanding and insight for governments to act on. The discussion also defines critical issues and ethics in using public social media data in calculating sentiment, and importantly, the barriers being put in place by API policy changes [5]. By applying this method of analysis to, and situating into general use with some hybridized approach created from traditional datasets, the present study indicates a path towards more transparent, responsive, and evidence-based urban presence to citizens.",
+  "doi": "10.1109/iccca66364.2025.11325672",
+  "url": "https://doi.org/10.1109/iccca66364.2025.11325672",
+  "venue": "International Conference on Computing, Communication and Automation",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-91e200da44d8",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study outlines a processing framework which utilizes Natural Language Processing (NLP) techniques to produce an AI-based method of evaluating urban citizen complaints related to municipal issues, as expressed through Twitter (now X) [1].",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:44Z"
+  }
+ },
+ {
+  "title": "Mapping urban air quality using mobile and fixed low cost sensors: a model comparison",
+  "authors": [
+   "Yacine Mohamed Idir",
+   "Olivier Orfila",
+   "Patrice Chatellier",
+   "Vincent Judalet",
+   "Valentin Guaffre"
+  ],
+  "publication_date": "2025-11-27",
+  "abstract": "This study addresses the critical challenge of modeling and mapping urban air quality to ascertain pollutant concentrations in unmonitored locations. The advent of low-cost sensors, particularly those deployed in vehicular networks, presents novel datasets that hold the potential to enhance air quality modeling. This research conducts a comprehensive review of ten statistical models drawn from existing literature, using both fixed and mobile low-cost sensor data, alongside ancillary variables, within the urban confines of Nantes, France. Employing a methodology that includes cross-validation of data from low-cost sensors and validation on fixed air quality monitoring stations, this paper evaluates the models' performance in scenarios of temporal interpolation and prediction. Our findings reveal a pronounced bias in the model outputs when reliant on low-cost sensor data compared to the verification data obtained from fixed stations. Furthermore, machine learning models demonstrated superior performance in predictive scenarios, suggesting their enhanced suitability for forecasting tasks. The study conclusively indicates that reliance solely on data from low-cost mobile sensors compromises the reliability of air quality models, due to significant accuracy deficiencies. Consequently, we advocate for a directed focus towards the integration and calibration of low-cost sensor data with information from fixed monitoring stations. This approach, rather than an exclusive emphasis on the complexity of statistical modeling techniques, is pivotal for achieving the precision required for effective air quality management and policy-making.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2511.22550",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2511.22550",
+  "id": "PAP-7e16282d5ec5",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study addresses the critical challenge of modeling and mapping urban air quality to ascertain pollutant concentrations in unmonitored locations.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "Geographically Weighted Regression for Air Quality Low-Cost Sensor Calibration",
+  "authors": [
+   "Jean-Michel Poggi",
+   "Bruno Portier",
+   "Emma Thulliez"
+  ],
+  "publication_date": "2025-10-07",
+  "abstract": "This article focuses on the use of Geographically Weighted Regression (GWR) method to correct air quality low-cost sensors measurements. Those sensors are of major interest in the current era of high-resolution air quality monitoring at urban scale, but require calibration using reference analyzers. The results for NO2 are provided along with comments on the estimated GWR model and the spatial content of the estimated coefficients. The study has been carried out using the publicly available SensEURCity dataset in Antwerp, which is especially relevant since it includes 9 reference stations and 34 low-cost sensors collocated and deployed within the city.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2510.05646",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.05646",
+  "id": "PAP-4855b7640b7b",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This article focuses on the use of Geographically Weighted Regression (GWR) method to correct air quality low-cost sensors measurements.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "WHU-STree: A Multi-modal Benchmark Dataset for Street Tree Inventory",
+  "authors": [
+   "Ruifei Ding",
+   "Zhe Chen",
+   "Wen Fan",
+   "Chen Long",
+   "Huijuan Xiao",
+   "Yelu Zeng",
+   "Zhen Dong",
+   "Bisheng Yang"
+  ],
+  "publication_date": "2025-09-16",
+  "abstract": "Street trees are vital to urban livability, providing ecological and social benefits. Establishing a detailed, accurate, and dynamically updated street tree inventory has become essential for optimizing these multifunctional assets within space-constrained urban environments. Given that traditional field surveys are time-consuming and labor-intensive, automated surveys utilizing Mobile Mapping Systems (MMS) offer a more efficient solution. However, existing MMS-acquired tree datasets are limited by small-scale scene, limited annotation, or single modality, restricting their utility for comprehensive analysis. To address these limitations, we introduce WHU-STree, a cross-city, richly annotated, and multi-modal urban street tree dataset. Collected across two distinct cities, WHU-STree integrates synchronized point clouds and high-resolution images, encompassing 21,007 annotated tree instances across 50 species and 2 morphological parameters. Leveraging the unique characteristics, WHU-STree concurrently supports over 10 tasks related to street tree inventory. We benchmark representative baselines for two key tasks--tree species classification and individual tree segmentation. Extensive experiments and in-depth analysis demonstrate the significant potential of multi-modal data fusion and underscore cross-domain applicability as a critical prerequisite for practical algorithm deployment. In particular, we identify key challenges and outline potential future works for fully exploiting WHU-STree, encompassing multi-modal fusion, multi-task collaboration, cross-domain generalization, spatial pattern learning, and Multi-modal Large Language Model for street tree asset management. The WHU-STree dataset is accessible at: https://github.com/WHU-USI3DV/WHU-STree.",
+  "doi": "10.1016/j.isprsjprs.2026.02.011",
+  "url": "https://arxiv.org/abs/2509.13172",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.13172",
+  "id": "PAP-2508b42aa197",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these limitations, we introduce WHU-STree, a cross-city, richly annotated, and multi-modal urban street tree dataset.",
+  "methodology": [
+   "large language model",
+   "survey"
+  ],
+  "limitations": [
+   "To address these limitations, we introduce WHU-STree, a cross-city, richly annotated, and multi-modal urban street tree dataset.",
+   "In particular, we identify key challenges and outline potential future works for fully exploiting WHU-STree, encompassing multi-modal fusion, multi-task collaboration, cross-domain generalization, spatial pattern learning, and Multi-modal Large Language Model for street tree asset management."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:28Z"
+  }
+ },
+ {
+  "title": "Efficient Pothole Detection Using Smartphone Sensor Data: A TCN and Self-Attention-Based Approach",
+  "authors": [
+   "Hang Xu",
+   "Yubin Ma",
+   "Huan Hu",
+   "Simon Hu"
+  ],
+  "publication_date": "2025-09-08",
+  "abstract": "Potholes pose a major threat to road safety, contributing to traffic accidents and vehicle damage. Early and efficient detection is crucial for mitigating these risks. Traditional detection methods, such as, manual inspections and specialized instrumented vehicles, are costly and impractical for large-scale deployment. In contrast, smartphones, equipped with built-in sensors, provide a scalable and cost-effective solution for opportunistic sensing of road conditions. However, existing smartphone-based detection methods have limitations. Classical machine learning requires manual feature selection, which is time-consuming, while LSTM-based methods suffer from slower processing due to sequential computation. This paper introduces Temporal Convolutional Network with Self-Attention (TCN-SA), a deep learning model designed for accurate and efficient pothole detection using smartphone sensor data. TCN-SA reduces computational costs by leveraging parallel data processing. To improve robustness, we collected real-world data using a smartphone mounted on a stand and applied a high-pass filter to reduce noise. Experimental results demonstrate that TCN-SA achieves$\\text{9 0. 4 \\%}$accuracy while reducing inference time by$\\text{2 5 \\%}$compared to LSTM-based model, making it ideal for real-time pothole detection. The code of this work is made publicly available at: https://github.com/ZJU-TSELab/pothole-research.",
+  "doi": "10.1109/mt-its68460.2025.11223589",
+  "url": "https://doi.org/10.1109/mt-its68460.2025.11223589",
+  "venue": "International Conference on Models and Technologies for Intelligent Transportation Systems (MT-ITS)",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-97d98a47eb80",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces Temporal Convolutional Network with Self-Attention (TCN-SA), a deep learning model designed for accurate and efficient pothole detection using smartphone sensor data.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [
+   "However, existing smartphone-based detection methods have limitations."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:36:58Z"
+  }
+ },
+ {
+  "title": "Accessibility Analysis of e-Government Websites in Tanzania using Web Content Accessibility Guidelines 2.2",
+  "authors": [
+   "Catherine G. Mkude"
+  ],
+  "publication_date": "2025-08-27",
+  "abstract": "Digital accessibility is a critical component of inclusive e-governance, ensuring equitable access to information and services for all citizens, including individuals with disabilities. This study evaluates the accessibility of 42 Tanzanian e-government websites using the Web Content Accessibility Guidelines (WCAG) 2.2 as a benchmark. Employing the SortSite tool to assess the first ten pages of each website, findings reveal an average of 3.64 pages per site contain accessibility errors, a standard deviation of 2.28 and an Interquartile Range of 1.25–5.0. The most common violations occurred at Level A, indicating fundamental accessibility issues such as missing link contexts and inadequate support for assistive technologies. Notably, some sites, like the National Identification Authority portal, achieved full compliance, while others, such as the NHIF service portal, exhibited widespread non-conformance. The study emphasizes that while Tanzania has made significant strides in e-government, including deploying over 500 websites and national digital services, accessibility remains a neglected dimension. Strengthening accessibility is not only a legal and ethical imperative but a strategic necessity for fostering digital inclusion. This paper contributes to the growing discourse on e-government usability in developing countries and provides practical recommendations for policymakers and developers to enhance accessibility standards.",
+  "doi": "10.61538/huria.v32i1.1737",
+  "url": "https://doi.org/10.61538/huria.v32i1.1737",
+  "venue": "HURIA JOURNAL OF THE OPEN UNIVERSITY OF TANZANIA",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3b71943ecd1b",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "This study evaluates the accessibility of 42 Tanzanian e-government websites using the Web Content Accessibility Guidelines (WCAG) 2.2 as a benchmark.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:20Z"
+  }
+ },
+ {
+  "title": "WCAG Success Criteria to Support Accessibility of Elderly Users in Bi-lingual Websites",
+  "authors": [
+   "Baha KHASAWNEH"
+  ],
+  "publication_date": "2025-08-15",
+  "abstract": "The Internet has provided significant opportunities for the inclusion of older adults through their use of websites specializing in medical information, news, and government services. Even though most websites are monolingual, mainly in English, many websites are bilingual or use multilingual content. To make websites senior-friendly and more accessible, it's important to study the impact of localization on the usability of bilingual websites for older adults. To overcome potential digital accessibility or lingual confusion, web pages must be designed to be natively accessible. The website URL and standardizing icons, error messages, warnings, and form filling are very important to web accessibility. A study was conducted to determine accessibility for older users on bilingual websites. Based on the Analysis of the responses, the study established the need for new accessibility success criteria to overcome some language-related challenges using bilingual websites. The study proposes six accessibility criteria supplementary to the WCAG guidelines, with rationale and intent for each recommended criterion.",
+  "doi": "10.55549/epstem.1753874",
+  "url": "https://doi.org/10.55549/epstem.1753874",
+  "venue": "The Eurasia Proceedings of Science Technology Engineering and Mathematics",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1f7976e57794",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:38:23Z"
+  }
+ },
+ {
+  "title": "Veli: Unsupervised Method and Unified Benchmark for Low-Cost Air Quality Sensor Correction",
+  "authors": [
+   "Yahia Dalbah",
+   "Marcel Worring",
+   "Yen-Chia Hsu"
+  ],
+  "publication_date": "2025-08-01",
+  "abstract": "Urban air pollution is a major health crisis causing millions of premature deaths annually, underscoring the urgent need for accurate and scalable monitoring of air quality (AQ). While low-cost sensors (LCS) offer a scalable alternative to expensive reference-grade stations, their readings are affected by drift, calibration errors, and environmental interference. To address these challenges, we introduce Veli (Reference-free Variational Estimation via Latent Inference), an unsupervised Bayesian model that leverages variational inference to correct LCS readings without requiring co-location with reference stations, eliminating a major deployment barrier. Specifically, Veli constructs a disentangled representation of the LCS readings, effectively separating the true pollutant reading from the sensor noise. To build our model and address the lack of standardized benchmarks in AQ monitoring, we also introduce the Air Quality Sensor Data Repository (AQ-SDR). AQ-SDR is the largest AQ sensor benchmark to date, with readings from 23,737 LCS and reference stations across multiple regions. Veli demonstrates strong generalization across both in-distribution and out-of-distribution settings, effectively handling sensor drift and erratic sensor behavior. Code for model and dataset will be made public when this paper is published.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.02724",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.02724",
+  "id": "PAP-12aa713edc81",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these challenges, we introduce Veli (Reference-free Variational Estimation via Latent Inference), an unsupervised Bayesian model that leverages variational inference to correct LCS readings without requiring co-location with reference stations, eliminating a major deployment barrier.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
+  "title": "YOLO-ROC: A High-Precision and Ultra-Lightweight Model for Real-Time Road Damage Detection",
+  "authors": [
+   "Zicheng Lin",
+   "Weichao Pan"
+  ],
+  "publication_date": "2025-07-31",
+  "abstract": "Road damage detection is a critical task for ensuring traffic safety and maintaining infrastructure integrity. While deep learning-based detection methods are now widely adopted, they still face two core challenges: first, the inadequate multi-scale feature extraction capabilities of existing networks for diverse targets like cracks and potholes, leading to high miss rates for small-scale damage; and second, the substantial parameter counts and computational demands of mainstream models, which hinder their deployment for efficient, real-time detection in practical applications. To address these issues, this paper proposes a high-precision and lightweight model, YOLO - Road Orthogonal Compact (YOLO-ROC). We designed a Bidirectional Multi-scale Spatial Pyramid Pooling Fast (BMS-SPPF) module to enhance multi-scale feature extraction and implemented a hierarchical channel compression strategy to reduce computational complexity. The BMS-SPPF module leverages a bidirectional spatial-channel attention mechanism to improve the detection of small targets. Concurrently, the channel compression strategy reduces the parameter count from 3.01M to 0.89M and GFLOPs from 8.1 to 2.6. Experiments on the RDD2022_China_Drone dataset demonstrate that YOLO-ROC achieves a mAP50 of 67.6%, surpassing the baseline YOLOv8n by 2.11%. Notably, the mAP50 for the small-target D40 category improved by 16.8%, and the final model size is only 2.0 MB. Furthermore, the model exhibits excellent generalization performance on the RDD2022_China_Motorbike dataset.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.23225",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.23225",
+  "id": "PAP-5ea02cdba56a",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these issues, this paper proposes a high-precision and lightweight model, YOLO - Road Orthogonal Compact (YOLO-ROC).",
+  "methodology": [
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:50Z"
+  }
+ },
+ {
+  "title": "Conditional Generative Modeling for Enhanced Credit Risk Management in Supply Chain Finance",
+  "authors": [
+   "Qingkai Zhang",
+   "L. Jeff Hong",
+   "Houmin Yan"
+  ],
+  "publication_date": "2025-06-18",
+  "abstract": "The rapid expansion of cross-border e-commerce (CBEC) has created significant opportunities for small- and medium-sized sellers, yet financing remains a critical challenge due to their limited credit histories. Third-party logistics (3PL)-led supply chain finance (SCF) has emerged as a promising solution, leveraging in-transit inventory as collateral. We propose an advanced credit risk management framework tailored for 3PL-led SCF, addressing the dual challenges of credit risk assessment and loan size determination. Specifically, we leverage conditional generative modeling of sales distributions through Quantile-Regression-based Generative Metamodeling (QRGMM) as the foundation for risk measures estimation. We propose a unified framework that enables flexible estimation of multiple risk measures while introducing a functional risk measure formulation that systematically captures the relationship between these risk measures and varying loan levels, supported by theoretical guarantees. To capture complex covariate interactions in e-commerce sales data, we integrate QRGMM with Deep Factorization Machines (DeepFM). Extensive experiments on synthetic and real-world data validate the efficacy of our model for credit risk assessment and loan size determination. This study explores the use of generative models in CBEC SCF risk management, illustrating their potential to strengthen credit assessment and support financing for small- and medium-sized sellers.",
+  "doi": "10.1002/nav.70039",
+  "url": "https://arxiv.org/abs/2506.15305",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2506.15305",
+  "id": "PAP-6da396a83db0",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose an advanced credit risk management framework tailored for 3PL-led SCF, addressing the dual challenges of credit risk assessment and loan size determination.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:34:28Z"
+  }
+ },
+ {
+  "title": "A Portable and Cost-Effective System for Real-Time Air Quality Monitoring and Environmental Impact Assessment",
+  "authors": [
+   "S M Minhazur Rahman",
+   "Md. Amrin Ibna Hasnath",
+   "Rifatul Islam",
+   "Ahmed Faizul Haque Dhrubo",
+   "Mohammad Abdul Qayum"
+  ],
+  "publication_date": "2025-06-17",
+  "abstract": "Air pollution remains a major global issue that seriously impacts public health, environmental quality, and ultimately human health. To help monitor problem, we have created and constructed a low-cost, real-time, portable air quality monitoring system using cheap sensors. The system measures critical pollutants PM2.5, PM10, and carbon monoxide (CO), and environmental variables such as temperature and humidity. The system computes the Air Quality Index (AQI) and transmits the data via a Bluetooth connection. The data is relayed, in real time, to a mobile application. Because of its small size and low manufacturing cost the system readily lends itself to indoor and outdoor use and in urban and rural environments. In this paper we give an account of the system design, development, and validation, while demonstrating its accuracy and low-cost capabilities. We also consider its wider environmental, social, and regulatory implications with regards to; improving public awareness, being used for sustainability purposes and providing valuable information for informed decision making.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2506.22458",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2506.22458",
+  "id": "PAP-ba2ec398f141",
+  "first_seen": "2026-12-07",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper we give an account of the system design, development, and validation, while demonstrating its accuracy and low-cost capabilities.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-07T05:35:36Z"
+  }
+ },
+ {
   "title": "Artificial Intelligent Public Bus Arrivals for Smart Cities: A Survey",
   "authors": [
    "Song-Kyoo Kim",
@@ -558,7 +2619,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:00:33Z"
+   "checked_at": "2026-12-07T05:38:36Z"
   }
  },
  {
@@ -631,16 +2692,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:56:06Z"
+   "checked_at": "2026-12-07T05:38:30Z"
   }
  },
  {
@@ -1211,7 +3270,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:01:40Z"
+   "checked_at": "2026-12-07T05:38:39Z"
   }
  },
  {
@@ -1328,16 +3387,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:02:47Z"
+   "checked_at": "2026-12-07T05:38:41Z"
   }
  },
  {
@@ -1742,16 +3799,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:59:26Z"
+   "checked_at": "2026-12-07T05:38:36Z"
   }
  },
  {
@@ -1990,16 +4045,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:01:40Z"
+   "checked_at": "2026-12-07T05:38:40Z"
   }
  },
  {
@@ -2542,16 +4595,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:57:14Z"
+   "checked_at": "2026-12-07T05:38:32Z"
   }
  },
  {
@@ -2961,7 +5012,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-06T08:56:07Z"
+   "checked_at": "2026-12-07T05:38:31Z"
   }
  },
  {
@@ -3472,16 +5523,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:03:53Z"
+   "checked_at": "2026-12-07T05:38:43Z"
   }
  },
  {
@@ -4024,16 +6073,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:55:00Z"
+   "checked_at": "2026-12-07T05:38:28Z"
   }
  },
  {
@@ -4072,7 +6119,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:56:07Z"
+   "checked_at": "2026-12-07T05:38:31Z"
   }
  },
  {
@@ -4404,16 +6451,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:58:20Z"
+   "checked_at": "2026-12-07T05:38:34Z"
   }
  },
  {
@@ -4493,7 +6538,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:03:56Z"
+   "checked_at": "2026-12-07T05:38:45Z"
   }
  },
  {
@@ -4658,7 +6703,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T08:53:53Z"
+   "checked_at": "2026-12-07T05:38:27Z"
   }
  },
  {
@@ -4897,16 +6942,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:00:33Z"
+   "checked_at": "2026-12-07T05:38:38Z"
   }
  },
  {
@@ -5414,7 +7457,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:03:53Z"
+   "checked_at": "2026-12-07T05:38:43Z"
   }
  },
  {
@@ -5541,7 +7584,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-06T09:03:54Z"
+   "checked_at": "2026-12-07T05:38:44Z"
   }
  },
  {

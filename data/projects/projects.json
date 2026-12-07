@@ -1,5 +1,284 @@
 [
  {
+  "id": "PRJ-8b1daaed2d0b",
+  "topic_id": "air-quality",
+  "aspect_id": "offline",
+  "gap_id": "GAP-8b1daaed2d0b",
+  "first_seen": "2026-12-07",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Calibrated low-cost air-quality node with drift warnings (focus: offline or on-device operation)",
+  "objectives": [
+   "Reproduce a baseline for neighbourhood air-quality sensing",
+   "Address offline or on-device operation",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Edge AI/IoT",
+  "priority_area": "Environment",
+  "problem": "Official air monitors are sparse, and cheap sensors drift without calibration.",
+  "target_users": [
+   "Residents",
+   "Schools",
+   "Local civic groups"
+  ],
+  "existing_approaches": [
+   "Regulatory reference stations",
+   "Consumer sensors without local calibration"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A small sensor node with on-device correction and a dashboard that marks readings as unreliable when conditions leave the calibrated range.",
+  "key_innovation": "Core function runs on the user's device and synchronises only when a connection is available. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Sensor node",
+   "On-device calibration model",
+   "Drift and range checks",
+   "Open data export",
+   "Dashboard"
+  ],
+  "technology_stack": [
+   "Microcontroller (ESP32)",
+   "C++",
+   "Python",
+   "scikit-learn"
+  ],
+  "dataset_requirements": [
+   "Co-location readings next to a reference monitor",
+   "Open government air-quality data"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
+    "url": "https://zenodo.org/records/3691933"
+   },
+   {
+    "name": "Characterisation and calibration of low-cost PM sensors at high temporal resolution to reference grade performances - dataset",
+    "url": "https://zenodo.org/records/7198378"
+   },
+   {
+    "name": "DiY Sensor Dataset for Air Pollution Monitoring",
+    "url": "https://zenodo.org/records/13887798"
+   },
+   {
+    "name": "iSCAPE Low Cost Sensor Development Data",
+    "url": "https://zenodo.org/records/3570688"
+   },
+   {
+    "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
+    "url": "https://zenodo.org/records/10037781"
+   }
+  ],
+  "data_collection": "Co-locate nodes near a reference station with permission.",
+  "hardware": "ESP32, particulate sensor, temperature and humidity sensor, enclosure and power supply (needed to take measurements).",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Hardware and enclosure"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Firmware"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Calibration modelling"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Dashboard, field validation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "RMSE and R² against reference",
+   "Drift over the deployment period",
+   "On-device latency, model size and task success with the network disabled"
+  ],
+  "expected_outcome": "A working prototype for neighbourhood air-quality sensing with a measured evaluation of offline or on-device operation.",
+  "risks": [
+   "Access to a reference station",
+   "Sensor failure in rain or heat",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 8,000–18,000 (two or three nodes) (planning estimate, not a quotation)",
+  "feasibility": "Medium",
+  "references": [
+   "PAP-954bc24037a8",
+   "PAP-0b427dcb1e77",
+   "PAP-efaecfa4ef7f",
+   "PAP-c357409589e5",
+   "PAP-f3e81693e12c",
+   "PAP-f2a07371792c"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-0aa037ce8d29",
+  "topic_id": "grievance",
+  "aspect_id": "explain",
+  "gap_id": "GAP-0aa037ce8d29",
+  "first_seen": "2026-12-07",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Duplicate-aware, multilingual civic complaint triage (focus: explanations and uncertainty shown to users)",
+  "objectives": [
+   "Reproduce a baseline for routing civic complaints to the right office",
+   "Address explanations and uncertainty shown to users",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "NLP",
+  "priority_area": "Public services",
+  "problem": "Civic complaints written in mixed languages are often misrouted or duplicated, delaying action.",
+  "target_users": [
+   "Citizens",
+   "Municipal staff"
+  ],
+  "existing_approaches": [
+   "Manual sorting",
+   "Fixed category forms"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A staff-facing tool that groups duplicate complaints and suggests a department with evidence, leaving the decision to a person.",
+  "key_innovation": "Every output carries a calibrated confidence and a reason, with an explicit 'not sure' path. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Complaint intake",
+   "Language normalisation",
+   "Similarity-based duplicate grouping",
+   "Department suggestion",
+   "Staff review"
+  ],
+  "technology_stack": [
+   "Python",
+   "sentence-transformers",
+   "FastAPI (local demo)",
+   "React"
+  ],
+  "dataset_requirements": [
+   "Public grievance datasets where licensed",
+   "Team-collected anonymised civic issues"
+  ],
+  "dataset_search_results": [],
+  "data_collection": "Use published open data and anonymise any new submissions.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Data and anonymisation"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Duplicate detection and routing"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Staff interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Evaluation with staff and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Top-3 routing accuracy",
+   "Duplicate detection precision and recall",
+   "Expected calibration error and user agreement with explanations"
+  ],
+  "expected_outcome": "A working prototype for routing civic complaints to the right office with a measured evaluation of explanations and uncertainty shown to users.",
+  "risks": [
+   "Labelled data may be unavailable",
+   "Bias against some writing styles",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 1,000–4,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-661630b569cf",
+   "PAP-dd7f40efb491",
+   "PAP-663b52fd6dbc",
+   "PAP-583cf049531c",
+   "PAP-bcaa9f0e0cdc",
+   "PAP-b3d9124c184d"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "No candidate dataset found automatically; confirm data availability",
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-de56a5a513fc",
   "topic_id": "sign-access",
   "aspect_id": "lowcost",
