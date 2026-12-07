@@ -1,0 +1,72 @@
+{
+ "type": "object",
+ "required": [
+  "id",
+  "idea_id",
+  "kind",
+  "text",
+  "origin",
+  "reason",
+  "source",
+  "date",
+  "run_id",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^UPD-[a-f0-9]+$"
+  },
+  "idea_id": {
+   "type": "string"
+  },
+  "kind": {
+   "enum": [
+    "reference",
+    "repository",
+    "dataset",
+    "technology",
+    "application",
+    "limitation",
+    "improvement",
+    "opportunity"
+   ]
+  },
+  "text": {
+   "type": "string",
+   "minLength": 3
+  },
+  "origin": {
+   "enum": [
+    "rule-matched",
+    "ai-suggested"
+   ]
+  },
+  "reason": {
+   "type": "string"
+  },
+  "quote": {
+   "type": "string"
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "url",
+    "kind"
+   ]
+  },
+  "date": {
+   "type": "string"
+  },
+  "run_id": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "published"
+   ]
+  }
+ }
+}

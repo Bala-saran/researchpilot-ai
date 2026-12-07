@@ -27,6 +27,14 @@ def main() -> int:
         storage.validate_records("usage", read_json(root / "data/usage/usage.json", []))
         from agents.finder import build_ideas
         storage.validate_records("idea", build_ideas(root))
+        from agents.discovery import store as dstore
+        storage.validate_records("update", dstore.load("updates"))
+        for rec in dstore.load("rejected"):
+            if not rec["reasons"]:
+                raise ValueError(f"rejected {rec['id']} has no recorded reason")
+        for rec in dstore.load("runs"):
+            if rec["status"] not in ("success", "partial", "failed"):
+                raise ValueError(f"discovery run {rec['id']} has no final status")
         key = os.environ.get("GEMINI_API_KEY", "")
         for folder in ("data", "reports", "literature-reviews", "references"):
             for path in (root / folder).rglob("*"):

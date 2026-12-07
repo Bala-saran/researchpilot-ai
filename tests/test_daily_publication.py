@@ -1,5 +1,6 @@
 """Daily publication flow: collect -> validate -> data -> build -> freshness shown. Mocked sources, no network, synthetic records."""
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -182,6 +183,9 @@ def test_daily_workflow_schedule_and_safety():
     assert test_step["continue-on-error"] is True and test_step["id"] == "tests"        # a failing test must not stop research publishing...
     last = job["steps"][-1]
     assert "steps.tests.outcome == 'failure'" in last["if"] and "always()" in last["if"] and "exit 1" in last["run"]   # ...but it always turns the run red
+    install = next(i for i, st in enumerate(job["steps"]) if st.get("run") == "pip install -r requirements.txt -r requirements-dev.txt")
+    assert install < order.index("guard") < order.index("tests")                    # dev requirements (PyYAML, pytest) are installed before pytest runs
+    assert any(st.get("uses", "").startswith("actions/setup-node") for st in job["steps"][:install])
     assert job["steps"][0]["uses"].startswith("actions/checkout") and job["steps"][0]["with"]["ref"] == "${{ github.ref_name }}"   # guard reads the latest pushed result
     assert s["pipeline"]["if"].endswith("steps.guard.outputs.research == 'true' }}") and "outputs.discovery == 'true'" in s["discovery"]["if"]
     assert s["guard"]["env"]["DISCOVERY_ENABLED"] == "${{ vars.DISCOVERY_ENABLED }}"
@@ -327,3 +331,52 @@ def test_verify_site_command_exits_nonzero_on_problems(built):
     (built / "index.html").unlink()
     bad = subprocess.run([sys.executable, str(ROOT / "scripts/verify_site.py"), str(built)], capture_output=True, text=True)
     assert bad.returncode == 1 and "VERIFY FAILED" in bad.stdout
+
+
+# ---- CI environment regressions (missing dependency, package resolution) ---------------------------------------------
+
+def test_verify_site_resolves_the_repository_packages_from_any_directory_and_despite_a_shadowing_agents_package(built, tmp_path):
+    shadow = tmp_path / "shadow"
+    (shadow / "agents").mkdir(parents=True)
+    (shadow / "agents/__init__.py").write_text("")                   # a foreign top-level package named "agents"
+    import os
+    env = {**os.environ, "PYTHONPATH": str(shadow), "RP_ROOT": os.environ["RP_ROOT"]}
+    run_ = subprocess.run([sys.executable, str(ROOT / "scripts/verify_site.py"), str(built)], cwd=tmp_path, env=env, capture_output=True, text=True, encoding="utf-8")
+    assert run_.returncode == 0 and "Site verified" in run_.stdout, run_.stdout + run_.stderr
+
+
+def test_verify_site_reports_an_unimportable_package_as_a_failure_not_a_skip(built, monkeypatch):
+    monkeypatch.setitem(sys.modules, "agents.discovery", None)       # makes `from agents.discovery import ...` raise ImportError
+    monkeypatch.delitem(sys.modules, "agents.discovery.engine", raising=False)
+    found = verify_site.problems(built)
+    assert any("cannot import agents.discovery" in p and "agents/discovery" in p for p in found)
+    assert subprocess.run([sys.executable, "-c", "import sys; sys.path.insert(0, %r); import verify_site" % str(ROOT / "scripts")]).returncode == 0
+
+
+def test_every_python_file_the_workflows_need_is_not_git_ignored():
+    if not shutil.which("git") or not (ROOT / ".git").exists():
+        pytest.skip("not a git checkout")
+    files = [str(p.relative_to(ROOT)) for d in ("agents", "scripts", "tests", "worker/src") for p in (ROOT / d).rglob("*.py")]
+    ignored = subprocess.run(["git", "check-ignore", *files], cwd=ROOT, capture_output=True, text=True, encoding="utf-8").stdout.split()
+    assert not [f for f in ignored if "__pycache__" not in f], ignored
+    assert (ROOT / "agents/__init__.py").is_file() and (ROOT / "agents/discovery/__init__.py").is_file()
+
+
+def test_every_third_party_import_in_scripts_and_tests_is_declared_in_the_requirements_files():
+    """Regression for 'No module named yaml' in CI: anything imported by tests/scripts must be installable from requirements*.txt."""
+    import ast
+    declared = {l.split(">")[0].split("=")[0].split("<")[0].strip().lower().replace("_", "-")
+                for f in ("requirements.txt", "requirements-dev.txt") for l in (ROOT / f).read_text().splitlines() if l.strip() and not l.startswith("#")}
+    provider = {"yaml": "pyyaml", "google": "google-genai", "jsonschema": "jsonschema", "requests": "requests", "reportlab": "reportlab", "pytest": "pytest"}
+    local = {p.stem for d in ("scripts", "tests") for p in (ROOT / d).glob("*.py")} | {"agents"}
+    missing = set()
+    for path in [*(ROOT / "scripts").glob("*.py"), *(ROOT / "tests").glob("*.py"), *(ROOT / "agents").rglob("*.py")]:
+        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+            mods = [a.name for a in node.names] if isinstance(node, ast.Import) else [node.module] if isinstance(node, ast.ImportFrom) and node.level == 0 and node.module else []
+            for m in mods:
+                top = m.split(".")[0]
+                if top in sys.stdlib_module_names or top in local or top.startswith("_"):
+                    continue
+                if provider.get(top, top).lower() not in declared:
+                    missing.add((top, path.name))
+    assert not missing, missing

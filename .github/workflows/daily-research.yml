@@ -2,8 +2,21 @@ name: Daily research
 
 on:
   schedule:
-    - cron: "17 1 * * *"   # 06:47 IST
+    # Primary run: 01:30 UTC = 07:00 IST (GitHub cron is UTC-only). Observed in this repository: scheduled runs started about
+    # 8 hours late (daily 01:17 UTC -> committed 09:13 UTC; weekly 12:47 UTC -> committed 20:56 UTC). To have fresh data by
+    # the morning anyway, two earlier safety runs and one later catch-up exist. Whichever completes first for the IST day wins;
+    # the others exit at once (see the guard step), so no quota is spent twice.
+    - cron: "30 16 * * *"   # 22:00 IST (evening before: lands in the new IST day if GitHub delays it by 2+ hours)
+    - cron: "30 19 * * *"   # 01:00 IST (early safety run)
+    - cron: "30 22 * * *"   # 04:00 IST (early safety run)
+    - cron: "30 1 * * *"    # 07:00 IST (primary)
+    - cron: "30 7 * * *"    # 13:00 IST (late catch-up)
   workflow_dispatch:
+    inputs:
+      force_discovery:
+        description: "Run project discovery again even if today already completed"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -15,7 +28,10 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      site_stale: ${{ steps.live.outputs.stale }}
     permissions:
       contents: write
     steps:
@@ -26,10 +42,24 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - uses: actions/setup-node@v4   # the test suite runs Node-based tests; do not depend on the runner image's Node
+        with:
+          node-version: "22"
       - run: pip install -r requirements.txt -r requirements-dev.txt
-      - run: python -m pytest -q
+      - name: Guard (skip a scheduled catch-up run when today's research is already done)
+        id: guard
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          DISCOVERY_ENABLED: ${{ vars.DISCOVERY_ENABLED }}
+        run: python scripts/pipeline_guard.py should-run | tee -a "$GITHUB_OUTPUT"
+      - name: Full test suite (non-blocking, but a failure turns this run red at the end)
+        id: tests
+        if: ${{ steps.guard.outputs.run == 'true' }}
+        continue-on-error: true
+        run: python -m pytest -q
       - name: Run the agent pipeline
         id: pipeline
+        if: ${{ steps.guard.outputs.research == 'true' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}   # optional
@@ -46,26 +76,62 @@ jobs:
           AI_MAX_INPUT_TOKENS: ${{ vars.AI_MAX_INPUT_TOKENS }}
           AI_MAX_OUTPUT_TOKENS: ${{ vars.AI_MAX_OUTPUT_TOKENS }}
         run: python scripts/run_daily.py
+      - name: Daily project discovery
+        id: discovery
+        # A discovery failure must never block the research update, so it is recorded in data/discovery/runs.json instead.
+        if: ${{ !cancelled() && steps.guard.outputs.discovery == 'true' }}
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RP_CONTACT_EMAIL: ${{ vars.RP_CONTACT_EMAIL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_ENABLED: ${{ vars.AI_ENABLED }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          AI_MAX_REQUESTS_PER_RUN: ${{ vars.AI_MAX_REQUESTS_PER_RUN }}
+          AI_MAX_REQUESTS_PER_DAY: ${{ vars.AI_MAX_REQUESTS_PER_DAY }}
+          AI_MAX_INPUT_TOKENS: ${{ vars.AI_MAX_INPUT_TOKENS }}
+          AI_MAX_OUTPUT_TOKENS: ${{ vars.AI_MAX_OUTPUT_TOKENS }}
+        run: python scripts/run_discovery.py ${{ inputs.force_discovery && '--force' || '' }}
       - name: Validate and commit
         # Also runs after a failed fetch so the failure is recorded in run history.
-        if: ${{ !cancelled() && (steps.pipeline.outcome == 'success' || steps.pipeline.outcome == 'failure') }}
+        id: commit
+        if: ${{ !cancelled() && steps.guard.outputs.run == 'true' }}
         run: |
           python scripts/validate_data.py
+          # A data set that cannot be built into a website is never committed; the last good data stays on main.
+          python scripts/build_site.py "$RUNNER_TEMP/site-check"
+          # Blocking gate on the real output: required files, curated baseline, no private paths or secret-looking text.
+          python scripts/verify_site.py "$RUNNER_TEMP/site-check"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data reports literature-reviews references
-          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          if git diff --cached --quiet; then echo "Nothing to commit"; echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -m "research: daily update $(TZ=Asia/Kolkata date +%F)"
           for attempt in 1 2 3; do
-            git push && exit 0
+            if git push; then echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
             git pull --rebase || exit 1
             sleep $((attempt * 10))
           done
           exit 1
 
+      - name: Is the live website older than the committed data?
+        id: live
+        if: ${{ !cancelled() }}
+        run: python scripts/pipeline_guard.py site-stale "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}" | tee -a "$GITHUB_OUTPUT"
+      - name: Fail the run if the test suite failed (data and site gates above already passed, so publishing was safe)
+        if: ${{ always() && steps.tests.outcome == 'failure' }}
+        run: |
+          echo "::error title=Test suite failed::pytest failed in this run. Research data passed validation, the trial build and the site verification, so it was published. Fix the tests."
+          echo "### Test suite FAILED" >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
   deploy:
     needs: research
-    if: ${{ !cancelled() }}
+    # Deploy when new data was committed, or when the live site is older than the committed data
+    # (for example an earlier deployment failed). A failed build never replaces the live site.
+    if: ${{ !cancelled() && (needs.research.outputs.changed == 'true' || needs.research.outputs.site_stale == 'true') }}
     permissions:
       contents: read
       pages: write

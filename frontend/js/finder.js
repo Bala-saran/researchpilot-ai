@@ -35,7 +35,8 @@ function ideaCard(i) {
     h("h3", {}, h("a", { href: `#/idea/${i.id}` }, i.title)),
     h("p", { class: "clamp" }, i.problem),
     h("p", { class: "why clamp" }, h("strong", {}, "Why it matters "), i.why),
-    h("p", {}, badge(i.difficulty, LEVEL_TONE[i.difficulty]), badge(Finder.duration(i)), badge(i.budget)),
+    h("p", {}, badge(i.difficulty, LEVEL_TONE[i.difficulty]), badge(Finder.duration(i)), badge(i.budget),
+      i.origin === "ai-generated" && badge("AI-discovered", "accent"), i.updates.length > 0 && badge(`Updated ${i.last_update}`, "good")),
     chips(i.technologies.slice(0, 4), "tech"),
     h("p", { class: "pcard-foot" }, badge(i.novelty.label, i.novelty.label === "Potential research opportunity" ? "good" : "warn"),
       h("span", {}, `${i.evidence.papers} related paper${i.evidence.papers === 1 ? "" : "s"} · ${i.novelty.validation}`)));
@@ -46,9 +47,9 @@ const select = (name, label, options, value, any = "Any") => {
   s.value = value || (any === null ? options[0] : "");
   return h("label", {}, label, s);
 };
-const FIELDS = [["domain", "Domain"], ["technology", "Technology"], ["difficulty", "Difficulty"], ["category", "Project type"], ["duration", "Duration"], ["budget", "Budget"], ["skill", "Skill"]];
+const FIELDS = [["origin", "Source"], ["domain", "Domain"], ["technology", "Technology"], ["difficulty", "Difficulty"], ["category", "Project type"], ["duration", "Duration"], ["budget", "Budget"], ["skill", "Skill"]];
 const head = (title, sub, ...extra) => h("div", { class: "page-head" }, h("h1", {}, title), h("p", {}, sub), extra);
-const tabs = current => h("div", { class: "tabs" }, [["", "Dashboard"], ["browse", "Browse"], ["guide", "Recommendations"], ["saved", "Saved"]]
+const tabs = current => h("div", { class: "tabs" }, [["", "Dashboard"], ["browse", "Browse"], ["guide", "Recommendations"], ["generator", "AI generator"], ["ideas", "Saved ideas"], ["discoveries", "Discoveries"], ["status", "Discovery status"], ["saved", "Saved"]]
   .map(([k, label]) => h("a", { href: `#/finder${k && "/" + k}`, "aria-current": k === current && "page" }, label)));
 function browseWith(filters) { finderState.filters = filters; finderState.limit = 9; location.hash = "#/finder/browse"; }
 
@@ -66,7 +67,7 @@ function browse() {
   };
   const q = h("input", { type: "search", name: "q", placeholder: "Search title or description" });
   q.value = f.q || "";
-  const sort = h("select", { name: "sort" }, [["relevance", "Relevance"], ["recent", "Recently added"], ["easiest", "Difficulty: easiest first"], ["hardest", "Difficulty: hardest first"]]
+  const sort = h("select", { name: "sort" }, [["relevance", "Relevance"], ["recent", "Recently added"], ["updated", "Recently updated"], ["easiest", "Difficulty: easiest first"], ["hardest", "Difficulty: hardest first"]]
     .map(([v, l]) => h("option", { value: v }, l)));
   sort.value = f.sort || "relevance";
   const form = h("form", { class: "finder-bar card" }, h("label", {}, "Search", q),
@@ -124,7 +125,7 @@ function chart(title, pairs, onPick) {
 function dashboard() {
   const all = db.ideas;
   const domains = Finder.OPTIONS.domain.map(d => [d, all.filter(i => i.domains.includes(d)).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
-  const stat = (n, label, filters) => { const b = h("button", { type: "button", class: "card stat" }, h("span", {}, label), h("strong", {}, String(n))); b.onclick = () => browseWith(filters); return b; };
+  const stat = (n, label, filters) => { const b = h("button", { type: "button", class: "card stat" }, h("span", {}, label), h("strong", {}, String(n))); b.onclick = () => typeof filters === "string" ? (location.hash = filters) : browseWith(filters); return b; };
   const input = h("input", { type: "search", placeholder: "Search projects", "aria-label": "Search projects" });
   const form = h("form", { class: "finder-bar" }, input, h("button", { type: "submit", class: "primary" }, "Search"));
   form.onsubmit = e => { e.preventDefault(); browseWith({ q: input.value }); };
@@ -133,14 +134,71 @@ function dashboard() {
     ideaGrid(Finder.sortIdeas(all.filter(i => i.difficulty === level)).slice(0, 3))];
   return [head("Project Finder", "Find a final-year project: what to build, why it matters, what already exists and what still needs investigating.", form), tabs(""),
     h("div", { class: "stats" }, stat(all.length, "Projects available", {}), Finder.OPTIONS.difficulty.map(d => stat(all.filter(i => i.difficulty === d).length, d, { difficulty: d })),
-      stat(domains.length, "Domains covered", {})),
+      stat(domains.length, "Domains covered", {}), stat(all.filter(i => i.origin === "ai-generated").length, "AI-discovered", { origin: "AI-discovered" }),
+      stat(all.filter(i => i.updates.length).length, "Recently updated", "#/finder/discoveries")),
     h("div", { class: "two" }, chart("Projects by domain", domains, d => browseWith({ domain: d })),
       h("div", { class: "stack" }, chart("Technology distribution", Finder.countBy(all, i => i.technologies).slice(0, 10), t => browseWith({ technology: t })),
         section("Research activity by project", h("p", { class: "muted" }, "Related papers collected so far. This is not a measure of popularity."),
           evidenced.length ? h("table", {}, h("tr", {}, h("th", {}, "Project"), h("th", {}, "Papers")), evidenced.map(i => h("tr", {}, h("td", {}, h("a", { href: `#/idea/${i.id}` }, i.title)), h("td", {}, String(i.evidence.papers))))) : empty("No papers collected yet.")))),
+    h("div", { class: "card cta-card" }, h("div", {}, h("h2", {}, "Can't find the right project?"), h("p", { class: "muted" }, "Search the catalogue for any topic, or ask AI for a new project idea.")),
+      h("a", { class: "cta primary", href: "#/finder/generator" }, "Open the AI generator")),
+    h("div", { class: "row-head" }, h("h2", {}, "Daily discoveries"), h("a", { href: "#/finder/discoveries" }, "All discovery sections")),
+    ideaGrid(Finder.sortIdeas(all.filter(i => i.origin === "ai-generated"), "recent").slice(0, 3),
+      "No AI-discovered projects have been published yet. They appear here after a daily run finds evidence that passes every check."),
     h("h2", {}, "Recently added"), ideaGrid(Finder.sortIdeas(all, "recent").slice(0, 3)),
     h("h2", {}, "Potential research opportunities"), ideaGrid(Finder.sortIdeas(all.filter(i => i.novelty.label === "Potential research opportunity")).slice(0, 3), "Not enough evidence yet to highlight one."),
     Finder.OPTIONS.difficulty.map(collection)];
+}
+
+const when = iso => iso ? new Date(iso).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST" : "Never";
+const table = (headers, rows) => h("div", { class: "scroll" }, h("table", {}, h("tr", {}, headers.map(x => h("th", {}, x))), rows.map(r => h("tr", {}, r.map(c => h("td", {}, c))))));
+const KIND_LABEL = { reference: "New paper", repository: "Repository", dataset: "Dataset", technology: "Technology", application: "Application",
+  limitation: "Limitation", improvement: "Improvement", opportunity: "Opportunity" };
+const evidenceBadge = i => badge(`${i.discovery.evidence_quality} evidence`, { Strong: "good", Moderate: "accent", Limited: "warn" }[i.discovery.evidence_quality]);
+
+function discoveries() {
+  const ai = Finder.sortIdeas(db.ideas.filter(i => i.origin === "ai-generated"), "recent");
+  const latest = ai.length ? ai[0].discovery.date : "";
+  const updated = Finder.sortIdeas(db.ideas.filter(i => i.updates.length), "updated").slice(0, 8);
+  const signals = db.discovery?.signals;
+  const link = x => h("a", { href: x.url, target: "_blank", rel: "noopener noreferrer" }, x.title);
+  const signal = (title, rows, extra) => section(title, rows.length ? h("ul", {}, rows.map(r => h("li", {}, link(r), h("span", { class: "muted" }, ` · ${r.source}${r.published ? " · " + r.published : ""}${extra ? extra(r) : ""}`)))) : empty("Nothing collected yet."));
+  return [head("Discoveries", "New projects and project updates found by the daily discovery run. Every item is backed by sources collected that day.", ""), tabs("discoveries"),
+    h("div", { class: "row-head" }, h("h2", {}, "Daily discoveries"), latest && h("span", { class: "source" }, `Latest: ${latest}`)),
+    h("p", { class: "muted" }, "Published automatically after passing every check. Not manually reviewed: treat as suggestions to verify."),
+    ideaGrid(ai.slice(0, 6), "No AI-discovered projects yet. A run publishes a project only when its evidence passes every check, so some days publish none."),
+    ai.length > 6 ? h("p", {}, h("a", { href: "#/finder/browse" }, "See all in Browse (filter Source: AI-discovered)")) : null,
+    h("h2", {}, "Recently updated"), h("p", { class: "muted" }, "Updates are added beside the original project text and never replace it."),
+    updated.length ? updated.map(i => h("div", { class: "card" }, h("h3", {}, h("a", { href: `#/idea/${i.id}` }, i.title)),
+      table(["Date", "What changed", "Why", "Source"], i.updates.slice(0, 3).map(u => [u.date, h("span", {}, badge(KIND_LABEL[u.kind] || u.kind), " ", u.text),
+        u.origin === "ai-suggested" ? "AI-generated suggestion, grounded in a quoted source" : "Source matched to this project's problem area", link(u.source)])))) : empty("No project has received an update yet."),
+    h("h2", {}, "Emerging problems"), h("p", { class: "muted" }, "Problems identified from newly collected evidence, with the limits of existing solutions."),
+    ai.length ? table(["Problem", "Domain", "Existing solutions", "Limitations", "Evidence"], ai.slice(0, 10).map(i => [h("a", { href: `#/idea/${i.id}` }, i.problem),
+      i.domains.join(", "), i.existing_approaches.join("; "), (i.existing_limitations || []).join("; "), h("span", {}, evidenceBadge(i), ` ${i.discovery.sources.length} sources`)])) : empty("No emerging problems identified yet."),
+    h("h2", {}, "Research signals"), signals ? [h("div", { class: "stats" }, Object.entries(signals.counts).map(([k, n]) => h("div", { class: "card stat" }, h("span", {}, ({ paper: "Papers", limitation: "Reported limitations", repository: "Repositories", dataset: "Datasets", announcement: "Announcements" })[k] || k), h("strong", {}, String(n))))),
+      h("div", { class: "two" }, signal("Recent papers", signals.papers), signal("Emerging technologies and tools", [...signals.announcements, ...signals.repositories])),
+      signal("Public datasets", signals.datasets)] : empty("No signals collected yet.")];
+}
+
+function statusPage() {
+  const d = db.discovery;
+  if (!d) return [head("Discovery status", "Status of the daily discovery run."), tabs("status"), empty("Discovery status is not available yet.")];
+  const s = d.status;
+  const age = s.last_success ? Math.floor((Date.now() - new Date(s.last_success)) / 864e5) : null;
+  const fresh = age === null ? ["No successful run yet", "warn"] : age <= 2 ? [`Fresh (${age} day${age === 1 ? "" : "s"} old)`, "good"] : [`Stale (${age} days old)`, "warn"];
+  const card = (label, value, tone) => h("div", { class: "card stat" }, h("span", {}, label), h("strong", { class: "small" }, value), tone ? badge(tone[0], tone[1]) : null);
+  const last = d.runs[d.runs.length - 1];
+  return [head("Discovery status", "When discovery last ran, whether it worked, and what it found.", ""), tabs("status"), Freshness.panel(db.freshness),
+    h("div", { class: "stats" }, card("Last attempted", when(s.last_attempt)), card("Last successful", when(s.last_success)),
+      card("AI analysis", s.ai), card("Data freshness", "", fresh)),
+    h("p", { class: "muted" }, "Scheduled daily; GitHub may start it hours late."),
+    last && last.notes.length ? h("div", { class: "notice" }, h("strong", {}, "Latest run"), list(last.notes)) : null,
+    section("Sources", Object.keys(s.sources).length ? table(["Source", "Last run"], Object.entries(s.sources).map(([k, ok]) => [k, badge(ok ? "Reached" : "Not reached", ok ? "good" : "warn")])) : empty("No run recorded yet.")),
+    h("h2", {}, "Discovery history"),
+    d.runs.length ? table(["Date", "Status", "Sources collected", "Generated", "Published", "Rejected", "Merged into updates", "Updates", "Notes"],
+      [...d.runs].reverse().map(r => [r.date, badge(r.status, { success: "good", partial: "warn", failed: "warn" }[r.status]), r.sources_collected, r.generated, r.published, r.rejected, r.converted_to_updates, r.updates, r.notes.join("; ") || "–"]))
+      : empty("No discovery runs yet. The first one happens at the next scheduled time."),
+    h("p", { class: "muted" }, `${d.totals.published} project${d.totals.published === 1 ? "" : "s"} published, ${d.totals.updates} update${d.totals.updates === 1 ? "" : "s"} added, ${d.totals.rejected} proposal${d.totals.rejected === 1 ? "" : "s"} rejected by validation (details are kept privately).`)];
 }
 
 function finderPage(mode) {
@@ -150,6 +208,11 @@ function finderPage(mode) {
     return [head("Project Finder", "The project catalogue could not be loaded."), retry];
   }
   if (mode === "browse") return browse();
+  if (mode === "generator") return generatorPage();
+  if (mode === "ideas") return savedIdeasPage();
+  if (mode && mode.startsWith("generated/")) return savedIdeaPage(mode.slice(10));
+  if (mode === "discoveries") return discoveries();
+  if (mode === "status") return statusPage();
   if (mode === "guide") return guide();
   if (mode === "saved") return [head("Saved projects", "Saved in this browser only."), tabs("saved"), ideaGrid(db.ideas.filter(i => Saved.has(i.id)), "No saved projects yet. Use the Save button on any project.")];
   return dashboard();
@@ -159,15 +222,12 @@ function ideaPage(id) {
   const i = db.ideas.find(x => x.id === id);
   if (!i) return [empty("Project not found."), h("p", {}, h("a", { href: "#/finder/browse" }, "Browse all projects"))];
   const ref = pid => { const r = i.references.find(x => x.id === pid); return h("a", { href: `#/item/${pid}` }, r ? r.title : "source paper"); };
-  const toc = [];
-  const block = (title, source, ...body) => {
-    const anchor = `s${toc.length + 1}`;
-    const node = h("section", { class: "block card", id: anchor }, h("div", { class: "row-head" }, h("h2", {}, title), source && h("span", { class: "source" }, source)), body);
-    const b = h("button", { type: "button", class: "chip" }, title);
+  const block = (title, source, ...body) => h("section", { class: "block card" }, h("div", { class: "row-head" }, h("h2", {}, title), source && h("span", { class: "source" }, source)), body);
+  const tocOf = nodes => nodes.map(node => {
+    const b = h("button", { type: "button", class: "chip" }, node.querySelector("h2").textContent);
     b.onclick = () => node.scrollIntoView({ block: "start" });
-    toc.push(b);
-    return node;
-  };
+    return b;
+  });
   const more = (summary, ...body) => h("details", {}, h("summary", {}, summary), body);
   const table = (headers, rows) => h("div", { class: "scroll" }, h("table", {}, h("tr", {}, headers.map(x => h("th", {}, x))), rows.map(r => h("tr", {}, r.map(c => h("td", {}, c))))));
   const flow = steps => h("ol", { class: "flow" }, steps.map(s => h("li", {}, s)));
@@ -200,12 +260,26 @@ function ideaPage(id) {
       h("h3", {}, "Limitations reported in related papers"), i.limitations.length ? i.limitations.map(l => h("blockquote", {}, `“${l.quote}” — `, ref(l.paper_id), " ", badge(l.source))) : h("p", {}, "None quoted yet. That does not mean the problem is solved or unsolved.")),
     block("Future scope", "Curated suggestion", list(i.future)),
   ];
+  if (i.origin === "ai-generated") {
+    const d = i.discovery;
+    blocks.splice(1, 0, block("How this project was discovered", "AI-assisted, validated", h("p", {}, `Discovered ${d.date}. ${d.status}.`),
+      table(["Check", "Score (0–5)"], Object.entries(d.scores).map(([k, v]) => [k[0].toUpperCase() + k.slice(1), String(v)])),
+      h("p", {}, evidenceBadge(i), badge(`Confidence ${Math.round(d.confidence * 100)}%`), badge(`Total ${d.total}/${d.max_total}`)),
+      h("p", { class: "why" }, "The opportunity is an estimate from collected evidence, not a verified claim of originality."),
+      h("h3", {}, "Evidence used"), table(["Type", "Source", "Collected"], d.sources.map(s => [s.kind, h("a", { href: s.url, target: "_blank", rel: "noopener noreferrer" }, s.title), s.collected]))));
+  }
+  if (i.updates.length) {
+    blocks.splice(blocks.length - 1, 0, block("Updates since publication", "Added separately; original text unchanged",
+      table(["Date", "Type", "What changed", "Why", "Source"], i.updates.slice(0, 15).map(u => [u.date, KIND_LABEL[u.kind] || u.kind, u.text,
+        u.origin === "ai-suggested" ? "AI-generated suggestion, grounded in a quoted source" : "Matched to this project's problem area",
+        h("a", { href: u.source.url, target: "_blank", rel: "noopener noreferrer" }, u.source.title)]))));
+  }
   const similar = Finder.related(db.ideas, i);
   return [h("p", {}, h("a", { href: "#/finder/browse" }, "← All projects")),
     h("div", { class: "page-head" }, h("span", { class: "eyebrow" }, `${i.domains[0]} · ${i.subdomain}`), h("h1", {}, i.title),
       h("p", {}, badge(i.difficulty, LEVEL_TONE[i.difficulty]), badge(`${i.complexity} complexity`, LEVEL_TONE[i.complexity]), badge(Finder.duration(i)), i.categories.map(c => badge(c))),
       h("div", { class: "actions-row" }, h("a", { class: "cta primary", href: `#/plan/${i.id}` }, "Build my project plan"), saveButton(i))),
-    h("div", { class: "chips toc", "aria-label": "Sections" }, toc), h("div", { class: "detail wide" }, blocks),
+    h("div", { class: "chips toc", "aria-label": "Sections" }, tocOf(blocks)), h("div", { class: "detail wide" }, blocks),
     similar.length ? [h("h2", {}, "Related projects"), ideaGrid(similar)] : null];
 }
 

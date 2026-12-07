@@ -20,14 +20,15 @@ const Data = (() => {
       get("data/metadata/last_updated.json", {}), get("data/papers/papers.json", []),
       get("data/projects/projects.json", []), get("data/research_gaps/gaps.json", []),
       get("data/topics/topics.json", []), get("data/metadata/runs.json", [])]);
-    const [ideas, insights, notes, domains] = await Promise.all([get("data/ideas/ideas.json", []),
+    const [freshness, discovery, generator, ideas, insights, notes, domains] = await Promise.all([optional("data/metadata/freshness.json", null), optional("data/discovery/public.json", null), optional("data/generator/config.json", null), get("data/ideas/ideas.json", []),
       optional("data/analyses/insights.json", []),
       optional("data/validation_notes.json", {}), optional("data/domains.json", null)]);
+    for (const i of ideas) { i.updates ||= []; i.origin ||= "curated"; i.last_update ||= ""; }  // older published files lack these
     const analyses = new Map();
     for (const shard of await Promise.all((meta.analysis_shards || []).map(path => get(path, [])))) {
       for (const a of shard) analyses.set(a.paper_id, a);
     }
-    return { meta, papers, projects, gaps, topics, runs, errors, ideas, insights, notes, domains, analyses,
+    return { meta, papers, projects, gaps, topics, runs, errors, ideas, freshness, discovery, generator, insights, notes, domains, analyses,
       complete: papers.length >= (meta.totals?.papers || 0) };
   }
   /* Older monthly shards are fetched only when search, filters or a detail view need them. */

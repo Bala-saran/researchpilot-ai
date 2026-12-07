@@ -3,3 +3,7 @@ __pycache__/
 *.tmp
 .venv/
 _site/
+data/discovery/*.bak
+worker/.dev.vars
+worker/node_modules/
+worker/.wrangler/

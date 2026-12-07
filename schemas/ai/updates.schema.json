@@ -1,0 +1,47 @@
+{
+ "type": "object",
+ "properties": {
+  "updates": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "idea_id": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "application",
+       "limitation",
+       "improvement",
+       "opportunity",
+       "technology"
+      ]
+     },
+     "text": {
+      "type": "string"
+     },
+     "evidence_id": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "idea_id",
+     "kind",
+     "text",
+     "evidence_id",
+     "quote"
+    ],
+    "additionalProperties": false
+   },
+   "maxItems": 12
+  }
+ },
+ "required": [
+  "updates"
+ ],
+ "additionalProperties": false
+}

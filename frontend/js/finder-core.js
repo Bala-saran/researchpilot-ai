@@ -8,6 +8,7 @@ const Finder = (() => {
     difficulty: ["Beginner", "Intermediate", "Advanced"],
     duration: ["1–3 months", "3–4 months", "4–6 months"],
     budget: ["Free / Open Source", "Low Budget", "Moderate Budget"],
+    origin: ["Curated", "AI-discovered"],
     category: ["Application Development", "Research-Based Project", "AI/ML Model", "Full-Stack Application", "Data Analytics", "Social Impact Project"],
     skill: ["Python", "Java", "SQL", "React", "Machine Learning", "Deep Learning", "NLP", "Computer Vision", "APIs", "Cloud"],
   };
@@ -20,6 +21,7 @@ const Finder = (() => {
       + (i.featured ? 1 : 0) + Math.min(i.evidence.papers, 20) / 20;
     const level = i => OPTIONS.difficulty.indexOf(i.difficulty);
     const by = { recent: (a, b) => b.added.localeCompare(a.added) || b.updated.localeCompare(a.updated),
+      updated: (a, b) => (b.last_update || "").localeCompare(a.last_update || ""),
       easiest: (a, b) => level(a) - level(b), hardest: (a, b) => level(b) - level(a) }[order] || ((a, b) => rank(b) - rank(a));
     return [...ideas].sort((a, b) => by(a, b) || a.title.localeCompare(b.title));
   }
@@ -38,7 +40,8 @@ const Finder = (() => {
   const filterIdeas = (ideas, f) => searchIdeas(ideas, f.q).filter(i => (!f.domain || i.domains.includes(f.domain))
     && (!f.difficulty || i.difficulty === f.difficulty) && (!f.duration || duration(i) === f.duration)
     && (!f.budget || i.budget === f.budget) && (!f.category || i.categories.includes(f.category)) && (!f.skill || i.skills.includes(f.skill))
-    && (!f.technology || i.technologies.includes(f.technology)));
+    && (!f.technology || i.technologies.includes(f.technology))
+    && (!f.origin || (f.origin === "AI-discovered") === (i.origin === "ai-generated")));
 
   /* Domain, difficulty ceiling, time, budget ceiling, team size and project type are strict. Skills rank. */
   const RULES = {
@@ -117,6 +120,99 @@ const Finder = (() => {
   }
   const toMarkdown = (idea, sections) => [`# ${idea.title}`, "", "> Draft generated from a template and collected research. Review and rewrite it before use. Check every reference.", "",
     ...sections.flatMap(([h, body]) => [`## ${h}`, "", body, ""])].join("\n");
-  return { OPTIONS, technologies, countBy, sortIdeas, related, duration, searchIdeas, filterIdeas, recommend, planSections, toMarkdown };
+  
+  /* ---- On-demand generator: catalogue search with related terms, duplicate check, safe parsing of the backend reply ---- */
+  const STOPWORDS = new Set("a an and are as at be by for from how i in into is it its of on or project projects idea ideas that the this to using use with want need make build based".split(" "));
+  const GROUPS = ["ml ai machine learning deep neural model models classification prediction", "cv vision image images camera detection recognition video",
+    "nlp language text chatbot speech translation transcription captions", "iot sensor sensors embedded esp32 arduino edge hardware monitoring",
+    "web website frontend react pwa browser html", "cyber security cybersecurity phishing fraud privacy malware vulnerability authentication",
+    "cloud aws serverless devops kubernetes docker deployment", "health healthcare medical clinical patient medicine hospital",
+    "farm farming agriculture agri crop crops plant plants", "data analytics dashboard visualisation visualization statistics",
+    "accessibility a11y accessible disability sign deaf blind", "education learning students student school teaching edtech",
+    "finance fintech payment payments transaction transactions upi bank banking", "energy electricity power consumption meter",
+    "transport transit bus traffic road roads vehicle", "water leak irrigation", "air pollution aqi environment environmental waste",
+    "mobile android app kotlin flutter", "testing test qa flaky software code review"].map(g => g.split(" "));
+  const words = text => String(text || "").toLowerCase().split(/[^\p{L}\p{N}+#]+/u).filter(w => w.length > 1 && !STOPWORDS.has(w));
+  const expandWord = w => new Set([w, ...GROUPS.filter(g => g.includes(w)).flat()]);
+  const hit = (field, w) => field.some(f => f === w || (w.length >= 4 && (f.startsWith(w) || w.startsWith(f) && f.length >= 4)));
+
+  /** Existing projects ranked by how well they match. Exact words count fully; related terms count weakly and never make a match "strong". */
+  function relevantIdeas(ideas, query) {
+    const q = [...new Set(words(query))];
+    if (!q.length) return { results: [], strong: [] };
+    const scoredAll = ideas.map(i => {
+      const fields = [[5, words(i.title + " " + i.id.replace(/^IDEA-(ai-)?/, ""))], [3, words([...i.domains, i.subdomain, ...i.technologies, ...i.skills, ...i.categories].join(" "))],
+        [1, words([i.problem, i.why, i.summary, i.solution, ...i.modules, ...i.stack].join(" "))]];
+      let score = 0, exact = 0, core = 0, near = 0;
+      const flags = [];
+      for (const w of q) {
+        let best = 0, isExact = false, isCore = false, isNear = false;
+        for (const [weight, f] of fields) {
+          if (hit(f, w)) { best = Math.max(best, weight); isExact = true; if (weight >= 3) isCore = true; }
+          else if (weight >= 3 && [...expandWord(w)].some(r => r !== w && hit(f, r))) { best = Math.max(best, weight * 0.35); isNear = true; }
+        }
+        score += best; exact += isExact; core += isCore; near += isNear; flags.push(isExact);
+      }
+      return { idea: i, score, exact: exact / q.length, core: core / q.length, near: near > 0, flags };
+    });
+    const df = q.map((w, n) => scoredAll.filter(x => x.flags[n]).length);
+    const rarest = df.reduce((best, d, n) => d > 0 && (best < 0 || d < df[best]) ? n : best, -1);
+    const covered = df.every(d => d > 0);  // a word found nowhere (e.g. "blockchain") means the catalogue does not cover the topic
+    const kept = scoredAll.filter(x => x.exact >= 0.5 || (x.score >= 1.5 && x.near)).sort((a, b) => b.score - a.score || a.idea.title.localeCompare(b.idea.title));
+    return { results: kept, strong: covered ? kept.filter(x => x.core >= 0.6 && x.flags[rarest]) : [] };
+  }
+
+  const tok = s => new Set(String(s || "").toLowerCase().split(/[\W_]+/).filter(w => w.length > 1 && !STOPWORDS.has(w) && !"based using with from into that this".includes(w)));
+  const jac = (a, b) => { const x = tok(a), y = tok(b); if (!x.size || !y.size) return 0; let n = 0; for (const t of x) if (y.has(t)) n++; return n / (x.size + y.size - n); };
+  /** Catalogue projects that a generated idea resembles (same thresholds as the daily pipeline). */
+  function similarTo(idea, ideas) {
+    return ideas.map(i => ({ idea: i, similarity: Math.max(jac(idea.title, i.title), jac(`${idea.problem} ${idea.proposed_solution}`, `${i.problem} ${i.solution}`)),
+        duplicate: jac(idea.title, i.title) >= 0.6 || jac(`${idea.problem} ${idea.proposed_solution}`, `${i.problem} ${i.solution}`) >= 0.5 }))
+      .filter(x => x.similarity >= 0.2).sort((a, b) => b.similarity - a.similarity).slice(0, 4);
+  }
+
+  const str = (v, n) => typeof v === "string" ? v.slice(0, n) : "";
+  const strList = (v, n, m) => Array.isArray(v) ? v.filter(x => typeof x === "string").slice(0, m).map(x => x.slice(0, n)) : [];
+  /** Accepts only a well-formed backend reply; everything is clipped to plain strings. Returns null if the shape is wrong. */
+  function normalizeGenerated(r) {
+    const i = r && r.idea;
+    if (!r || r.ok !== true || !i || typeof i.title !== "string" || !Array.isArray(i.modules) || !Array.isArray(i.roadmap)) return null;
+    const url = u => { try { const x = new URL(u); return x.protocol === "https:" ? x.href : ""; } catch (e) { return ""; } };
+    return { id: str(r.id, 40), generated_at: str(r.generated_at, 40), catalogue_checked: r.catalogue_checked === true,
+      idea: { title: str(i.title, 120), short_description: str(i.short_description, 300), domain: str(i.domain, 60), subdomain: str(i.subdomain, 80), problem: str(i.problem, 900),
+        why_it_matters: str(i.why_it_matters, 700), objectives: strList(i.objectives, 240, 6), proposed_solution: str(i.proposed_solution, 1200), key_features: strList(i.key_features, 240, 8),
+        target_users: strList(i.target_users, 120, 5), technologies: strList(i.technologies, 60, 10), architecture: strList(i.architecture, 160, 7),
+        modules: i.modules.slice(0, 7).map(m => ({ name: str(m && m.name, 80), description: str(m && m.description, 300) })),
+        roadmap: i.roadmap.slice(0, 8).map(m => ({ phase: str(m && m.phase, 80), weeks: Number.isInteger(m && m.weeks) ? m.weeks : 0, tasks: strList(m && m.tasks, 200, 5) })),
+        expected_outcomes: strList(i.expected_outcomes, 240, 6), applications: strList(i.applications, 240, 6), future_scope: strList(i.future_scope, 240, 6),
+        difficulty: str(i.difficulty, 20), months_min: Number(i.months_min) || 0, months_max: Number(i.months_max) || 0, budget: str(i.budget, 40), budget_note: str(i.budget_note, 200),
+        skills: strList(i.skills, 40, 8) },
+      evidence: (Array.isArray(r.evidence) ? r.evidence : []).slice(0, 8).filter(e => url(e.url)).map(e => ({ id: str(e.id, 12), kind: ["paper", "repository", "dataset"].includes(e.kind) ? e.kind : "paper",
+        title: str(e.title, 200), url: url(e.url), source: str(e.source, 40), year: Number.isInteger(e.year) ? e.year : null })),
+      searched: r.searched && typeof r.searched === "object" ? r.searched : {},
+      duplicates: (Array.isArray(r.duplicates) ? r.duplicates : []).slice(0, 5).map(d => ({ id: str(d.id, 60), title: str(d.title, 160), similarity: Number(d.similarity) || 0, duplicate: d.duplicate === true })) };
+  }
+
+  const bullets = a => a.map(x => `- ${x}`).join("\n");
+  /** Plain-text/Markdown copy of a generated idea, with the same labels as the page. */
+  function generatedToMarkdown(g) {
+    const i = g.idea, ev = k => g.evidence.filter(e => e.kind === k).map(e => `[${e.title}](${e.url}) (${e.source}${e.year ? ", " + e.year : ""})`);
+    const out = [`# ${i.title}`, "", "> AI-generated suggestion. Not reviewed. Verify every claim before relying on it.", "", i.short_description, "",
+      `Domain: ${i.domain} / ${i.subdomain}`, `Difficulty (estimated): ${i.difficulty}`, `Duration (estimated): ${i.months_min}–${i.months_max} months`,
+      `Budget (estimated): ${i.budget}${i.budget_note ? " — " + i.budget_note : ""}`, `Skills: ${i.skills.join(", ")}`, "",
+      "## Problem statement (AI-generated, not verified)", i.problem, "", "## Why this matters (AI-generated, not verified)", i.why_it_matters, "",
+      "## Objectives", bullets(i.objectives), "", "## Proposed solution", i.proposed_solution, "", "## Key features", bullets(i.key_features), "",
+      "## Target users", bullets(i.target_users), "", "## Recommended technologies", i.technologies.join(", "), "", "## System architecture", i.architecture.join(" → "), "",
+      "## Modules", bullets(i.modules.map(m => `${m.name}: ${m.description}`)), "", "## Implementation roadmap",
+      bullets(i.roadmap.map(r => `${r.phase} (${r.weeks} weeks): ${r.tasks.join("; ")}`)), "", "## Expected outcomes", bullets(i.expected_outcomes), "",
+      "## Real-world applications", bullets(i.applications), "", "## Future scope", bullets(i.future_scope), ""];
+    for (const [title, kind] of [["Research references", "paper"], ["Dataset recommendations", "dataset"], ["Relevant GitHub repositories", "repository"]]) {
+      const rows = ev(kind);
+      out.push(`## ${title} (found in public sources; relevance not reviewed)`, rows.length ? bullets(rows) : "None found. Search for sources yourself.", "");
+    }
+    return out.join("\n");
+  }
+
+  return { OPTIONS, relevantIdeas, similarTo, normalizeGenerated, generatedToMarkdown, technologies, countBy, sortIdeas, related, duration, searchIdeas, filterIdeas, recommend, planSections, toMarkdown };
 })();
 if (typeof module !== "undefined") module.exports = Finder;

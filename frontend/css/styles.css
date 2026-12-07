@@ -89,3 +89,18 @@ details{margin:8px 0}summary{cursor:pointer;color:var(--accent);font-weight:600}
 .match{display:flex;flex-direction:column;gap:8px}.match .pcard{flex:1}.guide button{align-self:end}
 @media (max-width:600px){.flow{flex-direction:column}.flow li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-21px;transform:none}.finder-bar label{flex:1 1 140px}}
 @media (max-width:600px){.stats{grid-template-columns:1fr 1fr}.stats .stat{padding:10px}}
+.stat strong.small{font-size:16px;line-height:1.3;margin:2px 0 6px}.stat .badge{align-self:flex-start}
+/* AI Project Idea Generator */
+.gen-form{align-items:end}.gen-form label{flex:1 1 260px}.cta-card{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-left:3px solid var(--accent)}.cta-card h2{margin:0 0 4px;font-size:16px}.cta-card p{margin:0}
+.gen-progress{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.gen-progress p{margin:4px 0 0}
+.spinner{width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;flex:none}@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spinner{animation:none;border-top-color:var(--line);border-right-color:var(--accent)}}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.notice.warn{border-left:3px solid var(--warn,#b45309)}.notice.good{border-left:3px solid var(--good,#15803d)}
+.gen-card{border-top-color:var(--warn,#b45309)}
+@media (max-width:600px){.cta-card .primary,.cta-card button{width:100%}.actions-row button,.actions-row .cta{flex:1 1 140px}}
+
+/* Daily research update panel */
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1rem; margin: .75rem 0; }
+.facts dt { color: var(--muted, #5b6472); }
+.facts dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 520px) { .facts { grid-template-columns: 1fr; } .facts dd { margin-bottom: .4rem; } }

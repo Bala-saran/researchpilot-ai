@@ -3,13 +3,15 @@
 
 Usage telemetry, the AI cache, queues, model names, run errors and schemas are never copied.
 """
+from urllib.parse import urlsplit
 import argparse, json, re, shutil, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from agents import storage
 from agents.finder import build_ideas
-from agents.common import CODE_ROOT, read_json, repo_root, write_json, write_text
+from agents import freshness
+from agents.common import CODE_ROOT, now_utc, read_json, repo_root, today_ist, write_json, write_text
 from agents.relevance import relevance
 from generate_report import write_pdf
 
@@ -66,13 +68,41 @@ def sections_of(text):
     return title, sections
 
 
-def build(out: Path):
+def generator_settings():
+    """Public settings for the on-demand generator: only the backend URL, never a secret. Empty endpoint = feature shows as unavailable."""
+    endpoint = read_json(CODE_ROOT / "config/generator.json", {}).get("endpoint", "").strip()
+    if endpoint:
+        parts = urlsplit(endpoint)
+        if parts.scheme != "https" or not parts.hostname or parts.username or parts.password or parts.query or parts.fragment \
+                or not parts.path.endswith("/generate"):
+            raise ValueError("config/generator.json endpoint must be an https URL ending in /generate")
+    return {"enabled": bool(endpoint), "endpoint": endpoint}
+
+
+def build(final: Path):
+    """Build beside the target and swap on success, so a failed build never damages the last good site."""
+    final = Path(final).resolve()
+    work = final.with_name(final.name + ".building")
+    try:
+        _build(work)
+        shutil.rmtree(final, ignore_errors=True)
+        work.rename(final)
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+
+
+def _build(out: Path):
     root, out = repo_root(), Path(out).resolve()
     if out == root.resolve() or out in root.resolve().parents:
         raise ValueError("output directory must not contain the repository")
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
-    shutil.copy(CODE_ROOT / "index.html", out / "index.html")
+    generator = generator_settings()
+    html = (CODE_ROOT / "index.html").read_text(encoding="utf-8")
+    if generator["enabled"]:  # the browser may call only this one extra origin
+        origin = "{0.scheme}://{0.netloc}".format(urlsplit(generator["endpoint"]))
+        html = html.replace("default-src 'self';", f"default-src 'self'; connect-src 'self' {origin};", 1)
+    (out / "index.html").write_text(html, encoding="utf-8")
     shutil.copytree(CODE_ROOT / "frontend", out / "frontend")
     (out / ".nojekyll").write_text("")
     config = read_json(CODE_ROOT / "config/topics.json", {})
@@ -119,6 +149,13 @@ def build(out: Path):
     if missing:
         raise ValueError(f"idea references unknown papers: {missing[:3]}")
     write_json(out / "data/ideas/ideas.json", ideas)
+    write_json(out / "data/generator/config.json", generator)
+    from agents.discovery import public
+    write_json(out / "data/discovery/public.json", public.build(today_ist()))
+    from agents.discovery import store as dstore
+    write_json(out / "data/metadata/freshness.json", freshness.compute(
+        read_json(root / "data/metadata/runs.json", []), read_json(root / "data/papers/papers.json", []),
+        dstore.read(dstore.path("runs"), []), now_utc()))
 
     days = {}
     for r in read_json(root / "data/metadata/runs.json", []):

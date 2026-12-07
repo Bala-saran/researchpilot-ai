@@ -243,6 +243,39 @@
     "type": "string"
    },
    "minItems": 1
+  },
+  "origin": {
+   "enum": [
+    "curated",
+    "ai-generated"
+   ]
+  },
+  "validation_status": {
+   "type": "string"
+  },
+  "publication_status": {
+   "type": "string"
+  },
+  "created_at": {
+   "type": "string"
+  },
+  "discovery_source": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "discovery": {
+   "type": "object"
+  },
+  "updates": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "last_update": {
+   "type": "string"
   }
  }
 }

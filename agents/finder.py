@@ -4,6 +4,7 @@ from __future__ import annotations
 import re
 
 from .common import CODE_ROOT, read_json, repo_root
+from .discovery import store as discovery_store
 from .relevance import score
 from .verification_agent import UNAVAILABLE
 
@@ -55,7 +56,23 @@ def _label(related, quotes, gaps):
 
 
 def build_ideas(root=None):
+    """Curated projects first (never altered), then published AI-discovered projects. Updates are attached separately."""
     root = root or repo_root()
+    ideas = _curated(root)
+    for idea in ideas:
+        idea["origin"] = "curated"
+    known = {i["id"] for i in ideas}
+    ideas += [g for g in discovery_store.read(discovery_store.path("generated"), []) if g["id"] not in known]
+    updates = {}
+    for u in discovery_store.read(discovery_store.path("updates"), []):
+        updates.setdefault(u["idea_id"], []).append(u)
+    for idea in ideas:
+        rows = sorted(updates.get(idea["id"], []), key=lambda u: (u["date"], u["id"]), reverse=True)
+        idea["updates"], idea["last_update"] = rows, rows[0]["date"] if rows else ""
+    return ideas
+
+
+def _curated(root):
     meta = read_json(CODE_ROOT / "config/ideas.json", {})
     topics = {t["id"]: t for t in read_json(CODE_ROOT / "config/topics.json", {})["topics"]}
     papers = [p for f in sorted((root / "data/papers/archive").glob("*.json")) for p in read_json(f, [])]

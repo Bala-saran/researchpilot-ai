@@ -1,0 +1,234 @@
+{
+ "type": "object",
+ "properties": {
+  "proposals": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "title": {
+      "type": "string"
+     },
+     "short_description": {
+      "type": "string"
+     },
+     "domain": {
+      "enum": [
+       "Artificial Intelligence",
+       "Machine Learning",
+       "Data Science",
+       "Deep Learning",
+       "Natural Language Processing",
+       "Computer Vision",
+       "Cybersecurity",
+       "Web Development",
+       "Healthcare Technology",
+       "Agriculture Technology",
+       "FinTech",
+       "IoT",
+       "Cloud Computing",
+       "Software Engineering",
+       "Accessibility Technology",
+       "Education Technology"
+      ]
+     },
+     "subdomain": {
+      "type": "string"
+     },
+     "problem": {
+      "type": "string"
+     },
+     "why_it_matters": {
+      "type": "string"
+     },
+     "existing_solutions": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "limitations_of_existing": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "proposed_solution": {
+      "type": "string"
+     },
+     "architecture": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 7
+     },
+     "technologies": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "difficulty": {
+      "enum": [
+       "Beginner",
+       "Intermediate",
+       "Advanced"
+      ]
+     },
+     "months_min": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+     },
+     "months_max": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6
+     },
+     "budget": {
+      "enum": [
+       "Free / Open Source",
+       "Low Budget",
+       "Moderate Budget"
+      ]
+     },
+     "expected_outcomes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "applications": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "future_scope": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "skills": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "Python",
+        "Java",
+        "SQL",
+        "React",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Computer Vision",
+        "APIs",
+        "Cloud"
+       ]
+      },
+      "minItems": 1
+     },
+     "categories": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "Application Development",
+        "Research-Based Project",
+        "AI/ML Model",
+        "Full-Stack Application",
+        "Data Analytics",
+        "Social Impact Project"
+       ]
+      },
+      "minItems": 1
+     },
+     "target_users": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "evaluation_metrics": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1
+     },
+     "hardware": {
+      "type": "string"
+     },
+     "evidence_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "maxItems": 8
+     },
+     "evidence_quotes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "evidence_id": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "evidence_id",
+        "quote"
+       ],
+       "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 6
+     }
+    },
+    "required": [
+     "title",
+     "short_description",
+     "domain",
+     "subdomain",
+     "problem",
+     "why_it_matters",
+     "existing_solutions",
+     "limitations_of_existing",
+     "proposed_solution",
+     "architecture",
+     "technologies",
+     "difficulty",
+     "months_min",
+     "months_max",
+     "budget",
+     "expected_outcomes",
+     "applications",
+     "future_scope",
+     "skills",
+     "categories",
+     "target_users",
+     "evaluation_metrics",
+     "hardware",
+     "evidence_ids",
+     "evidence_quotes"
+    ],
+    "additionalProperties": false
+   },
+   "maxItems": 8
+  }
+ },
+ "required": [
+  "proposals"
+ ],
+ "additionalProperties": false
+}

@@ -164,3 +164,7 @@ Pages: `#/finder` (landing), `#/finder/browse`, `#/finder/guide`, `#/idea/<id>`,
 Novelty labels are rule-based: **Limited evidence** (fewer than 3 related papers), **Potential research opportunity** (a gap backed by quoted limitations, or quotes from at least 2 papers), **Existing work found** (8 or more related papers or a crowded gap), otherwise **Needs further investigation**. Every idea shows "Human validation required" until you add a note, keyed by idea id, in `data/validation_notes.json`.
 
 Verify dataset links and licences periodically.
+
+
+## Daily project discovery
+Daily, with several scheduled attempts; intended 07:00 IST, the workflow also runs `scripts/run_discovery.py`: it collects fresh evidence, optionally asks Gemini for up to five new project proposals, publishes only those that pass every validation gate, and attaches new references, datasets and suggestions to existing projects without changing their original text. See `docs/` (architecture, Gemini setup, data schema, workflow, limits, recovery).
