@@ -12,6 +12,6 @@ GENERATOR_ENABLED = "true"
 # Create once:  npx wrangler kv namespace create GEN_KV   then paste the id below.
 [[kv_namespaces]]
 binding = "GEN_KV"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "b30108d53fa747ac9380f8cd38faf35f"
 
 # The key is NOT stored here. It is added as a secret: see docs/SECURE_BACKEND_SETUP.md.
