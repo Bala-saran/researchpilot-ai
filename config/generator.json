@@ -1,6 +1,6 @@
 {
  "note": "Settings for the On-Demand AI Project Idea Generator. The endpoint is the deployed Worker URL; leave empty until the backend is deployed.",
-"endpoint": "https://researchpilot-generator.researchpilot-ai.workers.dev",
+ "endpoint": "https://researchpilot-generator.researchpilot-ai.workers.dev/generate",
  "allowed_origins": [
   "https://bala-saran.github.io"
  ],
