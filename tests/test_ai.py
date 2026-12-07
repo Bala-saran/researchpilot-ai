@@ -196,7 +196,7 @@ def test_paper_comparison():
     const r=comparePapers([p('a',['YOLO','survey']),p('b',['yolo'])],new Map());
     let threw=false; try{comparePapers([p('a',[])],new Map())}catch(e){threw=true}
     console.log(JSON.stringify([r.terms[0].shared,r.terms[0].distinct,threw]))"""
-    out = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", check=True).stdout
     assert json.loads(out) == [["yolo"], ["survey"], True]
 
 

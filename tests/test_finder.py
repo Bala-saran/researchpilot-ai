@@ -21,7 +21,7 @@ LABELS = {finder.OPPORTUNITY, finder.EXISTING, finder.LIMITED, finder.INVESTIGAT
 
 def node(script, data=None):
     code = "const F=require('./frontend/js/finder-core.js');const d=JSON.parse(require('fs').readFileSync(0));" + script
-    out = subprocess.run(["node", "-e", code], cwd=ROOT, input=json.dumps(data), capture_output=True, text=True, check=True)
+    out = subprocess.run(["node", "-e", code], cwd=ROOT, input=json.dumps(data), capture_output=True, text=True, encoding="utf-8", check=True)
     return json.loads(out.stdout)
 
 

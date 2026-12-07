@@ -1,0 +1,48 @@
+# Deploys the On-Demand Generator backend (a Cloudflare Worker). Manual only: it never runs on a schedule or on push.
+# It reuses the existing GEMINI_API_KEY repository secret, so no new Gemini key is needed. See docs/SECURE_BACKEND_SETUP.md.
+name: Deploy generator backend
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Type DEPLOY to deploy the generator backend"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: generator-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Require the exact confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [ "$CONFIRM" != "DEPLOY" ]; then echo "Stopped: type exactly DEPLOY to confirm."; exit 1; fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Worker tests (mocked, no network)
+        run: node --test worker/test/worker.test.mjs
+      - name: Refuse to deploy with an unconfigured KV namespace
+        run: |
+          if grep -q "REPLACE_WITH_KV_NAMESPACE_ID" worker/wrangler.toml; then echo "worker/wrangler.toml still has the KV placeholder; see docs/SECURE_BACKEND_SETUP.md step 3"; exit 1; fi
+      - name: Deploy the Worker and store the existing Gemini key as a Worker secret
+        working-directory: worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN" && test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$GEMINI_API_KEY" || { echo "A required secret is missing"; exit 1; }
+          npx --yes wrangler@4 deploy
+          printf '%s' "$GEMINI_API_KEY" | npx --yes wrangler@4 secret put GEMINI_API_KEY >/dev/null
+          echo "Worker deployed and secret stored. Put the Worker URL into config/generator.json and rebuild the site."

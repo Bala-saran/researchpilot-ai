@@ -115,6 +115,7 @@ function overview() {
       stat(totals.gaps ?? db.gaps.length, "Potential research gaps", "#/gaps"), stat(totals.projects ?? db.projects.length, "Project proposals", "#/projects"),
       stat(db.analyses.size, "Papers with AI-assisted analysis", "#/reviews")),
     !db.papers.length && empty("Research collection has not started yet. Please check back soon."),
+    Freshness.panel(db.freshness),
     h("div", { class: "two" }, section("Papers by domain", bars(count(related(), "domain").sort((a, b) => b[1] - a[1]))),
       section("Recently added papers by day", bars(activity))),
     h("h2", {}, "Latest research"), h("div", { class: "grid" }, [...related()].sort((a, b) => b.publication_date.localeCompare(a.publication_date)).slice(0, 6).map(card)),
@@ -279,8 +280,8 @@ async function view(route, arg) {
 }
 
 function showStatus() {
-  const when = db.meta.last_success ? new Date(db.meta.last_success).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", dateStyle: "medium", timeStyle: "short" }) + " IST" : null;
-  let msg = when ? `Research updated ${when}` : db.errors.length ? "Research is temporarily unavailable" : "Awaiting the first research update";
+  let msg = db.freshness ? Freshness.line(db.freshness)
+    : db.meta.last_success ? `Research updated ${Freshness.when(db.meta.last_success)}` : db.errors.length ? "Research is temporarily unavailable" : "Awaiting the first research update";
   if (db.errors.length) msg += " · Some content could not be loaded. Use Refresh to try again.";
   $("#status").textContent = msg;
   $("#status").classList.toggle("error", db.errors.length > 0);

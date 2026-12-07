@@ -1,0 +1,17 @@
+# Cloudflare Worker for the On-Demand AI Project Idea Generator. See docs/SECURE_BACKEND_SETUP.md.
+name = "researchpilot-generator"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash"       # must be a free-tier model listed in config/ai.json
+ALLOWED_ORIGINS = "https://bala-saran.github.io"
+GENERATOR_ENABLED = "true"
+
+# Create once:  npx wrangler kv namespace create GEN_KV   then paste the id below.
+[[kv_namespaces]]
+binding = "GEN_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# The key is NOT stored here. It is added as a secret: see docs/SECURE_BACKEND_SETUP.md.

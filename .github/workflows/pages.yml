@@ -31,9 +31,21 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Build public site
         run: python scripts/build_site.py _site
+      - name: Verify the built site (blocking)
+        run: python scripts/verify_site.py _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Confirm the live site is the one just built
+        run: |
+          built=$(python -c "import json;print(json.load(open('_site/data/metadata/freshness.json'))['site_built_at'])")
+          url="${{ steps.deploy.outputs.page_url }}data/metadata/freshness.json"
+          for attempt in 1 2 3 4 5 6; do
+            live=$(curl -fsS --max-time 20 "$url?cb=$attempt$RANDOM" | python -c "import json,sys;print(json.load(sys.stdin).get('site_built_at',''))" 2>/dev/null || true)
+            if [ "$live" = "$built" ]; then echo "Deployment confirmed ($built)"; exit 0; fi
+            sleep 20
+          done
+          echo "Live site did not show the new build after 2 minutes"; exit 1

@@ -1,0 +1,284 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "On-demand generated project idea",
+ "type": "object",
+ "properties": {
+  "title": {
+   "type": "string",
+   "minLength": 8,
+   "maxLength": 120
+  },
+  "short_description": {
+   "type": "string",
+   "minLength": 20,
+   "maxLength": 300
+  },
+  "domain": {
+   "enum": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Deep Learning",
+    "Natural Language Processing",
+    "Computer Vision",
+    "Cybersecurity",
+    "Web Development",
+    "Healthcare Technology",
+    "Agriculture Technology",
+    "FinTech",
+    "IoT",
+    "Cloud Computing",
+    "Software Engineering",
+    "Accessibility Technology",
+    "Education Technology"
+   ]
+  },
+  "subdomain": {
+   "type": "string",
+   "minLength": 3,
+   "maxLength": 80
+  },
+  "problem": {
+   "type": "string",
+   "minLength": 40,
+   "maxLength": 900
+  },
+  "why_it_matters": {
+   "type": "string",
+   "minLength": 30,
+   "maxLength": 700
+  },
+  "objectives": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 240
+   },
+   "minItems": 3,
+   "maxItems": 6
+  },
+  "proposed_solution": {
+   "type": "string",
+   "minLength": 40,
+   "maxLength": 1200
+  },
+  "key_features": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 240
+   },
+   "minItems": 3,
+   "maxItems": 8
+  },
+  "target_users": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 120
+   },
+   "minItems": 1,
+   "maxItems": 5
+  },
+  "technologies": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 60
+   },
+   "minItems": 1,
+   "maxItems": 10
+  },
+  "architecture": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 160
+   },
+   "minItems": 3,
+   "maxItems": 7
+  },
+  "modules": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+     }
+    },
+    "required": [
+     "name",
+     "description"
+    ],
+    "additionalProperties": false
+   },
+   "minItems": 3,
+   "maxItems": 7
+  },
+  "roadmap": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "phase": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "weeks": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 26
+     },
+     "tasks": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 200
+      },
+      "minItems": 1,
+      "maxItems": 5
+     }
+    },
+    "required": [
+     "phase",
+     "weeks",
+     "tasks"
+    ],
+    "additionalProperties": false
+   },
+   "minItems": 3,
+   "maxItems": 8
+  },
+  "expected_outcomes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 240
+   },
+   "minItems": 1,
+   "maxItems": 6
+  },
+  "applications": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 240
+   },
+   "minItems": 1,
+   "maxItems": 6
+  },
+  "future_scope": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 240
+   },
+   "minItems": 1,
+   "maxItems": 6
+  },
+  "difficulty": {
+   "enum": [
+    "Beginner",
+    "Intermediate",
+    "Advanced"
+   ]
+  },
+  "months_min": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 6
+  },
+  "months_max": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 6
+  },
+  "budget": {
+   "enum": [
+    "Free / Open Source",
+    "Low Budget",
+    "Moderate Budget",
+    "Not estimated"
+   ]
+  },
+  "budget_note": {
+   "type": "string",
+   "minLength": 0,
+   "maxLength": 200
+  },
+  "skills": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "Python",
+     "Java",
+     "SQL",
+     "React",
+     "Machine Learning",
+     "Deep Learning",
+     "NLP",
+     "Computer Vision",
+     "APIs",
+     "Cloud"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 8
+  },
+  "evidence_ids": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 20
+   },
+   "minItems": 0,
+   "maxItems": 8
+  }
+ },
+ "required": [
+  "title",
+  "short_description",
+  "domain",
+  "subdomain",
+  "problem",
+  "why_it_matters",
+  "objectives",
+  "proposed_solution",
+  "key_features",
+  "target_users",
+  "technologies",
+  "architecture",
+  "modules",
+  "roadmap",
+  "expected_outcomes",
+  "applications",
+  "future_scope",
+  "difficulty",
+  "months_min",
+  "months_max",
+  "budget",
+  "budget_note",
+  "skills",
+  "evidence_ids"
+ ],
+ "additionalProperties": false
+}

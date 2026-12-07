@@ -1,0 +1,32 @@
+{
+ "note": "Settings for the On-Demand AI Project Idea Generator. The endpoint is the deployed Worker URL; leave empty until the backend is deployed.",
+ "endpoint": "",
+ "allowed_origins": [
+  "https://bala-saran.github.io"
+ ],
+ "site_base": "https://bala-saran.github.io/researchpilot-ai",
+ "limits": {
+  "max_query_chars": 200,
+  "max_body_bytes": 4096,
+  "per_ip_10min": 3,
+  "per_ip_daily": 8,
+  "per_session_daily": 6,
+  "global_daily": 40,
+  "gemini_timeout_ms": 40000,
+  "source_timeout_ms": 3500,
+  "max_output_tokens": 6000,
+  "max_input_chars": 9000,
+  "cache_ttl_seconds": 86400,
+  "max_avoid_titles": 6
+ },
+ "evidence": {
+  "papers": 5,
+  "repositories": 4,
+  "datasets": 3
+ },
+ "duplicate": {
+  "title": 0.6,
+  "content": 0.5,
+  "warn": 0.3
+ }
+}
