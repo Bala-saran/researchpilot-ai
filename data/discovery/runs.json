@@ -86,5 +86,49 @@
   "errors": [],
   "dry_run": false,
   "finished_at": "2026-12-07T21:11:51Z"
+ },
+ {
+  "id": "DISC-2026-12-09-a6a22a",
+  "date": "2026-12-09",
+  "started_at": "2026-12-08T19:53:23Z",
+  "status": "partial",
+  "collectors": {
+   "papers": {
+    "ok": true,
+    "count": 279,
+    "at": "2026-12-08T19:53:24Z"
+   },
+   "limitations": {
+    "ok": true,
+    "count": 17,
+    "at": "2026-12-08T19:53:24Z"
+   },
+   "repositories": {
+    "ok": true,
+    "count": 0,
+    "at": "2026-12-08T19:53:51Z"
+   },
+   "datasets": {
+    "ok": true,
+    "count": 9,
+    "at": "2026-12-08T19:54:03Z"
+   },
+   "announcements": {
+    "ok": true,
+    "count": 0,
+    "at": "2026-12-08T19:54:06Z"
+   }
+  },
+  "evidence_total": 306,
+  "new_evidence": 52,
+  "candidates": 0,
+  "published": 0,
+  "rejected": 0,
+  "converted_to_updates": 0,
+  "updates": 10,
+  "ai": "paused: Gemini rejected the request (HTTP 400); check key, model and billing",
+  "errors": [],
+  "dry_run": false,
+  "finished_at": "2026-12-08T19:54:14Z"
  }
 ]

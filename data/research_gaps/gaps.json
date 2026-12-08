@@ -1,5 +1,944 @@
 [
  {
+  "id": "GAP-0743f82d7f8d",
+  "topic_id": "txn-anomaly",
+  "aspect_id": "indic",
+  "domain": "AI/ML",
+  "title": "Understandable fraud alerts for digital payments: limited attention to Indian languages and Indian context",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-8ae2cd8d6954",
+    "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+    "statement": "In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection."
+   },
+   {
+    "paper_id": "PAP-23e8f248d198",
+    "title": "Explainable Machine Learning for Mobile Payment Fraud Detection",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-924ab1fcb77f",
+    "title": "SR-Fraud: An Outcome-Supervised Reflective LLM Agent Framework for Non-Stationary Payment Fraud Detection",
+    "statement": "We present SR-Fraud, an outcome-supervised reflective LLM framework that decouples request-time decisions from offline adaptation."
+   },
+   {
+    "paper_id": "PAP-a9645a934b22",
+    "title": "FRAUDDETECT: AN EXPLAINABLE MACHINE LEARNING FRAMEWORK FOR REAL - TIME PAYMENT FRAUD DETECTION",
+    "statement": "This article presents FraudDetect, an end-to-end fraud detection framework built by analyzing the IEEE-CIS Fraud Detection dataset, employing Light Gradient Boosting Machine (LGBM) as the primary classifier."
+   },
+   {
+    "paper_id": "PAP-30550fc6fe66",
+    "title": "Fraud Type Decomposition and the Observation-Mechanism Taxonomy:Class-Specific Detection Limits in Payment Networks",
+    "statement": "We introduce an observation-mechanism taxonomy that partitions fraud into five classes, each defined by a distinct censorship and labeling pipeline."
+   },
+   {
+    "paper_id": "PAP-693d49154c06",
+    "title": "The Fundamental Limits of Fraud Detection in Card Payment Networks",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'payment fraud detection india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "payment fraud detection india",
+   "openalex_matches": 307,
+   "repositories": {
+    "count": 24,
+    "query": "payment fraud detection india",
+    "examples": [
+     {
+      "name": "Projects-Developer/UPI-FRAUD-DETECTION-USING-MACHINE-LEARNING",
+      "url": "https://github.com/Projects-Developer/UPI-FRAUD-DETECTION-USING-MACHINE-LEARNING",
+      "stars": 6
+     },
+     {
+      "name": "Kimmojiraja/streaming-based-fraud-detection-in-Digital-payments-",
+      "url": "https://github.com/Kimmojiraja/streaming-based-fraud-detection-in-Digital-payments-",
+      "stars": 2
+     },
+     {
+      "name": "Shruti0702/india-payment-fraud-detection",
+      "url": "https://github.com/Shruti0702/india-payment-fraud-detection",
+      "stars": 0
+     },
+     {
+      "name": "ashwink2727/Indian-Digital-Payment-Fraud-Detection-System",
+      "url": "https://github.com/ashwink2727/Indian-Digital-Payment-Fraud-Detection-System",
+      "stars": 0
+     },
+     {
+      "name": "Devanshmutreja10/India-Payments-Fraud-Dashboard",
+      "url": "https://github.com/Devanshmutreja10/India-Payments-Fraud-Dashboard",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 21,
+    "query": "payment AND fraud AND detection",
+    "examples": [
+     {
+      "name": "DEVELOPMENT OF A MOBILE ANTI-FRAUD MODEL BASED ON SESSION AND TRANSACTION ANALYSIS",
+      "url": "https://zenodo.org/records/24050234"
+     },
+     {
+      "name": "Analysis of Bussines online and Atificial Intellegence",
+      "url": "https://zenodo.org/records/7325032"
+     },
+     {
+      "name": "ARTIFICIAL INTELLIGENCE IN COMBATING FINANCIAL FRAUD: PHISHING DETECTION AND PAYMENT CARD SECURITY",
+      "url": "https://zenodo.org/records/23953887"
+     },
+     {
+      "name": "Transaction Records Dataset from a Digital Payment System",
+      "url": "https://zenodo.org/records/17092322"
+     },
+     {
+      "name": "KID34K: A Dataset for Identity Card Fraud Detection",
+      "url": "https://zenodo.org/records/8034016"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:43:53Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-8ae2cd8d6954",
+   "PAP-23e8f248d198",
+   "PAP-924ab1fcb77f",
+   "PAP-a9645a934b22",
+   "PAP-30550fc6fe66",
+   "PAP-693d49154c06"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-2b2026feaa20",
+  "topic_id": "txn-anomaly",
+  "aspect_id": "lowcost",
+  "domain": "AI/ML",
+  "title": "Understandable fraud alerts for digital payments: limited attention to low-cost or resource-constrained use",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-8ae2cd8d6954",
+    "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+    "statement": "In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection."
+   },
+   {
+    "paper_id": "PAP-23e8f248d198",
+    "title": "Explainable Machine Learning for Mobile Payment Fraud Detection",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-924ab1fcb77f",
+    "title": "SR-Fraud: An Outcome-Supervised Reflective LLM Agent Framework for Non-Stationary Payment Fraud Detection",
+    "statement": "We present SR-Fraud, an outcome-supervised reflective LLM framework that decouples request-time decisions from offline adaptation."
+   },
+   {
+    "paper_id": "PAP-a9645a934b22",
+    "title": "FRAUDDETECT: AN EXPLAINABLE MACHINE LEARNING FRAMEWORK FOR REAL - TIME PAYMENT FRAUD DETECTION",
+    "statement": "This article presents FraudDetect, an end-to-end fraud detection framework built by analyzing the IEEE-CIS Fraud Detection dataset, employing Light Gradient Boosting Machine (LGBM) as the primary classifier."
+   },
+   {
+    "paper_id": "PAP-30550fc6fe66",
+    "title": "Fraud Type Decomposition and the Observation-Mechanism Taxonomy:Class-Specific Detection Limits in Payment Networks",
+    "statement": "We introduce an observation-mechanism taxonomy that partitions fraud into five classes, each defined by a distinct censorship and labeling pipeline."
+   },
+   {
+    "paper_id": "PAP-693d49154c06",
+    "title": "The Fundamental Limits of Fraud Detection in Card Payment Networks",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'payment fraud detection low-cost'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "payment fraud detection low-cost",
+   "openalex_matches": 58,
+   "repositories": {
+    "count": 7,
+    "query": "payment fraud detection low-cost",
+    "examples": [
+     {
+      "name": "Marquibaa/hackthebay",
+      "url": "https://github.com/Marquibaa/hackthebay",
+      "stars": 3
+     },
+     {
+      "name": "MargaretKerubo/afripay",
+      "url": "https://github.com/MargaretKerubo/afripay",
+      "stars": 0
+     },
+     {
+      "name": "JasonChrisBernard/automated-bank-payment-verification",
+      "url": "https://github.com/JasonChrisBernard/automated-bank-payment-verification",
+      "stars": 0
+     },
+     {
+      "name": "AshutoshGit-15/SecureFin",
+      "url": "https://github.com/AshutoshGit-15/SecureFin",
+      "stars": 0
+     },
+     {
+      "name": "dulnith-liyanage/payguard",
+      "url": "https://github.com/dulnith-liyanage/payguard",
+      "stars": 1
+     }
+    ]
+   },
+   "datasets": {
+    "count": 21,
+    "query": "payment AND fraud AND detection",
+    "examples": [
+     {
+      "name": "DEVELOPMENT OF A MOBILE ANTI-FRAUD MODEL BASED ON SESSION AND TRANSACTION ANALYSIS",
+      "url": "https://zenodo.org/records/24050234"
+     },
+     {
+      "name": "Analysis of Bussines online and Atificial Intellegence",
+      "url": "https://zenodo.org/records/7325032"
+     },
+     {
+      "name": "ARTIFICIAL INTELLIGENCE IN COMBATING FINANCIAL FRAUD: PHISHING DETECTION AND PAYMENT CARD SECURITY",
+      "url": "https://zenodo.org/records/23953887"
+     },
+     {
+      "name": "Transaction Records Dataset from a Digital Payment System",
+      "url": "https://zenodo.org/records/17092322"
+     },
+     {
+      "name": "KID34K: A Dataset for Identity Card Fraud Detection",
+      "url": "https://zenodo.org/records/8034016"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:00Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-8ae2cd8d6954",
+   "PAP-23e8f248d198",
+   "PAP-924ab1fcb77f",
+   "PAP-a9645a934b22",
+   "PAP-30550fc6fe66",
+   "PAP-693d49154c06"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-7ea0fc54bef3",
+  "topic_id": "flaky-tests",
+  "aspect_id": "field",
+  "domain": "Interdisciplinary",
+  "title": "Finding unreliable tests in student and small-team software: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-0cfd37144aae",
+    "title": "Evaluating Shaker for Flaky Test Detection in Python Projects",
+    "statement": "We present the first empirical evaluation of Shaker for Python."
+   },
+   {
+    "paper_id": "PAP-522de06c5633",
+    "title": "The Vocabulary of Flaky Tests in Swift",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-44fc08d66c97",
+    "title": "How Far Are We from Detecting Flaky Tests? On the Limits of Code-Based Detection",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-418231fa50e2",
+    "title": "A Dataset of Reproducible Flaky-Test Failures",
+    "statement": "In this work, we aim to create a reproducible dataset of flaky tests, curated from both developer issue reports and a popular dataset of flaky tests."
+   },
+   {
+    "paper_id": "PAP-6d03fabff600",
+    "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software",
+    "statement": "This paper presents an automated pipeline to detect flaky-test-related issues and pull requests in quantum software repositories and to support the identification of their root causes."
+   },
+   {
+    "paper_id": "PAP-68ace031c5d5",
+    "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-6d03fabff600",
+    "quote": "Future work will focus on improving detection robustness and exploring automated repair of quantum flaky tests."
+   },
+   {
+    "paper_id": "PAP-d02588837f2b",
+    "quote": "To support future research and replication, we release a dataset of per-test execution outcomes."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'flaky test detection field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "flaky test detection field study",
+   "openalex_matches": 14,
+   "repositories": {
+    "count": 0,
+    "query": "flaky test detection field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 6,
+    "query": "flaky AND test AND detection",
+    "examples": [
+     {
+      "name": "Flaky Test Dataset to Accompany \"FlakeFlagger: Predicting Flakiness Without Rerunning Tests\"",
+      "url": "https://zenodo.org/records/5014076"
+     },
+     {
+      "name": "Q-ARROW Reproducibility Package: Recurrence-Informed Sequential Rerun Allocation for Flaky-Test Evidence Completion Under a Shared Budget",
+      "url": "https://zenodo.org/records/23125257"
+     },
+     {
+      "name": "Replication Package: Cost-Aware Active Learning for Flaky Test Failure Detection from Readily Available CI and VCS Data",
+      "url": "https://zenodo.org/records/23723527"
+     },
+     {
+      "name": "How Far Are We from Detecting Flaky Tests? On the Limits of Test-Code-Based Detection (Research Artifact)",
+      "url": "https://zenodo.org/records/24341648"
+     },
+     {
+      "name": "Replication Package for \"Chatting on flaky tests with standard LLMs. An empirical exploration\"",
+      "url": "https://zenodo.org/records/15496618"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:06Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-0cfd37144aae",
+   "PAP-522de06c5633",
+   "PAP-44fc08d66c97",
+   "PAP-418231fa50e2",
+   "PAP-6d03fabff600",
+   "PAP-68ace031c5d5"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-23c3288be012",
+  "topic_id": "flaky-tests",
+  "aspect_id": "indic",
+  "domain": "Interdisciplinary",
+  "title": "Finding unreliable tests in student and small-team software: limited attention to Indian languages and Indian context",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-0cfd37144aae",
+    "title": "Evaluating Shaker for Flaky Test Detection in Python Projects",
+    "statement": "We present the first empirical evaluation of Shaker for Python."
+   },
+   {
+    "paper_id": "PAP-522de06c5633",
+    "title": "The Vocabulary of Flaky Tests in Swift",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-44fc08d66c97",
+    "title": "How Far Are We from Detecting Flaky Tests? On the Limits of Code-Based Detection",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-418231fa50e2",
+    "title": "A Dataset of Reproducible Flaky-Test Failures",
+    "statement": "In this work, we aim to create a reproducible dataset of flaky tests, curated from both developer issue reports and a popular dataset of flaky tests."
+   },
+   {
+    "paper_id": "PAP-6d03fabff600",
+    "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software",
+    "statement": "This paper presents an automated pipeline to detect flaky-test-related issues and pull requests in quantum software repositories and to support the identification of their root causes."
+   },
+   {
+    "paper_id": "PAP-68ace031c5d5",
+    "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-6d03fabff600",
+    "quote": "Future work will focus on improving detection robustness and exploring automated repair of quantum flaky tests."
+   },
+   {
+    "paper_id": "PAP-d02588837f2b",
+    "quote": "To support future research and replication, we release a dataset of per-test execution outcomes."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'flaky test detection india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "flaky test detection india",
+   "openalex_matches": 1,
+   "repositories": {
+    "count": 0,
+    "query": "flaky test detection india",
+    "examples": []
+   },
+   "datasets": {
+    "count": 6,
+    "query": "flaky AND test AND detection",
+    "examples": [
+     {
+      "name": "Flaky Test Dataset to Accompany \"FlakeFlagger: Predicting Flakiness Without Rerunning Tests\"",
+      "url": "https://zenodo.org/records/5014076"
+     },
+     {
+      "name": "Q-ARROW Reproducibility Package: Recurrence-Informed Sequential Rerun Allocation for Flaky-Test Evidence Completion Under a Shared Budget",
+      "url": "https://zenodo.org/records/23125257"
+     },
+     {
+      "name": "Replication Package: Cost-Aware Active Learning for Flaky Test Failure Detection from Readily Available CI and VCS Data",
+      "url": "https://zenodo.org/records/23723527"
+     },
+     {
+      "name": "How Far Are We from Detecting Flaky Tests? On the Limits of Test-Code-Based Detection (Research Artifact)",
+      "url": "https://zenodo.org/records/24341648"
+     },
+     {
+      "name": "Replication Package for \"Chatting on flaky tests with standard LLMs. An empirical exploration\"",
+      "url": "https://zenodo.org/records/15496618"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:13Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-0cfd37144aae",
+   "PAP-522de06c5633",
+   "PAP-44fc08d66c97",
+   "PAP-418231fa50e2",
+   "PAP-6d03fabff600",
+   "PAP-68ace031c5d5"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-cd3f46b42c1f",
+  "topic_id": "scholarship-finder",
+  "aspect_id": "field",
+  "domain": "Interdisciplinary",
+  "title": "Eligibility discovery for student schemes: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-869d0df2dde1",
+    "title": "AI-Based Scholarship Recognition and Personalized Recommendation System for Students",
+    "statement": "To address this problem, this research proposes an AI-Based Scholarship Recognition and Personalized Recommendation System for Students."
+   },
+   {
+    "paper_id": "PAP-b01f17429cc6",
+    "title": "A WEB-BASED SCHOLARSHIP AWARENESS AND RECOMMENDATION SYSTEM: ARCHITECTURE, IMPLEMENTATION, AND EVALUATION METHODOLOGY",
+    "statement": "This paper presents the design and implementation of ScholarPath, a full-stack web application that helps students discover, filter, and apply for scholarships."
+   },
+   {
+    "paper_id": "PAP-2eb50acfa561",
+    "title": "Yojna AI : AI Government Scheme Recommendation System for Citizen Eligibility and Assistance",
+    "statement": "This paper presents YojanaAI, an AI-based Government Scheme Recommendation System designed to support scheme discovery and eligibility assessment using user-specific information."
+   },
+   {
+    "paper_id": "PAP-79e34dccf84c",
+    "title": "MACHINE LEARNING-BASED STUDENT INFORMATION SYSTEM FEATURING EQUITABLE SCHOLARSHIP RECOMMENDATION SYSTEM",
+    "statement": "This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation."
+   },
+   {
+    "paper_id": "PAP-55240e8e8766",
+    "title": "Eduscholar AI - Ai-powered Scholarship Recommendation System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-ff5865a95415",
+    "title": "Data Mining Analysis for KIP Scholarship Eligibility Using Integrated DBSCAN and TOPSIS",
+    "statement": "This study aims to objectively analyze the feasibility of prospective recipients of the Smart Indonesia Card Scholarship (KIP-K) by integrating the Density-Based Spatial Clustering of Applications with Noise (DBSCAN) algorithm and the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) method."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-2eb50acfa561",
+    "quote": "The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services."
+   },
+   {
+    "paper_id": "PAP-2aa489acd172",
+    "quote": "This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'scholarship eligibility recommendation field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "scholarship eligibility recommendation field study",
+   "openalex_matches": 67,
+   "repositories": {
+    "count": 1,
+    "query": "scholarship eligibility recommendation field study",
+    "examples": [
+     {
+      "name": "pranaytejachandan-del/Scholarship-Finder-Portal",
+      "url": "https://github.com/pranaytejachandan-del/Scholarship-Finder-Portal",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 2,
+    "query": "scholarship AND eligibility AND recommendation",
+    "examples": [
+     {
+      "name": "Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape",
+      "url": "https://zenodo.org/records/19519291"
+     },
+     {
+      "name": "Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education",
+      "url": "https://zenodo.org/records/23188488"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:20Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-869d0df2dde1",
+   "PAP-b01f17429cc6",
+   "PAP-2eb50acfa561",
+   "PAP-79e34dccf84c",
+   "PAP-55240e8e8766",
+   "PAP-ff5865a95415"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-eced8f1f9b67",
+  "topic_id": "scholarship-finder",
+  "aspect_id": "lowcost",
+  "domain": "Interdisciplinary",
+  "title": "Eligibility discovery for student schemes: limited attention to low-cost or resource-constrained use",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-869d0df2dde1",
+    "title": "AI-Based Scholarship Recognition and Personalized Recommendation System for Students",
+    "statement": "To address this problem, this research proposes an AI-Based Scholarship Recognition and Personalized Recommendation System for Students."
+   },
+   {
+    "paper_id": "PAP-b01f17429cc6",
+    "title": "A WEB-BASED SCHOLARSHIP AWARENESS AND RECOMMENDATION SYSTEM: ARCHITECTURE, IMPLEMENTATION, AND EVALUATION METHODOLOGY",
+    "statement": "This paper presents the design and implementation of ScholarPath, a full-stack web application that helps students discover, filter, and apply for scholarships."
+   },
+   {
+    "paper_id": "PAP-2eb50acfa561",
+    "title": "Yojna AI : AI Government Scheme Recommendation System for Citizen Eligibility and Assistance",
+    "statement": "This paper presents YojanaAI, an AI-based Government Scheme Recommendation System designed to support scheme discovery and eligibility assessment using user-specific information."
+   },
+   {
+    "paper_id": "PAP-79e34dccf84c",
+    "title": "MACHINE LEARNING-BASED STUDENT INFORMATION SYSTEM FEATURING EQUITABLE SCHOLARSHIP RECOMMENDATION SYSTEM",
+    "statement": "This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation."
+   },
+   {
+    "paper_id": "PAP-55240e8e8766",
+    "title": "Eduscholar AI - Ai-powered Scholarship Recommendation System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-ff5865a95415",
+    "title": "Data Mining Analysis for KIP Scholarship Eligibility Using Integrated DBSCAN and TOPSIS",
+    "statement": "This study aims to objectively analyze the feasibility of prospective recipients of the Smart Indonesia Card Scholarship (KIP-K) by integrating the Density-Based Spatial Clustering of Applications with Noise (DBSCAN) algorithm and the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) method."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-2eb50acfa561",
+    "quote": "The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services."
+   },
+   {
+    "paper_id": "PAP-2aa489acd172",
+    "quote": "This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'scholarship eligibility recommendation low-cost'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "scholarship eligibility recommendation low-cost",
+   "openalex_matches": 21,
+   "repositories": {
+    "count": 0,
+    "query": "scholarship eligibility recommendation low-cost",
+    "examples": []
+   },
+   "datasets": {
+    "count": 2,
+    "query": "scholarship AND eligibility AND recommendation",
+    "examples": [
+     {
+      "name": "Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape",
+      "url": "https://zenodo.org/records/19519291"
+     },
+     {
+      "name": "Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education",
+      "url": "https://zenodo.org/records/23188488"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:27Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-869d0df2dde1",
+   "PAP-b01f17429cc6",
+   "PAP-2eb50acfa561",
+   "PAP-79e34dccf84c",
+   "PAP-55240e8e8766",
+   "PAP-ff5865a95415"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-86500067700e",
+  "topic_id": "pwa-campus",
+  "aspect_id": "explain",
+  "domain": "Cloud Computing",
+  "title": "Offline-capable campus services: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-43a7ecac3657",
+    "title": "Upgrading User Experience and Performance in Modern Web Development through Progressive Web Apps",
+    "statement": "This paper explores the core principles of PWAs, including service workers, web app manifests, and caching strategies, to demonstrate their impact on user engagement and performance optimization."
+   },
+   {
+    "paper_id": "PAP-9332447e139c",
+    "title": "An Evaluation of Progressive Web Applications in Social Media Platforms: A Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-d6fb27d9fc1e",
+    "title": "A comparative performance analysis of progressive web application and native mobile applications for online learning platform",
+    "statement": "In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented."
+   },
+   {
+    "paper_id": "PAP-83b9932c98a3",
+    "title": "A Survey on Progressive Web Applications for Decentralized Systems",
+    "statement": "We examine how service workers, Web App Manifests, push notifications, and IndexedDB offline storage can be effectively integrated with blockchain nodes, smart contracts, IPFS-based content storage, and decentralized identity (DID) frameworks to produce resilient, censorship-resistant, and user- centric applications."
+   },
+   {
+    "paper_id": "PAP-f6231d8f9821",
+    "title": "Progressive Web Applications (PWAs)",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-b72f283053d4",
+    "title": "Engineering Practices for Reliability in Progressive Web Applications (PWAs) : a case study on offline availability and performance evaluation",
+    "statement": "To address these issues, this study designs and implements an offline-first restaurant loyalty prototype system (Loyalty PWA V1) using a Progressive Web Application (PWA) architecture, following a Design Science Research (DSR) approach."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-9332447e139c",
+    "quote": "By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incomplete API support and certain performance constraints."
+   },
+   {
+    "paper_id": "PAP-83b9932c98a3",
+    "quote": "We further synthesize findings through a structured comparative analysis across six dimensions: focus area, PWA feature utilization, blockchain integration depth, reported performance metrics, and identified limitations."
+   },
+   {
+    "paper_id": "PAP-5c01a85f81d0",
+    "quote": "We further examined why some browsers resist adopting more granular permission controls, identifying trade-offs involving usability, compatibility, and platform limitations."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'progressive web application explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "progressive web application explainable",
+   "openalex_matches": 257,
+   "repositories": {
+    "count": 4,
+    "query": "progressive web application explainable",
+    "examples": [
+     {
+      "name": "Stickkman/jatePWA19",
+      "url": "https://github.com/Stickkman/jatePWA19",
+      "stars": 0
+     },
+     {
+      "name": "developer-junaid/React-PWA-Tutorial",
+      "url": "https://github.com/developer-junaid/React-PWA-Tutorial",
+      "stars": 2
+     },
+     {
+      "name": "kumar-shubham1/PashuAahar",
+      "url": "https://github.com/kumar-shubham1/PashuAahar",
+      "stars": 0
+     },
+     {
+      "name": "anweshabiswasch-art/Alfatrader",
+      "url": "https://github.com/anweshabiswasch-art/Alfatrader",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 6,
+    "query": "progressive AND web AND application",
+    "examples": [
+     {
+      "name": "Rock-magnetic, paleomagnetic and paleointensity data from a lava flow erupted on 4 December 2021 in La Palma (Canary Islands, Spain)",
+      "url": "https://zenodo.org/records/12764107"
+     },
+     {
+      "name": "Annotated database of nominalization pairs in English",
+      "url": "https://zenodo.org/records/15869959"
+     },
+     {
+      "name": "Dataset for Analysing Model-Driven Engineering Research",
+      "url": "https://zenodo.org/records/4745147"
+     },
+     {
+      "name": "From Data to Context: Interoperable Datasets for Assessing, Reconstructing, and Valorising the Landscape and Tangible Cultural Heritage of Southern Umbria - Deliverable of the Spoke 8 Project \"Sustainability and Resilience of Tangible Cultural Heritage\"",
+      "url": "https://zenodo.org/records/17444629"
+     },
+     {
+      "name": "Exhaustive Forensic Analysis of the Aegis Dossier v1: Epistemological Paradoxes in Intellectual Property Exfiltration",
+      "url": "https://zenodo.org/records/19568733"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:34Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-43a7ecac3657",
+   "PAP-9332447e139c",
+   "PAP-d6fb27d9fc1e",
+   "PAP-83b9932c98a3",
+   "PAP-f6231d8f9821",
+   "PAP-b72f283053d4"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
+  "id": "GAP-ef825169cba3",
+  "topic_id": "pwa-campus",
+  "aspect_id": "field",
+  "domain": "Cloud Computing",
+  "title": "Offline-capable campus services: limited attention to real-world field evaluation",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-43a7ecac3657",
+    "title": "Upgrading User Experience and Performance in Modern Web Development through Progressive Web Apps",
+    "statement": "This paper explores the core principles of PWAs, including service workers, web app manifests, and caching strategies, to demonstrate their impact on user engagement and performance optimization."
+   },
+   {
+    "paper_id": "PAP-9332447e139c",
+    "title": "An Evaluation of Progressive Web Applications in Social Media Platforms: A Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-d6fb27d9fc1e",
+    "title": "A comparative performance analysis of progressive web application and native mobile applications for online learning platform",
+    "statement": "In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented."
+   },
+   {
+    "paper_id": "PAP-83b9932c98a3",
+    "title": "A Survey on Progressive Web Applications for Decentralized Systems",
+    "statement": "We examine how service workers, Web App Manifests, push notifications, and IndexedDB offline storage can be effectively integrated with blockchain nodes, smart contracts, IPFS-based content storage, and decentralized identity (DID) frameworks to produce resilient, censorship-resistant, and user- centric applications."
+   },
+   {
+    "paper_id": "PAP-f6231d8f9821",
+    "title": "Progressive Web Applications (PWAs)",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-b72f283053d4",
+    "title": "Engineering Practices for Reliability in Progressive Web Applications (PWAs) : a case study on offline availability and performance evaluation",
+    "statement": "To address these issues, this study designs and implements an offline-first restaurant loyalty prototype system (Loyalty PWA V1) using a Progressive Web Application (PWA) architecture, following a Design Science Research (DSR) approach."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-9332447e139c",
+    "quote": "By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incomplete API support and certain performance constraints."
+   },
+   {
+    "paper_id": "PAP-83b9932c98a3",
+    "quote": "We further synthesize findings through a structured comparative analysis across six dimensions: focus area, PWA feature utilization, blockchain integration depth, reported performance metrics, and identified limitations."
+   },
+   {
+    "paper_id": "PAP-5c01a85f81d0",
+    "quote": "We further examined why some browsers resist adopting more granular permission controls, identifying trade-offs involving usability, compatibility, and platform limitations."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'progressive web application field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "progressive web application field study",
+   "openalex_matches": 470,
+   "repositories": {
+    "count": 1,
+    "query": "progressive web application field study",
+    "examples": [
+     {
+      "name": "iamspd2/AceBook",
+      "url": "https://github.com/iamspd2/AceBook",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 6,
+    "query": "progressive AND web AND application",
+    "examples": [
+     {
+      "name": "Rock-magnetic, paleomagnetic and paleointensity data from a lava flow erupted on 4 December 2021 in La Palma (Canary Islands, Spain)",
+      "url": "https://zenodo.org/records/12764107"
+     },
+     {
+      "name": "Annotated database of nominalization pairs in English",
+      "url": "https://zenodo.org/records/15869959"
+     },
+     {
+      "name": "Dataset for Analysing Model-Driven Engineering Research",
+      "url": "https://zenodo.org/records/4745147"
+     },
+     {
+      "name": "From Data to Context: Interoperable Datasets for Assessing, Reconstructing, and Valorising the Landscape and Tangible Cultural Heritage of Southern Umbria - Deliverable of the Spoke 8 Project \"Sustainability and Resilience of Tangible Cultural Heritage\"",
+      "url": "https://zenodo.org/records/17444629"
+     },
+     {
+      "name": "Exhaustive Forensic Analysis of the Aegis Dossier v1: Epistemological Paradoxes in Intellectual Property Exfiltration",
+      "url": "https://zenodo.org/records/19568733"
+     }
+    ]
+   },
+   "checked_at": "2026-12-08T19:44:41Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-43a7ecac3657",
+   "PAP-9332447e139c",
+   "PAP-d6fb27d9fc1e",
+   "PAP-83b9932c98a3",
+   "PAP-f6231d8f9821",
+   "PAP-b72f283053d4"
+  ],
+  "first_seen": "2026-12-09",
+  "last_assessed": "2026-12-09"
+ },
+ {
   "id": "GAP-f5c005bf9f3c",
   "topic_id": "rural-triage",
   "aspect_id": "explain",
@@ -2642,6 +3581,11 @@
     "statement": ""
    },
    {
+    "paper_id": "PAP-d3d0c5cbfdbe",
+    "title": "Challenges of Implementing Open Government Data Portals",
+    "statement": "Objective: This study aims to analyze the state of Open Data on OGD portals and identify the challenges associated with its implementation."
+   },
+   {
     "paper_id": "PAP-d277cc6c4c29",
     "title": "Transparency Assessment Maturity in Open Government Data (TAM-OGD): a Hierarchical Decision Modeling Approach",
     "statement": "To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability."
@@ -2655,11 +3599,6 @@
     "paper_id": "PAP-772ebb85ca36",
     "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-efb674cb3fe2",
-    "title": "Beyond publication: addressing the usability gap in Italian open government data portals through metadata assessment and automated Support",
-    "statement": "This research empirically assesses the readiness of Italian OGD portals to support structural reusability and facilitate data linkage through quantitative analysis of metadata quality and usage trends.Adopting quantitative methodologies from Neumaier (2016) and Quarati (2023), we analyzed metadata quality across major Italian regional and municipal portals using DCAT-based metrics (Existence, Conformance, Openness)."
    }
   ],
   "documented_limitations": [
@@ -2669,7 +3608,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 13 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 14 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2677,14 +3616,19 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 13,
+   "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "open government data explainable",
-   "openalex_matches": 4487,
+   "openalex_matches": 4507,
    "repositories": {
     "count": 14,
     "query": "open government data explainable",
     "examples": [
+     {
+      "name": "luisfelipesb9/raio-x-parlamentar-aberto",
+      "url": "https://github.com/luisfelipesb9/raio-x-parlamentar-aberto",
+      "stars": 0
+     },
      {
       "name": "martydom/open_gov_data_apis",
       "url": "https://github.com/martydom/open_gov_data_apis",
@@ -2701,11 +3645,6 @@
       "stars": 0
      },
      {
-      "name": "luisfelipesb9/raio-x-parlamentar-aberto",
-      "url": "https://github.com/luisfelipesb9/raio-x-parlamentar-aberto",
-      "stars": 0
-     },
-     {
       "name": "Zosmano/federal-contract-change-orders",
       "url": "https://github.com/Zosmano/federal-contract-change-orders",
       "stars": 0
@@ -2713,7 +3652,7 @@
     ]
    },
    "datasets": {
-    "count": 1390,
+    "count": 1410,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -2738,19 +3677,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-05T13:59:37Z"
+   "checked_at": "2026-12-08T19:43:39Z"
   },
   "similar_projects": [],
   "references": [
    "PAP-f31f52b43e29",
    "PAP-a366b7b1724f",
+   "PAP-d3d0c5cbfdbe",
    "PAP-d277cc6c4c29",
    "PAP-cd70ece19f3b",
-   "PAP-772ebb85ca36",
-   "PAP-efb674cb3fe2"
+   "PAP-772ebb85ca36"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-05"
+  "last_assessed": "2026-12-09"
  },
  {
   "id": "GAP-d5d606c95ffa",
@@ -2775,6 +3714,11 @@
     "statement": ""
    },
    {
+    "paper_id": "PAP-d3d0c5cbfdbe",
+    "title": "Challenges of Implementing Open Government Data Portals",
+    "statement": "Objective: This study aims to analyze the state of Open Data on OGD portals and identify the challenges associated with its implementation."
+   },
+   {
     "paper_id": "PAP-d277cc6c4c29",
     "title": "Transparency Assessment Maturity in Open Government Data (TAM-OGD): a Hierarchical Decision Modeling Approach",
     "statement": "To facilitate the progress measurement of the organizational capabilities, this research employs a hierarchical decision modeling approach to introduce the Transparency Assessment Maturity in Open Government Data (TAM-OGD), which encompasses four dimensions: policy, dataset, portal, and accountability."
@@ -2788,11 +3732,6 @@
     "paper_id": "PAP-772ebb85ca36",
     "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-efb674cb3fe2",
-    "title": "Beyond publication: addressing the usability gap in Italian open government data portals through metadata assessment and automated Support",
-    "statement": "This research empirically assesses the readiness of Italian OGD portals to support structural reusability and facilitate data linkage through quantitative analysis of metadata quality and usage trends.Adopting quantitative methodologies from Neumaier (2016) and Quarati (2023), we analyzed metadata quality across major Italian regional and municipal portals using DCAT-based metrics (Existence, Conformance, Openness)."
    }
   ],
   "documented_limitations": [
@@ -2802,7 +3741,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 13 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2810,17 +3749,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 13,
+   "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "open government data field study",
-   "openalex_matches": 5872,
+   "openalex_matches": 5889,
    "repositories": {
     "count": 0,
     "query": "open government data field study",
     "examples": []
    },
    "datasets": {
-    "count": 1390,
+    "count": 1410,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -2845,19 +3784,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-05T13:59:44Z"
+   "checked_at": "2026-12-08T19:43:46Z"
   },
   "similar_projects": [],
   "references": [
    "PAP-f31f52b43e29",
    "PAP-a366b7b1724f",
+   "PAP-d3d0c5cbfdbe",
    "PAP-d277cc6c4c29",
    "PAP-cd70ece19f3b",
-   "PAP-772ebb85ca36",
-   "PAP-efb674cb3fe2"
+   "PAP-772ebb85ca36"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-05"
+  "last_assessed": "2026-12-09"
  },
  {
   "id": "GAP-e1c25aea5cea",

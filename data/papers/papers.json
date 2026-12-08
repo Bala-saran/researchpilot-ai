@@ -1,5 +1,1696 @@
 [
  {
+  "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+  "authors": [
+   "Claudio Salvatore Arcidiacono",
+   "Ryan C. G. Chaves",
+   "Roman Y. Enzmann",
+   "Georgios Kolovos"
+  ],
+  "publication_date": "2026-12-03",
+  "abstract": "Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context. On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequences, by 105% in PR-AUC, and by 27% in recall and 12% in partial ROC-AUC at 1% false positive rate.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.06476",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.06476",
+  "id": "PAP-8ae2cd8d6954",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "Challenges of Implementing Open Government Data Portals",
+  "authors": [
+   "Ridwan Gustam Effendi",
+   "Dana Indra Sensuse"
+  ],
+  "publication_date": "2026-11-27",
+  "abstract": "Background: Open Government Data (OGD) is one of the government's initiatives to enhance transparency, accountability, and the use of public data. However, the increasing availability and publication of data through OGD portals have not necessarily been accompanied by corresponding improvements in data quality and utilization. Objective: This study aims to analyze the state of Open Data on OGD portals and identify the challenges associated with its implementation. Methods: This study employed a qualitative literature review approach. Relevant sources on OGD implementation were identified through a structured literature search and analyzed using data reduction, data presentation, and conclusion drawing. Results: The findings show that the adoption of Open Data continues to expand, particularly in terms of the availability and publication of government data. However, progress has been uneven across several dimensions, including portal maturity, performance, and sustainability; data quality; usability; and data utilization and value creation. Furthermore, the challenges associated with Open Data implementation can be grouped into five categories: technical, data quality, institutional, regulatory and legislative, and end-user challenges. These five categories may arise simultaneously and are interrelated throughout the processes of data provision and utilization. Conclusion: These findings indicate that the implementation of Open Data through OGD portals should be understood from a multidimensional perspective that considers technological, data-related, institutional, regulatory, and user-related aspects.",
+  "doi": "10.59261/jequi.v8i6.495",
+  "url": "https://doi.org/10.59261/jequi.v8i6.495",
+  "venue": "Equivalent Jurnal Ilmiah Sosial Teknik",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d3d0c5cbfdbe",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "Objective: This study aims to analyze the state of Open Data on OGD portals and identify the challenges associated with its implementation.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "Explainable Machine Learning for Mobile Payment Fraud Detection",
+  "authors": [
+   "Jerónimo Paiva"
+  ],
+  "publication_date": "2026-11-24",
+  "abstract": "This repository contains the complete code, generated outputs, and reproducibility manifest for a cost-sensitive, explainable machine-learning pipeline for mobile payment fraud detection. The pipeline compares four classifiers (Logistic Regression, Random Forest, XGBoost, LightGBM) on a realistic synthetic mobile payment dataset from a Central Asian emerging market. The dataset has 150,000 transactions and a fraud rate of 3.47 percent. The market was selected as a proof-of-concept for Central and South Asia. The repository enables full reproduction of every table, figure, and number reported in the study. It also provides a reusable template for researchers and mobile payment operators who wish to apply the pipeline to their own transaction data. What the pipeline doesThe pipeline runs in 24 steps across five stages. Stage 1: data preparation. Steps 1 to 6 load the three source tables, merge them, select 12 real-time features, audit feature availability, preprocess the data, and split it into training (70 percent), validation (10 percent), and test (20 percent) sets. The split is stratified to preserve the 3.47 percent fraud rate. Stage 2: cost derivation. Step 4b derives the false-positive cost and false-negative cost from the dataset and from published Uzbek operational figures. The false-positive cost is USD 0.75. The false-negative cost is USD 21.70. The ratio is 28.93 to 1. Stage 3: model training and threshold optimisation. Steps 7 to 9 train four classifiers, sweep 99 thresholds on the validation set, lock the optimal threshold for each model, and evaluate once on the untouched test set. LightGBM achieves the lowest expected financial cost at USD 14,898.40 per 30,000 transactions, at threshold 0.48. Stage 4: robustness and leakage checks. Steps 10 to 19 run eight checks. These are optimism bias (validation versus test tuning), temporal validation (train 2023, test 2024), cost-ratio sensitivity (10 to 1, 29 to 1, 50 to 1, 100 to 1), fixed versus re-optimised threshold sensitivity, 5-fold cross-validation, single-feature leakage screen, train-validation-test overlap check, and feature-availability audit. Stage 5: explainability and comparison. Steps 13 and 20 to 24 produce the SHAP feature importance for the deployed model, all publication-ready tables and figures, the hyperparameter tuning comparison, the feature engineering comparison, and the final pipeline recommendation. Key findings reproduced by this repositoryThe deployed model is LightGBM at threshold 0.48. Test cost is USD 14,898.40 per 30,000 transactions. Cost at the default threshold of 0.5 is USD 14,941.30. The saving is 0.29 percent. Test AUC-PR is 0.0901. Test F2 is 0.2417. Test MCC is 0.1295. 5-fold cross-validation AUC-PR is 0.0900 plus or minus 0.0055. Temporal validation cost for LightGBM is USD 36,879.95 on 74,918 transactions. The maximum single-feature AUC-PR is 0.0569 from hour_of_day. There is zero overlap between train, validation, and test sets. SHAP analysis shows",
+  "doi": "10.6084/m9.figshare.35107111",
+  "url": "https://doi.org/10.6084/m9.figshare.35107111",
+  "venue": "Figshare",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-23e8f248d198",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "AI-Based Scholarship Recognition and Personalized Recommendation System for Students",
+  "authors": [
+   "Mayuri Dere",
+   "Burhanoddin Hakim",
+   "Parmeshwar Gapat"
+  ],
+  "publication_date": "2026-11-22",
+  "abstract": "Scholarships play an important role in providing financial assistance to students and supporting their educational development. However, identifying suitable scholarship opportunities can be challenging because scholarship information is distributed across multiple platforms and each scheme has specific eligibility criteria related to academic performance, family income, category, domicile, course, and year of study. Manually searching and comparing these requirements can be time-consuming and may cause students to miss relevant opportunities. To address this problem, this research proposes an AI-Based Scholarship Recognition and Personalized Recommendation System for Students. The proposed system uses a rule-based eligibility verification mechanism to compare student profile information with predefined scholarship criteria and identify potentially eligible schemes. It also aims to provide personalized scholarship recommendations based on the student's academic, financial, and personal profile. An explainable results mechanism is proposed to show the eligibility conditions satisfied, the conditions not satisfied, and the reasons behind each recommendation. The web application is developed using Django as the web framework and MySQL for database management. The proposed approach integrates scholarship recognition, personalized matching, and understandable eligibility results within a single platform. Its effectiveness can be evaluated using appropriate measures, including eligibility classification accuracy, precision, recall, F1-score, and recommendation relevance, depending on the implemented modules and availability of evaluation data. The system aims to simplify scholarship discovery, reduce manual searching efforts, and help students make informed decisions about available financial assistance.",
+  "doi": "10.17148/ijarcce.2026.1511183",
+  "url": "https://doi.org/10.17148/ijarcce.2026.1511183",
+  "venue": "IJARCCE",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-869d0df2dde1",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this problem, this research proposes an AI-Based Scholarship Recognition and Personalized Recommendation System for Students.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:44Z"
+  }
+ },
+ {
+  "title": "A WEB-BASED SCHOLARSHIP AWARENESS AND RECOMMENDATION SYSTEM: ARCHITECTURE, IMPLEMENTATION, AND EVALUATION METHODOLOGY",
+  "authors": [
+   "Jamunarani M",
+   "Gunaseelan G",
+   "Thirupathi S",
+   "Madheshwar CV",
+   "Jeyasingh S"
+  ],
+  "publication_date": "2026-11-20",
+  "abstract": "Many eligible students never apply for scholarships because they are unaware that the schemes exist, cannot tell which ones they qualify for, or miss application deadlines. Information about government, institutional, and private scholarships is scattered across many portals, and each scheme uses different eligibility rules. This paper presents the design and implementation of ScholarPath, a full-stack web application that helps students discover, filter, and apply for scholarships. The system builds a structured student profile and uses a rule-based recommendation engine to match that profile against scholarship eligibility criteria. It also provides deadline reminders at 1, 3, and 7 days, in-app and email notifications, an AI chatbot with voice input, downloadable PDF summaries, and multi-language support (English, Hindi, Tamil). Administrators manage scholarships and applications through a dashboard with analytics.",
+  "doi": "10.34218/ijaiml_05_02_013",
+  "url": "https://doi.org/10.34218/ijaiml_05_02_013",
+  "venue": "",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b01f17429cc6",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents the design and implementation of ScholarPath, a full-stack web application that helps students discover, filter, and apply for scholarships.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:48Z"
+  }
+ },
+ {
+  "title": "Yojna AI : AI Government Scheme Recommendation System for Citizen Eligibility and Assistance",
+  "authors": [
+   "Chikane Yash Tulshiram, Walunj Yash Shantaram",
+   "Shevale Prajwal Pravin",
+   "Shirsath Rushikesh Sanjay, Rokade Namrata"
+  ],
+  "publication_date": "2026-10-31",
+  "abstract": "Artificial Intelligence (AI) can simplify access to government welfare schemes by helping citizens identify schemes relevant to their needs and eligibility. This paper presents YojanaAI, an AI-based Government Scheme Recommendation System designed to support scheme discovery and eligibility assessment using user-specific information. The system aims to simplify the process of identifying suitable schemes based on relevant attributes such as age, income, occupation, and education. It provides a structured approach to accessing scheme details, eligibility requirements, and application information. The proposed system focuses on improving information accessibility and reducing the effort required to search multiple sources. Its effectiveness can be assessed through eligibility-matching accuracy, recommendation relevance, and usability testing. The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services.",
+  "doi": "10.48175/ijarsct-40455",
+  "url": "https://doi.org/10.48175/ijarsct-40455",
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2eb50acfa561",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents YojanaAI, an AI-based Government Scheme Recommendation System designed to support scheme discovery and eligibility assessment using user-specific information.",
+  "methodology": [],
+  "limitations": [
+   "The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:00Z"
+  }
+ },
+ {
+  "title": "Upgrading User Experience and Performance in Modern Web Development through Progressive Web Apps",
+  "authors": [
+   "S. Rubarani"
+  ],
+  "publication_date": "2026-10-31",
+  "abstract": "Abstract: The rapid evolution of web technologies has transformed how developers create and deliver applications, emphasizing both performance and user experience. Progressive Web Apps (PWAs) have emerged as a compelling solution, bridging the gap between traditional websites and native mobile applications by offering offline capabilities, improved load times, and native-like interactions. This paper explores the core principles of PWAs, including service workers, web app manifests, and caching strategies, to demonstrate their impact on user engagement and performance optimization. Through a combination of theoretical discussion and empirical analysis of case studies, the research highlights best practices for implementing PWAs across diverse platforms and devices. Additionally, the paper addresses challenges such as browser compatibility and security concerns, offering practical recommendations for developers. By adopting PWAs, web developers can significantly enhance accessibility, responsiveness, and user retention, positioning their applications for future growth in an increasingly mobile-first digital landscape.",
+  "doi": "10.5281/zenodo.23829164",
+  "url": "https://doi.org/10.5281/zenodo.23829164",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-43a7ecac3657",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper explores the core principles of PWAs, including service workers, web app manifests, and caching strategies, to demonstrate their impact on user engagement and performance optimization.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:43:09Z"
+  }
+ },
+ {
+  "title": "An Evaluation of Progressive Web Applications in Social Media Platforms: A Review",
+  "authors": [
+   "Nuhu Abdullahi"
+  ],
+  "publication_date": "2026-10-07",
+  "abstract": "Progressive Web Applications (PWAs) emerged as a transformative approach to web development, bridging the gap between traditional websites and native mobile applications. They leveraged modern web technologies such as service workers, web app manifests, and secure HTTPS connections to provide enhanced performance, offline capabilities, and app-like experiences directly through a browser. Social media platforms, with their demands for real-time content delivery, high user engagement, and cross-device accessibility, represented an ideal domain for PWA adoption. This review critically evaluated the role and effectiveness of PWAs in social media platforms by examining their architectural foundations, implementation strategies, performance metrics, and user experience outcomes. It synthesized insights from academic studies, industry case reports, and technical documentation, with particular attention to background synchronization, offline support, and performance optimization. By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incomplete API support and certain performance constraints. Finally, the review discussed emerging trends, security considerations, and future research directions to guide developers, researchers, and platform designers in effectively leveraging PWAs for social media environments.",
+  "doi": "10.56201/ijcsmt.vol.11.no7.2025.pg142.149",
+  "url": "https://doi.org/10.56201/ijcsmt.vol.11.no7.2025.pg142.149",
+  "venue": "INTERNATIONAL JOURNAL OF COMPUTER SCIENCE AND MATHEMATICAL THEORY E-ISSN",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9332447e139c",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [
+   "By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incomplete API support and certain performance constraints.",
+   "Finally, the review discussed emerging trends, security considerations, and future research directions to guide developers, researchers, and platform designers in effectively leveraging PWAs for social media environments."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:07Z"
+  }
+ },
+ {
+  "title": "A comparative performance analysis of progressive web application and native mobile applications for online learning platform",
+  "authors": [
+   "Divya P. Yadav",
+   "Rishu Yadav",
+   "C. Ramesh Kumar"
+  ],
+  "publication_date": "2026-10-01",
+  "abstract": "The rising use of online learning platforms has triggered a demand for mobile applications that ensure a strong performance, optimal use of resources, and offline support. While developers working on mobile applications for online learning platforms are faced with a choice between PWAs and Native Mobile Applications, which possess different advantages in terms of technology and architecture respectively, native applications are considered to possess traditional superiority with regards to performance and hardware complexities, although PWAs are considered a cross-platform equivalent made possible by recent advancements in web technology, with a few studies attempting comparative analyses between PWAs and native applications, and none on performance analysis within online learning platforms. In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented. Based on the implementation of a Progressive Web Application developed as part of an undergraduate project, the empirical result shall be compared to those generated through typical benchmark testing and specifications available in official documents for native applications. Such a performance assessment shall be carried out through a collection of key factors such as loading times of the applications, responsiveness during execution, memory usage, offline functionality, battery life, and user experience.",
+  "doi": "10.1049/icp.2026.3852",
+  "url": "https://doi.org/10.1049/icp.2026.3852",
+  "venue": "IET conference proceedings.",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d6fb27d9fc1e",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:03Z"
+  }
+ },
+ {
+  "title": "SR-Fraud: An Outcome-Supervised Reflective LLM Agent Framework for Non-Stationary Payment Fraud Detection",
+  "authors": [
+   "Xuwei Tan",
+   "Yao Ma",
+   "Xueru Zhang"
+  ],
+  "publication_date": "2026-09-23",
+  "abstract": "Real-time payment fraud detection is a non-stationary streaming prediction problem: adversaries adapt before supervised labels mature, and localized burst attacks can cause losses before retraining. Production systems typically rely on tabular classifiers and rules, which can struggle to capture these emerging sequential patterns before periodic retraining occurs. We present SR-Fraud, an outcome-supervised reflective LLM framework that decouples request-time decisions from offline adaptation. A frozen, stateless agent scores each transaction from a Hybrid Episodic Window to track behavioral shifts, while an offline reflection agent proposes boundary hypotheses from matured errors. A deterministic verifier then admits only supported hypotheses into an executable knowledge state. On a production payment-fraud benchmark, SR-Fraud improves all detection metrics over its frozen decision agent, obtains higher point estimates than static and periodically retrained CatBoost, and detects an emerging fraud burst.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.27287",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.27287",
+  "id": "PAP-924ab1fcb77f",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "We present SR-Fraud, an outcome-supervised reflective LLM framework that decouples request-time decisions from offline adaptation.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "Evaluating Shaker for Flaky Test Detection in Python Projects",
+  "authors": [
+   "Gabriela Leal",
+   "Denini Silva",
+   "Leopoldo Teixeira"
+  ],
+  "publication_date": "2026-09-22",
+  "abstract": "Flaky tests pass or fail non-deterministically on unchanged code, eroding trust in test suites and inflating the cost of every failure. Shaker detects them by injecting resource contention (CPU, memory, and I/O stress) to amplify non-determinism caused by concurrent execution, and was reported to detect 95% of the flaky tests in a Java and Android benchmark against 37.5% for plain re-execution (ReRun). We present the first empirical evaluation of Shaker for Python. Drawing non-order-dependent flaky tests from the ground-truth dataset of Gruber et al., we compare Shaker against a budget-matched ReRun baseline in a paired design, giving both techniques the same number of test executions: Each of 137 tests is run 100 times under each. As configured for Java and Android, Shaker provides no statistically significant detection advantage over plain re-execution (37.2% vs. 35.8%; McNemar exact p = 0.84). Two findings explain why. First, fewer than half of the ground-truth flaky tests reproduce as flaky at all on independent hardware under either technique, and most of the tests that fail to reproduce never diverge once across 100 runs. Second, the tests that do reproduce are dominated by flakiness from network interactions and randomness rather than the concurrency Shaker targets. Beyond the tool, this exposes a broader hazard for the field: reusing a flaky-test ground truth across execution environments silently converts genuine flaky tests into apparent true negatives, deflating any tool's measured recall.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.25528",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.25528",
+  "id": "PAP-0cfd37144aae",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "We present the first empirical evaluation of Shaker for Python.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "The Vocabulary of Flaky Tests in Swift",
+  "authors": [
+   "João Medeiros",
+   "Denini Silva",
+   "Breno Miranda"
+  ],
+  "publication_date": "2026-09-22",
+  "abstract": "Flaky tests produce non-deterministic outcomes without code change, eroding CI confidence and delaying deliveries. While vocabulary-based machine learning prediction has proven effective for Java and JavaScript, no study has evaluated it for Swift, a language whose testing style is dominated by UI and asynchronous code. We collect 91 flaky and 22,349 stable tests from 15 open-source Swift projects via re-execution and commit-history mining, then train five classifiers (Random Forest, Decision Tree, Naive Bayes, SVM, KNN) on TF-IDF unigram+bigram features under stratified 5-fold cross-validation. Random Forest achieves the best performance (Precision = 0.92, F1 = 0.86, AUC = 0.95) and substantially outperforms trivial baselines, among them a vocabulary-threshold rule applied to the most informative tokens, confirming a genuine discriminative signal (MCC = 0.75 vs. 0.08 for the best baseline). Information-gain analysis reveals two complementary signal types. Flakiness markers appear predominantly in unstable tests and comprise concurrency primitives (async, await), expectation-based synchronisation (expectation, fulfill), error propagation (throws), and explicit timing dependence (timeout, wait, now). Stability markers, chiefly the assertion vocabulary of plainly synchronous tests (xctassertequal), count as evidence against flakiness. Error analysis shows that the model fails when flakiness is hidden in shared infrastructure outside the test body or when async constructs are used in a deterministic context, exposing the intrinsic limit of lexical prediction. These results extend vocabulary-based flakiness detection to the Swift ecosystem and characterise both its effectiveness and its boundaries.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.25516",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.25516",
+  "id": "PAP-522de06c5633",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "MACHINE LEARNING-BASED STUDENT INFORMATION SYSTEM FEATURING EQUITABLE SCHOLARSHIP RECOMMENDATION SYSTEM",
+  "authors": [
+   "Pavandas S",
+   "Jithin K. C",
+   "Revathi G R",
+   "Anjana M",
+   "Nanditha Madhavan C M",
+   "Bineesh M"
+  ],
+  "publication_date": "2026-09-01",
+  "abstract": "Manual and spreadsheet-based academic record keeping continues to limit the ability of educational institutions to make timely, evidence-based decisions about student support. This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation. Unlike rule-based eligibility checks used in earlier systems, SIS-AI trains a Random Forest classifier on each enrolled student's academic performance, attendance, and self-reported financial-burden indicators to generate a per-student eligibility score. Scores are converted into a ranked, tiered priority list in which financially backward students are considered first, followed by high academic performers and then other eligible candidates, reflecting an equity-first allocation policy rather than a purely merit-first one. Before any scholarship is finalized, faculty members verify each recommended student's identity and supporting documents through an integrated DigiLocker (API Setu) lookup, keeping a human reviewer in the decision loop. The system is implemented using MySQL 8.0 for structured storage (normalized to Third Normal Form), PHP for application logic, a Python-based Random Forest microservice for prediction, and HTML/CSS for the presentation layer. Beyond the periodic scholarship cycle, an emergency financial-support channel lets a student raise an urgent, out-of-cycle request that is routed to teachers and, for high-urgency or high-value cases, escalated to the principal for final approval. Role-based portals separate Student, Teacher, and Principal views, and all student data is hosted on cloud infrastructure with AES-256 encryption applied to sensitive fields at rest. Preliminary evaluation on a pilot dataset indicates that the AI-assisted workflow reduces scholarship-shortlisting time compared with the manual and pure rule-based approaches while improving coverage of financially disadvantaged students.",
+  "doi": "10.58532/nbennurv6b3401c10",
+  "url": "https://doi.org/10.58532/nbennurv6b3401c10",
+  "venue": "Iterative International Publishers eBooks",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-79e34dccf84c",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:51Z"
+  }
+ },
+ {
+  "title": "Eduscholar AI - Ai-powered Scholarship Recommendation System",
+  "authors": [
+   "K. Mahesh",
+   "Anees",
+   "Chille Nainika",
+   "Javeriya Nazneen"
+  ],
+  "publication_date": "2026-07-29",
+  "abstract": "In many educational institutions, students often struggle to find suitable scholarships because information is spread across multiple sources, eligibility conditions are complex, and personalized guidance is limited. EduScholar AI is a web-based scholarship recommendation system designed to address these challenges by simplifying and automating the scholarship search process. The platform allows students to create an account, log in, and enter relevant academic, financial, and personal details such as their course of study, category, family income, and achievements. Using this information, the system evaluates eligibility requirements and suggests scholarships that best match each student's profile. Machine learning techniques are used to compare student data with available scholarship schemes, improving recommendation accuracy while reducing manual effort. The system also includes an administrative module through which authorities can manage scholarship records, track user activity, and update eligibility criteria using a centralised dashboard. Analytical tools such as charts and reports provide insights into application patterns and student participation. Through providing tailored suggestions and maintaining transparency in accessing information, EduScholar AI enhances awareness, equity, and efficiency in the distribution of scholarships, which will provide equity and equality in education and governance through digital means.",
+  "doi": "10.5281/zenodo.21673286",
+  "url": "https://doi.org/10.5281/zenodo.21673286",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-55240e8e8766",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:42:43Z"
+  }
+ },
+ {
+  "title": "How Far Are We from Detecting Flaky Tests? On the Limits of Code-Based Detection",
+  "authors": [
+   "Ömer Oktay Gültekin",
+   "Alexander Berndt",
+   "Jonathan Bell",
+   "Thomas Bach",
+   "Sebastian Baltes"
+  ],
+  "publication_date": "2026-07-10",
+  "abstract": "Flaky tests pass and fail on the same code version, weakening the signal of test results and disrupting continuous integration (CI) pipelines. Code-based flakiness detectors report strong benchmark results, yet their use in practice remains limited. We argue that the field is studying the wrong problem: Flakiness is not a static property of test code, which often lacks the information needed to decide whether a test is flaky. Analyzing three code-based detectors operating on test code, we found that widely used benchmarks contain shortcuts that inflate reported F1 scores and that evaluation protocols overstate generalizability. To control for these shortcuts, we curated two datasets. The first, C-IDoFT (54,468 unit tests from 57 GitHub projects), keeps a developer-confirmed subset of IDoFT's flaky tests and rebuilds only the non-flaky class from repeated executions instead of fixed versions of flaky tests. C-IDoFT is a controlled counterfactual, not a benchmark for reuse. Our CodeBERT reimplementations of two published detectors scored far above its constant baselines under the published cross-validation protocol but no better than them once projects were separated. The high scores rested on the labeling shortcut and the evaluation protocol, not on the test code. On FlakeBench, a benchmark restricted to flakiness types typically recognizable from test code, and the same project-disjoint protocol, the models identified nearly all flaky tests. The second dataset, mined from CI logs, contains 86 flaky end-to-end tests that passed and failed on the same commit. The test code and CI log yielded a cause for 42% of them; the other 58% required further execution evidence. Rather than abandoning flakiness prediction, we reframe it around whether an observed failure is flaky and how likely a test is to fail given its execution environment. Our datasets and CI-mining method support this direction.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.09345",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.09345",
+  "id": "PAP-44fc08d66c97",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "FRAUDDETECT: AN EXPLAINABLE MACHINE LEARNING FRAMEWORK FOR REAL - TIME PAYMENT FRAUD DETECTION",
+  "authors": [
+   "Anvarjon Radjapov"
+  ],
+  "publication_date": "2026-06-24",
+  "abstract": "Financial fraud in digital payment ecosystems remains one of the most persistent threats faced by modern banking sectors. The increasing intensity and complexity of fraudulent behaviors insist for scalable and explainable machine-learning systems capable of operating in real time. This article presents FraudDetect, an end-to-end fraud detection framework built by analyzing the IEEE-CIS Fraud Detection dataset, employing Light Gradient Boosting Machine (LGBM) as the primary classifier. To enhance interpretability, the system integrates SHAP (SHapley Additive exPlanations) via a dedicated worker process architecture, allowing transparent feature-level attribution for each prediction. The solution includes a fully functional Flask-based user interface with modular architecture using the Blueprint pattern, featuring a cyberpunk-inspired dark UI theme. The system is containerized with Docker support and includes comprehensive tooling through Makefile automation. Experimental results demonstrate that threshold tuning, feature normalization, and SHAP-based explanation significantly improve model usability in production-like environments.",
+  "doi": "10.5281/zenodo.20829869",
+  "url": "https://doi.org/10.5281/zenodo.20829869",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a9645a934b22",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This article presents FraudDetect, an end-to-end fraud detection framework built by analyzing the IEEE-CIS Fraud Detection dataset, employing Light Gradient Boosting Machine (LGBM) as the primary classifier.",
+  "methodology": [
+   "gradient boosting"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:42:38Z"
+  }
+ },
+ {
+  "title": "Fraud Type Decomposition and the Observation-Mechanism Taxonomy:Class-Specific Detection Limits in Payment Networks",
+  "authors": [
+   "Gaurav Dhama"
+  ],
+  "publication_date": "2026-05-29",
+  "abstract": "Fraud detection in payment networks relies on labels generated through heterogeneous and imperfect observation processes, yet existing approaches treat fraud as a homogeneous binary variable. We show that this assumption is structurally incorrect and leads to provable inefficiency. We introduce an observation-mechanism taxonomy that partitions fraud into five classes, each defined by a distinct censorship and labeling pipeline. We prove that estimating fraud rates separately by class and aggregating strictly dominates pooled estimation, with the efficiency gap characterized as a Jensen penalty arising from heterogeneous observation rates. For each class, we derive the binding theoretical constraint on detection, including endogenous label corruption, structural non-observability, and feature non-informativeness. These results establish that fraud detection is fundamentally a collection of distinct estimation problems, each governed by its own observation structure and detection limit.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.31257",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2605.31257",
+  "id": "PAP-30550fc6fe66",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce an observation-mechanism taxonomy that partitions fraud into five classes, each defined by a distinct censorship and labeling pipeline.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "The Fundamental Limits of Fraud Detection in Card Payment Networks",
+  "authors": [
+   "Gaurav Dhama"
+  ],
+  "publication_date": "2026-05-26",
+  "abstract": "Card payment fraud detection is usually framed as a supervised classification problem. Although this approach has generated practical progress, improvement has remained incremental despite major advances in model architecture. We argue that this is not mainly a failure of function approximation or optimization, but a consequence of structural information impairments inherent to the payment ecosystem. We formalize card authorization as a sequential decision problem with delayed, censored, corrupted, and counterfactually missing feedback. We derive a minimax regret lower bound showing that these impairments enter multiplicatively in the denominator of the achievable learning rate. The bound implies that improving issuer reporting quality or reducing censorship can yield larger reductions in the regret floor than increasing model complexity. We also show that heterogeneity across issuers worsens learnability beyond what average impairment rates suggest. The paper contributes a theory of why fraud detection in payment networks is fundamentally harder than in standard online learning settings, identifies ecosystem information quality as the key bottleneck, and provides a theoretical basis for prioritizing investments in reporting infrastructure, dispute process quality, and selective exploration. The paper is theory-first and does not rely on proprietary transaction data.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.27557",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2605.27557",
+  "id": "PAP-693d49154c06",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "A Dataset of Reproducible Flaky-Test Failures",
+  "authors": [
+   "Suzzana Rafi",
+   "Mahbub-Ul-Hoque Sumon",
+   "Md Erfan",
+   "Maruf Morshed Khan",
+   "August Shi",
+   "Wing Lam"
+  ],
+  "publication_date": "2026-05-20",
+  "abstract": "Flaky tests pass and fail non-deterministically when run on the same version of code. Although many techniques have been proposed to detect, debug, and repair flaky tests, reproducing their failures remains a major challenge due to their inherent nondeterminism. Many flaky test datasets exist to help researchers study them, but these datasets are often composed of disjoint sets of flaky tests, where each dataset provides unique information, such as flaky tests of different categories, failure logs of flaky tests, or flaky tests reported by developers vs. flaky tests found by automated tools. In this work, we aim to create a reproducible dataset of flaky tests, curated from both developer issue reports and a popular dataset of flaky tests. Compared to prior flaky test datasets, our dataset is the first to provide (1) a reproducible environment to compile flaky tests, (2) scripts to reproduce failures, (3) scripts to automatically apply flaky test fixes and ensure that the tests are no longer flaky, and (4) execution logs of flaky test passing and failing. We present ReproFlake, a dataset of 1115 reproducible flaky tests across four flaky test categories. We create guidelines to help others contribute to this reproducible dataset, and demonstrate how to use our dataset to understand challenges in reproducing flaky test failures (e.g., challenges researchers may face when using prior flaky test datasets), the characteristics (e.g., location of the fix and its correlation with the flaky test category), and difficulties researchers may face in using our dataset to collect additional information (e.g., code coverage) about flaky tests. Our findings show that error information helps identify flaky test categories and guide repairs, that unresolved compilation failures highlight challenges in building legacy projects, and knowing typical fix locations can help prioritize repair efforts.",
+  "doi": "10.1145/3832216",
+  "url": "https://arxiv.org/abs/2605.21677",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref",
+   "arXiv"
+  ],
+  "arxiv_id": "2605.21677",
+  "id": "PAP-418231fa50e2",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "In this work, we aim to create a reproducible dataset of flaky tests, curated from both developer issue reports and a popular dataset of flaky tests.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "Who Audits the Auditor? Tamper-Proof Fraud Detection with Blockchain-Anchored Explainable ML",
+  "authors": [
+   "Zhaohui Wang"
+  ],
+  "publication_date": "2026-04-23",
+  "abstract": "In enterprise fraud detection, model accuracy alone is insufficient when insiders can tamper with audit logs or bypass approval workflows. Real-world incidents show that fraud often persists not because detection algorithms fail, but because the audit trail itself is controllable by privileged operators. This exposes a fundamental trust gap: *who audits the auditor?* We present a tamper-evident fraud detection system that anchors both ML predictions and workflow execution to an immutable blockchain ledger. Rather than using blockchain as passive storage, we enforce the entire approval process through smart contracts, ensuring that every transaction, prediction, and explanation is atomically recorded and cannot be retroactively modified. Our detection module achieves competitive accuracy (F1 = 0.895, PR-AUC = 0.974) while providing cryptographically verifiable decision trails that support regulatory auditability requirements (e.g., GDPR Article 22). System evaluation shows sub-25 ms inference latency and economically viable deployment on Layer-2 networks at under \\$0.01 per transaction (validated against PolygonScan data), supporting enterprise-scale workloads of 10,000+ monthly payments.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.22096",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.22096",
+  "id": "PAP-3876da644760",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This exposes a fundamental trust gap: *who audits the auditor?* We present a tamper-evident fraud detection system that anchors both ML predictions and workflow execution to an immutable blockchain ledger.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "Data Mining Analysis for KIP Scholarship Eligibility Using Integrated DBSCAN and TOPSIS",
+  "authors": [
+   "Imam Akbar",
+   "Chyquitha Danuputri",
+   "Rahma",
+   "Ita Sarmita Samad"
+  ],
+  "publication_date": "2026-04-12",
+  "abstract": "This study aims to objectively analyze the feasibility of prospective recipients of the Smart Indonesia Card Scholarship (KIP-K) by integrating the Density-Based Spatial Clustering of Applications with Noise (DBSCAN) algorithm and the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) method. The research dataset consists of 287 data on prospective scholarship recipients with 11 main attributes that reflect the socio-economic and academic conditions of students. The research process includes data collection, pre-processing, transformation of categorical attributes into numerical values using a linear weighting scheme, cluster analysis using DBSCAN, and candidate ranking using TOPSIS. DBSCAN is used to identify cluster patterns and detect anomalies in the data of potential recipients, while TOPSIS is used to rank candidates based on proximity to the ideal solution. The results of the grouping produced 10 clusters and one noise cluster that showed a variety of socio-economic characteristics of prospective scholarship recipients. The results of the ranking show that some of the candidates with the highest TOPSIS scores come from clusters with higher levels of economic vulnerability. In addition, some of the high-scoring candidates also came from the noise cluster, indicating that even though they did not belong to a particular group, they still met the eligibility criteria based on a multi-criteria evaluation. These findings show that the combination of DBSCAN and TOPSIS has the potential to support the process of analyzing the eligibility of scholarship recipients in a more systematic and data-driven manner.",
+  "doi": "10.63158/journalisi.v8i2.1534",
+  "url": "https://doi.org/10.63158/journalisi.v8i2.1534",
+  "venue": "Journal of Information Systems and Informatics",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ff5865a95415",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to objectively analyze the feasibility of prospective recipients of the Smart Indonesia Card Scholarship (KIP-K) by integrating the Density-Based Spatial Clustering of Applications with Noise (DBSCAN) algorithm and the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) method.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:00Z"
+  }
+ },
+ {
+  "title": "A Survey on Progressive Web Applications for Decentralized Systems",
+  "authors": [
+   "Gajji Shivateja"
+  ],
+  "publication_date": "2026-04-09",
+  "abstract": "Progressive Web Applications (PWAs) have emerged as a transformative paradigm in modern software engineering, combining the reach of the web with the capabilities of native applications. Simultaneously, decentralized systems—anchored by blockchain technology, distributed ledger frameworks, and peer-to-peer networking protocols—are reshaping trust architectures across industries ranging from finance and healthcare to supply chain and digital identity. Despite the clear synergies between these two technological pillars, the intersection of PWAs and decentralized systems remains relatively underexplored in the academic literature. This survey addresses that gap by systematically reviewing and analyzing the convergence of PWA design principles with decentralized infrastructure paradigms. We examine how service workers, Web App Manifests, push notifications, and IndexedDB offline storage can be effectively integrated with blockchain nodes, smart contracts, IPFS-based content storage, and decentralized identity (DID) frameworks to produce resilient, censorship-resistant, and user- centric applications. We survey thirteen seminal works spanning cross-platform application development, blockchain architecture, decentralized identity management, IoT integration, and distributed application (DApp) design. Our analysis reveals recurring challenges including transaction latency, key management complexity, offline consistency under Byzantine fault conditions, and the tension between decentralization purity and user experience expectations. We further synthesize findings through a structured comparative analysis across six dimensions: focus area, PWA feature utilization, blockchain integration depth, reported performance metrics, and identified limitations. Based on this synthesis, we identify open research directions and propose guidelines for practitioners seeking to build production-grade PWA-based DApp frontends. This survey contributes a consolidated reference for researchers and engineers working at the intersection of web engineering and decentralized computing.",
+  "doi": "10.20944/preprints202604.0582.v1",
+  "url": "https://doi.org/10.20944/preprints202604.0582.v1",
+  "venue": "Preprints.org",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-83b9932c98a3",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "We examine how service workers, Web App Manifests, push notifications, and IndexedDB offline storage can be effectively integrated with blockchain nodes, smart contracts, IPFS-based content storage, and decentralized identity (DID) frameworks to produce resilient, censorship-resistant, and user- centric applications.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "We further synthesize findings through a structured comparative analysis across six dimensions: focus area, PWA feature utilization, blockchain integration depth, reported performance metrics, and identified limitations."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:04Z"
+  }
+ },
+ {
+  "title": "Progressive Web Applications (PWAs)",
+  "authors": [
+   "Gregorio Sebastián Gualavisí González",
+   "Edwin Ramos-Zurita"
+  ],
+  "publication_date": "2026-03-12",
+  "abstract": "Progressive Web Applications (PWAs) represent a modern approach to web development that integrates the accessibility of traditional websites with the functionality and user experience of native mobile applications. PWAs are built using standard web technologies such as HTML, CSS, and JavaScript, combined with advanced browser capabilities including Service Workers, Web App Manifest, and secure HTTPS connections. These technologies allow web applications to provide features typically associated with native apps, such as offline functionality, push notifications, background synchronization, and the ability to be installed directly on a user's device. The main objective of Progressive Web Applications is to enhance performance, reliability, and user engagement while maintaining the simplicity and universality of web platforms. Through intelligent caching mechanisms managed by Service Workers, PWAs can load quickly even under unstable network conditions and continue functioning when the device is offline. Additionally, the Web App Manifest enables developers to define how the application appears and behaves when installed, allowing users to access the application from their home screen without relying on traditional app stores. Another important advantage of PWAs is their cross-platform compatibility. Since they run within modern web browsers, they can operate across multiple operating systems and devices without requiring separate development processes for each platform. This significantly reduces development time and maintenance costs while increasing accessibility for users. In recent years, many organizations and technology companies have adopted PWAs as an alternative to traditional mobile applications due to their efficiency and scalability. Their implementation has shown improvements in application performance, user retention, and loading speed, particularly in mobile environments with limited connectivity. Overall, Progressive Web Applications represent an innovative solution in modern web engineering, offering a balance between performance, accessibility, and cost efficiency while enabling developers to create highly interactive and reliable digital experiences.",
+  "doi": "10.5281/zenodo.18985651",
+  "url": "https://doi.org/10.5281/zenodo.18985651",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f6231d8f9821",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:43:03Z"
+  }
+ },
+ {
+  "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software",
+  "authors": [
+   "Janakan Sivaloganathan",
+   "Ainaz Jamshidi",
+   "Andriy Miranskyy",
+   "Lei Zhang"
+  ],
+  "publication_date": "2026-03-09",
+  "abstract": "Like classical software, quantum software systems rely on automated testing. However, their inherently probabilistic outputs make them susceptible to quantum flakiness -- tests that pass or fail inconsistently without code changes. Such quantum flaky tests can mask real defects and reduce developer productivity, yet systematic tooling for their detection and diagnosis remains limited. This paper presents an automated pipeline to detect flaky-test-related issues and pull requests in quantum software repositories and to support the identification of their root causes. We aim to expand an existing quantum flaky test dataset and evaluate the capability of Large Language Models (LLMs) for flakiness classification and root-cause identification. Building on a prior manual analysis of 14 quantum software repositories, we automate the discovery of additional flaky test cases using LLMs and cosine similarity. We further evaluate a variety of LLMs from OpenAI GPT, Meta LLaMA, Google Gemini, and Anthropic Claude suites for classifying flakiness and identifying root causes from issue descriptions and code context. Classification performance is assessed using standard performance metrics, including F1-score. Using our pipeline, we identify 25 previously unknown flaky tests, increasing the original dataset size by 54%. The best-performing model, Google Gemini, achieves an F1-score of 0.9420 for flakiness detection and 0.9643 for root-cause identification, demonstrating that LLMs can provide practical support for triaging flaky reports and understanding their underlying causes in quantum software. The expanded dataset and automated pipeline provide reusable artifacts for the quantum software engineering community. Future work will focus on improving detection robustness and exploring automated repair of quantum flaky tests.",
+  "doi": "10.48550/arxiv.2603.09029",
+  "url": "https://arxiv.org/abs/2603.09029",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2603.09029",
+  "id": "PAP-6d03fabff600",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an automated pipeline to detect flaky-test-related issues and pull requests in quantum software repositories and to support the identification of their root causes.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [
+   "Future work will focus on improving detection robustness and exploring automated repair of quantum flaky tests."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+  "authors": [
+   "Janakan Sivaloganathan",
+   "Ainaz Jamshidi",
+   "Andriy V. Miranskyy",
+   "Lei Zhang"
+  ],
+  "publication_date": "2026-02-14",
+  "abstract": "This package provides the supplementary dataset and prompt templates accompanying the research study, \"Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software.\" The study investigates an automated approach to identifying and performing root-cause analysis of flaky tests in quantum computing software systems using Large Language Models (LLMs). Contents dataset.zip — Curated collection of flaky and non-flaky test cases extracted from open-source quantum computing repositories (Qiskit, Microsoft Quantum, NetKet, TensorFlow Quantum). Organised at two granularity levels: Full/ — Complete source files containing the faulty code. Method/ — Extracted method-level code snippets. Each test case includes issue/PR descriptions, faulty (.bug) and fixed (.fix) source code, and patch diffs (code.diff). prompt.zip — LLM prompt templates used for three prompting strategies (zero-shot, cosine-similarity-matched examples, and cosine-similarity-matched examples with preserved comments), covering three sequential research questions: flakiness classification (RQ3), code-informed reclassification (RQ4), and root-cause identification (RQ5). blueprint.xlsx — Master spreadsheet listing all test cases with flaky/non-flaky labels, root-cause categories, fix-pattern types, and pre-computed cosine-similarity example mappings. Structure Data is organised by organization and repository following the pattern:{Full,Method}/{Flaky,Non_Flaky}/{owner}/{repo}/{issue_or_pr}/ Usage To reproduce the experiments, follow the prompt conversation flow documented in prompt/README.md. Each test case is evaluated in a three-turn LLM conversation (RQ3 → RQ4 → RQ5) within a single session thread. Refer to blueprint.xlsx for ground-truth labels and cosine-similarity mappings. License & Citation If you use this dataset, please cite the accompanying paper.",
+  "doi": "10.5281/zenodo.18642686",
+  "url": "https://doi.org/10.5281/zenodo.18642686",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-68ace031c5d5",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:42:41Z"
+  }
+ },
+ {
+  "title": "Understanding and Detecting Flaky Builds in GitHub Actions",
+  "authors": [
+   "Wenhao Ge",
+   "Chen Zhang"
+  ],
+  "publication_date": "2026-02-02",
+  "abstract": "Continuous Integration (CI) is widely used to provide rapid feedback on code changes; however, CI build outcomes are not always reliable. Builds may fail intermittently due to non-deterministic factors, leading to flaky builds that undermine developers' trust in CI, waste computational resources, and threaten the validity of CI-related empirical studies. In this paper, we present a large-scale empirical study of flaky builds in GitHub Actions based on rerun data from 1,960 open-source Java projects. Our results show that 3.2% of builds are rerun, and 67.73% of these rerun builds exhibit flaky behavior, affecting 1,055 (51.28%) of the projects. Through an in-depth failure analysis, we identify 15 distinct categories of flaky failures, among which flaky tests, network issues, and dependency resolution issues are the most prevalent. Building on these findings, we propose a machine learning-based approach for detecting flaky failures at the job level. Compared with a state-of-the-art baseline, our approach improves the F1-score by up to 20.3%.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.02307",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.02307",
+  "id": "PAP-a2f92f493ed8",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we present a large-scale empirical study of flaky builds in GitHub Actions based on rerun data from 1,960 open-source Java projects.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "Engineering Practices for Reliability in Progressive Web Applications (PWAs) : a case study on offline availability and performance evaluation",
+  "authors": [
+   "Shujuan Xu"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Small catering businesses in Finland seeking to adopt digital loyalty solutions face two key challenges: the high development and maintenance costs associated with multi-platform native mobile applications, and the strong reliance on network connectivity in traditional web-based systems. To address these issues, this study designs and implements an offline-first restaurant loyalty prototype system (Loyalty PWA V1) using a Progressive Web Application (PWA) architecture, following a Design Science Research (DSR) approach. The frontend is built with React, TypeScript, and Vite, leveraging Service Workers (Workbox) and IndexedDB for local persistence, alongside a hybrid heartbeat mechanism to mitigate \"lie-fi\" scenarios. Performance was evaluated using Google Lighthouse across local and cloud deployments under simulated online, 3G, 4G, and offline conditions, measuring First Contentful Paint (FCP), Largest Contentful Paint (LCP), and Total Blocking Time (TBT). Experimental results reveal a clear performance inversion: the offline architecture improves LCP compared to the unthrottled online baseline (4.3s vs 5.2s) by bypassing network-dependent React lifecycles. FCP and TBT remain low and stable across all scenarios, proving that rendering constraints are successfully shifted from unpredictable network latency to predictable client-side hardware computation. Overall, this PWA approach provides a resilient, cost-effective architecture for small-scale enterprises operating under unstable network conditions.",
+  "doi": "",
+  "url": "https://www.theseus.fi/handle/11111/388735",
+  "venue": "Theseus (Ammattikorkeakoulujen)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b72f283053d4",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these issues, this study designs and implements an offline-first restaurant loyalty prototype system (Loyalty PWA V1) using a Progressive Web Application (PWA) architecture, following a Design Science Research (DSR) approach.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:43:00Z"
+  }
+ },
+ {
+  "title": "ระบบสารสนเทศภูมิศาสตร์แบบ Progressive Web Application สำหรับการเก็บข้อมูลเชิงพื้นที่แบบออฟไลน์: กรณีศึกษาการสำรวจโรคและแมลงศัตรูกาแฟโรบัสต้า",
+  "authors": [
+   "สนิท หฤหรรษวาสิน"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The purpose of this research is to develop a Geographic Information System (GIS) based on a Progressive Web Application (PWA) for offline spatial data collection. It aims to solve the problem of field data collection in remote areas with limited internet signals. This study uses a case study of Robusta coffee disease and pest surveys conducted in Khlong Hoi Khong District, Songkhla Province. The system is developed with PWA technology, which uses IndexedDB for offline data storage and supports automatic data syncing when there is an Internet connection. This research also presents an innovative display of location accuracy in a percentage format to make it easier for users to understand. Field performance tests indicate that the system is 100% effective in tracking location and data recording even without Internet, and 95% of maps can be displayed (subject to pre-caching of maps). The system can reduce survey time by 43.4%, increase data accuracy by 7.8%, increase data completeness by 13.2%, and save battery power. In addition, the satisfaction ratings from 30 users average \"Extreme\" (4.47 out of 5). The developed system has the potential to be applied to other spatial data collection activities, such as natural resource surveys, agricultural area management, or disaster data collection in remote areas, especially in the context of digital infrastructure constraints",
+  "doi": "10.14456/kkuscij.2026.17",
+  "url": "https://ph01.tci-thaijo.org/index.php/KKUSciJ/article/view/262093",
+  "venue": "KKU Science Journal",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ea1ae74a57cf",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "The purpose of this research is to develop a Geographic Information System (GIS) based on a Progressive Web Application (PWA) for offline spatial data collection.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-08T19:43:06Z"
+  }
+ },
+ {
+  "title": "Addressing Gaps in Scholarship Recommendations: A Review Focusing on State",
+  "authors": [
+   "Aneena Alphonse Sunny",
+   "Vishnu Mohan C"
+  ],
+  "publication_date": "2025-12-26",
+  "abstract": "Existing scholarship recommendation systems typically provide only acceptance or rejection outcomes, without offering explanations. This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships. This review examines existing recommendation approaches, focusing on methods that explain their decisions for merit-based and minority-based schemes. The review evaluates techniques such as rule-based systems, collaborative filtering, content-based filtering, and decision trees, assessing their strengths and weaknesses in providing feedback, personalizing recommendations, and handling challenges such as dispersed information and intricate eligibility criteria. A key observation is that current systems rarely explain rejection reasons or propose alternative opportunities tailored to specific regions like Kerala. The findings of this review aim to guide the development of a scholarship recommendation system using Python’s Scikit-learn, Pandas, and Streamlit. This system will apply an XGBoost-based decision tree ensemble to recommend Kerala-specific merit and minority scholarships, clearly explain rejections, and suggest alternative schemes.",
+  "doi": "10.47392/irjaeh.2025.0625",
+  "url": "https://doi.org/10.47392/irjaeh.2025.0625",
+  "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2aa489acd172",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "XGBoost"
+  ],
+  "limitations": [
+   "This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:51Z"
+  }
+ },
+ {
+  "title": "A Large-Scale Dynamic Characterization of Flaky Tests in Quantum Software: The Qiskit Terra Case Study",
+  "authors": [
+   "Dongchan Kim",
+   "Hamidreza Khoramrokh",
+   "Lei Zhang",
+   "Andriy Miranskyy"
+  ],
+  "publication_date": "2025-12-19",
+  "abstract": "Flaky tests, tests that pass or fail nondeterministically without changes to code or environment, pose a threat to software reliability. While classical software engineering has developed a body of techniques to study flakiness, evidence for quantum software remains limited. Prior work relies on static analysis or small sets of manually reported incidents, leaving open questions about their prevalence, characteristics, and detectability. This paper presents a large-scale dynamic characterization of flaky tests in quantum software through a longitudinal case study of the Qiskit Terra core library. We executed the Qiskit Terra test suite 10,000 times across 23 releases in controlled environments. For each release, we measured test-outcome variability, identified flaky tests, estimated empirical failure probabilities, analyzed recurrence across versions, used Wilson confidence intervals to quantify baseline rerun budgets, and mapped flaky tests to Terra subcomponents. Across 27,026 qualified test identifiers, we identified 62 unique flaky tests. Although flakiness rates were low (0-0.17%), recurrence was substantial: 52 of 62 flaky tests (83.87%) reappeared in multiple releases, while only 10 tests (16.13%) were confined to a single release. Failure probabilities spanned several orders of magnitude, with a median of $9 \\times 10^{-4}$ and 34 tests (54.84%) at or below $10^{-3}$, implying that thousands to tens of thousands of executions may be required for confident detection. These results show that flakiness observed in the studied Terra releases is rare under our controlled protocol but difficult to detect under typical continuous integration budgets. To support future research and replication, we release a dataset of per-test execution outcomes.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.18088",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.18088",
+  "id": "PAP-d02588837f2b",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a large-scale dynamic characterization of flaky tests in quantum software through a longitudinal case study of the Qiskit Terra core library.",
+  "methodology": [],
+  "limitations": [
+   "To support future research and replication, we release a dataset of per-test execution outcomes."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "Predicting Scholarship Eligibility Using Machine Learning: A Data-Driven Approach",
+  "authors": [
+   "Alvin T. Remolado",
+   "Ruel V Perocho",
+   "Christine Hormillada"
+  ],
+  "publication_date": "2025-12-15",
+  "abstract": "Scholarships are relevant in promoting further education among students especially those who are not financially stable. The fair and efficient recognition of scholarship-eligible persons, however, is a complicated issue. This paper explores how machine learning methods can be used to predict the eligibility of a scholarship, based on demographic and academic factors of the students and other factors. The analysis process entailed the resolution of the imbalance in classes with the help of the Synthetic Minority Over-Sampling Technique (SMOTE), the identification of salient features with the help of correlation analysis and principal component analysis (PCA), and the testing of a variety of classification algorithms. Empirical evidence shows that the use of SMOTE has a significant improvement in the predictive ability of the models, especially in finding out the qualified candidates. Among the tested algorithms, it was found that the Random Forest exhibited the best accuracy and F1 -score after hyperparameter optimization, which proves its appropriateness in the current application. Moreover, PCA aided in dimensionality reduction and maintained most informative variation besides being computationally efficient. The result highlights the possibility of using machine learning to create fair, data-driven scholarship recommendation systems. Through clarifying the central eligibility factors and running highly rigorous evaluation measures: precision, recall, and F1score, educational institutions may optimize the processes of scholarships selection, thus making sure that the help is delivered to the students, who need it the most.",
+  "doi": "10.1109/icitisee68184.2025.11355053",
+  "url": "https://doi.org/10.1109/icitisee68184.2025.11355053",
+  "venue": "International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4a6b426163d6",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper explores how machine learning methods can be used to predict the eligibility of a scholarship, based on demographic and academic factors of the students and other factors.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:55Z"
+  }
+ },
+ {
+  "title": "Decision Support System For Scholarship Candidate Selection",
+  "authors": [
+   "Emilyati Lailatul Qodriyah",
+   "Dwi Cahyono",
+   "Ratna Nur Tiara Shanty"
+  ],
+  "publication_date": "2025-12-11",
+  "abstract": "System used by the university. Soetomo surabaya for the selection of prospective students who are eligible to receive a scholarship is still using the manual way. Given the enormous number of submissions by scholarship recipients will make it difficult for universities in selecting students who are eligible to receive scholarships. Therefore it is necessary that there is a system that can be used as supporting decision-making to determine the students who are eligible to get a scholarship at the University Dr Soetomo Surabaya in order to facilitate the University. The problem that occurs is the absence of a system used for the selection process of scholarship recipients at Dr. University. Soetomo Surabaya. This selection is done using Analytical Hierarcy Process (AHP) method, it will simplify the way the system to perform the selection, the work concept of Analytical Hierarcy Process (AHP) is able to determine the best alternative choice in determining a goal. Analytical Hierarcy Process (AHP) will determine the right student to get a scholarship viewed from several attributes that exist. With this decision support system, it will facilitate the University's work to determine the students who are eligible for a scholarship in terms of some existing attributes. The result of this decision support system is the obtaining of scholarship recommendation data in the form of value with percent form where this value which will be the management consideration to determine the scholarship recipient.",
+  "doi": "10.69533/fkv4qq28",
+  "url": "https://doi.org/10.69533/fkv4qq28",
+  "venue": "Jurnal Ilmiah Informatika dan Komputer",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-cb85c5e3ad68",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:54Z"
+  }
+ },
+ {
+  "title": "Scholar Nest & Scholar Ship Agent: AI Powered Scholarship Eligibility Assessment System for Education Equity",
+  "authors": [
+   "Roopesh Kumar"
+  ],
+  "publication_date": "2025-11-21",
+  "abstract": "This paper presents the design, implementation and deployment of Scholar Nest, an AI powered web application that matches students in Karnataka with suitable scholarships. Scholar Nest combines a typed React frontend built with Vite, TypeScript, Tailwind CSS and shadcnui with a Supabase backend providing a PostgreSQL database, authentication, storage and row level security (RLS) policies. A separate Scholar Ship Agent, written in Python using Lang Chain and generative AI models, automates the discovery and extraction of scholarship information from official portals and documents. The system encodes student eligibility criteria, compares them to structured scholarship metadata and returns ranked results in a responsive dashboard. Implementation details, data model, agent pipeline, performance considerations, accessibility measures, security and deployment practices are documented in depth. The project demonstrates how open source technologies can be combined to promote education equity by reducing search time and improving access to financial aid opportunities.",
+  "doi": "10.26562/ijirae.2025.v1211.06",
+  "url": "https://doi.org/10.26562/ijirae.2025.v1211.06",
+  "venue": "International Journal of Innovative Research in Advanced Engineering",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0a43d422bedf",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents the design, implementation and deployment of Scholar Nest, an AI powered web application that matches students in Karnataka with suitable scholarships.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:57Z"
+  }
+ },
+ {
+  "title": "Reduction of Test Re-runs by Prioritizing Potential Order Dependent Flaky Tests",
+  "authors": [
+   "Hasnain Iqbal",
+   "Zerina Begum",
+   "Kazi Sakib"
+  ],
+  "publication_date": "2025-10-30",
+  "abstract": "Flaky tests can make automated software testing unreliable due to their unpredictable behavior. These tests can pass or fail on the same code base on multiple runs. However, flaky tests often do not refer to any fault, even though they can cause the continuous integration (CI) pipeline to fail. A common type of flaky test is the order-dependent (OD) test. The outcome of an OD test depends on the order in which it is run with respect to other test cases. Several studies have explored the detection and repair of OD tests. However, their methods require re-runs of tests multiple times, that are not related to the order dependence. Hence, prioritizing potential OD tests is necessary to reduce the re-runs. In this paper, we propose a method to prioritize potential order-dependent tests. By analyzing shared static fields in test classes, we identify tests that are more likely to be order-dependent. In our experiment on 27 project modules, our method successfully prioritized all OD tests in 23 cases, reducing test executions by an average of 65.92% and unnecessary re-runs by 72.19%. These results demonstrate that our approach significantly improves the efficiency of OD test detection by lowering execution costs.",
+  "doi": "10.1109/ftw66604.2025.00006",
+  "url": "https://arxiv.org/abs/2510.26171",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.26171",
+  "id": "PAP-24209e4ea846",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we propose a method to prioritize potential order-dependent tests.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:39Z"
+  }
+ },
+ {
+  "title": "FraudTransformer: Time-Aware GPT for Transaction Fraud Detection",
+  "authors": [
+   "Gholamali Aminian",
+   "Andrew Elliott",
+   "Tiger Li",
+   "Timothy Cheuk Hin Wong",
+   "Victor Claude Dehon",
+   "Lukasz Szpruch",
+   "Carsten Maple",
+   "Christopher Read",
+   "Martin Brown",
+   "Gesine Reinert",
+   "Mo Mamouei"
+  ],
+  "publication_date": "2025-09-28",
+  "abstract": "Detecting payment fraud in real-world banking streams requires models that can exploit both the order of events and the irregular time gaps between them. We introduce FraudTransformer, a sequence model that augments a vanilla GPT-style architecture with (i) a dedicated time encoder that embeds either absolute timestamps or inter-event values, and (ii) a learned positional encoder that preserves relative order. Experiments on a large industrial dataset -- tens of millions of transactions and auxiliary events -- show that FraudTransformer surpasses four strong classical baselines (Logistic Regression, XGBoost and LightGBM) as well as transformer ablations that omit either the time or positional component. On the held-out test set it delivers the highest AUROC and PRAUC.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.23712",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.23712",
+  "id": "PAP-a85de71428bb",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce FraudTransformer, a sequence model that augments a vanilla GPT-style architecture with (i) a dedicated time encoder that embeds either absolute timestamps or inter-event values, and (ii) a learned positional encoder that preserves relative order.",
+  "methodology": [
+   "transformer",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection",
+  "authors": [
+   "Bo Qu",
+   "Zhurong Wang",
+   "Daisuke Yagi",
+   "Zhen Xu",
+   "Yang Zhao",
+   "Yinan Shan",
+   "Frank Zahradnik"
+  ],
+  "publication_date": "2025-09-23",
+  "abstract": "This paper presents a novel approach to e-commerce payment fraud detection by integrating reinforcement learning (RL) with Large Language Models (LLMs). By framing transaction risk as a multi-step Markov Decision Process (MDP), RL optimizes risk detection across multiple payment stages. Crafting effective reward functions, essential for RL model success, typically requires significant human expertise due to the complexity and variability in design. LLMs, with their advanced reasoning and coding capabilities, are well-suited to refine these functions, offering improvements over traditional methods. Our approach leverages LLMs to iteratively enhance reward functions, achieving better fraud detection accuracy and demonstrating zero-shot capability. Experiments with real-world data confirm the effectiveness, robustness, and resilience of our LLM-enhanced RL framework through long-term evaluations, underscoring the potential of LLMs in advancing industrial RL applications.",
+  "doi": "10.18653/v1/2025.acl-industry.9",
+  "url": "https://arxiv.org/abs/2509.18719",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.18719",
+  "id": "PAP-8412cdf62c42",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a novel approach to e-commerce payment fraud detection by integrating reinforcement learning (RL) with Large Language Models (LLMs).",
+  "methodology": [
+   "large language model",
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "Demystifying Progressive Web Application Permission Systems",
+  "authors": [
+   "Mengxiao Wang",
+   "Guofei Gu"
+  ],
+  "publication_date": "2025-09-16",
+  "abstract": "Progressive Web Applications (PWAs) blend the advantages of web and native apps, offering features like offline access, push notifications, and installability. Beyond these, modern PWAs are increasingly granted system-level capabilities such as auto-start on login and shared context with native applications. However, their permission management remains poorly defined and inconsistently implemented across platforms and browsers. To investigate these gaps, we developed Permissioner, a cross-platform analysis tool, and conducted a systematic study of PWA permissions. Our analysis uncovered critical issues of inconsistency, incompleteness, and unclear boundaries in permission enforcement, leading to various attacks including permission leakage, device identification, and Permission API abuse. We further examined why some browsers resist adopting more granular permission controls, identifying trade-offs involving usability, compatibility, and platform limitations. Through collaboration with browser vendors, several issues reported in our findings were acknowledged and resolved, notably by Firefox and Chrome. Our work highlights the urgent need for a unified, robust permission model for PWAs and provides actionable guidance toward achieving this goal.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.13563",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.13563",
+  "id": "PAP-5c01a85f81d0",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "To investigate these gaps, we developed Permissioner, a cross-platform analysis tool, and conducted a systematic study of PWA permissions.",
+  "methodology": [],
+  "limitations": [
+   "We further examined why some browsers resist adopting more granular permission controls, identifying trade-offs involving usability, compatibility, and platform limitations."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:00Z"
+  }
+ },
+ {
+  "title": "Fraud detection and risk assessment of online payment transactions on e-commerce platforms based on LLM and GCN frameworks",
+  "authors": [
+   "RuiHan Luo",
+   "Nanxi Wang",
+   "Xiaotong Zhu"
+  ],
+  "publication_date": "2025-09-12",
+  "abstract": "With the rapid growth of e-commerce, online payment fraud has become increasingly complex, posing serious threats to financial security and consumer trust. Traditional detection methods often struggle to capture the intricate relational structures inherent in transactional data. This study presents a novel fraud detection framework that combines Large Language Models (LLM) with Graph Convolutional Networks (GCN) to effectively identify fraudulent activities in e-commerce online payment transactions. A dataset of 2,840,000 transactions was collected over 14 days from major platforms such as Amazon, involving approximately 2,000 U.S.-based consumers and 30 merchants. With fewer than 6000 fraudulent instances, the dataset represents a highly imbalanced scenario. Consumers and merchants were modeled as nodes and transactions as edges to form a heterogeneous graph, upon which a GCN was applied to learn complex behavioral patterns. Semantic features extracted via GPT-4o and Tabformer were integrated with structural features to enhance detection performance. Experimental results demonstrate that the proposed model achieves an accuracy of 0.98, effectively balancing precision and sensitivity in fraud detection. This framework offers a scalable and real-time solution for securing online payment environments and provides a promising direction for applying graph-based deep learning in financial fraud prevention.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.09928",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.09928",
+  "id": "PAP-cb8c7d821fe3",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents a novel fraud detection framework that combines Large Language Models (LLM) with Graph Convolutional Networks (GCN) to effectively identify fraudulent activities in e-commerce online payment transactions.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:36Z"
+  }
+ },
+ {
+  "title": "SPARE: Securing Progressive Web Applications Against Unauthorized Replications",
+  "authors": [
+   "Sajib Talukder",
+   "Nur Imtiazul Haque",
+   "Khandakar Ashrafi Akbar"
+  ],
+  "publication_date": "2025-08-09",
+  "abstract": "WebView applications are widely used in mobile applications to display web content directly within the app, enhancing user engagement by eliminating the need to open an external browser and providing a seamless experience. Progressive Web Applications (PWAs) further improve usability by combining the accessibility of web apps with the speed, offline capabilities, and responsiveness of native applications. However, malicious developers can exploit this technology by duplicating PWA web links to create counterfeit native apps, monetizing through user diversion. This unethical practice poses significant risks to users and the original application developers, underscoring the need for robust security measures to prevent unauthorized replication. Considering the one-way communication of Trusted Web Activity (a method for integrating web content into Android applications) and PWAs, we propose a query parameter-based practical security solution to defend against or mitigate such attacks. We analyze the vulnerabilities of our proposed security solution to assess its effectiveness and introduce advanced measures to address any identified weaknesses, presenting a comprehensive defense framework. As part of our work, we developed a prototype web application that secures PWAs from replication by embedding a combination of Unix timestamps and device identifiers into the query parameters. We evaluate the effectiveness of this defense strategy by simulating an advanced attack scenario. Additionally, we created a realistic dataset reflecting mobile app user behavior, modeled using a Zipfian distribution, to validate our framework.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.07053",
+  "venue": "arXiv preprint",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.07053",
+  "id": "PAP-a7b7344b574b",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "Considering the one-way communication of Trusted Web Activity (a method for integrating web content into Android applications) and PWAs, we propose a query parameter-based practical security solution to defend against or mitigate such attacks.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:00Z"
+  }
+ },
+ {
+  "title": "Progressive Web Applications (PWA) : Combining the Advantages of the Web and Native Apps",
+  "authors": [],
+  "publication_date": "2025-08-08",
+  "abstract": "This article examines the concept of Progressive Web Applications (PWA) as an innovative approach to development that combines the advantages of websites and native applications. It explores the technological foundation of PWA, including key components such as Service Workers, Web App Manifest, and HTTPS, which ensure high performance, offline access, and security. The study investigates the impact of PWA on improving user experience, cost efficiency in development, and their potential in various industries, including e-commerce and media. Special attention is given to the prospects of PWA application in the context of digital transformation and the further advancement of web technologies.",
+  "doi": "10.30534/ijatcse/2025/051442025",
+  "url": "https://doi.org/10.30534/ijatcse/2025/051442025",
+  "venue": "International Journal of Advanced Trends in Computer Science and Engineering",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-17ddb2f526dd",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This article examines the concept of Progressive Web Applications (PWA) as an innovative approach to development that combines the advantages of websites and native applications.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Missing authors"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:43:04Z"
+  }
+ },
+ {
+  "title": "Intelligent Flaky Test Detection Using Historical Failure Patterns: An AI-Driven Approach to Enhance Software Reliability",
+  "authors": [
+   "Praveen Palanisamy"
+  ],
+  "publication_date": "2025-07-25",
+  "abstract": "The burgeoning complexity of modern software systems, coupled with accelerated Continuous Integration/Continuous Deployment (CI/CD) pipelines, has exacerbated the pervasive challenge of flaky tests -non-deterministic failures that undermine developer confidence and impede release velocity. This paper introduces a novel, AI-driven framework engineered to proactively identify, diagnose, and mitigate flaky test failures by intelligently analyzing vast repositories of historical CI/CD data and a diverse array of external contextual signals. Our framework employs a sophisticated ensemble of machine learning models, including deep learning architectures for temporal pattern recognition and graph neural networks for dependency analysis, to precisely isolate the latent root causes of flakiness. Beyond mere detection, the system leverages Explainable AI (XAI) techniques to provide transparent insights into failure mechanisms and proposes intelligent remediation strategies, ranging from automated test quarantines and dynamic test re-prioritization to prescriptive recommendations for test refactoring or code modification. By continuously learning from evolving failure patterns, these AI models not only dramatically improve the stability and throughput of software delivery pipelines but also furnish invaluable, real-time historical insights into test reliability trends, empowering data-driven decision-making, fostering proactive quality assurance, and ultimately cultivating a culture of enhanced software quality and predictability.",
+  "doi": "10.47363/jmca/2025(4)218",
+  "url": "https://doi.org/10.47363/jmca/2025(4)218",
+  "venue": "Journal of Mathematical & Computer Applications",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c483360397df",
+  "first_seen": "2026-12-09",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces a novel, AI-driven framework engineered to proactively identify, diagnose, and mitigate flaky test failures by intelligently analyzing vast repositories of historical CI/CD data and a diverse array of external contextual signals.",
+  "methodology": [
+   "graph neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-08T19:42:41Z"
+  }
+ },
+ {
   "title": "Sensor-Efficient Machine Learning for Leak Detection, Localization, and Loss Estimation in an Experimental Water Distribution Network",
   "authors": [
    "Awni Y. Al-Otoom"
@@ -77,7 +1768,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:57:55Z"
+   "checked_at": "2026-12-08T19:43:12Z"
   }
  },
  {
@@ -163,7 +1854,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:57:53Z"
+   "checked_at": "2026-12-08T19:43:11Z"
   }
  },
  {
@@ -1108,7 +2799,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:57:58Z"
+   "checked_at": "2026-12-08T19:43:15Z"
   }
  },
  {
@@ -1321,7 +3012,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:57:57Z"
+   "checked_at": "2026-12-08T19:43:14Z"
   }
  },
  {
@@ -2278,7 +3969,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:23Z"
+   "checked_at": "2026-12-08T19:43:18Z"
   }
  },
  {
@@ -3032,7 +4723,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:21Z"
+   "checked_at": "2026-12-08T19:43:16Z"
   }
  },
  {
@@ -4272,7 +5963,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:33Z"
+   "checked_at": "2026-12-08T19:43:28Z"
   }
  },
  {
@@ -4352,7 +6043,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:28Z"
+   "checked_at": "2026-12-08T19:43:23Z"
   }
  },
  {
@@ -4923,7 +6614,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:37Z"
+   "checked_at": "2026-12-08T19:43:32Z"
   }
  },
  {
@@ -5047,7 +6738,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:40Z"
+   "checked_at": "2026-12-08T19:43:35Z"
   }
  },
  {
@@ -5459,7 +7150,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:35Z"
+   "checked_at": "2026-12-08T19:43:30Z"
   }
  },
  {
@@ -5705,7 +7396,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:39Z"
+   "checked_at": "2026-12-08T19:43:34Z"
   }
  },
  {
@@ -6255,7 +7946,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:31Z"
+   "checked_at": "2026-12-08T19:43:26Z"
   }
  },
  {
@@ -6665,7 +8356,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-07T20:58:29Z"
+   "checked_at": "2026-12-08T19:43:24Z"
   }
  },
  {
@@ -7183,7 +8874,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:42Z"
+   "checked_at": "2026-12-08T19:43:37Z"
   }
  },
  {
@@ -7733,7 +9424,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:26Z"
+   "checked_at": "2026-12-08T19:43:22Z"
   }
  },
  {
@@ -7772,7 +9463,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:29Z"
+   "checked_at": "2026-12-08T19:43:25Z"
   }
  },
  {
@@ -8111,7 +9802,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:32Z"
+   "checked_at": "2026-12-08T19:43:28Z"
   }
  },
  {
@@ -8356,7 +10047,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:24Z"
+   "checked_at": "2026-12-08T19:43:20Z"
   }
  },
  {
@@ -8602,7 +10293,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:36Z"
+   "checked_at": "2026-12-08T19:43:32Z"
   }
  },
  {

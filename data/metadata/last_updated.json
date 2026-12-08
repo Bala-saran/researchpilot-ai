@@ -1,15 +1,16 @@
 {
  "last_status": "success",
  "totals": {
-  "papers": 239,
-  "projects": 9,
-  "gaps": 37,
-  "topics": 16
+  "papers": 280,
+  "projects": 11,
+  "gaps": 45,
+  "topics": 20
  },
  "paper_shards": [
   "data/papers/archive/2026-12.json"
  ],
  "daily_reports": [
+  "reports/daily/2026-12-09.md",
   "reports/daily/2026-12-08.md",
   "reports/daily/2026-12-07.md",
   "reports/daily/2026-12-06.md",
@@ -24,6 +25,11 @@
   "reports/weekly/2026-12-07-weekly.pdf"
  ],
  "literature_reviews": [
+  "literature-reviews/2026-12-09-txn-anomaly.md",
+  "literature-reviews/2026-12-09-scholarship-finder.md",
+  "literature-reviews/2026-12-09-pwa-campus.md",
+  "literature-reviews/2026-12-09-open-data-quality.md",
+  "literature-reviews/2026-12-09-flaky-tests.md",
   "literature-reviews/2026-12-08-water-leak.md",
   "literature-reviews/2026-12-08-rural-triage.md",
   "literature-reviews/2026-12-08-focus-privacy.md",
@@ -53,8 +59,8 @@
   "literature-reviews/2026-12-05-crop-advisory-run2.md",
   "literature-reviews/2026-12-05-cloud-cost.md"
  ],
- "last_attempt": "2026-12-07T20:59:59Z",
- "last_success": "2026-12-07T20:59:59Z",
+ "last_attempt": "2026-12-08T19:44:41Z",
+ "last_success": "2026-12-08T19:44:41Z",
  "analysis_shards": [
   "data/analyses/2026-12.json"
  ],

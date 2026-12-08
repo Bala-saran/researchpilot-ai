@@ -1,5 +1,45 @@
 [
  {
+  "id": "txn-anomaly",
+  "name": "Understandable fraud alerts for digital payments",
+  "domain": "AI/ML",
+  "problem": "People and small merchants get little explanation of why a digital payment looks unusual.",
+  "priority_area": "Digital safety",
+  "first_seen": "2026-12-09",
+  "last_searched": "2026-12-09",
+  "paper_count": 10
+ },
+ {
+  "id": "flaky-tests",
+  "name": "Finding unreliable tests in student and small-team software",
+  "domain": "Interdisciplinary",
+  "problem": "Tests that pass and fail without code changes waste developer time and hide real bugs.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-09",
+  "last_searched": "2026-12-09",
+  "paper_count": 10
+ },
+ {
+  "id": "scholarship-finder",
+  "name": "Eligibility discovery for student schemes",
+  "domain": "Interdisciplinary",
+  "problem": "Students miss scholarships because eligibility rules are scattered and hard to read.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-09",
+  "last_searched": "2026-12-09",
+  "paper_count": 10
+ },
+ {
+  "id": "pwa-campus",
+  "name": "Offline-capable campus services",
+  "domain": "Cloud Computing",
+  "problem": "Campus information is slow or unavailable on weak networks.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-09",
+  "last_searched": "2026-12-09",
+  "paper_count": 10
+ },
+ {
   "id": "rural-triage",
   "name": "Health screening support for community health workers",
   "domain": "Healthcare Technology",
@@ -116,8 +156,8 @@
   "problem": "Public datasets often have missing, inconsistent or outdated values that block reuse.",
   "priority_area": "Public services",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-05",
-  "paper_count": 13
+  "last_searched": "2026-12-09",
+  "paper_count": 14
  },
  {
   "id": "crop-advisory",

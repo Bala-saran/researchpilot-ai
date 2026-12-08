@@ -2083,5 +2083,465 @@
   "input_tokens": 366,
   "output_tokens": 1944,
   "first_seen": "2026-12-08"
+ },
+ {
+  "id": "ANA-2caa42e1674f",
+  "paper_id": "PAP-8ae2cd8d6954",
+  "relevance": "low",
+  "content_hash": "813b4045e0a0",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to introduce Chopper, a transformer-based model pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection.",
+    "quote": "In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection."
+   },
+   "problem": {
+    "text": "Engineered features per payment struggle to capture complex fraud patterns, such as card-testing bursts and cross-cardholder identity reuse, which only become visible in the broader stream of payments received by a merchant.",
+    "quote": "Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features."
+   },
+   "methodology": [
+    {
+     "text": "Chopper alternates attention across and within payments using summary tokens per payment, combined with within-sequence rank tokenization and leakage-free sequence construction.",
+     "quote": "Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset containing an out-of-time month of approximately 5 million payments.",
+     "quote": "an out-of-time month of approximately 5M payments"
+    }
+   ],
+   "results": [
+    {
+     "text": "Chopper outpaced a gradient-boosted tree baseline with over 300 context features by achieving a 105% improvement in PR-AUC, a 27% increase in recall, and a 12% gain in partial ROC-AUC at a 1% false positive rate.",
+     "quote": "On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequences, by 105% in PR-AUC, and by 27% in recall and 12% in partial ROC-AUC at 1% false positive rate."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Transformer-based model",
+     "quote": "transformer-based model"
+    },
+    {
+     "text": "Gradient-boosted tree baseline",
+     "quote": "gradient-boosted tree baseline"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:45:14Z",
+  "input_tokens": 393,
+  "output_tokens": 1859,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-a99502d9f7eb",
+  "paper_id": "PAP-d3d0c5cbfdbe",
+  "relevance": "high",
+  "content_hash": "f15c592e4a07",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to analyze the current state of Open Data on Open Government Data (OGD) portals and identify implementation challenges.",
+    "quote": "This study aims to analyze the state of Open Data on OGD portals and identify the challenges associated with its implementation."
+   },
+   "problem": {
+    "text": "Increased publication and availability of data on OGD portals have not consistently led to improvements in data quality and data utilization.",
+    "quote": "However, the increasing availability and publication of data through OGD portals have not necessarily been accompanied by corresponding improvements in data quality and utilization."
+   },
+   "methodology": [
+    {
+     "text": "A qualitative literature review approach was used, utilizing a structured search to identify sources, followed by data reduction, presentation, and conclusion drawing.",
+     "quote": "This study employed a qualitative literature review approach. Relevant sources on OGD implementation were identified through a structured literature search and analyzed using data reduction, data presentation, and conclusion drawing."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Open Data adoption is growing regarding data publication, but progress remains uneven in data quality, usability, portal performance, and value creation. Implementation challenges span five interrelated categories: technical, data quality, institutional, regulatory/legislative, and end-user.",
+     "quote": "The findings show that the adoption of Open Data continues to expand, particularly in terms of the availability and publication of government data. However, progress has been uneven across several dimensions, including portal maturity, performance, and sustainability; data quality; usability; and data utilization and value creation. Furthermore, the challenges associated with Open Data implementation can be grouped into five categories: technical, data quality, institutional, regulatory and legislative, and end-user challenges."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Open Government Data (OGD) portals",
+     "quote": "OGD portals"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:46:34Z",
+  "input_tokens": 385,
+  "output_tokens": 1792,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-909500d19f0b",
+  "paper_id": "PAP-23e8f248d198",
+  "relevance": "medium",
+  "content_hash": "34f404b0fa85",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to present a reproducible, cost-sensitive, and explainable machine-learning pipeline for mobile payment fraud detection.",
+    "quote": "a cost-sensitive, explainable machine-learning pipeline for mobile payment fraud detection."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "The pipeline runs across five stages (24 steps), handling data preparation, cost derivation, model training with threshold optimization, robustness checks, and explainability.",
+     "quote": "The pipeline runs in 24 steps across five stages. Stage 1: data preparation. Steps 1 to 6 load the three source tables, merge them, select 12 real-time features, audit feature availability, preprocess the data, and split it into training (70 percent), validation (10 percent), and test (20 percent) sets."
+    },
+    {
+     "text": "False-positive and false-negative costs were derived using local operational metrics to compute expected financial loss.",
+     "quote": "Stage 2: cost derivation. Step 4b derives the false-positive cost and false-negative cost from the dataset and from published Uzbek operational figures."
+    },
+    {
+     "text": "Four classifiers were trained and evaluated across 99 thresholds on the validation set to pick the optimal threshold before final test evaluation.",
+     "quote": "Stage 3: model training and threshold optimisation. Steps 7 to 9 train four classifiers, sweep 99 thresholds on the validation set, lock the optimal threshold for each model, and evaluate once on the untouched test set."
+    },
+    {
+     "text": "SHAP feature importance was derived for the final deployed model to provide explainability.",
+     "quote": "Stage 5: explainability and comparison. Steps 13 and 20 to 24 produce the SHAP feature importance for the deployed model"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A synthetic dataset of 150,000 mobile payment transactions from a Central Asian emerging market with a 3.47 percent fraud rate.",
+     "quote": "realistic synthetic mobile payment dataset from a Central Asian emerging market. The dataset has 150,000 transactions and a fraud rate of 3.47 percent."
+    }
+   ],
+   "results": [
+    {
+     "text": "LightGBM at threshold 0.48 resulted in the lowest expected financial cost of USD 14,898.40 per 30,000 transactions.",
+     "quote": "LightGBM achieves the lowest expected financial cost at USD 14,898.40 per 30,000 transactions, at threshold 0.48."
+    },
+    {
+     "text": "The test evaluation yielded an AUC-PR of 0.0901, F2 of 0.2417, and MCC of 0.1295.",
+     "quote": "Test AUC-PR is 0.0901. Test F2 is 0.2417. Test MCC is 0.1295."
+    },
+    {
+     "text": "5-fold cross-validation resulted in an AUC-PR of 0.0900 plus or minus 0.0055.",
+     "quote": "5-fold cross-validation AUC-PR is 0.0900 plus or minus 0.0055."
+    },
+    {
+     "text": "Temporal validation cost for LightGBM was USD 36,879.95 evaluated across 74,918 transactions.",
+     "quote": "Temporal validation cost for LightGBM is USD 36,879.95 on 74,918 transactions."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Logistic Regression",
+     "quote": "Logistic Regression"
+    },
+    {
+     "text": "Random Forest",
+     "quote": "Random Forest"
+    },
+    {
+     "text": "XGBoost",
+     "quote": "XGBoost"
+    },
+    {
+     "text": "LightGBM",
+     "quote": "LightGBM"
+    },
+    {
+     "text": "SHAP",
+     "quote": "SHAP"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:47:18Z",
+  "input_tokens": 906,
+  "output_tokens": 3865,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-e5352d6818e9",
+  "paper_id": "PAP-869d0df2dde1",
+  "relevance": "high",
+  "content_hash": "dae6ed71e689",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The research aims to propose an AI-Based Scholarship Recognition and Personalized Recommendation System for Students to simplify scholarship discovery, reduce manual search efforts, and assist students in making informed decisions about financial assistance.",
+    "quote": "To address this problem, this research proposes an AI-Based Scholarship Recognition and Personalized Recommendation System for Students."
+   },
+   "problem": {
+    "text": "Identifying suitable scholarship opportunities is challenging because information is distributed across multiple platforms and each scheme has complex eligibility criteria, leading to time-consuming manual searches and missed opportunities.",
+    "quote": "However, identifying suitable scholarship opportunities can be challenging because scholarship information is distributed across multiple platforms and each scheme has specific eligibility criteria related to academic performance, family income, category, domicile, course, and year of study. Manually searching and comparing these requirements can be time-consuming and may cause students to miss relevant opportunities."
+   },
+   "methodology": [
+    {
+     "text": "Uses a rule-based eligibility verification mechanism to match student profiles against scholarship criteria.",
+     "quote": "The proposed system uses a rule-based eligibility verification mechanism to compare student profile information with predefined scholarship criteria and identify potentially eligible schemes."
+    },
+    {
+     "text": "Employs an explainable results mechanism to detail satisfied and unsatisfied eligibility conditions and explain recommendation reasons.",
+     "quote": "An explainable results mechanism is proposed to show the eligibility conditions satisfied, the conditions not satisfied, and the reasons behind each recommendation."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Django web framework",
+     "quote": "The web application is developed using Django as the web framework"
+    },
+    {
+     "text": "MySQL database",
+     "quote": "MySQL for database management."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:47:53Z",
+  "input_tokens": 393,
+  "output_tokens": 1212,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-2ceb825f5f32",
+  "paper_id": "PAP-b01f17429cc6",
+  "relevance": "high",
+  "content_hash": "d4579fd1a8c3",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper presents the design and implementation of ScholarPath, a web application that assists students in finding, filtering, and applying for scholarships.",
+    "quote": "This paper presents the design and implementation of ScholarPath, a full-stack web application that helps students discover, filter, and apply for scholarships."
+   },
+   "problem": {
+    "text": "Eligible students frequently fail to apply for scholarships due to lack of awareness, complex and scattered eligibility rules across different portals, and missed deadlines.",
+    "quote": "Many eligible students never apply for scholarships because they are unaware that the schemes exist, cannot tell which ones they qualify for, or miss application deadlines."
+   },
+   "methodology": [
+    {
+     "text": "The system creates a structured profile for students and uses a rule-based recommendation engine to match profiles against scholarship requirements.",
+     "quote": "The system builds a structured student profile and uses a rule-based recommendation engine to match that profile against scholarship eligibility criteria."
+    },
+    {
+     "text": "The platform incorporates deadline alerts, notifications, an AI chatbot with voice input, downloadable PDF summaries, multi-language support, and an administrator dashboard with analytics.",
+     "quote": "It also provides deadline reminders at 1, 3, and 7 days, in-app and email notifications, an AI chatbot with voice input, downloadable PDF summaries, and multi-language support (English, Hindi, Tamil)."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Full-stack web application",
+     "quote": "full-stack web application"
+    },
+    {
+     "text": "Rule-based recommendation engine",
+     "quote": "rule-based recommendation engine"
+    },
+    {
+     "text": "AI chatbot with voice input",
+     "quote": "AI chatbot with voice input"
+    },
+    {
+     "text": "Multi-language support",
+     "quote": "multi-language support (English, Hindi, Tamil)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:48:29Z",
+  "input_tokens": 298,
+  "output_tokens": 1906,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-53c0d8e2dbc4",
+  "paper_id": "PAP-2eb50acfa561",
+  "relevance": "medium",
+  "content_hash": "f2f466d2e82f",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper introduces YojanaAI, an AI-based system designed to facilitate scheme discovery and eligibility assessment using user-specific information.",
+    "quote": "This paper presents YojanaAI, an AI-based Government Scheme Recommendation System designed to support scheme discovery and eligibility assessment using user-specific information."
+   },
+   "problem": {
+    "text": "Identifying suitable government schemes requires significant effort to search and process information across multiple sources.",
+    "quote": "reducing the effort required to search multiple sources."
+   },
+   "methodology": [
+    {
+     "text": "The system uses user attributes including age, income, occupation, and education to simplify finding relevant schemes and accessing eligibility and application details.",
+     "quote": "The system aims to simplify the process of identifying suitable schemes based on relevant attributes such as age, income, occupation, and education."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Artificial Intelligence (AI)",
+     "quote": "Artificial Intelligence (AI)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:50:34Z",
+  "input_tokens": 279,
+  "output_tokens": 1807,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-043d8695f3d9",
+  "paper_id": "PAP-43a7ecac3657",
+  "relevance": "medium",
+  "content_hash": "f22f9988e333",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to examine the core principles of PWAs to demonstrate their impact on performance optimization and user engagement.",
+    "quote": "This paper explores the core principles of PWAs, including service workers, web app manifests, and caching strategies, to demonstrate their impact on user engagement and performance optimization."
+   },
+   "problem": {
+    "text": "Traditional websites lack the offline capabilities, fast load times, and native-like interactions offered by native mobile applications.",
+    "quote": "bridging the gap between traditional websites and native mobile applications by offering offline capabilities, improved load times, and native-like interactions."
+   },
+   "methodology": [
+    {
+     "text": "The research combines theoretical discussion with empirical analysis of case studies to outline best practices for implementing PWAs across platforms.",
+     "quote": "Through a combination of theoretical discussion and empirical analysis of case studies, the research highlights best practices for implementing PWAs across diverse platforms and devices."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Adopting PWAs significantly improves user accessibility, responsiveness, and user retention.",
+     "quote": "By adopting PWAs, web developers can significantly enhance accessibility, responsiveness, and user retention, positioning their applications for future growth in an increasingly mobile-first digital landscape."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Developers face challenges related to browser compatibility and security concerns when deploying PWAs.",
+     "quote": "browser compatibility and security concerns"
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Progressive Web Apps",
+     "quote": "Progressive Web Apps"
+    },
+    {
+     "text": "Service workers",
+     "quote": "service workers"
+    },
+    {
+     "text": "Web app manifests",
+     "quote": "web app manifests"
+    },
+    {
+     "text": "Caching strategies",
+     "quote": "caching strategies"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:51:50Z",
+  "input_tokens": 295,
+  "output_tokens": 2594,
+  "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-37246f3a93c7",
+  "paper_id": "PAP-9332447e139c",
+  "relevance": "medium",
+  "content_hash": "fa00d51810f8",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The review aims to evaluate the role and effectiveness of Progressive Web Applications (PWAs) within social media platforms by examining architectural foundations, implementation strategies, performance metrics, and user experience.",
+    "quote": "This review critically evaluated the role and effectiveness of PWAs in social media platforms by examining their architectural foundations, implementation strategies, performance metrics, and user experience outcomes."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "Synthesized insights from academic research, industry case reports, and technical documentation with a focus on background synchronization, offline support, and performance optimization.",
+     "quote": "It synthesized insights from academic studies, industry case reports, and technical documentation, with particular attention to background synchronization, offline support, and performance optimization."
+    },
+    {
+     "text": "Compared PWA implementations against native applications to evaluate their relative strengths and constraints.",
+     "quote": "By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incomplete API support and certain performance constraints."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Identified key strengths of PWAs including reduced data consumption, faster load times, and broader accessibility.",
+     "quote": "the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility"
+    }
+   ],
+   "limitations": [
+    {
+     "text": "PWA implementations suffer from incomplete API support and specific performance constraints.",
+     "quote": "limitations, including incomplete API support and certain performance constraints."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Provided emerging trends, security considerations, and future research avenues to guide effective deployment of PWAs in social media settings.",
+     "quote": "the review discussed emerging trends, security considerations, and future research directions to guide developers, researchers, and platform designers in effectively leveraging PWAs for social media environments."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Progressive Web Applications (PWAs)",
+     "quote": "Progressive Web Applications (PWAs)"
+    },
+    {
+     "text": "Service workers",
+     "quote": "service workers"
+    },
+    {
+     "text": "Web app manifests",
+     "quote": "web app manifests"
+    },
+    {
+     "text": "HTTPS connections",
+     "quote": "secure HTTPS connections"
+    }
+   ]
+  },
+  "unsupported_removed": 1,
+  "quality_status": "needs_review",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-08T19:52:35Z",
+  "input_tokens": 352,
+  "output_tokens": 2105,
+  "first_seen": "2026-12-09"
  }
 ]

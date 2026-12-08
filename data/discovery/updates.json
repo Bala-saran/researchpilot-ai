@@ -698,5 +698,205 @@
   "date": "2026-12-08",
   "run_id": "DISC-2026-12-08-75721a",
   "status": "published"
+ },
+ {
+  "id": "UPD-5c4e5675ebb9",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): River macroinvertebrate sensitivity to ammonia and sampling error in grab-sample chemistry (England and United States): analysis code, derived data and results",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-207343cacdba",
+   "title": "River macroinvertebrate sensitivity to ammonia and sampling error in grab-sample chemistry (England and United States): analysis code, derived data and results",
+   "url": "https://zenodo.org/records/24794928",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-c1b16afafb08",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): CP Portal: daily PM2.5 records and congestion pricing effect estimates, frozen copy (model of 2026-11-29)",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-a60b2b99c390",
+   "title": "CP Portal: daily PM2.5 records and congestion pricing effect estimates, frozen copy (model of 2026-11-29)",
+   "url": "https://zenodo.org/records/24734722",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-39c81e944f99",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Data and code for a reproducible municipal climate vulnerability assessment: sub-indicator distributions across the 110 Italian provincial capitals",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-1a98b8df4f25",
+   "title": "Data and code for a reproducible municipal climate vulnerability assessment: sub-indicator distributions across the 110 Italian provincial capitals",
+   "url": "https://zenodo.org/records/24561428",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-38d0a1a1b6e6",
+  "idea_id": "IDEA-txn-anomaly",
+  "kind": "reference",
+  "text": "New related paper: Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (txn-anomaly).",
+  "quote": "",
+  "source": {
+   "id": "PAP-8ae2cd8d6954",
+   "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+   "url": "https://arxiv.org/abs/2612.06476",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-883a80da0fb2",
+  "idea_id": "IDEA-txn-anomaly",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Reproducibility package: Perbandingan Komprehensif Model Kecerdasan Buatan untuk Klasifikasi Kode HS: Sebuah Tinjauan Sistematis tentang Kinerja, Tantangan, dan Penerapan",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (txn-anomaly).",
+  "quote": "",
+  "source": {
+   "id": "EV-68657fa3c8b6",
+   "title": "Reproducibility package: Perbandingan Komprehensif Model Kecerdasan Buatan untuk Klasifikasi Kode HS: Sebuah Tinjauan Sistematis tentang Kinerja, Tantangan, dan Penerapan",
+   "url": "https://zenodo.org/records/21695601",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-f1d0f7d10e46",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Q-ARROW Reproducibility Package: Recurrence-Informed Sequential Rerun Allocation for Flaky-Test Evidence Completion Under a Shared Budget",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "EV-87ab3098fbc3",
+   "title": "Q-ARROW Reproducibility Package: Recurrence-Informed Sequential Rerun Allocation for Flaky-Test Evidence Completion Under a Shared Budget",
+   "url": "https://zenodo.org/records/23125257",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-0cc055f3b0ad",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "EV-a359eb00d65d",
+   "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+   "url": "https://zenodo.org/records/18642687",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-97853ab94ce5",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Replication Package for \"Chatting on flaky tests with standard LLMs. An empirical exploration\"",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "EV-c32343b59ea7",
+   "title": "Replication Package for \"Chatting on flaky tests with standard LLMs. An empirical exploration\"",
+   "url": "https://zenodo.org/records/15496618",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-dff802a9367b",
+  "idea_id": "IDEA-scholarship-finder",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (scholarship-finder).",
+  "quote": "",
+  "source": {
+   "id": "EV-2ec53506f0ca",
+   "title": "Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education",
+   "url": "https://zenodo.org/records/23188488",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
+ },
+ {
+  "id": "UPD-a63e6e7d5530",
+  "idea_id": "IDEA-scholarship-finder",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (scholarship-finder).",
+  "quote": "",
+  "source": {
+   "id": "EV-f622ddf82ed5",
+   "title": "Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape",
+   "url": "https://zenodo.org/records/19519291",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-08T19:54:06Z",
+  "date": "2026-12-09",
+  "run_id": "DISC-2026-12-09-a6a22a",
+  "status": "published"
  }
 ]

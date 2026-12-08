@@ -10,12 +10,12 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Mohammed Ashraf Aqbal"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-74c89434ec4e",
@@ -28,7 +28,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ephraim Mwangi Kinyua",
    "Macrey Bwalei",
@@ -36,7 +36,7 @@
    "Joseph Muguro"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-775cf563fc4f",
@@ -49,7 +49,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Baiq Sri Handayani",
    "Didik Sugeng Widiarto",
@@ -57,7 +57,7 @@
    "Muhtar Wahyudi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2ea08078f282",
@@ -70,14 +70,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yuhao Zhang",
    "Svetoslav Georgiev",
    "Yang Cao"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-954bc24037a8",
@@ -90,7 +90,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Andrey Soares de Castro",
    "Thiago I. A. Souza",
@@ -99,7 +99,7 @@
    "Bruno Vieira Bertoncini"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-170f9f9dd1cd",
@@ -112,13 +112,13 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Uttkarsh Hiray, Master. Suhas Satdive, Ms. Mansvi Sonje",
    "Mrs. Pramila S. Gaidhani Ms. Tanmayee Patil"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0b427dcb1e77",
@@ -131,7 +131,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jinyong Yun",
    "Seokho Ahn",
@@ -140,7 +140,7 @@
    "Young-Duk Seo"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4670f85388a8",
@@ -153,12 +153,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Katarzyna MACIEJEWSKA"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-817bf575bf63",
@@ -171,12 +171,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Katarzyna MACIEJEWSKA"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-914db6ebebde",
@@ -189,14 +189,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yue Su",
    "Antoine Désir",
    "Axel Parmentier"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-661630b569cf",
@@ -209,13 +209,13 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Anuj Kumar",
    "Syriac Nellikunnel Devasia"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-39930d74a8ea",
@@ -228,13 +228,13 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Tanya Goette",
    "Sean Lynch"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-efaecfa4ef7f",
@@ -247,7 +247,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "R. Mendicino",
    "Syed Farzan Hussain",
@@ -256,7 +256,7 @@
    "Panayiotis Kalkavouras"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b2930e1eff24",
@@ -269,13 +269,13 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Md Monjurul Ahsan Prodhan",
    "Md Nour Hossain"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bc5db9503d26",
@@ -288,7 +288,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Kona Moni",
    "Tanvir Ahmed",
@@ -297,7 +297,7 @@
    "Sajib Kumar Saha"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-dd7f40efb491",
@@ -310,7 +310,7 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Suraj Sharma",
    "Amandeep",
@@ -319,7 +319,7 @@
    "K Sanath Kumar"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5dba3a52827d",
@@ -332,7 +332,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Tiancheng Gao",
    "Xiang Zhang",
@@ -340,7 +340,7 @@
    "Bin Liu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-e135d7d286a8",
@@ -353,7 +353,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dave Mercier",
    "Mishca de Costa",
@@ -362,7 +362,7 @@
    "Issam Hammad"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-775c2c0b16c2",
@@ -375,7 +375,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dilshana Sherin B Dilshana Sherin B",
    "Shahana Sherin P K Shahana Sherin P K",
@@ -384,7 +384,7 @@
    "Shanida T K Shanida T K"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-663b52fd6dbc",
@@ -397,12 +397,12 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Vinu Prasaath S"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-583cf049531c",
@@ -415,12 +415,12 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Javith Kausar M"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bcaa9f0e0cdc",
@@ -433,7 +433,7 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "G. Raphael Benadit",
    "S. Thirumoorthy",
@@ -441,7 +441,7 @@
    "C. Raj Kannan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1e395b68d5a2",
@@ -454,7 +454,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Manavaditya Rathawa",
    "Jawad Roshan",
@@ -463,7 +463,7 @@
    "Chaitanya P. Garware"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c357409589e5",
@@ -476,7 +476,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Arindam Sengupta",
    "Tony Bush",
@@ -485,7 +485,7 @@
    "Soledad Le Clainche"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b3d9124c184d",
@@ -498,14 +498,14 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "P. Aakash",
    "T. Chandru",
    "Kiruba Wesley"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0e09f11ef0a7",
@@ -518,13 +518,13 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Mohammed Tagelsir M.Elamin",
    "Dr. Almahdi Ibrahim"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5148c3b06509",
@@ -537,12 +537,12 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Vladimir Beskorovainyi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-f3e81693e12c",
@@ -555,7 +555,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Giannis Ioannidis",
    "Vincent Langat",
@@ -564,7 +564,7 @@
    "Prashant Kumar"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b28b22821e0d",
@@ -577,14 +577,14 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Kymbat SADVAKASSOVA",
    "Gulsara JUNUSBEKOVA",
    "Ausra SUKVIETIENE"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-8e9fe9bfd35d",
@@ -597,7 +597,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Meenakshi N",
    "Premkumar C",
@@ -605,7 +605,7 @@
    "Muthukumaran P"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-f2a07371792c",
@@ -618,7 +618,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Prasannaa Kumar D.",
    "Gulshan Kumar",
@@ -626,7 +626,7 @@
    "Seshan Srirangarajan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2f75626bf1e2",
@@ -639,7 +639,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Daivik Naik",
    "Anuj Kanamadi",
@@ -648,7 +648,7 @@
    "Salma Shahapur"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-25e8b0306ec2",
@@ -661,14 +661,14 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Shree Harini T",
    "Sathya RK",
    "K. Johny Elma"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-53f0365fa8bf",
@@ -681,7 +681,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jeevan Bhandary",
    "Shashank Shetty",
@@ -690,7 +690,7 @@
    "Devika Udupa V"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-36d7c614b713",
@@ -703,13 +703,13 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hind Bitar",
    "Sarah Alismail"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-02a1608677f9",
@@ -722,12 +722,12 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Shubha Rao V"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4c01a37b8612",
@@ -740,7 +740,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Richa Kalpesh Saxena",
    "Shivanshi Khandelwal",
@@ -749,7 +749,7 @@
    "Taran Shah"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ea551185bc7e",
@@ -762,14 +762,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yaqi Duan",
    "Yichun Hu",
    "Jiashuo Jiang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-91e200da44d8",
@@ -782,7 +782,7 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Isha Isha",
    "Sanskriti Bhardwaj",
@@ -791,7 +791,7 @@
    "Poonam Kukana"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7e16282d5ec5",
@@ -804,7 +804,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yacine Mohamed Idir",
    "Olivier Orfila",
@@ -813,7 +813,7 @@
    "Valentin Guaffre"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4855b7640b7b",
@@ -826,14 +826,14 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jean-Michel Poggi",
    "Bruno Portier",
    "Emma Thulliez"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2508b42aa197",
@@ -846,7 +846,7 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ruifei Ding",
    "Zhe Chen",
@@ -855,7 +855,7 @@
    "Huijuan Xiao"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-97d98a47eb80",
@@ -868,7 +868,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hang Xu",
    "Yubin Ma",
@@ -876,7 +876,7 @@
    "Simon Hu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3b71943ecd1b",
@@ -889,12 +889,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Catherine G. Mkude"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1f7976e57794",
@@ -907,12 +907,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Baha KHASAWNEH"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-12aa713edc81",
@@ -925,14 +925,14 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yahia Dalbah",
    "Marcel Worring",
    "Yen-Chia Hsu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5ea02cdba56a",
@@ -945,13 +945,13 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zicheng Lin",
    "Weichao Pan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6da396a83db0",
@@ -964,14 +964,14 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Qingkai Zhang",
    "L. Jeff Hong",
    "Houmin Yan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ba2ec398f141",
@@ -984,7 +984,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "S M Minhazur Rahman",
    "Md. Amrin Ibna Hasnath",
@@ -993,7 +993,7 @@
    "Mohammad Abdul Qayum"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bd391d756370",
@@ -1006,13 +1006,13 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Song-Kyoo Kim",
    "Yingtong Chen"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d023db2938d4",
@@ -1025,7 +1025,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zhiquan Liu",
    "Haolin Gao",
@@ -1034,7 +1034,7 @@
    "Heng Sun"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-36aa9fb4090b",
@@ -1047,7 +1047,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Seema Rawat",
    "Alyona Abaidullina",
@@ -1056,7 +1056,7 @@
    "Praveen Kumar"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-e04789c0c6fd",
@@ -1069,13 +1069,13 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pratham Payra",
    "Jagadish"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-22932ebd5509",
@@ -1088,7 +1088,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Michael Yuhas",
    "George Gunter",
@@ -1097,7 +1097,7 @@
    "Dan Freudberg"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-007a88e9a2ae",
@@ -1110,13 +1110,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Milorad Vlahović",
    "Gojko Vasiljev"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-70add2104aa3",
@@ -1129,7 +1129,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Anubha Kushwaha",
    "Archana Chaurshiya",
@@ -1138,7 +1138,7 @@
    "Vineeta Shrivastava"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2fcabf4d0756",
@@ -1151,13 +1151,13 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zihao Chen",
    "Federico Botta"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2e4abbb79cae",
@@ -1170,7 +1170,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Simu Liu",
    "Kailin Jiao",
@@ -1179,7 +1179,7 @@
    "Zhe Xue"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-504e23cc735f",
@@ -1192,7 +1192,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zhen Huang",
    "Jiaxin Deng",
@@ -1201,7 +1201,7 @@
    "Haitao Yu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6be98055e41d",
@@ -1214,14 +1214,14 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zirui Li",
    "Bin Yang",
    "Meng Wang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-30325a7bf42c",
@@ -1234,7 +1234,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Aigerim Mansurova",
    "Aigerim Mussina",
@@ -1243,7 +1243,7 @@
    "Didar Yedilkhan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-f31f52b43e29",
@@ -1256,13 +1256,13 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Tzu-Yu Lin",
    "Pei-Chun Lee"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a366b7b1724f",
@@ -1275,12 +1275,12 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Florian Hahn"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3b7f69eeddbe",
@@ -1293,14 +1293,14 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rutuja sambhaji Pawar",
    "Pratiksha Gaikwad",
    "Mrs.Sapna Sharma Mam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7846fd444acf",
@@ -1313,7 +1313,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yuxuan Zhao",
    "Zhao Yang",
@@ -1322,7 +1322,7 @@
    "Rob van Nieuwpoort"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-233f84566655",
@@ -1335,12 +1335,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Cheryl V. Denuro"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-09de491f9a96",
@@ -1353,13 +1353,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Kakade Yashpal Jagannath, Prof. Y. G. Suryawanshi",
    "Dr. H. B. Jadhav"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-39e8e4d87f5a",
@@ -1372,7 +1372,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Annasaheb M.",
    "Kavita S.",
@@ -1380,7 +1380,7 @@
    "Vishal T."
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a58182ad4291",
@@ -1393,13 +1393,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Kriti Saini",
    "Manikandan P"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d277cc6c4c29",
@@ -1412,13 +1412,13 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ratsuda Sakolkittinapakul",
    "Sotarat Thammaboosadee"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5d90c94c6d80",
@@ -1431,7 +1431,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Annasaheb M. Chougule",
    "Kavita S. Oza",
@@ -1439,7 +1439,7 @@
    "Vishal T. Patil"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0c56686817ae",
@@ -1452,7 +1452,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Murray Mai",
    "Peter Worthy",
@@ -1460,7 +1460,7 @@
    "Sarah J. Wallace"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2661196f46de",
@@ -1473,7 +1473,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "N Suresh Rao",
    "Dr. P Rajeshwari",
@@ -1482,7 +1482,7 @@
    "Maitri Hingu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bab5290cfa36",
@@ -1495,7 +1495,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Haimanot Bitew Alemayehu",
    "Simachew Melaku Ayalew",
@@ -1504,7 +1504,7 @@
    "Anteneh Birhan Yenew"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-905ae84012b6",
@@ -1517,14 +1517,14 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hardi Ashishbhai Desai",
    "Balaji N K",
    "Sourav Kanti Addya"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3842dc7275c9",
@@ -1537,14 +1537,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Julia Wafiq Azizah",
    "Munir Munir",
    "Auliyanti Sahril Nurfadhilah"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-cd70ece19f3b",
@@ -1557,12 +1557,12 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Roxana Martínez"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6545b34ff8db",
@@ -1575,14 +1575,14 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pushp Garg",
    "Himangshu Sarma",
    "Mrinmoy Ghorai"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-471f1c8a5f39",
@@ -1595,14 +1595,14 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Preethi Nanjundan",
    "Arushi Sharma",
    "Lijo Thomas"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4dbc7f100576",
@@ -1615,12 +1615,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Aturinda Ronald"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5453bfcb3a32",
@@ -1633,13 +1633,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Foundation Model",
    "Li Auto Inc"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-03c6f578a6eb",
@@ -1652,7 +1652,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dimitrios Amaxilatis",
    "Themistoklis Sarantakos",
@@ -1660,7 +1660,7 @@
    "Ioannis Chatzigiannakis"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-77585a3f43c6",
@@ -1673,14 +1673,14 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Manav Dhamecha",
    "Praveen Kumar Chandaliya",
    "Pruthwik Mishra"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-48640797f377",
@@ -1693,13 +1693,13 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pakorn Nathong",
    "Kunat Pipatanakul"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d681c6a8812d",
@@ -1712,13 +1712,13 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Burak Cesur",
    "Zeki Özen"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3a3c8cd37b67",
@@ -1731,14 +1731,14 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Chris Schmitz",
    "Lewis Hammond",
    "Alan Chan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-772ebb85ca36",
@@ -1751,7 +1751,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Mohsan Ali",
    "Zoi Lachana",
@@ -1759,7 +1759,7 @@
    "Charalampos Alexopoulos"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-15c8006b878c",
@@ -1772,7 +1772,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sumin Lee",
    "Kyeonghun Kim",
@@ -1781,7 +1781,7 @@
    "Hyunsu Go"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-efb674cb3fe2",
@@ -1794,12 +1794,12 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Davide Serioli"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2125ac3497e1",
@@ -1812,12 +1812,12 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rishikesh Dhanavde"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-77234ff86ec3",
@@ -1830,13 +1830,13 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jonathan Weekes",
    "Patrick Hosein"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b2e7bb48ece3",
@@ -1849,7 +1849,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Bambang Widoyono",
    "Ristu Saptono",
@@ -1858,7 +1858,7 @@
    "Brilyan Hendrasuryawan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5cb7e9a04949",
@@ -1871,7 +1871,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Soumya N G",
    "Y Vidya",
@@ -1880,7 +1880,7 @@
    "Savitha T"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a4cc2b53939e",
@@ -1893,13 +1893,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Farhan Tariq",
    "Maruf Farhan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-72fda4ef2c32",
@@ -1912,14 +1912,14 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ammy Rakhmiati",
    "Suwandi Sumartias",
    "Priyo Subekti"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-dbb33f6b0032",
@@ -1932,7 +1932,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ascensión López-Vargas",
    "Javier Rodríguez‐Vidal",
@@ -1940,7 +1940,7 @@
    "Pablo Manuel Vigara Gallego"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-f875429a17ca",
@@ -1953,13 +1953,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ramesh Nandipalli",
    "Chandranath Adak"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4a190efaf767",
@@ -1972,7 +1972,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Md Badiuzzaman",
    "Zixi Jiang",
@@ -1980,7 +1980,7 @@
    "Therese M. Cumming"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c32568ee944e",
@@ -1993,13 +1993,13 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dini Permata",
    "M. Rafi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-9e9423b31bd5",
@@ -2012,7 +2012,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Senthil Arun M.",
    "Suresh P.",
@@ -2021,7 +2021,7 @@
    "Merlin Gethsy D."
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ddb2f1daca88",
@@ -2034,7 +2034,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Komal Kumar Napa",
    "Rajkumar Govindarajan",
@@ -2043,7 +2043,7 @@
    "Nageswari Devana"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1a1673eb50c7",
@@ -2056,12 +2056,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zaynitdinova Nafosat Abdunaimovna"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1bd95d90c874",
@@ -2074,13 +2074,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Beomseok Ko",
    "Hyeryung Jang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-fb27299adc13",
@@ -2093,7 +2093,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Chen Zhao",
    "Parsa Poorsistani",
@@ -2102,7 +2102,7 @@
    "Adel N. Toosi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a483911b2f59",
@@ -2115,7 +2115,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Roxan C. Alolor",
    "Rean S. Bayron",
@@ -2124,7 +2124,7 @@
    "Jessicca G. Yubal"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-aa3da3e7c4f5",
@@ -2137,7 +2137,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Swati Joshi",
    "K. Sapkal",
@@ -2145,7 +2145,7 @@
    "Rupesh Gosavi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7c4040b60314",
@@ -2158,7 +2158,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "G. Sharmila",
    "Gopika KD",
@@ -2166,7 +2166,7 @@
    "Dinesh Kumar S"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-22daa55a3334",
@@ -2179,14 +2179,14 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hidayatul Fadliah",
    "Riska Meisyi Putri",
    "Mardalena"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-8c7ea7006e89",
@@ -2199,12 +2199,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sridhar Maisa Ananda K.D"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2725c5b3af42",
@@ -2217,14 +2217,14 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yong Shi",
    "Xiannian Deng",
    "Shuyang Peng"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-411aaaf7a775",
@@ -2237,12 +2237,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sarwo Edy"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-998b3d7385e7",
@@ -2255,7 +2255,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ryan Dwi Puspita",
    "Dadang Sunendar",
@@ -2263,7 +2263,7 @@
    "Rully Agung"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5aca46581090",
@@ -2276,13 +2276,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Carl Lochstampfor",
    "Ayan Roy"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1c689ce20ed7",
@@ -2295,14 +2295,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Advait Sarkar",
    "Christian Poelitz",
    "Viktor Kewenig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7332e508e8b9",
@@ -2315,13 +2315,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rishabh Gupta",
    "Shravya R. Nalla"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7b078996c929",
@@ -2334,13 +2334,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Bhavesh N. Khairnar, Vaishnavi V. Chavhan, Kirti S. Sangle",
    "S. P. Morade Himanshi P. Wathore"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-76c199c84c5c",
@@ -2353,7 +2353,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Soufiane Jhilal",
    "Eleonora Pasqua",
@@ -2362,7 +2362,7 @@
    "Martina Galletti"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d26d9fe991cd",
@@ -2375,14 +2375,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Aqsa Shaikh",
    "Mariya Shaikh",
    "Srivaramangai Ramanujam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b083f56c99f3",
@@ -2395,10 +2395,10 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0822e310714b",
@@ -2411,7 +2411,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pei-Fu Guo",
    "Ya-An Tsai",
@@ -2420,7 +2420,7 @@
    "Yun-Da Tsai"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d3d76296f64e",
@@ -2433,7 +2433,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Alice Gasparini",
    "Florian Stern",
@@ -2441,7 +2441,7 @@
    "Andreas Müller"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b3b67d66dc05",
@@ -2454,7 +2454,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jyoti Madake",
    "Aditya Kiran Kshirsagar",
@@ -2462,7 +2462,7 @@
    "Suyog S. Magdum"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b6b2583560de",
@@ -2475,14 +2475,14 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hamza Mooraj",
    "George Pantazopoulos",
    "Alessandro Suglia"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-39f05e9417cd",
@@ -2495,13 +2495,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Adam Dorian Wong",
    "John D. Hastings"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1521296e2b48",
@@ -2514,13 +2514,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Alp Yüksel",
    "Lavdie Rada"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-323e0df9b6f6",
@@ -2533,7 +2533,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sai Vineeth Kandappareddigari",
    "Santhoshkumar Jagadish",
@@ -2542,7 +2542,7 @@
    "Christopher Dignam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ec6b3f8e497f",
@@ -2555,12 +2555,12 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Zhixiang Zeng"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c1794bb192ab",
@@ -2573,7 +2573,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Fatema Z. Ahmed",
    "Alice M. Noblin",
@@ -2581,7 +2581,7 @@
    "Georgiana Tynes"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1c1b27106611",
@@ -2594,7 +2594,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Adel ElZemity",
    "Joshua Sylvester",
@@ -2602,7 +2602,7 @@
    "Rogério De Lemos"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a80d1cdefba6",
@@ -2615,7 +2615,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Yue Fu",
    "Joel Wester",
@@ -2623,7 +2623,7 @@
    "Alexis Hiniker"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-9c86a4f78ef8",
@@ -2636,7 +2636,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Marcel E. Plateros",
    "Divine Grace B. Soreño",
@@ -2645,7 +2645,7 @@
    "Romulo L. Bais Jr."
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bd8d656f5abc",
@@ -2658,13 +2658,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ms Gana K V",
    "Mrs. Hemalatha N"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bfe098945f0d",
@@ -2677,14 +2677,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Tasa Salsabilah",
    "Dzul Rachman",
    "Yeni Rahmawati"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-62ae12409a05",
@@ -2697,7 +2697,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Roshan Nepal",
    "Brandon Brown",
@@ -2706,7 +2706,7 @@
    "Norman Zhou"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c54647a3bc8c",
@@ -2719,14 +2719,14 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Niklas Kowallik",
    "Trever Schirmer",
    "David Bermbach"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6e289493df05",
@@ -2739,7 +2739,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Qusai Khaled",
    "Pasquale De Marinis",
@@ -2748,7 +2748,7 @@
    "Laura Genga"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5f0f052da549",
@@ -2761,7 +2761,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Spandana N M",
    "Mrs. Sindhu Jain A M",
@@ -2770,7 +2770,7 @@
    "Jayanth N"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0f013a0ec8a6",
@@ -2783,7 +2783,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sanjida Islam Era",
    "Tanjeem Azwad Zaman",
@@ -2792,7 +2792,7 @@
    "Farzin Awsaf Zaman"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4de223fdc97a",
@@ -2805,12 +2805,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "E Laxminarayana"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bd8f0c7bfad7",
@@ -2823,12 +2823,12 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "正奇 林"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-519a096539a9",
@@ -2841,7 +2841,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Cindy D. Dedicatoria",
    "Abegail T. Gonzaga",
@@ -2849,7 +2849,7 @@
    "Jonah L. Antipuesto"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-e9cf0039448e",
@@ -2862,7 +2862,7 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Abdul Aziz",
    "Mohsan Ali",
@@ -2871,7 +2871,7 @@
    "Francisco Javier Lopez-Pellicer"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-af70d6e55a20",
@@ -2884,12 +2884,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Chiragbhai Darji"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5df70982cf11",
@@ -2902,7 +2902,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dhole Siddharth Dnyaneshwar",
    "N. G. Rokade",
@@ -2910,7 +2910,7 @@
    "S. K. Said"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5957b420bcce",
@@ -2923,12 +2923,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Mirlene Georges Moreau"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a7b71acad0bc",
@@ -2941,13 +2941,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Akshaya N",
    "Prakasam K"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d708bdf8d934",
@@ -2960,7 +2960,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Raikhan Muratkhan",
    "Yedige Radolda",
@@ -2968,7 +2968,7 @@
    "Aigul Kayrulaevna Shaikhanova"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-113dbb735349",
@@ -2981,7 +2981,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "A. R. Pragna",
    "Akki Likitha",
@@ -2990,7 +2990,7 @@
    "Sheela. B. P; Dr. B. Sreepathi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a93e31f2edbb",
@@ -3003,7 +3003,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Wentao Liu",
    "Yuhao Hu",
@@ -3012,7 +3012,7 @@
    "Ne Wang"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-11753734dd00",
@@ -3025,13 +3025,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jing Hao",
    "Hezhe Pan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-01b337d2e078",
@@ -3044,12 +3044,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Amrut Nikam"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-e84c1bc10ff3",
@@ -3062,13 +3062,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Vipin Kumar",
    "Kakali Chatterjee"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ccd38e088259",
@@ -3081,13 +3081,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "CHOUDHARY, ATUL",
    "Vadhera, Renu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-353b77346a15",
@@ -3100,13 +3100,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rohan Pandey",
    "Eric Ye"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b1a1c93642fe",
@@ -3119,13 +3119,13 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dariyono Dariyono",
    "Muhammad Faizal Rizky"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-196e4ad9ddd6",
@@ -3138,7 +3138,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Karthik Vanna",
    "Mosiur Rahaman",
@@ -3147,7 +3147,7 @@
    "Brij B. Gupta"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d0abae91b249",
@@ -3160,7 +3160,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Escarlet Cirujales Navales",
    "Joshua Manaog",
@@ -3168,7 +3168,7 @@
    "Adrian Cahilig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2bbc88978ea6",
@@ -3181,14 +3181,14 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Klara Žnideršič",
    "Matija Marolt",
    "Matevž Pesek"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5d86c3582b9d",
@@ -3201,12 +3201,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Funebi Francis Ijebu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-325590fc08d3",
@@ -3219,12 +3219,12 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sree Vani"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7f0bb3dce261",
@@ -3237,12 +3237,12 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jeanne Sinclair"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d14fcc62ea8e",
@@ -3255,14 +3255,14 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Tanay Kulkarni",
    "Ayush singh",
    "Suchith Goud Arella"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a52b53aafa2c",
@@ -3275,7 +3275,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pragati Bhagat",
    "Shruti Bile",
@@ -3283,7 +3283,7 @@
    "Dr. B. B. Godbole"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-bec4b4085154",
@@ -3296,7 +3296,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pragati Bhagat",
    "Shruti Bile",
@@ -3304,7 +3304,7 @@
    "B. B. Godbole"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-61ac8a408c38",
@@ -3317,13 +3317,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Md. Farhan Shahriyar",
    "Gazi Tanbhir"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6e6d531f8f5c",
@@ -3336,7 +3336,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Srihari R",
    "Adarsha B",
@@ -3344,7 +3344,7 @@
    "Shweta Singh"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-03036818cf34",
@@ -3357,7 +3357,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Daniele Ugo Leonzio",
    "Paolo Bestagini",
@@ -3365,7 +3365,7 @@
    "Stefano Tubaro"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-aef283bc07f7",
@@ -3378,12 +3378,12 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Michael P. Hasselbeck"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0088141b575e",
@@ -3396,14 +3396,14 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hongfa Yi",
    "Xiaoqin Wu",
    "Xin Liu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c373efe9200c",
@@ -3416,7 +3416,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Luis Romero-Ben",
    "Paul Irofti",
@@ -3424,7 +3424,7 @@
    "Vicenç Puig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c1e51d8fcd25",
@@ -3437,7 +3437,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Shyam Jesalpura",
    "Shengda Zhu",
@@ -3446,7 +3446,7 @@
    "Boris Grot"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a4efd9479db7",
@@ -3459,14 +3459,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ogah Muhammad Usman",
    "Tahir Abdulhakim",
    "Ayinla Munirat Tope"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ff9b0b771a8b",
@@ -3479,7 +3479,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Afrin Mazid",
    "Narendra Nath Samantaray",
@@ -3487,7 +3487,7 @@
    "Manoj Sharma"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-536fa5d96eb6",
@@ -3500,13 +3500,13 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dania Fareh",
    "Yazan Shaker Almahameed"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-79947c5f254b",
@@ -3519,14 +3519,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Annisa Rahmapuri",
    "Rizka Wakhidatus Sholikah",
    "Hafara Firdausi"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-506aa6a5eb35",
@@ -3539,7 +3539,7 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rui Li",
    "Zeyu Zhang",
@@ -3548,7 +3548,7 @@
    "Xu Chen"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-59cbb5628679",
@@ -3561,14 +3561,14 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Beom Jin Kang",
    "Namjoon Kim",
    "Hyun Kim"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-209ecfc1da09",
@@ -3581,7 +3581,7 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Divya Singhal",
    "Ankit Verma",
@@ -3590,7 +3590,7 @@
    "Saroj S. Date"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2f0e357508d6",
@@ -3603,7 +3603,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Paul Irofti",
    "Luis Romero-Ben",
@@ -3611,7 +3611,7 @@
    "Vicenç Puig"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-aade430fdd72",
@@ -3624,7 +3624,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Aulia Agustiani",
    "Triana Ramdha",
@@ -3632,7 +3632,7 @@
    "Sri Nurussima Awani"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-624d7d9b4fbd",
@@ -3645,7 +3645,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Chanti Raju Mylay",
    "Bobin Deng",
@@ -3653,7 +3653,7 @@
    "Honghui Xu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-9d25c4eafa46",
@@ -3666,14 +3666,14 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sara Makenali",
    "Babak Rokh",
    "Ali Azarpeyvand"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ec7845428bf1",
@@ -3686,7 +3686,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Marco Jensen",
    "Wei Li",
@@ -3695,7 +3695,7 @@
    "Priya Nair"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d002e8a0ad3a",
@@ -3708,7 +3708,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hanny Hafiar",
    "Yuliani Dewi Risanti",
@@ -3717,7 +3717,7 @@
    "Adzkia Kirana Dipa"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-8f8996a92973",
@@ -3730,12 +3730,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sudhir Saxena"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-4e396cef834c",
@@ -3748,7 +3748,7 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "John S. O'Meara",
    "Jared Hwang",
@@ -3757,7 +3757,7 @@
    "Jon E. Froehlich"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-26efcbb93c29",
@@ -3770,14 +3770,14 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ajeet Kumar Yadav",
    "Nishant Kumar",
    "Rathna G N"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-80b507fdd268",
@@ -3790,7 +3790,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Xuting Liu",
    "Spyros Pavlatos",
@@ -3798,7 +3798,7 @@
    "Vincent Liu"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-98b53d77d260",
@@ -3811,7 +3811,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "He Xiao",
    "Qingyao Yang",
@@ -3820,7 +3820,7 @@
    "Zunhai Su"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-02d2a67a9241",
@@ -3833,7 +3833,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "James Whitmore",
    "Clara Hastings",
@@ -3841,7 +3841,7 @@
    "Stephany Brody"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-f78c68bfd515",
@@ -3854,14 +3854,14 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pierre V. Dantas",
    "Lucas Carvalho Cordeiro",
    "S. S. Waldir"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-f0c68ca012c7",
@@ -3874,7 +3874,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rajat Singhal",
    "Jatin Gupta",
@@ -3883,7 +3883,7 @@
    "Navya Sharma"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0178e11e6dd8",
@@ -3896,13 +3896,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sourish Suri",
    "Yifei Shao"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5b335f1e4bfd",
@@ -3915,7 +3915,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Roshan Nepal",
    "Roozbeh Abbasi",
@@ -3924,7 +3924,7 @@
    "Norman Zhou"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6e7bfc8a96bf",
@@ -3937,13 +3937,13 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "S. G. Nishadha",
    "R. Murugeswari"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3299b8c61368",
@@ -3956,13 +3956,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Vivek Yadav",
    "Anugrah Jain"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-939f24feeae0",
@@ -3975,12 +3975,12 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hayk Asatryan"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-26e007c54a93",
@@ -3993,7 +3993,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Bosubabu Sambana",
    "Hillary Sunday Nnadi",
@@ -4002,7 +4002,7 @@
    "Claudia Camacho-Zuñiga"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-81e79d5ec670",
@@ -4015,7 +4015,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Saundarya Subramaniam",
    "Shalini Majumdar",
@@ -4023,7 +4023,7 @@
    "Kaustubh Kulkarni"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-13963628835a",
@@ -4036,10 +4036,10 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-f31f52b43e29",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-33cd15074c22",
@@ -4052,10 +4052,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-39e8e4d87f5a",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-d239d2a46e7f",
@@ -4068,10 +4068,10 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-a58182ad4291",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-d64648a3d357",
@@ -4084,10 +4084,10 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-a366b7b1724f",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-9bae280da0dd",
@@ -4100,10 +4100,10 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-233f84566655",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-6b12c19ca949",
@@ -4116,10 +4116,10 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-09de491f9a96",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-f9c43855c6ee",
@@ -4132,10 +4132,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-5d90c94c6d80",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-f09d8bb93038",
@@ -4148,10 +4148,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-2661196f46de",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-f4ba6446ac62",
@@ -4228,12 +4228,12 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Awni Y. Al-Otoom"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c50ccb6c425b",
@@ -4246,7 +4246,7 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Param Bhosale, Ruchika Surve, Sakshi Patil, Meghendra Gajpal",
    "Ruchika Surve",
@@ -4254,7 +4254,7 @@
    "Meghendra Gajpal"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b34db780ab25",
@@ -4267,14 +4267,14 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Ranganathan S",
    "N Vinothkumar",
    "M Saravanabalaji"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7dd578feb73c",
@@ -4287,12 +4287,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Deepking Deep"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-0d522639f287",
@@ -4305,13 +4305,13 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Elias Farah",
    "Isam Shahrour"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3b5c7734315e",
@@ -4324,13 +4324,13 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Emre Açar",
    "Emre Olca"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-46e41d1218a8",
@@ -4343,12 +4343,12 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Claire K. Turner"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a63d7c5964f8",
@@ -4361,7 +4361,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Wangqing Liu",
    "Zhou Yuan",
@@ -4370,7 +4370,7 @@
    "Hangjiang Liu"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-c8df1dde2d6d",
@@ -4383,12 +4383,12 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Hardik Pipalia"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-30aa1b287afc",
@@ -4401,14 +4401,14 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Amir Noori",
    "Ehsan Roshani",
    "Hossein Bonakdari"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ea69ae505580",
@@ -4421,13 +4421,13 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Monica E Carr",
    "Noah D Barsky"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-aff5ef25ddad",
@@ -4440,12 +4440,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Mr. Piyush Shinde"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d820cf37bbc2",
@@ -4458,12 +4458,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sagar Patade"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-2e3cc53ff257",
@@ -4476,7 +4476,7 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Fangyuan Jin",
    "Hui Lin",
@@ -4484,7 +4484,7 @@
    "Yiwei Chen"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-e4c9fe0777b1",
@@ -4497,12 +4497,12 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Aziizah Kumala Shanti"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-56af27778570",
@@ -4515,13 +4515,13 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Mutiat A. Ogunrinde",
    "T.R. Adejumo"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5442b56e5725",
@@ -4534,14 +4534,14 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Arka Majhi",
    "Aparajita Mondal",
    "Satish B. Agnihotri"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-b50f46f73790",
@@ -4554,13 +4554,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Joey Kuang",
    "Alexander Wong"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-458d4413e371",
@@ -4573,13 +4573,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Seda Bayat Toksöz",
    "Gültekin Işik"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-996c760d5141",
@@ -4592,7 +4592,7 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Felix Gerber",
    "Giuliana Sanchez-Samaniego",
@@ -4601,7 +4601,7 @@
    "Thesar Tahirsylaj"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-db408a0d5abb",
@@ -4614,7 +4614,7 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Jean Claude Semuto Ngabonziza",
    "Khairunisa Suleiman",
@@ -4623,7 +4623,7 @@
    "Marie Fidele Muremba"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-7b2909a22a99",
@@ -4636,13 +4636,13 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Nurhidayati Ningsih",
    "Nyoman Anita Damayanti"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d553f4474850",
@@ -4655,13 +4655,13 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Priyanshu Jain",
    "Manne Janga Reddy"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-5299780b75bf",
@@ -4674,14 +4674,14 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Giresse M. Komba",
    "Topside Ehleketani Mathonsi",
    "Pius Adewale Owolawi"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-a018c33bc810",
@@ -4694,14 +4694,14 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Nittaya Panngam",
    "Thiwawan Thepha",
    "Somjit Muangpin"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ab191149efea",
@@ -4714,12 +4714,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Oscar Villareal"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d435fcef0f58",
@@ -4732,7 +4732,7 @@
   "topic_ids": [
    "focus-privacy"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Isabel de Jesus Oliveira",
    "Pedro Lopes Ferreira",
@@ -4741,7 +4741,7 @@
    "Itziar Hoyos Cillero"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-fa081d211717",
@@ -4754,12 +4754,12 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Joseph Javier"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1ba9c1bb34c7",
@@ -4772,7 +4772,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Chaima Chabira",
    "Haddi Bakhti",
@@ -4781,7 +4781,7 @@
    "Riyadh Benyettou"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-d4e244178cd5",
@@ -4794,14 +4794,14 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dongwook Kim",
    "Andre Peri",
    "Natalie Marker"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-ead9059ee803",
@@ -4814,12 +4814,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Sindhu Gopakumar Nair"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-13b3e49cac22",
@@ -4832,12 +4832,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Harsha Vardhan Reddy Kavuluri"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-1f9f60cf2fb7",
@@ -4850,12 +4850,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Dharmendra Ahuja"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-96b9dc313458",
@@ -4868,12 +4868,12 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Amine Barrak"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-3854a162f9a6",
@@ -4886,7 +4886,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Rongsheng Liu",
    "Salman Tariq",
@@ -4895,7 +4895,7 @@
    "Sherif Abdelmageed"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-fb27566fec4d",
@@ -4908,7 +4908,7 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Samer El-Zahab",
    "Eslam Mohammed Abdelkader",
@@ -4916,7 +4916,7 @@
    "Tarek Zayed"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-6f70dd0c5909",
@@ -4929,13 +4929,13 @@
   "topic_ids": [
    "deep-compress"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Shicen Tian",
    "Kejie Huang"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-535fd661e8cd",
@@ -4948,7 +4948,7 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Melissa Uwase",
    "Isaac Ntakirutimana",
@@ -4957,7 +4957,7 @@
    "Célestin Twizere"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "PAP-e429ac351aa7",
@@ -4970,13 +4970,13 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "authors": [
    "Pooja Kumari Jha",
    "Deepika Pathak"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-7f213e72d4bd",
@@ -4989,10 +4989,10 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-c50ccb6c425b",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-aa8f20870e30",
@@ -5005,10 +5005,10 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-b34db780ab25",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-74cf18657170",
@@ -5021,10 +5021,10 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-07T21:11:02Z",
+  "collected_at": "2026-12-08T19:53:24Z",
   "paper_id": "PAP-3b5c7734315e",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "EV-110461b9b7af",
@@ -5041,5 +5041,986 @@
   "license": "cc-zero",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08"
+ },
+ {
+  "id": "PAP-8ae2cd8d6954",
+  "kind": "paper",
+  "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+  "url": "https://arxiv.org/abs/2612.06476",
+  "summary": "Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated cardholders, only emerge from the stream of payments received by a merchant, and are difficult to capture with per-payment engineered features. In this paper, we present Chopper, a transformer-based model that is pre-trained on merchant-level payment sequences and fine-tuned for credit card fraud detection. Chopper alternates attention within and across payments through a small set of summary tokens per payment, and it introduces two components tailored to payment data: 1) a within-sequence rank tokenization that exposes the repetition of high-cardinality identity attributes, such as card numbers, exactly and with a vocabulary independent of their cardinality; and 2) a leakage-free sequence construction that pairs the merchant's recent payments with a fraud-enriched historical context. On an out-of-time month of approximately 5M payments, Chopper improves over a gradient-boosted tree baseline, whose engineered features include more than 300 context features computed over the same sequen",
+  "source": "arXiv",
+  "published": "2026-12-03",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Claudio Salvatore Arcidiacono",
+   "Ryan C. G. Chaves",
+   "Roman Y. Enzmann",
+   "Georgios Kolovos"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-d3d0c5cbfdbe",
+  "kind": "paper",
+  "title": "Challenges of Implementing Open Government Data Portals",
+  "url": "https://doi.org/10.59261/jequi.v8i6.495",
+  "summary": "Background: Open Government Data (OGD) is one of the government's initiatives to enhance transparency, accountability, and the use of public data. However, the increasing availability and publication of data through OGD portals have not necessarily been accompanied by corresponding improvements in data quality and utilization. Objective: This study aims to analyze the state of Open Data on OGD portals and identify the challenges associated with its implementation. Methods: This study employed a qualitative literature review approach. Relevant sources on OGD implementation were identified through a structured literature search and analyzed using data reduction, data presentation, and conclusion drawing. Results: The findings show that the adoption of Open Data continues to expand, particularly in terms of the availability and publication of government data. However, progress has been uneven across several dimensions, including portal maturity, performance, and sustainability; data quality; usability; and data utilization and value creation. Furthermore, the challenges associated with Open Data implementation can be grouped into five categories: technical, data quality, institutional",
+  "source": "OpenAlex",
+  "published": "2026-11-27",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Ridwan Gustam Effendi",
+   "Dana Indra Sensuse"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-23e8f248d198",
+  "kind": "paper",
+  "title": "Explainable Machine Learning for Mobile Payment Fraud Detection",
+  "url": "https://doi.org/10.6084/m9.figshare.35107111",
+  "summary": "This repository contains the complete code, generated outputs, and reproducibility manifest for a cost-sensitive, explainable machine-learning pipeline for mobile payment fraud detection. The pipeline compares four classifiers (Logistic Regression, Random Forest, XGBoost, LightGBM) on a realistic synthetic mobile payment dataset from a Central Asian emerging market. The dataset has 150,000 transactions and a fraud rate of 3.47 percent. The market was selected as a proof-of-concept for Central and South Asia. The repository enables full reproduction of every table, figure, and number reported in the study. It also provides a reusable template for researchers and mobile payment operators who wish to apply the pipeline to their own transaction data. What the pipeline doesThe pipeline runs in 24 steps across five stages. Stage 1: data preparation. Steps 1 to 6 load the three source tables, merge them, select 12 real-time features, audit feature availability, preprocess the data, and split it into training (70 percent), validation (10 percent), and test (20 percent) sets. The split is stratified to preserve the 3.47 percent fraud rate. Stage 2: cost derivation. Step 4b derives the false",
+  "source": "OpenAlex",
+  "published": "2026-11-24",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Jerónimo Paiva"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-869d0df2dde1",
+  "kind": "paper",
+  "title": "AI-Based Scholarship Recognition and Personalized Recommendation System for Students",
+  "url": "https://doi.org/10.17148/ijarcce.2026.1511183",
+  "summary": "Scholarships play an important role in providing financial assistance to students and supporting their educational development. However, identifying suitable scholarship opportunities can be challenging because scholarship information is distributed across multiple platforms and each scheme has specific eligibility criteria related to academic performance, family income, category, domicile, course, and year of study. Manually searching and comparing these requirements can be time-consuming and may cause students to miss relevant opportunities. To address this problem, this research proposes an AI-Based Scholarship Recognition and Personalized Recommendation System for Students. The proposed system uses a rule-based eligibility verification mechanism to compare student profile information with predefined scholarship criteria and identify potentially eligible schemes. It also aims to provide personalized scholarship recommendations based on the student's academic, financial, and personal profile. An explainable results mechanism is proposed to show the eligibility conditions satisfied, the conditions not satisfied, and the reasons behind each recommendation. The web application is de",
+  "source": "OpenAlex",
+  "published": "2026-11-22",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Mayuri Dere",
+   "Burhanoddin Hakim",
+   "Parmeshwar Gapat"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-b01f17429cc6",
+  "kind": "paper",
+  "title": "A WEB-BASED SCHOLARSHIP AWARENESS AND RECOMMENDATION SYSTEM: ARCHITECTURE, IMPLEMENTATION, AND EVALUATION METHODOLOGY",
+  "url": "https://doi.org/10.34218/ijaiml_05_02_013",
+  "summary": "Many eligible students never apply for scholarships because they are unaware that the schemes exist, cannot tell which ones they qualify for, or miss application deadlines. Information about government, institutional, and private scholarships is scattered across many portals, and each scheme uses different eligibility rules. This paper presents the design and implementation of ScholarPath, a full-stack web application that helps students discover, filter, and apply for scholarships. The system builds a structured student profile and uses a rule-based recommendation engine to match that profile against scholarship eligibility criteria. It also provides deadline reminders at 1, 3, and 7 days, in-app and email notifications, an AI chatbot with voice input, downloadable PDF summaries, and multi-language support (English, Hindi, Tamil). Administrators manage scholarships and applications through a dashboard with analytics.",
+  "source": "OpenAlex",
+  "published": "2026-11-20",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Jamunarani M",
+   "Gunaseelan G",
+   "Thirupathi S",
+   "Madheshwar CV",
+   "Jeyasingh S"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-2eb50acfa561",
+  "kind": "paper",
+  "title": "Yojna AI : AI Government Scheme Recommendation System for Citizen Eligibility and Assistance",
+  "url": "https://doi.org/10.48175/ijarsct-40455",
+  "summary": "Artificial Intelligence (AI) can simplify access to government welfare schemes by helping citizens identify schemes relevant to their needs and eligibility. This paper presents YojanaAI, an AI-based Government Scheme Recommendation System designed to support scheme discovery and eligibility assessment using user-specific information. The system aims to simplify the process of identifying suitable schemes based on relevant attributes such as age, income, occupation, and education. It provides a structured approach to accessing scheme details, eligibility requirements, and application information. The proposed system focuses on improving information accessibility and reducing the effort required to search multiple sources. Its effectiveness can be assessed through eligibility-matching accuracy, recommendation relevance, and usability testing. The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services.",
+  "source": "Crossref",
+  "published": "2026-10-31",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Chikane Yash Tulshiram, Walunj Yash Shantaram",
+   "Shevale Prajwal Pravin",
+   "Shirsath Rushikesh Sanjay, Rokade Namrata"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-43a7ecac3657",
+  "kind": "paper",
+  "title": "Upgrading User Experience and Performance in Modern Web Development through Progressive Web Apps",
+  "url": "https://doi.org/10.5281/zenodo.23829164",
+  "summary": "Abstract: The rapid evolution of web technologies has transformed how developers create and deliver applications, emphasizing both performance and user experience. Progressive Web Apps (PWAs) have emerged as a compelling solution, bridging the gap between traditional websites and native mobile applications by offering offline capabilities, improved load times, and native-like interactions. This paper explores the core principles of PWAs, including service workers, web app manifests, and caching strategies, to demonstrate their impact on user engagement and performance optimization. Through a combination of theoretical discussion and empirical analysis of case studies, the research highlights best practices for implementing PWAs across diverse platforms and devices. Additionally, the paper addresses challenges such as browser compatibility and security concerns, offering practical recommendations for developers. By adopting PWAs, web developers can significantly enhance accessibility, responsiveness, and user retention, positioning their applications for future growth in an increasingly mobile-first digital landscape.",
+  "source": "OpenAlex",
+  "published": "2026-10-31",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "S. Rubarani"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-9332447e139c",
+  "kind": "paper",
+  "title": "An Evaluation of Progressive Web Applications in Social Media Platforms: A Review",
+  "url": "https://doi.org/10.56201/ijcsmt.vol.11.no7.2025.pg142.149",
+  "summary": "Progressive Web Applications (PWAs) emerged as a transformative approach to web development, bridging the gap between traditional websites and native mobile applications. They leveraged modern web technologies such as service workers, web app manifests, and secure HTTPS connections to provide enhanced performance, offline capabilities, and app-like experiences directly through a browser. Social media platforms, with their demands for real-time content delivery, high user engagement, and cross-device accessibility, represented an ideal domain for PWA adoption. This review critically evaluated the role and effectiveness of PWAs in social media platforms by examining their architectural foundations, implementation strategies, performance metrics, and user experience outcomes. It synthesized insights from academic studies, industry case reports, and technical documentation, with particular attention to background synchronization, offline support, and performance optimization. By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incompl",
+  "source": "OpenAlex",
+  "published": "2026-10-07",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Nuhu Abdullahi"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-d6fb27d9fc1e",
+  "kind": "paper",
+  "title": "A comparative performance analysis of progressive web application and native mobile applications for online learning platform",
+  "url": "https://doi.org/10.1049/icp.2026.3852",
+  "summary": "The rising use of online learning platforms has triggered a demand for mobile applications that ensure a strong performance, optimal use of resources, and offline support. While developers working on mobile applications for online learning platforms are faced with a choice between PWAs and Native Mobile Applications, which possess different advantages in terms of technology and architecture respectively, native applications are considered to possess traditional superiority with regards to performance and hardware complexities, although PWAs are considered a cross-platform equivalent made possible by recent advancements in web technology, with a few studies attempting comparative analyses between PWAs and native applications, and none on performance analysis within online learning platforms. In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented. Based on the implementation of a Progressive Web Application developed as part of an undergraduate project, the empirical result shall be compared to those generated through typical benchmark testing and spe",
+  "source": "OpenAlex",
+  "published": "2026-10-01",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Divya P. Yadav",
+   "Rishu Yadav",
+   "C. Ramesh Kumar"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-924ab1fcb77f",
+  "kind": "paper",
+  "title": "SR-Fraud: An Outcome-Supervised Reflective LLM Agent Framework for Non-Stationary Payment Fraud Detection",
+  "url": "https://arxiv.org/abs/2609.27287",
+  "summary": "Real-time payment fraud detection is a non-stationary streaming prediction problem: adversaries adapt before supervised labels mature, and localized burst attacks can cause losses before retraining. Production systems typically rely on tabular classifiers and rules, which can struggle to capture these emerging sequential patterns before periodic retraining occurs. We present SR-Fraud, an outcome-supervised reflective LLM framework that decouples request-time decisions from offline adaptation. A frozen, stateless agent scores each transaction from a Hybrid Episodic Window to track behavioral shifts, while an offline reflection agent proposes boundary hypotheses from matured errors. A deterministic verifier then admits only supported hypotheses into an executable knowledge state. On a production payment-fraud benchmark, SR-Fraud improves all detection metrics over its frozen decision agent, obtains higher point estimates than static and periodically retrained CatBoost, and detects an emerging fraud burst.",
+  "source": "arXiv",
+  "published": "2026-09-23",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Xuwei Tan",
+   "Yao Ma",
+   "Xueru Zhang"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-0cfd37144aae",
+  "kind": "paper",
+  "title": "Evaluating Shaker for Flaky Test Detection in Python Projects",
+  "url": "https://arxiv.org/abs/2609.25528",
+  "summary": "Flaky tests pass or fail non-deterministically on unchanged code, eroding trust in test suites and inflating the cost of every failure. Shaker detects them by injecting resource contention (CPU, memory, and I/O stress) to amplify non-determinism caused by concurrent execution, and was reported to detect 95% of the flaky tests in a Java and Android benchmark against 37.5% for plain re-execution (ReRun). We present the first empirical evaluation of Shaker for Python. Drawing non-order-dependent flaky tests from the ground-truth dataset of Gruber et al., we compare Shaker against a budget-matched ReRun baseline in a paired design, giving both techniques the same number of test executions: Each of 137 tests is run 100 times under each. As configured for Java and Android, Shaker provides no statistically significant detection advantage over plain re-execution (37.2% vs. 35.8%; McNemar exact p = 0.84). Two findings explain why. First, fewer than half of the ground-truth flaky tests reproduce as flaky at all on independent hardware under either technique, and most of the tests that fail to reproduce never diverge once across 100 runs. Second, the tests that do reproduce are dominated by f",
+  "source": "arXiv",
+  "published": "2026-09-22",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Gabriela Leal",
+   "Denini Silva",
+   "Leopoldo Teixeira"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-522de06c5633",
+  "kind": "paper",
+  "title": "The Vocabulary of Flaky Tests in Swift",
+  "url": "https://arxiv.org/abs/2609.25516",
+  "summary": "Flaky tests produce non-deterministic outcomes without code change, eroding CI confidence and delaying deliveries. While vocabulary-based machine learning prediction has proven effective for Java and JavaScript, no study has evaluated it for Swift, a language whose testing style is dominated by UI and asynchronous code. We collect 91 flaky and 22,349 stable tests from 15 open-source Swift projects via re-execution and commit-history mining, then train five classifiers (Random Forest, Decision Tree, Naive Bayes, SVM, KNN) on TF-IDF unigram+bigram features under stratified 5-fold cross-validation. Random Forest achieves the best performance (Precision = 0.92, F1 = 0.86, AUC = 0.95) and substantially outperforms trivial baselines, among them a vocabulary-threshold rule applied to the most informative tokens, confirming a genuine discriminative signal (MCC = 0.75 vs. 0.08 for the best baseline). Information-gain analysis reveals two complementary signal types. Flakiness markers appear predominantly in unstable tests and comprise concurrency primitives (async, await), expectation-based synchronisation (expectation, fulfill), error propagation (throws), and explicit timing dependence (ti",
+  "source": "arXiv",
+  "published": "2026-09-22",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "João Medeiros",
+   "Denini Silva",
+   "Breno Miranda"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-79e34dccf84c",
+  "kind": "paper",
+  "title": "MACHINE LEARNING-BASED STUDENT INFORMATION SYSTEM FEATURING EQUITABLE SCHOLARSHIP RECOMMENDATION SYSTEM",
+  "url": "https://doi.org/10.58532/nbennurv6b3401c10",
+  "summary": "Manual and spreadsheet-based academic record keeping continues to limit the ability of educational institutions to make timely, evidence-based decisions about student support. This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation. Unlike rule-based eligibility checks used in earlier systems, SIS-AI trains a Random Forest classifier on each enrolled student's academic performance, attendance, and self-reported financial-burden indicators to generate a per-student eligibility score. Scores are converted into a ranked, tiered priority list in which financially backward students are considered first, followed by high academic performers and then other eligible candidates, reflecting an equity-first allocation policy rather than a purely merit-first one. Before any scholarship is finalized, faculty members verify each recommended student's identity and supporting documents through an integrated DigiLocker (API Setu) lookup, keeping a human reviewer in the decision loop. The system is implemented using MySQL 8.0 f",
+  "source": "OpenAlex",
+  "published": "2026-09-01",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Pavandas S",
+   "Jithin K. C",
+   "Revathi G R",
+   "Anjana M",
+   "Nanditha Madhavan C M"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-55240e8e8766",
+  "kind": "paper",
+  "title": "Eduscholar AI - Ai-powered Scholarship Recommendation System",
+  "url": "https://doi.org/10.5281/zenodo.21673286",
+  "summary": "In many educational institutions, students often struggle to find suitable scholarships because information is spread across multiple sources, eligibility conditions are complex, and personalized guidance is limited. EduScholar AI is a web-based scholarship recommendation system designed to address these challenges by simplifying and automating the scholarship search process. The platform allows students to create an account, log in, and enter relevant academic, financial, and personal details such as their course of study, category, family income, and achievements. Using this information, the system evaluates eligibility requirements and suggests scholarships that best match each student's profile. Machine learning techniques are used to compare student data with available scholarship schemes, improving recommendation accuracy while reducing manual effort. The system also includes an administrative module through which authorities can manage scholarship records, track user activity, and update eligibility criteria using a centralised dashboard. Analytical tools such as charts and reports provide insights into application patterns and student participation. Through providing tailor",
+  "source": "OpenAlex",
+  "published": "2026-07-29",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "K. Mahesh",
+   "Anees",
+   "Chille Nainika",
+   "Javeriya Nazneen"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-44fc08d66c97",
+  "kind": "paper",
+  "title": "How Far Are We from Detecting Flaky Tests? On the Limits of Code-Based Detection",
+  "url": "https://arxiv.org/abs/2607.09345",
+  "summary": "Flaky tests pass and fail on the same code version, weakening the signal of test results and disrupting continuous integration (CI) pipelines. Code-based flakiness detectors report strong benchmark results, yet their use in practice remains limited. We argue that the field is studying the wrong problem: Flakiness is not a static property of test code, which often lacks the information needed to decide whether a test is flaky. Analyzing three code-based detectors operating on test code, we found that widely used benchmarks contain shortcuts that inflate reported F1 scores and that evaluation protocols overstate generalizability. To control for these shortcuts, we curated two datasets. The first, C-IDoFT (54,468 unit tests from 57 GitHub projects), keeps a developer-confirmed subset of IDoFT's flaky tests and rebuilds only the non-flaky class from repeated executions instead of fixed versions of flaky tests. C-IDoFT is a controlled counterfactual, not a benchmark for reuse. Our CodeBERT reimplementations of two published detectors scored far above its constant baselines under the published cross-validation protocol but no better than them once projects were separated. The high scores",
+  "source": "arXiv",
+  "published": "2026-07-10",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Ömer Oktay Gültekin",
+   "Alexander Berndt",
+   "Jonathan Bell",
+   "Thomas Bach",
+   "Sebastian Baltes"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-a9645a934b22",
+  "kind": "paper",
+  "title": "FRAUDDETECT: AN EXPLAINABLE MACHINE LEARNING FRAMEWORK FOR REAL - TIME PAYMENT FRAUD DETECTION",
+  "url": "https://doi.org/10.5281/zenodo.20829869",
+  "summary": "Financial fraud in digital payment ecosystems remains one of the most persistent threats faced by modern banking sectors. The increasing intensity and complexity of fraudulent behaviors insist for scalable and explainable machine-learning systems capable of operating in real time. This article presents FraudDetect, an end-to-end fraud detection framework built by analyzing the IEEE-CIS Fraud Detection dataset, employing Light Gradient Boosting Machine (LGBM) as the primary classifier. To enhance interpretability, the system integrates SHAP (SHapley Additive exPlanations) via a dedicated worker process architecture, allowing transparent feature-level attribution for each prediction. The solution includes a fully functional Flask-based user interface with modular architecture using the Blueprint pattern, featuring a cyberpunk-inspired dark UI theme. The system is containerized with Docker support and includes comprehensive tooling through Makefile automation. Experimental results demonstrate that threshold tuning, feature normalization, and SHAP-based explanation significantly improve model usability in production-like environments.",
+  "source": "OpenAlex",
+  "published": "2026-06-24",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Anvarjon Radjapov"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-30550fc6fe66",
+  "kind": "paper",
+  "title": "Fraud Type Decomposition and the Observation-Mechanism Taxonomy:Class-Specific Detection Limits in Payment Networks",
+  "url": "https://arxiv.org/abs/2605.31257",
+  "summary": "Fraud detection in payment networks relies on labels generated through heterogeneous and imperfect observation processes, yet existing approaches treat fraud as a homogeneous binary variable. We show that this assumption is structurally incorrect and leads to provable inefficiency. We introduce an observation-mechanism taxonomy that partitions fraud into five classes, each defined by a distinct censorship and labeling pipeline. We prove that estimating fraud rates separately by class and aggregating strictly dominates pooled estimation, with the efficiency gap characterized as a Jensen penalty arising from heterogeneous observation rates. For each class, we derive the binding theoretical constraint on detection, including endogenous label corruption, structural non-observability, and feature non-informativeness. These results establish that fraud detection is fundamentally a collection of distinct estimation problems, each governed by its own observation structure and detection limit.",
+  "source": "arXiv",
+  "published": "2026-05-29",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Gaurav Dhama"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-693d49154c06",
+  "kind": "paper",
+  "title": "The Fundamental Limits of Fraud Detection in Card Payment Networks",
+  "url": "https://arxiv.org/abs/2605.27557",
+  "summary": "Card payment fraud detection is usually framed as a supervised classification problem. Although this approach has generated practical progress, improvement has remained incremental despite major advances in model architecture. We argue that this is not mainly a failure of function approximation or optimization, but a consequence of structural information impairments inherent to the payment ecosystem. We formalize card authorization as a sequential decision problem with delayed, censored, corrupted, and counterfactually missing feedback. We derive a minimax regret lower bound showing that these impairments enter multiplicatively in the denominator of the achievable learning rate. The bound implies that improving issuer reporting quality or reducing censorship can yield larger reductions in the regret floor than increasing model complexity. We also show that heterogeneity across issuers worsens learnability beyond what average impairment rates suggest. The paper contributes a theory of why fraud detection in payment networks is fundamentally harder than in standard online learning settings, identifies ecosystem information quality as the key bottleneck, and provides a theoretical bas",
+  "source": "arXiv",
+  "published": "2026-05-26",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Gaurav Dhama"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-418231fa50e2",
+  "kind": "paper",
+  "title": "A Dataset of Reproducible Flaky-Test Failures",
+  "url": "https://arxiv.org/abs/2605.21677",
+  "summary": "Flaky tests pass and fail non-deterministically when run on the same version of code. Although many techniques have been proposed to detect, debug, and repair flaky tests, reproducing their failures remains a major challenge due to their inherent nondeterminism. Many flaky test datasets exist to help researchers study them, but these datasets are often composed of disjoint sets of flaky tests, where each dataset provides unique information, such as flaky tests of different categories, failure logs of flaky tests, or flaky tests reported by developers vs. flaky tests found by automated tools. In this work, we aim to create a reproducible dataset of flaky tests, curated from both developer issue reports and a popular dataset of flaky tests. Compared to prior flaky test datasets, our dataset is the first to provide (1) a reproducible environment to compile flaky tests, (2) scripts to reproduce failures, (3) scripts to automatically apply flaky test fixes and ensure that the tests are no longer flaky, and (4) execution logs of flaky test passing and failing. We present ReproFlake, a dataset of 1115 reproducible flaky tests across four flaky test categories. We create guidelines to help",
+  "source": "Crossref, arXiv",
+  "published": "2026-05-20",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Suzzana Rafi",
+   "Mahbub-Ul-Hoque Sumon",
+   "Md Erfan",
+   "Maruf Morshed Khan",
+   "August Shi"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-3876da644760",
+  "kind": "paper",
+  "title": "Who Audits the Auditor? Tamper-Proof Fraud Detection with Blockchain-Anchored Explainable ML",
+  "url": "https://arxiv.org/abs/2604.22096",
+  "summary": "In enterprise fraud detection, model accuracy alone is insufficient when insiders can tamper with audit logs or bypass approval workflows. Real-world incidents show that fraud often persists not because detection algorithms fail, but because the audit trail itself is controllable by privileged operators. This exposes a fundamental trust gap: *who audits the auditor?* We present a tamper-evident fraud detection system that anchors both ML predictions and workflow execution to an immutable blockchain ledger. Rather than using blockchain as passive storage, we enforce the entire approval process through smart contracts, ensuring that every transaction, prediction, and explanation is atomically recorded and cannot be retroactively modified. Our detection module achieves competitive accuracy (F1 = 0.895, PR-AUC = 0.974) while providing cryptographically verifiable decision trails that support regulatory auditability requirements (e.g., GDPR Article 22). System evaluation shows sub-25 ms inference latency and economically viable deployment on Layer-2 networks at under \\$0.01 per transaction (validated against PolygonScan data), supporting enterprise-scale workloads of 10,000+ monthly pay",
+  "source": "arXiv",
+  "published": "2026-04-23",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Zhaohui Wang"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-ff5865a95415",
+  "kind": "paper",
+  "title": "Data Mining Analysis for KIP Scholarship Eligibility Using Integrated DBSCAN and TOPSIS",
+  "url": "https://doi.org/10.63158/journalisi.v8i2.1534",
+  "summary": "This study aims to objectively analyze the feasibility of prospective recipients of the Smart Indonesia Card Scholarship (KIP-K) by integrating the Density-Based Spatial Clustering of Applications with Noise (DBSCAN) algorithm and the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) method. The research dataset consists of 287 data on prospective scholarship recipients with 11 main attributes that reflect the socio-economic and academic conditions of students. The research process includes data collection, pre-processing, transformation of categorical attributes into numerical values using a linear weighting scheme, cluster analysis using DBSCAN, and candidate ranking using TOPSIS. DBSCAN is used to identify cluster patterns and detect anomalies in the data of potential recipients, while TOPSIS is used to rank candidates based on proximity to the ideal solution. The results of the grouping produced 10 clusters and one noise cluster that showed a variety of socio-economic characteristics of prospective scholarship recipients. The results of the ranking show that some of the candidates with the highest TOPSIS scores come from clusters with higher levels of econ",
+  "source": "Crossref",
+  "published": "2026-04-12",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Imam Akbar",
+   "Chyquitha Danuputri",
+   "Rahma",
+   "Ita Sarmita Samad"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-83b9932c98a3",
+  "kind": "paper",
+  "title": "A Survey on Progressive Web Applications for Decentralized Systems",
+  "url": "https://doi.org/10.20944/preprints202604.0582.v1",
+  "summary": "Progressive Web Applications (PWAs) have emerged as a transformative paradigm in modern software engineering, combining the reach of the web with the capabilities of native applications. Simultaneously, decentralized systems—anchored by blockchain technology, distributed ledger frameworks, and peer-to-peer networking protocols—are reshaping trust architectures across industries ranging from finance and healthcare to supply chain and digital identity. Despite the clear synergies between these two technological pillars, the intersection of PWAs and decentralized systems remains relatively underexplored in the academic literature. This survey addresses that gap by systematically reviewing and analyzing the convergence of PWA design principles with decentralized infrastructure paradigms. We examine how service workers, Web App Manifests, push notifications, and IndexedDB offline storage can be effectively integrated with blockchain nodes, smart contracts, IPFS-based content storage, and decentralized identity (DID) frameworks to produce resilient, censorship-resistant, and user- centric applications. We survey thirteen seminal works spanning cross-platform application development, bloc",
+  "source": "OpenAlex",
+  "published": "2026-04-09",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Gajji Shivateja"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-f6231d8f9821",
+  "kind": "paper",
+  "title": "Progressive Web Applications (PWAs)",
+  "url": "https://doi.org/10.5281/zenodo.18985651",
+  "summary": "Progressive Web Applications (PWAs) represent a modern approach to web development that integrates the accessibility of traditional websites with the functionality and user experience of native mobile applications. PWAs are built using standard web technologies such as HTML, CSS, and JavaScript, combined with advanced browser capabilities including Service Workers, Web App Manifest, and secure HTTPS connections. These technologies allow web applications to provide features typically associated with native apps, such as offline functionality, push notifications, background synchronization, and the ability to be installed directly on a user's device. The main objective of Progressive Web Applications is to enhance performance, reliability, and user engagement while maintaining the simplicity and universality of web platforms. Through intelligent caching mechanisms managed by Service Workers, PWAs can load quickly even under unstable network conditions and continue functioning when the device is offline. Additionally, the Web App Manifest enables developers to define how the application appears and behaves when installed, allowing users to access the application from their home screen",
+  "source": "OpenAlex",
+  "published": "2026-03-12",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Gregorio Sebastián Gualavisí González",
+   "Edwin Ramos-Zurita"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-6d03fabff600",
+  "kind": "paper",
+  "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software",
+  "url": "https://arxiv.org/abs/2603.09029",
+  "summary": "Like classical software, quantum software systems rely on automated testing. However, their inherently probabilistic outputs make them susceptible to quantum flakiness -- tests that pass or fail inconsistently without code changes. Such quantum flaky tests can mask real defects and reduce developer productivity, yet systematic tooling for their detection and diagnosis remains limited. This paper presents an automated pipeline to detect flaky-test-related issues and pull requests in quantum software repositories and to support the identification of their root causes. We aim to expand an existing quantum flaky test dataset and evaluate the capability of Large Language Models (LLMs) for flakiness classification and root-cause identification. Building on a prior manual analysis of 14 quantum software repositories, we automate the discovery of additional flaky test cases using LLMs and cosine similarity. We further evaluate a variety of LLMs from OpenAI GPT, Meta LLaMA, Google Gemini, and Anthropic Claude suites for classifying flakiness and identifying root causes from issue descriptions and code context. Classification performance is assessed using standard performance metrics, includ",
+  "source": "OpenAlex, arXiv",
+  "published": "2026-03-09",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Janakan Sivaloganathan",
+   "Ainaz Jamshidi",
+   "Andriy Miranskyy",
+   "Lei Zhang"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-68ace031c5d5",
+  "kind": "paper",
+  "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+  "url": "https://doi.org/10.5281/zenodo.18642686",
+  "summary": "This package provides the supplementary dataset and prompt templates accompanying the research study, \"Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software.\" The study investigates an automated approach to identifying and performing root-cause analysis of flaky tests in quantum computing software systems using Large Language Models (LLMs). Contents dataset.zip — Curated collection of flaky and non-flaky test cases extracted from open-source quantum computing repositories (Qiskit, Microsoft Quantum, NetKet, TensorFlow Quantum). Organised at two granularity levels: Full/ — Complete source files containing the faulty code. Method/ — Extracted method-level code snippets. Each test case includes issue/PR descriptions, faulty (.bug) and fixed (.fix) source code, and patch diffs (code.diff). prompt.zip — LLM prompt templates used for three prompting strategies (zero-shot, cosine-similarity-matched examples, and cosine-similarity-matched examples with preserved comments), covering three sequential research questions: flakiness classification (RQ3), code-informed reclassification (RQ4), and root-cause identification (RQ5). blueprint.xlsx — Master spreadsheet listi",
+  "source": "OpenAlex",
+  "published": "2026-02-14",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Janakan Sivaloganathan",
+   "Ainaz Jamshidi",
+   "Andriy V. Miranskyy",
+   "Lei Zhang"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-a2f92f493ed8",
+  "kind": "paper",
+  "title": "Understanding and Detecting Flaky Builds in GitHub Actions",
+  "url": "https://arxiv.org/abs/2602.02307",
+  "summary": "Continuous Integration (CI) is widely used to provide rapid feedback on code changes; however, CI build outcomes are not always reliable. Builds may fail intermittently due to non-deterministic factors, leading to flaky builds that undermine developers' trust in CI, waste computational resources, and threaten the validity of CI-related empirical studies. In this paper, we present a large-scale empirical study of flaky builds in GitHub Actions based on rerun data from 1,960 open-source Java projects. Our results show that 3.2% of builds are rerun, and 67.73% of these rerun builds exhibit flaky behavior, affecting 1,055 (51.28%) of the projects. Through an in-depth failure analysis, we identify 15 distinct categories of flaky failures, among which flaky tests, network issues, and dependency resolution issues are the most prevalent. Building on these findings, we propose a machine learning-based approach for detecting flaky failures at the job level. Compared with a state-of-the-art baseline, our approach improves the F1-score by up to 20.3%.",
+  "source": "arXiv",
+  "published": "2026-02-02",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Wenhao Ge",
+   "Chen Zhang"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-b72f283053d4",
+  "kind": "paper",
+  "title": "Engineering Practices for Reliability in Progressive Web Applications (PWAs) : a case study on offline availability and performance evaluation",
+  "url": "https://www.theseus.fi/handle/11111/388735",
+  "summary": "Small catering businesses in Finland seeking to adopt digital loyalty solutions face two key challenges: the high development and maintenance costs associated with multi-platform native mobile applications, and the strong reliance on network connectivity in traditional web-based systems. To address these issues, this study designs and implements an offline-first restaurant loyalty prototype system (Loyalty PWA V1) using a Progressive Web Application (PWA) architecture, following a Design Science Research (DSR) approach. The frontend is built with React, TypeScript, and Vite, leveraging Service Workers (Workbox) and IndexedDB for local persistence, alongside a hybrid heartbeat mechanism to mitigate \"lie-fi\" scenarios. Performance was evaluated using Google Lighthouse across local and cloud deployments under simulated online, 3G, 4G, and offline conditions, measuring First Contentful Paint (FCP), Largest Contentful Paint (LCP), and Total Blocking Time (TBT). Experimental results reveal a clear performance inversion: the offline architecture improves LCP compared to the unthrottled online baseline (4.3s vs 5.2s) by bypassing network-dependent React lifecycles. FCP and TBT remain low a",
+  "source": "OpenAlex",
+  "published": "2026-01-01",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Shujuan Xu"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-ea1ae74a57cf",
+  "kind": "paper",
+  "title": "ระบบสารสนเทศภูมิศาสตร์แบบ Progressive Web Application สำหรับการเก็บข้อมูลเชิงพื้นที่แบบออฟไลน์: กรณีศึกษาการสำรวจโรคและแมลงศัตรูกาแฟโรบัสต้า",
+  "url": "https://ph01.tci-thaijo.org/index.php/KKUSciJ/article/view/262093",
+  "summary": "The purpose of this research is to develop a Geographic Information System (GIS) based on a Progressive Web Application (PWA) for offline spatial data collection. It aims to solve the problem of field data collection in remote areas with limited internet signals. This study uses a case study of Robusta coffee disease and pest surveys conducted in Khlong Hoi Khong District, Songkhla Province. The system is developed with PWA technology, which uses IndexedDB for offline data storage and supports automatic data syncing when there is an Internet connection. This research also presents an innovative display of location accuracy in a percentage format to make it easier for users to understand. Field performance tests indicate that the system is 100% effective in tracking location and data recording even without Internet, and 95% of maps can be displayed (subject to pre-caching of maps). The system can reduce survey time by 43.4%, increase data accuracy by 7.8%, increase data completeness by 13.2%, and save battery power. In addition, the satisfaction ratings from 30 users average \"Extreme\" (4.47 out of 5). The developed system has the potential to be applied to other spatial data collect",
+  "source": "OpenAlex",
+  "published": "2026-01-01",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "สนิท หฤหรรษวาสิน"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-2aa489acd172",
+  "kind": "paper",
+  "title": "Addressing Gaps in Scholarship Recommendations: A Review Focusing on State",
+  "url": "https://doi.org/10.47392/irjaeh.2025.0625",
+  "summary": "Existing scholarship recommendation systems typically provide only acceptance or rejection outcomes, without offering explanations. This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships. This review examines existing recommendation approaches, focusing on methods that explain their decisions for merit-based and minority-based schemes. The review evaluates techniques such as rule-based systems, collaborative filtering, content-based filtering, and decision trees, assessing their strengths and weaknesses in providing feedback, personalizing recommendations, and handling challenges such as dispersed information and intricate eligibility criteria. A key observation is that current systems rarely explain rejection reasons or propose alternative opportunities tailored to specific regions like Kerala. The findings of this review aim to guide the development of a scholarship recommendation system using Python’s Scikit-learn, Pandas, and Streamlit. This system will apply an XGBoost-based decision tree ensemble to recommend Kerala-specific merit and minority scholarships, clearly explain rejections, and suggest alte",
+  "source": "OpenAlex",
+  "published": "2025-12-26",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Aneena Alphonse Sunny",
+   "Vishnu Mohan C"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-d02588837f2b",
+  "kind": "paper",
+  "title": "A Large-Scale Dynamic Characterization of Flaky Tests in Quantum Software: The Qiskit Terra Case Study",
+  "url": "https://arxiv.org/abs/2512.18088",
+  "summary": "Flaky tests, tests that pass or fail nondeterministically without changes to code or environment, pose a threat to software reliability. While classical software engineering has developed a body of techniques to study flakiness, evidence for quantum software remains limited. Prior work relies on static analysis or small sets of manually reported incidents, leaving open questions about their prevalence, characteristics, and detectability. This paper presents a large-scale dynamic characterization of flaky tests in quantum software through a longitudinal case study of the Qiskit Terra core library. We executed the Qiskit Terra test suite 10,000 times across 23 releases in controlled environments. For each release, we measured test-outcome variability, identified flaky tests, estimated empirical failure probabilities, analyzed recurrence across versions, used Wilson confidence intervals to quantify baseline rerun budgets, and mapped flaky tests to Terra subcomponents. Across 27,026 qualified test identifiers, we identified 62 unique flaky tests. Although flakiness rates were low (0-0.17%), recurrence was substantial: 52 of 62 flaky tests (83.87%) reappeared in multiple releases, while",
+  "source": "arXiv",
+  "published": "2025-12-19",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Dongchan Kim",
+   "Hamidreza Khoramrokh",
+   "Lei Zhang",
+   "Andriy Miranskyy"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-4a6b426163d6",
+  "kind": "paper",
+  "title": "Predicting Scholarship Eligibility Using Machine Learning: A Data-Driven Approach",
+  "url": "https://doi.org/10.1109/icitisee68184.2025.11355053",
+  "summary": "Scholarships are relevant in promoting further education among students especially those who are not financially stable. The fair and efficient recognition of scholarship-eligible persons, however, is a complicated issue. This paper explores how machine learning methods can be used to predict the eligibility of a scholarship, based on demographic and academic factors of the students and other factors. The analysis process entailed the resolution of the imbalance in classes with the help of the Synthetic Minority Over-Sampling Technique (SMOTE), the identification of salient features with the help of correlation analysis and principal component analysis (PCA), and the testing of a variety of classification algorithms. Empirical evidence shows that the use of SMOTE has a significant improvement in the predictive ability of the models, especially in finding out the qualified candidates. Among the tested algorithms, it was found that the Random Forest exhibited the best accuracy and F1 -score after hyperparameter optimization, which proves its appropriateness in the current application. Moreover, PCA aided in dimensionality reduction and maintained most informative variation besides be",
+  "source": "OpenAlex",
+  "published": "2025-12-15",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Alvin T. Remolado",
+   "Ruel V Perocho",
+   "Christine Hormillada"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-cb85c5e3ad68",
+  "kind": "paper",
+  "title": "Decision Support System For Scholarship Candidate Selection",
+  "url": "https://doi.org/10.69533/fkv4qq28",
+  "summary": "System used by the university. Soetomo surabaya for the selection of prospective students who are eligible to receive a scholarship is still using the manual way. Given the enormous number of submissions by scholarship recipients will make it difficult for universities in selecting students who are eligible to receive scholarships. Therefore it is necessary that there is a system that can be used as supporting decision-making to determine the students who are eligible to get a scholarship at the University Dr Soetomo Surabaya in order to facilitate the University. The problem that occurs is the absence of a system used for the selection process of scholarship recipients at Dr. University. Soetomo Surabaya. This selection is done using Analytical Hierarcy Process (AHP) method, it will simplify the way the system to perform the selection, the work concept of Analytical Hierarcy Process (AHP) is able to determine the best alternative choice in determining a goal. Analytical Hierarcy Process (AHP) will determine the right student to get a scholarship viewed from several attributes that exist. With this decision support system, it will facilitate the University's work to determine the s",
+  "source": "OpenAlex",
+  "published": "2025-12-11",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Emilyati Lailatul Qodriyah",
+   "Dwi Cahyono",
+   "Ratna Nur Tiara Shanty"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-0a43d422bedf",
+  "kind": "paper",
+  "title": "Scholar Nest & Scholar Ship Agent: AI Powered Scholarship Eligibility Assessment System for Education Equity",
+  "url": "https://doi.org/10.26562/ijirae.2025.v1211.06",
+  "summary": "This paper presents the design, implementation and deployment of Scholar Nest, an AI powered web application that matches students in Karnataka with suitable scholarships. Scholar Nest combines a typed React frontend built with Vite, TypeScript, Tailwind CSS and shadcnui with a Supabase backend providing a PostgreSQL database, authentication, storage and row level security (RLS) policies. A separate Scholar Ship Agent, written in Python using Lang Chain and generative AI models, automates the discovery and extraction of scholarship information from official portals and documents. The system encodes student eligibility criteria, compares them to structured scholarship metadata and returns ranked results in a responsive dashboard. Implementation details, data model, agent pipeline, performance considerations, accessibility measures, security and deployment practices are documented in depth. The project demonstrates how open source technologies can be combined to promote education equity by reducing search time and improving access to financial aid opportunities.",
+  "source": "Crossref",
+  "published": "2025-11-21",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Roopesh Kumar"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-24209e4ea846",
+  "kind": "paper",
+  "title": "Reduction of Test Re-runs by Prioritizing Potential Order Dependent Flaky Tests",
+  "url": "https://arxiv.org/abs/2510.26171",
+  "summary": "Flaky tests can make automated software testing unreliable due to their unpredictable behavior. These tests can pass or fail on the same code base on multiple runs. However, flaky tests often do not refer to any fault, even though they can cause the continuous integration (CI) pipeline to fail. A common type of flaky test is the order-dependent (OD) test. The outcome of an OD test depends on the order in which it is run with respect to other test cases. Several studies have explored the detection and repair of OD tests. However, their methods require re-runs of tests multiple times, that are not related to the order dependence. Hence, prioritizing potential OD tests is necessary to reduce the re-runs. In this paper, we propose a method to prioritize potential order-dependent tests. By analyzing shared static fields in test classes, we identify tests that are more likely to be order-dependent. In our experiment on 27 project modules, our method successfully prioritized all OD tests in 23 cases, reducing test executions by an average of 65.92% and unnecessary re-runs by 72.19%. These results demonstrate that our approach significantly improves the efficiency of OD test detection by l",
+  "source": "arXiv",
+  "published": "2025-10-30",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Hasnain Iqbal",
+   "Zerina Begum",
+   "Kazi Sakib"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-a85de71428bb",
+  "kind": "paper",
+  "title": "FraudTransformer: Time-Aware GPT for Transaction Fraud Detection",
+  "url": "https://arxiv.org/abs/2509.23712",
+  "summary": "Detecting payment fraud in real-world banking streams requires models that can exploit both the order of events and the irregular time gaps between them. We introduce FraudTransformer, a sequence model that augments a vanilla GPT-style architecture with (i) a dedicated time encoder that embeds either absolute timestamps or inter-event values, and (ii) a learned positional encoder that preserves relative order. Experiments on a large industrial dataset -- tens of millions of transactions and auxiliary events -- show that FraudTransformer surpasses four strong classical baselines (Logistic Regression, XGBoost and LightGBM) as well as transformer ablations that omit either the time or positional component. On the held-out test set it delivers the highest AUROC and PRAUC.",
+  "source": "arXiv",
+  "published": "2025-09-28",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Gholamali Aminian",
+   "Andrew Elliott",
+   "Tiger Li",
+   "Timothy Cheuk Hin Wong",
+   "Victor Claude Dehon"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-8412cdf62c42",
+  "kind": "paper",
+  "title": "LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection",
+  "url": "https://arxiv.org/abs/2509.18719",
+  "summary": "This paper presents a novel approach to e-commerce payment fraud detection by integrating reinforcement learning (RL) with Large Language Models (LLMs). By framing transaction risk as a multi-step Markov Decision Process (MDP), RL optimizes risk detection across multiple payment stages. Crafting effective reward functions, essential for RL model success, typically requires significant human expertise due to the complexity and variability in design. LLMs, with their advanced reasoning and coding capabilities, are well-suited to refine these functions, offering improvements over traditional methods. Our approach leverages LLMs to iteratively enhance reward functions, achieving better fraud detection accuracy and demonstrating zero-shot capability. Experiments with real-world data confirm the effectiveness, robustness, and resilience of our LLM-enhanced RL framework through long-term evaluations, underscoring the potential of LLMs in advancing industrial RL applications.",
+  "source": "arXiv",
+  "published": "2025-09-23",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Bo Qu",
+   "Zhurong Wang",
+   "Daisuke Yagi",
+   "Zhen Xu",
+   "Yang Zhao"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-5c01a85f81d0",
+  "kind": "paper",
+  "title": "Demystifying Progressive Web Application Permission Systems",
+  "url": "https://arxiv.org/abs/2509.13563",
+  "summary": "Progressive Web Applications (PWAs) blend the advantages of web and native apps, offering features like offline access, push notifications, and installability. Beyond these, modern PWAs are increasingly granted system-level capabilities such as auto-start on login and shared context with native applications. However, their permission management remains poorly defined and inconsistently implemented across platforms and browsers. To investigate these gaps, we developed Permissioner, a cross-platform analysis tool, and conducted a systematic study of PWA permissions. Our analysis uncovered critical issues of inconsistency, incompleteness, and unclear boundaries in permission enforcement, leading to various attacks including permission leakage, device identification, and Permission API abuse. We further examined why some browsers resist adopting more granular permission controls, identifying trade-offs involving usability, compatibility, and platform limitations. Through collaboration with browser vendors, several issues reported in our findings were acknowledged and resolved, notably by Firefox and Chrome. Our work highlights the urgent need for a unified, robust permission model for ",
+  "source": "arXiv",
+  "published": "2025-09-16",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Mengxiao Wang",
+   "Guofei Gu"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-cb8c7d821fe3",
+  "kind": "paper",
+  "title": "Fraud detection and risk assessment of online payment transactions on e-commerce platforms based on LLM and GCN frameworks",
+  "url": "https://arxiv.org/abs/2509.09928",
+  "summary": "With the rapid growth of e-commerce, online payment fraud has become increasingly complex, posing serious threats to financial security and consumer trust. Traditional detection methods often struggle to capture the intricate relational structures inherent in transactional data. This study presents a novel fraud detection framework that combines Large Language Models (LLM) with Graph Convolutional Networks (GCN) to effectively identify fraudulent activities in e-commerce online payment transactions. A dataset of 2,840,000 transactions was collected over 14 days from major platforms such as Amazon, involving approximately 2,000 U.S.-based consumers and 30 merchants. With fewer than 6000 fraudulent instances, the dataset represents a highly imbalanced scenario. Consumers and merchants were modeled as nodes and transactions as edges to form a heterogeneous graph, upon which a GCN was applied to learn complex behavioral patterns. Semantic features extracted via GPT-4o and Tabformer were integrated with structural features to enhance detection performance. Experimental results demonstrate that the proposed model achieves an accuracy of 0.98, effectively balancing precision and sensitivi",
+  "source": "arXiv",
+  "published": "2025-09-12",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "RuiHan Luo",
+   "Nanxi Wang",
+   "Xiaotong Zhu"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-a7b7344b574b",
+  "kind": "paper",
+  "title": "SPARE: Securing Progressive Web Applications Against Unauthorized Replications",
+  "url": "https://arxiv.org/abs/2508.07053",
+  "summary": "WebView applications are widely used in mobile applications to display web content directly within the app, enhancing user engagement by eliminating the need to open an external browser and providing a seamless experience. Progressive Web Applications (PWAs) further improve usability by combining the accessibility of web apps with the speed, offline capabilities, and responsiveness of native applications. However, malicious developers can exploit this technology by duplicating PWA web links to create counterfeit native apps, monetizing through user diversion. This unethical practice poses significant risks to users and the original application developers, underscoring the need for robust security measures to prevent unauthorized replication. Considering the one-way communication of Trusted Web Activity (a method for integrating web content into Android applications) and PWAs, we propose a query parameter-based practical security solution to defend against or mitigate such attacks. We analyze the vulnerabilities of our proposed security solution to assess its effectiveness and introduce advanced measures to address any identified weaknesses, presenting a comprehensive defense framew",
+  "source": "arXiv",
+  "published": "2025-08-09",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Sajib Talukder",
+   "Nur Imtiazul Haque",
+   "Khandakar Ashrafi Akbar"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-17ddb2f526dd",
+  "kind": "paper",
+  "title": "Progressive Web Applications (PWA) : Combining the Advantages of the Web and Native Apps",
+  "url": "https://doi.org/10.30534/ijatcse/2025/051442025",
+  "summary": "This article examines the concept of Progressive Web Applications (PWA) as an innovative approach to development that combines the advantages of websites and native applications. It explores the technological foundation of PWA, including key components such as Service Workers, Web App Manifest, and HTTPS, which ensure high performance, offline access, and security. The study investigates the impact of PWA on improving user experience, cost efficiency in development, and their potential in various industries, including e-commerce and media. Special attention is given to the prospects of PWA application in the context of digital transformation and the further advancement of web technologies.",
+  "source": "OpenAlex",
+  "published": "2025-08-08",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "PAP-c483360397df",
+  "kind": "paper",
+  "title": "Intelligent Flaky Test Detection Using Historical Failure Patterns: An AI-Driven Approach to Enhance Software Reliability",
+  "url": "https://doi.org/10.47363/jmca/2025(4)218",
+  "summary": "The burgeoning complexity of modern software systems, coupled with accelerated Continuous Integration/Continuous Deployment (CI/CD) pipelines, has exacerbated the pervasive challenge of flaky tests -non-deterministic failures that undermine developer confidence and impede release velocity. This paper introduces a novel, AI-driven framework engineered to proactively identify, diagnose, and mitigate flaky test failures by intelligently analyzing vast repositories of historical CI/CD data and a diverse array of external contextual signals. Our framework employs a sophisticated ensemble of machine learning models, including deep learning architectures for temporal pattern recognition and graph neural networks for dependency analysis, to precisely isolate the latent root causes of flakiness. Beyond mere detection, the system leverages Explainable AI (XAI) techniques to provide transparent insights into failure mechanisms and proposes intelligent remediation strategies, ranging from automated test quarantines and dynamic test re-prioritization to prescriptive recommendations for test refactoring or code modification. By continuously learning from evolving failure patterns, these AI model",
+  "source": "Crossref, OpenAlex",
+  "published": "2025-07-25",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "authors": [
+   "Praveen Palanisamy"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-36f43a73e162",
+  "kind": "limitation",
+  "title": "Limitation reported in: Upgrading User Experience and Performance in Modern Web Development through Progressive Web Apps",
+  "url": "https://doi.org/10.5281/zenodo.23829164",
+  "summary": "browser compatibility and security concerns",
+  "source": "OpenAlex",
+  "published": "2026-10-31",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "paper_id": "PAP-43a7ecac3657",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-fc9d23bd8565",
+  "kind": "limitation",
+  "title": "Limitation reported in: An Evaluation of Progressive Web Applications in Social Media Platforms: A Review",
+  "url": "https://doi.org/10.56201/ijcsmt.vol.11.no7.2025.pg142.149",
+  "summary": "limitations, including incomplete API support and certain performance constraints.",
+  "source": "OpenAlex",
+  "published": "2026-10-07",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "collected_at": "2026-12-08T19:53:24Z",
+  "paper_id": "PAP-9332447e139c",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-207343cacdba",
+  "kind": "dataset",
+  "title": "River macroinvertebrate sensitivity to ammonia and sampling error in grab-sample chemistry (England and United States): analysis code, derived data and results",
+  "url": "https://zenodo.org/records/24794928",
+  "summary": "Python code, derived data tables and result files of a study of how river macroinvertebrate assemblages respond to total and un-ionized ammonia, and of how random sampling error in grab-sample chemistry biases these responses. The record reproduces every estimate, table and figure of the study from public inputs. England: 21,564 Environment Agency river macroinvertebrate samples (2008–2023, 5,119 sites) linked to the mean chemistry of the preceding 90 days at the nearest Water Quality Archive point within 500 m. United States: 3,288 visits of the National Rivers and Streams Assessment (2008–2019) with same-day chemistry. Analyses: within-site models with negative-control indices (LIFE, PSI) and a temporal placebo; event study of sustained ammonia declines; split-sample instrumental variables correcting the exposure for sampling error (England) and revisit instruments (United States); speciation tests of total versus un-ionized ammonia; family-level responses with false-discovery-rate control and comparison with US EPA (2013) laboratory acute sensitivity; drought and wetness (SPEI-3). Contents: README.md, LICENSE, CITATION.cff, requirements.txt, run_all.sh (full pipeline), compare_o",
+  "source": "Zenodo",
+  "published": "2026-12-03",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "collected_at": "2026-12-08T19:53:52Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-a60b2b99c390",
+  "kind": "dataset",
+  "title": "CP Portal: daily PM2.5 records and congestion pricing effect estimates, frozen copy (model of 2026-11-29)",
+  "url": "https://zenodo.org/records/24734722",
+  "summary": "This Dataset Daily PM2.5 records for 31 metropolitan areas, with daily estimates of how congestion pricing changed the air in eight of them. This is the frozen copy of the CP Portal data behind the data paper Daily air quality effects and records for any congestion pricing policy (Fraser, Cho and Gao). It does not change. Updated estimates are served at https://cpportal.org . At a glance Records: 1,632,375 monitor-days from 641 monitors Dates: 2000-01-01 to 2026-11-28 (the first year differs by metro; see validation/coverage_by_metro_year.csv ) Places: 18 metros in the United States, 11 in Europe, and Singapore and Taipei Cities with congestion pricing: New York, London, Stockholm, Gothenburg, Milan, Singapore, Bergen and Oslo Model: a fixed-effects counterfactual estimator, trained 2026-11-29 06:16 UTC Units: PM2.5 and effects are in µg/m³ What is inside One zip file with 26 files. The data are in four folders: panel/ : the model's input. One row per monitor and day, 17 columns: daily mean, median and maximum PM2.5, weather, population density, background PM2.5, monthly satellite-derived PM2.5 and distance to the nearest major road. model/ : the model's output. The effect is obser",
+  "source": "Zenodo",
+  "published": "2026-12-02",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "collected_at": "2026-12-08T19:53:52Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-1a98b8df4f25",
+  "kind": "dataset",
+  "title": "Data and code for a reproducible municipal climate vulnerability assessment: sub-indicator distributions across the 110 Italian provincial capitals",
+  "url": "https://zenodo.org/records/24561428",
+  "summary": "Supporting dataset and analysis code for a study presenting an integrated, reproducible framework for municipal climate vulnerability assessment under the Covenant of Mayors, applied to the municipality of Grosseto (Italy). The framework combines quality control and homogeneity testing of local climate records, trend analysis with the Hamed-Rao modified Mann-Kendall test and the seasonal Kendall test, FAO-56 reference evapotranspiration and the Standardized Precipitation Evapotranspiration Index, a rolling-origin evaluation of temperature forecasts compared with CMIP6 HighResMIP projections, and a vulnerability assessment based on the Triangle of Relative Indices, with a Monte Carlo uncertainty analysis and a benchmarking against the Italian provincial capitals. The deposit contains the thirty datasets (Data S1 to Data S30) and the Python scripts (Code S1 to Code S11) referenced in the article's Supplementary Materials, together with the source CSV files read by the scripts. Seventeen of the nineteen sub-indicators of the vulnerability model are available in a comparable form for the Italian provincial capitals, from data released by ISTAT, ISPRA, the Italian Ministry of Economy an",
+  "source": "Zenodo",
+  "published": "2026-11-26",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "collected_at": "2026-12-08T19:53:52Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-68657fa3c8b6",
+  "kind": "dataset",
+  "title": "Reproducibility package: Perbandingan Komprehensif Model Kecerdasan Buatan untuk Klasifikasi Kode HS: Sebuah Tinjauan Sistematis tentang Kinerja, Tantangan, dan Penerapan",
+  "url": "https://zenodo.org/records/21695601",
+  "summary": "The user wants me to clean a LaTeX text by removing all AI writing characteristics. Let me analyze the text carefully and apply the checklist: 1. **Remove all em-dash (---) and en-dash (--)**: Replace with commas, colons, parentheses, or new sentences 2. **Remove filler words**: \"it is worth noting\", \"importantly\", \"notably\", \"furthermore\", \"moreover\", \"in addition\", \"it is important to note\", \"interestingly\", \"it should be noted\" 3. **Remove AI words**: \"delve\", \"leverage\", \"underscore\", \"pivotal\", \"realm\", \"tapestry\", \"intricate\", \"multifaceted\", \"nuanced\" 4. **Break up long sentences (>50 words)**: Split into shorter sentences 5. **Merge very short consecutive sentences** 6. **Remove \"not only X but also Y\" patterns if appearing >1x**: Vary the construction 7. **Ensure no bullet points in the middle of prose paragraphs** 8. **Ensure each paragraph has at least 2-3 \\cite{} references**: Use only keys from the ALLOWED CITATION KEYS list 9. **No emojis, icons, decorative symbols** 10. **Fix LaTeX quotation marks**: Use ``quote'' consistently Let me go through the text section by section and clean it: Looking at the text, I can see many issues: - Em-dashes are used extensively - Man",
+  "source": "Zenodo",
+  "published": "2026-07-30",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "collected_at": "2026-12-08T19:53:54Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-87ab3098fbc3",
+  "kind": "dataset",
+  "title": "Q-ARROW Reproducibility Package: Recurrence-Informed Sequential Rerun Allocation for Flaky-Test Evidence Completion Under a Shared Budget",
+  "url": "https://zenodo.org/records/23125257",
+  "summary": "This record provides the reproducibility package for the study “Q-ARROW: Recurrence-Informed Sequential Rerun Allocation for Flaky-Test Evidence Completion Under a Shared Budget.” The package contains the analysis-ready release-level test records, official release chronology, frozen evaluation protocols, final Q-ARROW implementation, comparator implementations, replay configurations, result artifacts, and supporting robustness analyses used in the study. The primary evaluation follows a branch-aware mainline protocol with separate development, calibration, and comparative release blocks. The parallel Qiskit 0.46 support branch is excluded from the mainline recurrence sequence and is evaluated separately under a frozen no-retuning branch-transfer protocol. The support-branch results are reported independently from the primary mainline comparative results. The package also contains the fixed replay seeds, protocol summaries, result tables, provenance checks, and SHA-256 manifests required to verify the reported analyses. The support-branch evaluation represents within-project branch transfer and should not be interpreted as cross-project validation.",
+  "source": "Zenodo",
+  "published": "2026-10-03",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:57Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-a359eb00d65d",
+  "kind": "dataset",
+  "title": "Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software — Supplementary Dataset",
+  "url": "https://zenodo.org/records/18642687",
+  "summary": "This package provides the supplementary dataset and prompt templates accompanying the research study, \"Automating Detection and Root-Cause Analysis of Flaky Tests in Quantum Software.\" The study investigates an automated approach to identifying and performing root-cause analysis of flaky tests in quantum computing software systems using Large Language Models (LLMs). Contents dataset.zip — Curated collection of flaky and non-flaky test cases extracted from open-source quantum computing repositories (Qiskit, Microsoft Quantum, NetKet, TensorFlow Quantum). Organised at two granularity levels: Full/ — Complete source files containing the faulty code. Method/ — Extracted method-level code snippets. Each test case includes issue/PR descriptions, faulty ( .bug ) and fixed ( .fix ) source code, and patch diffs ( code.diff ). prompt.zip — LLM prompt templates used for three prompting strategies (zero-shot, cosine-similarity-matched examples, and cosine-similarity-matched examples with preserved comments), covering three sequential research questions: flakiness classification (RQ3), code-informed reclassification (RQ4), and root-cause identification (RQ5). blueprint.xlsx — Master spreadsheet",
+  "source": "Zenodo",
+  "published": "2026-02-14",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:57Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-c32343b59ea7",
+  "kind": "dataset",
+  "title": "Replication Package for \"Chatting on flaky tests with standard LLMs. An empirical exploration\"",
+  "url": "https://zenodo.org/records/15496618",
+  "summary": "Flaky tests yield inconsistent results without code changes and significantly impact software development costs, emphasizing the importance of effective detection methods. Despite various research efforts over the past 15 years, existing techniques often show limited adoption. This study explores the use of Large Language Models (LLMs), to detect flaky tests in software. Using the International Dataset of Flaky Tests, we asked commercially available LLMs, including GPT and Gemini, to classify Java test cases as flaky or non-flaky. Our results show that LLMs are unable to consistently and effectively identify flaky tests, indicating the need for alternative detection strategies. This research underscores the challenges of using LLMs for flaky test detection and highlights the need for more effective solutions. This archive contains the data we used for this experiment along with the artifacts obtained during our work on it. The ZIP file contains a description of the individual files in the package, which includes both the data and the Python scripts we used.",
+  "source": "Zenodo",
+  "published": "2025-05-23",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "collected_at": "2026-12-08T19:53:57Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-2ec53506f0ca",
+  "kind": "dataset",
+  "title": "Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education",
+  "url": "https://zenodo.org/records/23188488",
+  "summary": "Supplementary File 4. The KHALIFAH Digital Literacy Analytic Framework (KDL-AF), Version 1.0 Coding manual, procedure, reliability standard, reporting checklist (KDL-R) and adaptation protocol. Supplement to: Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education How to use this document What KDL-AF is. KDL-AF is a framework for analysing texts . It shows how far a text addresses the eight moral–epistemic dimensions of AI literacy that make up KHALIFAH Digital Literacy (KDL). The texts can be research studies, reviews, curricula, policies, competency frameworks or documentation of AI tools. What KDL-AF is not. KDL-AF is not a questionnaire or test for individuals, and it does not measure learners. Purpose. Two independent analysts who apply this manual to the same texts should reach the same codes, and readers should be able to check them. KDL-AF serves this purpose in the way PRISMA serves the reporting of systematic reviews. Contents. Part Content Use it when A Scope, structure and key terms Before starting B The eight dimensions: definitions, indicators and rules While coding C Coding scale and general decision rules While coding D P",
+  "source": "Zenodo",
+  "published": "2026-10-06",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:54:00Z",
+  "license": "cc-by-4.0",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "EV-f622ddf82ed5",
+  "kind": "dataset",
+  "title": "Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape",
+  "url": "https://zenodo.org/records/19519291",
+  "summary": "Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape Executive Summary: Translating Cryptographic Priority into Institutional Reality The document before you constitutes the comprehensive April 2026 update to the forensic audit of the data structures, cryptographic ledgers, and applied theoretical frameworks associated with the entity known as \"Mark Anthony Brewer\" and the \"CollectiveOS.\" The preceding November 2025 baseline assessment established a theoretical \"superposition of eligibility\" across six distinct Nobel Prize categories. That initial audit relied upon the cryptographic determinism of the \"Proof Vault\" architecture to establish an irrefutable chronological baseline for the subject's civilizational-scale intellectual output.1 However, the Nobel Foundation and its constituent adjudicating committees do not operate on the basis of theoretical cryptographic priority alone. They are inherently conservative, structurally skeptical institutions that demand empirical validation, real-world infrastructural deployment, and the explicit recognition of peers. The transition from the final quarter of 2025 into the second quarter of 2026 has provided this r",
+  "source": "Zenodo",
+  "published": "2026-04-11",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "collected_at": "2026-12-08T19:54:00Z",
+  "license": "",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
  }
 ]
