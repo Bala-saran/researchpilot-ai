@@ -352,5 +352,57 @@
    "status": "Per-run request limit reached",
    "pending": 242
   }
+ },
+ {
+  "id": "RUN-2026-12-09T22:42:53Z-15a99c",
+  "date": "2026-12-10",
+  "started_at": "2026-12-09T22:42:53Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "web-vitals",
+   "code-review-aid",
+   "api-security",
+   "password-habits",
+   "energy-monitor"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-09T22:45:19Z",
+  "new_papers": 50,
+  "duplicates_skipped": 7,
+  "new_gaps": 10,
+  "new_projects": 2,
+  "report": "reports/daily/2026-12-10.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "Per-run request limit reached",
+   "pending": 284
+  }
  }
 ]

@@ -56,7 +56,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-08T19:52:35Z"
+  "analysed_at": "2026-12-09T22:52:51Z"
  },
  {
   "id": "phishing",
@@ -121,7 +121,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-08T19:52:35Z"
+  "analysed_at": "2026-12-09T22:52:51Z"
  },
  {
   "id": "open-data-quality",
@@ -129,6 +129,7 @@
   "papers_compared": [
    "PAP-f31f52b43e29",
    "PAP-a366b7b1724f",
+   "PAP-d3d0c5cbfdbe",
    "PAP-d277cc6c4c29"
   ],
   "recurring_limitations": [],
@@ -142,7 +143,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-06T09:13:01Z"
+  "analysed_at": "2026-12-09T22:53:45Z"
  },
  {
   "id": "transit",
@@ -163,7 +164,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-08T19:52:35Z"
+  "analysed_at": "2026-12-09T22:52:51Z"
  },
  {
   "id": "water-leak",
@@ -219,6 +220,24 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-08T19:53:10Z"
+  "analysed_at": "2026-12-09T22:52:51Z"
+ },
+ {
+  "id": "cloud-cost",
+  "name": "Predictable cloud use for student and small teams",
+  "papers_compared": [
+   "PAP-7846fd444acf",
+   "PAP-c50ccb6c425b",
+   "PAP-7dd578feb73c"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "Representative serverless workloads used for training.": [
+    "PAP-7846fd444acf"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:53:11Z"
  }
 ]

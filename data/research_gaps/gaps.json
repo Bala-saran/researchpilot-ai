@@ -1,5 +1,1164 @@
 [
  {
+  "id": "GAP-6411dc048e8e",
+  "topic_id": "web-vitals",
+  "aspect_id": "explain",
+  "domain": "Interdisciplinary",
+  "title": "Front-end performance regressions: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-fd9fb551a769",
+    "title": "Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization",
+    "statement": "We propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker probing a fixed defense."
+   },
+   {
+    "paper_id": "PAP-3de3781a3dae",
+    "title": "Web Application Performance: Complete Guide to Speed, Optimization, and Scalability",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-de2983a66057",
+    "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-ef8f5d53b8dc",
+    "title": "Web Performance Optimization: Strategies and Technologies to Improve User Experience",
+    "statement": "This study examines the importance of web performance optimization and explores a variety of techniques designed to improve the speed, responsiveness, and efficiency of modern web applications."
+   },
+   {
+    "paper_id": "PAP-80921137a464",
+    "title": "Assessment of Display Performance and Comparative Evaluation of Web Map Libraries for Extensive 3D Geospatial Data",
+    "statement": "This study conducted a comprehensive performance evaluation of two major WebGL-based web mapping libraries, CesiumJS and MapLibre GL JS, using large-scale 3D point-cloud data from the VIRTUAL SHIZUOKA and PLATEAU building models."
+   },
+   {
+    "paper_id": "PAP-d2524b5421f2",
+    "title": "Experimental Analysis of Server-Side Caching for Web Performance",
+    "statement": "This paper fills this research gap by experimentally comparing the performance of two server-side web application configurations: one without caching and another with in-memory caching and a fixed time-tolive."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'web performance optimization explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "web performance optimization explainable",
+   "openalex_matches": 855,
+   "repositories": {
+    "count": 11,
+    "query": "web performance optimization explainable",
+    "examples": [
+     {
+      "name": "aston89/Firefox-Waterfox-Mercury-Webrender-optimization-guide",
+      "url": "https://github.com/aston89/Firefox-Waterfox-Mercury-Webrender-optimization-guide",
+      "stars": 0
+     },
+     {
+      "name": "Dineshtvn/ML-Based-LCP-Prediction-and-Optimization-Using-Lighthouse-Metrics",
+      "url": "https://github.com/Dineshtvn/ML-Based-LCP-Prediction-and-Optimization-Using-Lighthouse-Metrics",
+      "stars": 0
+     },
+     {
+      "name": "salmaelakhal/js-docs-interactive",
+      "url": "https://github.com/salmaelakhal/js-docs-interactive",
+      "stars": 0
+     },
+     {
+      "name": "javvadimanikanta-source/sql_query_analyzer",
+      "url": "https://github.com/javvadimanikanta-source/sql_query_analyzer",
+      "stars": 1
+     },
+     {
+      "name": "vishal723694/wildrank-website",
+      "url": "https://github.com/vishal723694/wildrank-website",
+      "stars": 1
+     }
+    ]
+   },
+   "datasets": {
+    "count": 38,
+    "query": "web AND performance AND optimization",
+    "examples": [
+     {
+      "name": "AI-DRIVEN APPROACHES TO REDUCING WEB PAGE LOAD TIME",
+      "url": "https://zenodo.org/records/24142715"
+     },
+     {
+      "name": "Museum Webpages Performance Dataset | Ver 1",
+      "url": "https://zenodo.org/records/14230390"
+     },
+     {
+      "name": "Digital Maturity in Archival Institutions: A Web Performance and Traffic Analytics Dataset (2025)",
+      "url": "https://zenodo.org/records/18595323"
+     },
+     {
+      "name": "PARAMETRIC DESIGN AND THERMAL-ENERGY OPTIMIZATION OF PREFABRICATED WALL PANELS FROM LOCAL RAW MATERIALS FOR THE HOT-DRY CLIMATE OF UZBEKISTAN",
+      "url": "https://zenodo.org/records/23199006"
+     },
+     {
+      "name": "A Novel Algorithm for Estimating Web Page Ranking in Search Engine Results Pages",
+      "url": "https://zenodo.org/records/8358448"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:17Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-fd9fb551a769",
+   "PAP-3de3781a3dae",
+   "PAP-de2983a66057",
+   "PAP-ef8f5d53b8dc",
+   "PAP-80921137a464",
+   "PAP-d2524b5421f2"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-4836d1588df9",
+  "topic_id": "web-vitals",
+  "aspect_id": "field",
+  "domain": "Interdisciplinary",
+  "title": "Front-end performance regressions: limited attention to real-world field evaluation",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-fd9fb551a769",
+    "title": "Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization",
+    "statement": "We propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker probing a fixed defense."
+   },
+   {
+    "paper_id": "PAP-3de3781a3dae",
+    "title": "Web Application Performance: Complete Guide to Speed, Optimization, and Scalability",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-de2983a66057",
+    "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-ef8f5d53b8dc",
+    "title": "Web Performance Optimization: Strategies and Technologies to Improve User Experience",
+    "statement": "This study examines the importance of web performance optimization and explores a variety of techniques designed to improve the speed, responsiveness, and efficiency of modern web applications."
+   },
+   {
+    "paper_id": "PAP-80921137a464",
+    "title": "Assessment of Display Performance and Comparative Evaluation of Web Map Libraries for Extensive 3D Geospatial Data",
+    "statement": "This study conducted a comprehensive performance evaluation of two major WebGL-based web mapping libraries, CesiumJS and MapLibre GL JS, using large-scale 3D point-cloud data from the VIRTUAL SHIZUOKA and PLATEAU building models."
+   },
+   {
+    "paper_id": "PAP-d2524b5421f2",
+    "title": "Experimental Analysis of Server-Side Caching for Web Performance",
+    "statement": "This paper fills this research gap by experimentally comparing the performance of two server-side web application configurations: one without caching and another with in-memory caching and a fixed time-tolive."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'web performance optimization field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "web performance optimization field study",
+   "openalex_matches": 1353,
+   "repositories": {
+    "count": 0,
+    "query": "web performance optimization field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 38,
+    "query": "web AND performance AND optimization",
+    "examples": [
+     {
+      "name": "AI-DRIVEN APPROACHES TO REDUCING WEB PAGE LOAD TIME",
+      "url": "https://zenodo.org/records/24142715"
+     },
+     {
+      "name": "Museum Webpages Performance Dataset | Ver 1",
+      "url": "https://zenodo.org/records/14230390"
+     },
+     {
+      "name": "Digital Maturity in Archival Institutions: A Web Performance and Traffic Analytics Dataset (2025)",
+      "url": "https://zenodo.org/records/18595323"
+     },
+     {
+      "name": "PARAMETRIC DESIGN AND THERMAL-ENERGY OPTIMIZATION OF PREFABRICATED WALL PANELS FROM LOCAL RAW MATERIALS FOR THE HOT-DRY CLIMATE OF UZBEKISTAN",
+      "url": "https://zenodo.org/records/23199006"
+     },
+     {
+      "name": "A Novel Algorithm for Estimating Web Page Ranking in Search Engine Results Pages",
+      "url": "https://zenodo.org/records/8358448"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:24Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-fd9fb551a769",
+   "PAP-3de3781a3dae",
+   "PAP-de2983a66057",
+   "PAP-ef8f5d53b8dc",
+   "PAP-80921137a464",
+   "PAP-d2524b5421f2"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-91896ca7f3f0",
+  "topic_id": "code-review-aid",
+  "aspect_id": "privacy",
+  "domain": "Interdisciplinary",
+  "title": "Review support for beginner code: limited attention to privacy protection",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Partly supported by statements in abstracts",
+  "existing_research": [
+   {
+    "paper_id": "PAP-87b035666f14",
+    "title": "CodeArena: A Smart Online Coding Judge for Automated Programming Assessment",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-e2fff80b6d2b",
+    "title": "Automated Feedback Generation for Evaluating and Enhancing Student Learning Behavior",
+    "statement": "This paper presents a four-stage closed-loop pipeline that grounds deep reinforcement learning (DRL)-driven feedback rewriting in actual student learning outcomes."
+   },
+   {
+    "paper_id": "PAP-b0c2235a5e66",
+    "title": "Fine-Tuning Models for Automated Code Review Feedback",
+    "statement": "To address this problem, we investigate whether parameter-efficient fine-tuning (PEFT) and prompt engineering, both of which distil knowledge from a dataset derived from a large, more capable model, can be used to adapt and enhance the quality of feedback generated by the open LLM Code Llama."
+   },
+   {
+    "paper_id": "PAP-71773c7a10c3",
+    "title": "Design and Implementation of a Rule-Based Expert System for Automated Code Review",
+    "statement": "This work was conducted at Arab International University (AIU), Syria."
+   },
+   {
+    "paper_id": "PAP-64efc51fa7fc",
+    "title": "Chatbot-Based Assessment of Code Understanding in Automated Programming Assessment Systems",
+    "statement": "This paper makes two contributions."
+   },
+   {
+    "paper_id": "PAP-871eb65bae94",
+    "title": "Automated Code Style Checker for Student Projects",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-64efc51fa7fc",
+    "quote": "Across the literature, conversational agents appear promising for scalable feedback and deeper probing of code understanding, but important limitations remain around hallucinations, over-reliance, privacy, integrity, and deployment constraints."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "1 of 10 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'automated code review privacy'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 1,
+   "search_phrase": "automated code review privacy",
+   "openalex_matches": 507,
+   "repositories": {
+    "count": 14,
+    "query": "automated code review privacy",
+    "examples": [
+     {
+      "name": "kg6-oss/kg6-codex",
+      "url": "https://github.com/kg6-oss/kg6-codex",
+      "stars": 7
+     },
+     {
+      "name": "PavelShaura/review_ducktective",
+      "url": "https://github.com/PavelShaura/review_ducktective",
+      "stars": 20
+     },
+     {
+      "name": "jaygaha/local-ai-pr-reviewer",
+      "url": "https://github.com/jaygaha/local-ai-pr-reviewer",
+      "stars": 3
+     },
+     {
+      "name": "fuleinist/code-review-agent",
+      "url": "https://github.com/fuleinist/code-review-agent",
+      "stars": 0
+     },
+     {
+      "name": "SylviaZam/Automated-Review-Analysis-Pipeline",
+      "url": "https://github.com/SylviaZam/Automated-Review-Analysis-Pipeline",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 251,
+    "query": "automated AND code AND review",
+    "examples": [
+     {
+      "name": "How Developers Review Tests in GitHub?",
+      "url": "https://zenodo.org/records/6792932"
+     },
+     {
+      "name": "Raw student programming-exam submissions and instructor grades (Kotlin and Dart) — restricted-access dataset",
+      "url": "https://zenodo.org/records/21601221"
+     },
+     {
+      "name": "spanichella/RP_EMSE_MCR_2019 v.1.0.1 Second release of of the replication Package for the paper \"An Empirical Investigation of Relevant Changes and Automation Needs in Modern Code Review\".",
+      "url": "https://zenodo.org/records/3679402"
+     },
+     {
+      "name": "Improving Automated Code Reviews: Learning From Experience",
+      "url": "https://zenodo.org/records/10572047"
+     },
+     {
+      "name": "Artifact and Data of Mining Tactics for Automated Theorem Proving (Major Revision)",
+      "url": "https://zenodo.org/records/21407479"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:31Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-87b035666f14",
+   "PAP-e2fff80b6d2b",
+   "PAP-b0c2235a5e66",
+   "PAP-71773c7a10c3",
+   "PAP-64efc51fa7fc",
+   "PAP-871eb65bae94"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-5e2dbe897790",
+  "topic_id": "code-review-aid",
+  "aspect_id": "explain",
+  "domain": "Interdisciplinary",
+  "title": "Review support for beginner code: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-87b035666f14",
+    "title": "CodeArena: A Smart Online Coding Judge for Automated Programming Assessment",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-e2fff80b6d2b",
+    "title": "Automated Feedback Generation for Evaluating and Enhancing Student Learning Behavior",
+    "statement": "This paper presents a four-stage closed-loop pipeline that grounds deep reinforcement learning (DRL)-driven feedback rewriting in actual student learning outcomes."
+   },
+   {
+    "paper_id": "PAP-b0c2235a5e66",
+    "title": "Fine-Tuning Models for Automated Code Review Feedback",
+    "statement": "To address this problem, we investigate whether parameter-efficient fine-tuning (PEFT) and prompt engineering, both of which distil knowledge from a dataset derived from a large, more capable model, can be used to adapt and enhance the quality of feedback generated by the open LLM Code Llama."
+   },
+   {
+    "paper_id": "PAP-71773c7a10c3",
+    "title": "Design and Implementation of a Rule-Based Expert System for Automated Code Review",
+    "statement": "This work was conducted at Arab International University (AIU), Syria."
+   },
+   {
+    "paper_id": "PAP-64efc51fa7fc",
+    "title": "Chatbot-Based Assessment of Code Understanding in Automated Programming Assessment Systems",
+    "statement": "This paper makes two contributions."
+   },
+   {
+    "paper_id": "PAP-871eb65bae94",
+    "title": "Automated Code Style Checker for Student Projects",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-87b035666f14",
+    "quote": "The paper presents the system requirements, architecture, implementation workflow, functional testing approach, limitations, and possible extensions."
+   },
+   {
+    "paper_id": "PAP-64efc51fa7fc",
+    "quote": "Across the literature, conversational agents appear promising for scalable feedback and deeper probing of code understanding, but important limitations remain around hallucinations, over-reliance, privacy, integrity, and deployment constraints."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'automated code review explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "automated code review explainable",
+   "openalex_matches": 810,
+   "repositories": {
+    "count": 13,
+    "query": "automated code review explainable",
+    "examples": [
+     {
+      "name": "jhansisrilatha36-dev/Intelligent-Code-Reviewer-AI",
+      "url": "https://github.com/jhansisrilatha36-dev/Intelligent-Code-Reviewer-AI",
+      "stars": 0
+     },
+     {
+      "name": "imankit24/Development-of-AI-Driven-Code-Reviewer",
+      "url": "https://github.com/imankit24/Development-of-AI-Driven-Code-Reviewer",
+      "stars": 1
+     },
+     {
+      "name": "Barun-Work04/code-review-agent-langgraph",
+      "url": "https://github.com/Barun-Work04/code-review-agent-langgraph",
+      "stars": 0
+     },
+     {
+      "name": "rishank-kesarwani/ai-pr-review-platform",
+      "url": "https://github.com/rishank-kesarwani/ai-pr-review-platform",
+      "stars": 0
+     },
+     {
+      "name": "mohsince-04/git-diff-analyzer",
+      "url": "https://github.com/mohsince-04/git-diff-analyzer",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 251,
+    "query": "automated AND code AND review",
+    "examples": [
+     {
+      "name": "How Developers Review Tests in GitHub?",
+      "url": "https://zenodo.org/records/6792932"
+     },
+     {
+      "name": "Raw student programming-exam submissions and instructor grades (Kotlin and Dart) — restricted-access dataset",
+      "url": "https://zenodo.org/records/21601221"
+     },
+     {
+      "name": "spanichella/RP_EMSE_MCR_2019 v.1.0.1 Second release of of the replication Package for the paper \"An Empirical Investigation of Relevant Changes and Automation Needs in Modern Code Review\".",
+      "url": "https://zenodo.org/records/3679402"
+     },
+     {
+      "name": "Improving Automated Code Reviews: Learning From Experience",
+      "url": "https://zenodo.org/records/10572047"
+     },
+     {
+      "name": "Artifact and Data of Mining Tactics for Automated Theorem Proving (Major Revision)",
+      "url": "https://zenodo.org/records/21407479"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:38Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-87b035666f14",
+   "PAP-e2fff80b6d2b",
+   "PAP-b0c2235a5e66",
+   "PAP-71773c7a10c3",
+   "PAP-64efc51fa7fc",
+   "PAP-871eb65bae94"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-549fcbbc1a49",
+  "topic_id": "api-security",
+  "aspect_id": "explain",
+  "domain": "Cybersecurity",
+  "title": "Authorisation mistakes in web APIs: limited attention to explanations and uncertainty shown to users",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-23af50fae0cf",
+    "title": "Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection in Web Applications",
+    "statement": "In this paper, we present Ichnia, a novel black-box approach for detecting BAC vulnerabilities in Web applications."
+   },
+   {
+    "paper_id": "PAP-779fb980530a",
+    "title": "Web API Security: Analysis, Exploitation, and Mitigation Strategies",
+    "statement": "This paper examines web API weaknesses through the lens of the OWASP API Security Top 10 (2023)."
+   },
+   {
+    "paper_id": "PAP-15f1b0563949",
+    "title": "Suspected Until Inspected: Neuro-Symbolic Detection of Broken Access Control in Server-Side Web Applications",
+    "statement": "In this paper, we design and implement FLINT, a neuro-symbolic framework that detects BAC in server-side web applications without language- or framework-specific rules."
+   },
+   {
+    "paper_id": "PAP-d2a89e10a0c0",
+    "title": "BACGUARD: Fact-Grounded Runtime Mitigation of Broken Access Control",
+    "statement": "This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications."
+   },
+   {
+    "paper_id": "PAP-9b6c1beb81d2",
+    "title": "Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-8fe6015eb5f3",
+    "title": "ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications",
+    "statement": "We present ABSENTIA, a security scaffolding that turns general LLM agents into systematic vulnerability detectors for the backend of web applications, run as an audit by the developers and security engineers who maintain the code."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-779fb980530a",
+    "quote": "For the one test vector where a matched benignowner baseline was also run (object-level authorization, N=100), the hardened build never rejected a legitimate request (0% false positives); we did not instrument an equivalent benign-request baseline for the other six classes in this round, and we are explicit about that scope throughout the paper."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'broken access control explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "broken access control explainable",
+   "openalex_matches": 340,
+   "repositories": {
+    "count": 1,
+    "query": "broken access control explainable",
+    "examples": [
+     {
+      "name": "Udith-K/Completed-Specified-Vulnerability-Exploitation-Via-Portswigger-Acedamy",
+      "url": "https://github.com/Udith-K/Completed-Specified-Vulnerability-Exploitation-Via-Portswigger-Acedamy",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 21,
+    "query": "broken AND access AND control",
+    "examples": [
+     {
+      "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
+      "url": "https://zenodo.org/records/24850825"
+     },
+     {
+      "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
+      "url": "https://zenodo.org/records/21627535"
+     },
+     {
+      "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
+      "url": "https://zenodo.org/records/24331042"
+     },
+     {
+      "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
+      "url": "https://zenodo.org/records/23058750"
+     },
+     {
+      "name": "CaughtOffside Football News Corpus",
+      "url": "https://zenodo.org/records/23400299"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:44Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-23af50fae0cf",
+   "PAP-779fb980530a",
+   "PAP-15f1b0563949",
+   "PAP-d2a89e10a0c0",
+   "PAP-9b6c1beb81d2",
+   "PAP-8fe6015eb5f3"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-b9d32d09a653",
+  "topic_id": "api-security",
+  "aspect_id": "indic",
+  "domain": "Cybersecurity",
+  "title": "Authorisation mistakes in web APIs: limited attention to Indian languages and Indian context",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-23af50fae0cf",
+    "title": "Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection in Web Applications",
+    "statement": "In this paper, we present Ichnia, a novel black-box approach for detecting BAC vulnerabilities in Web applications."
+   },
+   {
+    "paper_id": "PAP-779fb980530a",
+    "title": "Web API Security: Analysis, Exploitation, and Mitigation Strategies",
+    "statement": "This paper examines web API weaknesses through the lens of the OWASP API Security Top 10 (2023)."
+   },
+   {
+    "paper_id": "PAP-15f1b0563949",
+    "title": "Suspected Until Inspected: Neuro-Symbolic Detection of Broken Access Control in Server-Side Web Applications",
+    "statement": "In this paper, we design and implement FLINT, a neuro-symbolic framework that detects BAC in server-side web applications without language- or framework-specific rules."
+   },
+   {
+    "paper_id": "PAP-d2a89e10a0c0",
+    "title": "BACGUARD: Fact-Grounded Runtime Mitigation of Broken Access Control",
+    "statement": "This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications."
+   },
+   {
+    "paper_id": "PAP-9b6c1beb81d2",
+    "title": "Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-8fe6015eb5f3",
+    "title": "ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications",
+    "statement": "We present ABSENTIA, a security scaffolding that turns general LLM agents into systematic vulnerability detectors for the backend of web applications, run as an audit by the developers and security engineers who maintain the code."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-779fb980530a",
+    "quote": "For the one test vector where a matched benignowner baseline was also run (object-level authorization, N=100), the hardened build never rejected a legitimate request (0% false positives); we did not instrument an equivalent benign-request baseline for the other six classes in this round, and we are explicit about that scope throughout the paper."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'broken access control india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "broken access control india",
+   "openalex_matches": 98,
+   "repositories": {
+    "count": 1,
+    "query": "broken access control india",
+    "examples": [
+     {
+      "name": "zszszszsz/.config",
+      "url": "https://github.com/zszszszsz/.config",
+      "stars": 374
+     }
+    ]
+   },
+   "datasets": {
+    "count": 21,
+    "query": "broken AND access AND control",
+    "examples": [
+     {
+      "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
+      "url": "https://zenodo.org/records/24850825"
+     },
+     {
+      "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
+      "url": "https://zenodo.org/records/21627535"
+     },
+     {
+      "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
+      "url": "https://zenodo.org/records/24331042"
+     },
+     {
+      "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
+      "url": "https://zenodo.org/records/23058750"
+     },
+     {
+      "name": "CaughtOffside Football News Corpus",
+      "url": "https://zenodo.org/records/23400299"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:51Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-23af50fae0cf",
+   "PAP-779fb980530a",
+   "PAP-15f1b0563949",
+   "PAP-d2a89e10a0c0",
+   "PAP-9b6c1beb81d2",
+   "PAP-8fe6015eb5f3"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-c5441070aae2",
+  "topic_id": "password-habits",
+  "aspect_id": "field",
+  "domain": "Cybersecurity",
+  "title": "Helping users adopt safer sign-in habits: limited attention to real-world field evaluation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-64aea1f02369",
+    "title": "An Exploratory Study: Students' Security Behaviours with Potential to Become Habits",
+    "statement": "This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits."
+   },
+   {
+    "paper_id": "PAP-bd2c607d0d2b",
+    "title": "SSHafe: A Real-Time SSH Brute Force Attack Detection and Novel Credential Rotation Standard",
+    "statement": "This work presents SSHafe, a real-time SSH brute-force detection and mitigation system that combines time-series feature engineering with a lightweight LightGBM classifier to identify attack patterns directly from system authentication logs."
+   },
+   {
+    "paper_id": "PAP-b0bdfeb3fe58",
+    "title": "Examining User Behavior and Cognitive Biases in Personal Password Security",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-6f3c652fbc57",
+    "title": "Post-quantum secure server-aided password-based authentication using Module-LWE",
+    "statement": "In this work, we introduce a novel post-quantum secure server-aided password-based authentication scheme based on the Module Learning With Errors (M-LWE) problem."
+   },
+   {
+    "paper_id": "PAP-ac05db05a347",
+    "title": "No Rules: Can Removing Password Creation Rules Improve Password Memorability and Security?",
+    "statement": "In this study, we will examine whether removing the complexity password creation rules will have beneficial effects on memorability and security."
+   },
+   {
+    "paper_id": "PAP-7a859542cae1",
+    "title": "Understanding Password Preferences, Memorability, and Security through a Human-Centered Lens",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-e7e0b9d2fa92",
+    "quote": "Traditional rule-based password strength meters exhibit significant limitations in adapting to emerging attack strategies and identifying subtle vulnerability patterns."
+   },
+   {
+    "paper_id": "PAP-52477235e7be",
+    "quote": "Future research should explore causal factors, test training interventions, and conduct crosscultural comparisons to enhance the understanding of cybersecurity practices among students."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'password security behaviour field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "password security behaviour field study",
+   "openalex_matches": 27,
+   "repositories": {
+    "count": 0,
+    "query": "password security behaviour field study",
+    "examples": []
+   },
+   "datasets": {
+    "count": 2,
+    "query": "password AND security AND behaviour",
+    "examples": [
+     {
+      "name": "Data from: The impact of mating systems and dispersal on fine-scale genetic structure at maternally, paternally and biparentally inherited markers",
+      "url": "https://zenodo.org/records/4939364"
+     },
+     {
+      "name": "A Dataset for the Internet Security Awareness Among Employees in Local Government Authorities in Tanzania",
+      "url": "https://zenodo.org/records/24403069"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:44:58Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-64aea1f02369",
+   "PAP-bd2c607d0d2b",
+   "PAP-b0bdfeb3fe58",
+   "PAP-6f3c652fbc57",
+   "PAP-ac05db05a347",
+   "PAP-7a859542cae1"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-614632d8c242",
+  "topic_id": "password-habits",
+  "aspect_id": "indic",
+  "domain": "Cybersecurity",
+  "title": "Helping users adopt safer sign-in habits: limited attention to Indian languages and Indian context",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-64aea1f02369",
+    "title": "An Exploratory Study: Students' Security Behaviours with Potential to Become Habits",
+    "statement": "This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits."
+   },
+   {
+    "paper_id": "PAP-bd2c607d0d2b",
+    "title": "SSHafe: A Real-Time SSH Brute Force Attack Detection and Novel Credential Rotation Standard",
+    "statement": "This work presents SSHafe, a real-time SSH brute-force detection and mitigation system that combines time-series feature engineering with a lightweight LightGBM classifier to identify attack patterns directly from system authentication logs."
+   },
+   {
+    "paper_id": "PAP-b0bdfeb3fe58",
+    "title": "Examining User Behavior and Cognitive Biases in Personal Password Security",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-6f3c652fbc57",
+    "title": "Post-quantum secure server-aided password-based authentication using Module-LWE",
+    "statement": "In this work, we introduce a novel post-quantum secure server-aided password-based authentication scheme based on the Module Learning With Errors (M-LWE) problem."
+   },
+   {
+    "paper_id": "PAP-ac05db05a347",
+    "title": "No Rules: Can Removing Password Creation Rules Improve Password Memorability and Security?",
+    "statement": "In this study, we will examine whether removing the complexity password creation rules will have beneficial effects on memorability and security."
+   },
+   {
+    "paper_id": "PAP-7a859542cae1",
+    "title": "Understanding Password Preferences, Memorability, and Security through a Human-Centered Lens",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-e7e0b9d2fa92",
+    "quote": "Traditional rule-based password strength meters exhibit significant limitations in adapting to emerging attack strategies and identifying subtle vulnerability patterns."
+   },
+   {
+    "paper_id": "PAP-52477235e7be",
+    "quote": "Future research should explore causal factors, test training interventions, and conduct crosscultural comparisons to enhance the understanding of cybersecurity practices among students."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'password security behaviour india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "password security behaviour india",
+   "openalex_matches": 12,
+   "repositories": {
+    "count": 0,
+    "query": "password security behaviour india",
+    "examples": []
+   },
+   "datasets": {
+    "count": 2,
+    "query": "password AND security AND behaviour",
+    "examples": [
+     {
+      "name": "Data from: The impact of mating systems and dispersal on fine-scale genetic structure at maternally, paternally and biparentally inherited markers",
+      "url": "https://zenodo.org/records/4939364"
+     },
+     {
+      "name": "A Dataset for the Internet Security Awareness Among Employees in Local Government Authorities in Tanzania",
+      "url": "https://zenodo.org/records/24403069"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:45:05Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-64aea1f02369",
+   "PAP-bd2c607d0d2b",
+   "PAP-b0bdfeb3fe58",
+   "PAP-6f3c652fbc57",
+   "PAP-ac05db05a347",
+   "PAP-7a859542cae1"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-a0044366c776",
+  "topic_id": "energy-monitor",
+  "aspect_id": "field",
+  "domain": "Edge AI/IoT",
+  "title": "Understanding electricity use in hostels and homes: limited attention to real-world field evaluation",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Partly supported by statements in abstracts",
+  "existing_research": [
+   {
+    "paper_id": "PAP-12b7b2d4262f",
+    "title": "Mixture-of-Experts Deep Reinforcement Learning for Reliability-Constrained Energy-Efficient PDCCH Monitoring in Internet of Thing Device",
+    "statement": "To address this tradeoff, this paper formulates UE-side PDCCH monitoring as a reliability-constrained long-term energy minimization problem."
+   },
+   {
+    "paper_id": "PAP-a3f502193d80",
+    "title": "An Empirical Analysis of Mobile Energy Consumption Across User Configurations",
+    "statement": "This research aims to bridge the gap between technical energy analysis and practical user application by quantifying the energy consumption of different user-controlled parameters."
+   },
+   {
+    "paper_id": "PAP-12b8a16579ba",
+    "title": "Adaptable Teastore with Energy Consumption Awareness: A Case Study",
+    "statement": "Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud."
+   },
+   {
+    "paper_id": "PAP-7a4c639c5886",
+    "title": "Energy consumption assessment of a Virtual Reality Remote Rendering application over 5G networks",
+    "statement": "This paper investigates the energy implications of remote rendering for Virtual Reality (VR) applications within a real 5G testbed."
+   },
+   {
+    "paper_id": "PAP-da8fd208382c",
+    "title": "Runtime Energy Monitoring for RISC-V Soft-Cores",
+    "statement": "To overcome such limitations, we propose a holistic approach to monitor energy consumption at runtime without the need of running complex (micro-)architectural models."
+   },
+   {
+    "paper_id": "PAP-b589c22263a8",
+    "title": "A Multi-Modal Autoencoder for Unsupervised Anomaly Detection in Building Energy Consumption",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-12b8a16579ba",
+    "quote": "Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "2 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'energy consumption monitoring field study'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 2,
+   "search_phrase": "energy consumption monitoring field study",
+   "openalex_matches": 3372,
+   "repositories": {
+    "count": 1,
+    "query": "energy consumption monitoring field study",
+    "examples": [
+     {
+      "name": "illumincrotty/sustainable-scrum",
+      "url": "https://github.com/illumincrotty/sustainable-scrum",
+      "stars": 2
+     }
+    ]
+   },
+   "datasets": {
+    "count": 174,
+    "query": "energy AND consumption AND monitoring",
+    "examples": [
+     {
+      "name": "EnerGAware monitored energy consumption data",
+      "url": "https://zenodo.org/records/1284446"
+     },
+     {
+      "name": "DATA-DRIVEN ENERGY EFFICIENCY IN INJECTION MOLDING: IDENTIFYING HIDDEN ENERGY LOSSES VIA PRODUCTION AND ENERGY DATA FUSION",
+      "url": "https://zenodo.org/records/20338544"
+     },
+     {
+      "name": "Sustainability and Performance Trustworthiness of IoT Monitoring Software Architectures in the Edge",
+      "url": "https://zenodo.org/records/18429310"
+     },
+     {
+      "name": "Energy Consumption of IoT Monitoring Software Architectures in the Edge",
+      "url": "https://zenodo.org/records/12516350"
+     },
+     {
+      "name": "Energy Consumption Dataset For Smart Homes",
+      "url": "https://zenodo.org/records/14768659"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:45:12Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-12b7b2d4262f",
+   "PAP-a3f502193d80",
+   "PAP-12b8a16579ba",
+   "PAP-7a4c639c5886",
+   "PAP-da8fd208382c",
+   "PAP-b589c22263a8"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
+  "id": "GAP-88883fc6f7dd",
+  "topic_id": "energy-monitor",
+  "aspect_id": "indic",
+  "domain": "Edge AI/IoT",
+  "title": "Understanding electricity use in hostels and homes: limited attention to Indian languages and Indian context",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-12b7b2d4262f",
+    "title": "Mixture-of-Experts Deep Reinforcement Learning for Reliability-Constrained Energy-Efficient PDCCH Monitoring in Internet of Thing Device",
+    "statement": "To address this tradeoff, this paper formulates UE-side PDCCH monitoring as a reliability-constrained long-term energy minimization problem."
+   },
+   {
+    "paper_id": "PAP-a3f502193d80",
+    "title": "An Empirical Analysis of Mobile Energy Consumption Across User Configurations",
+    "statement": "This research aims to bridge the gap between technical energy analysis and practical user application by quantifying the energy consumption of different user-controlled parameters."
+   },
+   {
+    "paper_id": "PAP-12b8a16579ba",
+    "title": "Adaptable Teastore with Energy Consumption Awareness: A Case Study",
+    "statement": "Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud."
+   },
+   {
+    "paper_id": "PAP-7a4c639c5886",
+    "title": "Energy consumption assessment of a Virtual Reality Remote Rendering application over 5G networks",
+    "statement": "This paper investigates the energy implications of remote rendering for Virtual Reality (VR) applications within a real 5G testbed."
+   },
+   {
+    "paper_id": "PAP-da8fd208382c",
+    "title": "Runtime Energy Monitoring for RISC-V Soft-Cores",
+    "statement": "To overcome such limitations, we propose a holistic approach to monitor energy consumption at runtime without the need of running complex (micro-)architectural models."
+   },
+   {
+    "paper_id": "PAP-b589c22263a8",
+    "title": "A Multi-Modal Autoencoder for Unsupervised Anomaly Detection in Building Energy Consumption",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-12b8a16579ba",
+    "quote": "Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud."
+   },
+   {
+    "paper_id": "PAP-da8fd208382c",
+    "quote": "To overcome such limitations, we propose a holistic approach to monitor energy consumption at runtime without the need of running complex (micro-)architectural models."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'energy consumption monitoring india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 10,
+   "papers_mentioning": 0,
+   "search_phrase": "energy consumption monitoring india",
+   "openalex_matches": 693,
+   "repositories": {
+    "count": 2,
+    "query": "energy consumption monitoring india",
+    "examples": [
+     {
+      "name": "Arshadsahabdeen/GridX7-SIH25",
+      "url": "https://github.com/Arshadsahabdeen/GridX7-SIH25",
+      "stars": 0
+     },
+     {
+      "name": "balprasanta669-dotcom/Sustainable-Estate-Dashboard",
+      "url": "https://github.com/balprasanta669-dotcom/Sustainable-Estate-Dashboard",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 174,
+    "query": "energy AND consumption AND monitoring",
+    "examples": [
+     {
+      "name": "EnerGAware monitored energy consumption data",
+      "url": "https://zenodo.org/records/1284446"
+     },
+     {
+      "name": "DATA-DRIVEN ENERGY EFFICIENCY IN INJECTION MOLDING: IDENTIFYING HIDDEN ENERGY LOSSES VIA PRODUCTION AND ENERGY DATA FUSION",
+      "url": "https://zenodo.org/records/20338544"
+     },
+     {
+      "name": "Sustainability and Performance Trustworthiness of IoT Monitoring Software Architectures in the Edge",
+      "url": "https://zenodo.org/records/18429310"
+     },
+     {
+      "name": "Energy Consumption of IoT Monitoring Software Architectures in the Edge",
+      "url": "https://zenodo.org/records/12516350"
+     },
+     {
+      "name": "Energy Consumption Dataset For Smart Homes",
+      "url": "https://zenodo.org/records/14768659"
+     }
+    ]
+   },
+   "checked_at": "2026-12-09T22:45:19Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-12b7b2d4262f",
+   "PAP-a3f502193d80",
+   "PAP-12b8a16579ba",
+   "PAP-7a4c639c5886",
+   "PAP-da8fd208382c",
+   "PAP-b589c22263a8"
+  ],
+  "first_seen": "2026-12-10",
+  "last_assessed": "2026-12-10"
+ },
+ {
   "id": "GAP-0743f82d7f8d",
   "topic_id": "txn-anomaly",
   "aspect_id": "indic",

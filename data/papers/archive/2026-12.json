@@ -1,5 +1,2137 @@
 [
  {
+  "title": "Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection in Web Applications",
+  "authors": [
+   "Ruozhao Yang",
+   "Jiongchi Yu",
+   "Yuqiang Sun",
+   "Junjie Wang",
+   "Xiaofei Xie"
+  ],
+  "publication_date": "2026-12-02",
+  "abstract": "Broken access control (BAC) vulnerabilities have long ranked among the most critical threats to Web applications and the leading risks in the OWASP Top 10. They allow attackers to bypass intended access control policies and perform unauthorized operations on protected resources, threatening data confidentiality and business integrity. Existing black-box approaches typically verify operation effects by comparing responses or tracking injected request values across subsequent responses. However, these approaches can miss unauthorized operations that change application state or the actions available to users without producing distinctive responses or observable value propagation. In this paper, we present Ichnia, a novel black-box approach for detecting BAC vulnerabilities in Web applications. Ichnia introduces a semantic effect oracle that determines whether unauthorized operations change protected application state. Our key insight is that operation-specific postconditions provide semantic targets for discovering Web-visible evidence of these effects. Based on this insight, Ichnia first infers the expected postconditions of operations from Web interactions. Next, it uses these postconditions to guide the discovery of executable verification paths through state observations and behavioral probes. Finally, it validates these paths through authorized executions and applies the resulting oracles in unauthorized differential testing. We evaluate Ichnia on 20 real-world Web applications developed in Java, PHP, and Go. Ichnia successfully detects 103 BAC vulnerabilities, including 31 previously unknown ones, significantly outperforming state-of-the-art approaches. We responsibly disclosed all newly discovered vulnerabilities. To date, 18 new CVE IDs have been assigned.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.03182",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.03182",
+  "id": "PAP-23af50fae0cf",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we present Ichnia, a novel black-box approach for detecting BAC vulnerabilities in Web applications.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Web API Security: Analysis, Exploitation, and Mitigation Strategies",
+  "authors": [
+   "Yudhish Garg",
+   "Jashan Sehdev",
+   "Mridul Dhamija"
+  ],
+  "publication_date": "2026-11-30",
+  "abstract": "Web APIs sit underneath nearly every modern application: they shuttle data between services, take payments, authenticate users and keep mobile clients synchronized with their servers. Their openness is also their weakness. A missing authorization check, a reply that exposes ten fields when two were requested, or a forgotten endpoint can let an attacker read or do things that were never meant for them. Because the server keeps answering with well-formed JSON and a 200 status, the failure is invisible from the outside. This paper examines web API weaknesses through the lens of the OWASP API Security Top 10 (2023). To study them, we wrote a compact, self-contained Python testbed whose design follows the vulnerability patterns of deliberately insecure projects such as vAPI and crAPI. Each endpoint is implemented in two versions, an unhardened one and a hardened one, so an identical request can be replayed against both and the outcomes compared. An automated harness executed repeated trials (N=100 per vector) across seven vulnerability classes: Broken Object Level Authorization (BOLA), Broken Authentication, Broken Object Property Level Authorization (BOPLA, covering both excessive data exposure and mass assignment), Unrestricted Resource Consumption, Broken Function Level Authorization (BFLA), Server-Side Request Forgery (SSRF) and Security Misconfiguration. Based on these measurements we put forward a layered mitigation framework that combines attribute-based access control, signature verification with a pinned algorithm, strict schema filtering of requests and responses, address sanitization against SSRF, and rate limiting. In all seven classes the hardened build defeated every exploit attempt (0% exploit success), at an added cost of less than 0.01 ms per request. For the one test vector where a matched benignowner baseline was also run (object-level authorization, N=100), the hardened build never rejected a legitimate request (0% false positives); we did not instrument an equivalent benign-request baseline for the other six classes in this round, and we are explicit about that scope throughout the paper. We further analyze these results against the research questions posed at the outset and situate our measured, before-and-after evaluation relative to eight prior automated API-testing studies (Table I) and two formal security analyses of OAuth 2.0 and OpenID Connect authentication.",
+  "doi": "10.22214/ijraset.2026.85895",
+  "url": "https://doi.org/10.22214/ijraset.2026.85895",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-779fb980530a",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper examines web API weaknesses through the lens of the OWASP API Security Top 10 (2023).",
+  "methodology": [],
+  "limitations": [
+   "For the one test vector where a matched benignowner baseline was also run (object-level authorization, N=100), the hardened build never rejected a legitimate request (0% false positives); we did not instrument an equivalent benign-request baseline for the other six classes in this round, and we are explicit about that scope throughout the paper."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:35Z"
+  }
+ },
+ {
+  "title": "An Exploratory Study: Students' Security Behaviours with Potential to Become Habits",
+  "authors": [
+   "Rebecca Panskus",
+   "Juliane Schmüser",
+   "Christopher Changmok Kim",
+   "Sascha Fahl",
+   "Karola Marky"
+  ],
+  "publication_date": "2026-11-30",
+  "abstract": "Habits are behaviours that humans perform automatically in response to certain stimuli. Once a behaviour has become habitually it requires less cognitive effort and is less affected by stressors. However, habitual security tasks can be either security-increasing, e.g., regular software updates, or security-decreasing, e.g., reusing passwords. Yet, most security interventions rely on conscious actions which require a high level of cognitive effort of the users for a directed action. This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits. We conducted a one-week diary study with 34 university students. The students reported 568 security-critical behaviours in their student and personal lives which we classified using methods from behavioural science. Our results show which behaviours were performed more frequently, making them candidates for habits, and also which of these behaviours were already performed more automatically, suggesting that students might already have formed habits for these. We discuss which of the identified students’ behaviours have the potential to be security-increasing or -decreasing, and how to support security-increasing habits, e.g., by rewards, and how to break security-decreasing habits, e.g., by deliberate friction.",
+  "doi": "10.1145/3861188.3861195",
+  "url": "https://doi.org/10.1145/3861188.3861195",
+  "venue": "International Conference on Mobile and Ubiquitous Multimedia (MUM)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-64aea1f02369",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:36Z"
+  }
+ },
+ {
+  "title": "Suspected Until Inspected: Neuro-Symbolic Detection of Broken Access Control in Server-Side Web Applications",
+  "authors": [
+   "Chengyao Yang",
+   "Zifeng Kang",
+   "Dongqi Han",
+   "Shihong Zou"
+  ],
+  "publication_date": "2026-11-20",
+  "abstract": "Broken access control (BAC) has topped the OWASP Top 10 since 2021. Unfortunately, a decade of detectors still leaves a gap on every front. Static analyzers are tied to one language or framework, dynamic testers cover only the endpoints they manage to exercise, and LLM-based auditors leave the final verdict to an error-prone model. In this paper, we design and implement FLINT, a neuro-symbolic framework that detects BAC in server-side web applications without language- or framework-specific rules. Our key insight is to separate the proposal from the verdict -- an LLM may flag any data access as needing a guard, but only a symbolically verified check can clear it. The neural component enumerates every endpoint and distills each, via demand-driven code slicing, into an authorization certificate whose claims are all grounded in cited code. The symbolic component verifies each claimed check through origin tracing and a lattice-based interprocedural dataflow analysis, so that no access is cleared on the model's word. When applied to popular real-world open-source applications, including Gitea, Grafana, and Strapi, FLINT detected 112 zero-day, exploitable BAC vulnerabilities, 30 of them in projects with over 20,000 GitHub stars. We have responsibly disclosed all of them to the developers. Mattermost, for example, has already confirmed our report and is assigning a CVE identifier.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.27270",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.27270",
+  "id": "PAP-15f1b0563949",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we design and implement FLINT, a neuro-symbolic framework that detects BAC in server-side web applications without language- or framework-specific rules.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization",
+  "authors": [
+   "Shashank Raj",
+   "Kalyanmoy Deb"
+  ],
+  "publication_date": "2026-11-14",
+  "abstract": "Agents on the open web will face adversaries that keep adapting, so a defense that is only tested once will eventually be found and broken. We propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker probing a fixed defense. This idea comes directly from wargame strategy optimization, where two-population competitive co-evolution with alternating evolution cycles and cross-play evaluation has already been shown to produce strategies that are robust to a moving opponent, and where a companion line of work has shown that the same machinery can measure how much competitive pressure a population must absorb. However, real-world applications can never rely on a single criterion as a key performance indicator, rather must use multiple conflicting criteria, such as, cost and efficiency. We describe how this mechanism transfers to language model safety, argue why the resulting multi-criteria, competitive and coevolutionary arms race is a genuinely networked, population-level problem rather than a two-agent toy setting, and lay out the open problems that stand between the wargame version of this idea and an agentic web version of it.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.19319",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.19319",
+  "id": "PAP-fd9fb551a769",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker probing a fixed defense.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:14Z"
+  }
+ },
+ {
+  "title": "BACGUARD: Fact-Grounded Runtime Mitigation of Broken Access Control",
+  "authors": [
+   "Moses Ndebugre"
+  ],
+  "publication_date": "2026-11-06",
+  "abstract": "Broken Access Control (BAC) has been the foremost category in the OWASP Top Ten since 2021, primarily due to the challenges in enforcing authorization at the application layer. Traditional mechanisms depend on logic embedded in the application, referencing relational database information such as permissions, roles, or ownership. However, missing or incorrect checks can go undetected by external systems, leaving applications vulnerable. This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications. BACGUARD reconstructs authorization relations by leveraging authenticated user data from session stores and object ownership from relational schemas. It evaluates whether users are permitted to access resources and blocks unauthorized requests in real time. Unlike existing approaches, BACGUARD bases its authorization on database joins, making the system resilient to forgery. For most requests, decisions are made deterministically. In cases where access control violations are only apparent in response data, such as cross-user data leakage, a language model is used as a fallback. Evaluations on six applications, including those with known vulnerabilities, demonstrate that BACGUARD's hybrid deterministic and language model-based approach blocks all tested attacks with a false-positive rate below 0.7%. Competing solutions like Web Application Firewalls are less effective and more disruptive. The results highlight BACGUARD's primary contribution: the external reconstruction of authorization facts, enabling robust enforcement even when the application itself is flawed.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.10157",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.10157",
+  "id": "PAP-d2a89e10a0c0",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study",
+  "authors": [
+   "Mingrui Liu",
+   "Liang He",
+   "Xinchu Wang",
+   "Yeting Li",
+   "Dongxu Han",
+   "Yunpeng Li",
+   "Yuling Liu"
+  ],
+  "publication_date": "2026-10-25",
+  "abstract": "Broken access control (BAC) ranks among the most severe web-application vulnerability classes, yet its automated repair remains largely unexplored. Unlike memory-safety vulnerabilities, BAC is a logic vulnerability whose repair demands a deep understanding of an application's access-control model and business semantics, which traditional automated vulnerability repair techniques handle poorly. Large language models (LLMs) open a promising avenue for this problem, but no standard benchmark exists for studying how well they repair BAC vulnerabilities. We construct BAC-Bench, the first benchmark for BAC repair, consisting of 46 real-world BAC vulnerabilities drawn from six widely used web applications spanning four programming languages. Each vulnerability is equipped with a sandboxed runtime environment, a PoC validation program and a functional test program. We further propose a BAC repair-strategy framework that characterizes any BAC patch along four dimensions, Position, Coverage, Mechanism, and Content. Evaluating eight base LLMs and two commercial LLM agents on BAC-Bench, we find that single-turn base LLMs repair 37.68% of the vulnerabilities on average, while two minimal scaffolds, Apply-Feedback and Navigate-and-Locate, raise this average to 66.03%, with the best base LLM reaching 75.36%, close to the 78.99% of the best agent. Notably, some LLM-generated patches surpass the official patches, and one incidentally closed a zero-day vulnerability that had lain dormant for three years. Our findings delineate the current capability boundary of LLM-based BAC repair and offer guidance toward its practical adoption.",
+  "doi": "10.48550/arxiv.2610.34290",
+  "url": "https://arxiv.org/abs/2610.34290",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2610.34290",
+  "id": "PAP-9b6c1beb81d2",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "CodeArena: A Smart Online Coding Judge for Automated Programming Assessment",
+  "authors": [
+   "Manobi Barman",
+   "Nabila Naaz",
+   "K. Sowjanya",
+   "Durga Devi"
+  ],
+  "publication_date": "2026-10-01",
+  "abstract": "CodeArena is a web-based online coding judge designed to combine programming practice, automated evaluation, and academic assessment in a single workflow. Students can register and authenticate, browse published programming problems, write source code, submit solutions, and review evaluation results. Administrators can create and manage problems, configure test cases, maintain contest data, and monitor submissions. The system uses a React-based frontend, Java Spring Boot REST services, and MySQL for persistent storage. When a submission is received, the backend validates the request, associates the source code with the selected problem, retrieves the configured test data, executes the evaluation process, records the outcome, and returns a clear result to the learner. The design separates user interaction, application logic, data management, and code evaluation so that each responsibility can be developed and maintained independently. CodeArena is intended to reduce repetitive manual checking, provide faster and more consistent feedback, preserve submission history, and support programming exercises and contests in an academic environment. The paper presents the system requirements, architecture, implementation workflow, functional testing approach, limitations, and possible extensions.",
+  "doi": "10.55041/ijsrem68643",
+  "url": "https://doi.org/10.55041/ijsrem68643",
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-87b035666f14",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [
+   "The paper presents the system requirements, architecture, implementation workflow, functional testing approach, limitations, and possible extensions."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:31Z"
+  }
+ },
+ {
+  "title": "ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications",
+  "authors": [
+   "André V. Duarte",
+   "Aditya Oke",
+   "Rui Melo",
+   "Shubham Gandhi",
+   "Nachiket Kotalwar",
+   "Charmi Khandor",
+   "Danqing Wang",
+   "Arlindo L. Oliveira",
+   "Carolyn Rosé",
+   "Lei Li"
+  ],
+  "publication_date": "2026-10-01",
+  "abstract": "Broken access control, the failure of authorization, is one of the most prevalent web security risks. Unlike injection, a flow of untrusted input into a dangerous operation, authorization is a relation: who may act on what, not how data moves. Each application decides that relation for itself, so no rule written in advance carries to the next. An LLM agent can infer it from the code, but with no systematic way to cover the application and prioritize what to inspect, its search stays undirected and access-control flaws go undetected. We present ABSENTIA, a security scaffolding that turns general LLM agents into systematic vulnerability detectors for the backend of web applications, run as an audit by the developers and security engineers who maintain the code. Under its direction, the agents build a graph that maps the application's routes to the code behind them. ABSENTIA then works route by route, applying invariant falsification: it infers the properties the code is meant to satisfy, and where one is not enforced, reports the route for maintainer review. We also release BAC-Bench, a benchmark of 30 broken access control advisories across 25 repositories, 3 languages, and 9 frameworks, each published in 2025 or later, verified by a human auditor, and paired with its fixing commit, so credit requires flagging the vulnerable version and not the fixed one. ABSENTIA recalls 19 of them, 17 under paired credit, and an LLM verifier confirms 51% of its findings. CodeQL and Semgrep recall none, and an unstructured agent on the same model recalls 3. In the OWASP Benchmark injection categories, ABSENTIA leads the dedicated analyzers in Python and trails only CodeQL and IRIS in Java.",
+  "doi": "10.48550/arxiv.2610.00977",
+  "url": "https://arxiv.org/abs/2610.00977",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2610.00977",
+  "id": "PAP-8fe6015eb5f3",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "We present ABSENTIA, a security scaffolding that turns general LLM agents into systematic vulnerability detectors for the backend of web applications, run as an audit by the developers and security engineers who maintain the code.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Web Application Performance: Complete Guide to Speed, Optimization, and Scalability",
+  "authors": [
+   "https://webdevmarketo.com/"
+  ],
+  "publication_date": "2026-09-05",
+  "abstract": "Web Application Performance: Essential Strategies for Faster Digital Experiences Summary A high-performing web application is essential for keeping users engaged and delivering a smooth digital experience. Slow pages, delayed interactions, and inefficient backend processes can negatively affect visitors and business results. Web application performance optimization focuses on improving loading speed, reducing latency, managing resources efficiently, and preparing applications for increased traffic. By applying the right technical strategies, developers can create applications that are faster, more reliable, and easier to scale. Understanding Web Application Performance Web application performance describes how efficiently an application responds to user requests and delivers content or functionality. It involves everything from server response times and database queries to frontend resources and network communication. Performance becomes particularly important as an application grows. More users, larger databases, additional features, and third-party integrations can introduce new bottlenecks. A useful starting point is understanding the different components that influence performance and identifying which areas require optimization. This web application performance guide provides a broader overview of speed, optimization, and scalability. Common Causes of Poor Web Performance Before optimizing an application, it is important to understand what may be slowing it down. Heavy Resources Large images, videos, fonts, and scripts can increase the amount of data browsers need to download. Optimizing these resources can significantly improve loading times. Inefficient Code Poorly optimized frontend or backend code can require unnecessary processing. Reorganizing code and eliminating redundant operations can help applications respond more efficiently. Slow Database Queries Applications that frequently retrieve information from databases can become slow when queries are inefficient or databases are not properly indexed. Too Many Third-Party Services Analytics tools, advertising scripts, chat widgets, and other external services can add additional network requests. Only essential integrations should be loaded whenever possible. Effective Ways to Optimize Web Applications Optimize Images Images are often among the largest resources on a webpage. Developers can reduce their impact by compressing images, selecting suitable dimensions, and using modern formats. Responsive images can also ensure that mobile users do not download unnecessarily large files. Implement Caching Caching allows frequently accessed resources or data to be stored temporarily. When the same information is requested again, it can be delivered faster without repeating the entire processing cycle. Depending on the application, developers can implement browser caching, server caching, database caching, or CDN caching. Improve Backend Processing Backend optimization can have a significant effe",
+  "doi": "10.5281/zenodo.22331537",
+  "url": "https://doi.org/10.5281/zenodo.22331537",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3de3781a3dae",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-09T22:43:18Z"
+  }
+ },
+ {
+  "title": "SSHafe: A Real-Time SSH Brute Force Attack Detection and Novel Credential Rotation Standard",
+  "authors": [
+   "Aditya Mitra",
+   "Amar Kumar Mandal",
+   "Amaan Rais Shah",
+   "Iqra Naz",
+   "E. Fatih Yetkin",
+   "Tuğçe Ballı"
+  ],
+  "publication_date": "2026-08-10",
+  "abstract": "SSH remains a critical yet heavily targeted protocol for remote system administration, with password-based authentication exposing servers to large-scale brute-force, dictionary, and credential-spray attacks. Existing rule-based defences such as Fail2Ban fail to detect slow, distributed, or threshold-aware adversaries, while conventional account-recovery mechanisms: email links, OTPs, and out-of-band verification introduce additional vulnerabilities including phishing, session hijacking, and weak authentication binding. This work presents SSHafe, a real-time SSH brute-force detection and mitigation system that combines time-series feature engineering with a lightweight LightGBM classifier to identify attack patterns directly from system authentication logs. A multi-scale sliding-window approach extracts behavioural features such as attempt rates, inter-arrival times, failure ratios, and username diversity, enabling the model to achieve a detection accuracy of 99.96% on benchmark data and strong performance on unlabeled real-world traffic. Upon detecting an attack, SSHafe automatically blocks the targeted user account and delivers an SSH banner guiding legitimate users to a novel passkey-based password-rotation workflow. The proposed novel password reset standard performs authentication and password update in a single cryptographically bound flow, eliminating the need for sessions, cookies, OTPs, or email-based verification, and mitigating phishing, session hijacking, CSRF, and replay attacks. Experiments on an Azure VM and live adversarial traffic demonstrate that SSHafe can identify and suppress brute-force activity within ten seconds, preventing account compromise even with weak credentials.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2608.09066",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2608.09066",
+  "id": "PAP-bd2c607d0d2b",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents SSHafe, a real-time SSH brute-force detection and mitigation system that combines time-series feature engineering with a lightweight LightGBM classifier to identify attack patterns directly from system authentication logs.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:35Z"
+  }
+ },
+ {
+  "title": "Examining User Behavior and Cognitive Biases in Personal Password Security",
+  "authors": [
+   "Evelyn Crowe",
+   "Patralika Ghosh",
+   "Shreyas Kumar",
+   "Rebecca Jean Schlegel",
+   "Rebecca Ward",
+   "Guofei Gu"
+  ],
+  "publication_date": "2026-07-21",
+  "abstract": "Despite increasing awareness of cybersecurity risks, users continue to engage in insecure password practices, such as reusing passwords, choosing weak credentials, and neglecting security recommendations. The study explores the behavioral and cognitive factors that influence password decision-making by integrating insights from behavioral economics, particularly hyperbolic discounting, status quo bias, and present bias. We conducted a survey to analyze how people create, store and manage their passwords, examining whether security habits have improved over time in response to greater awareness. Our findings reveal that immediate convenience often outweighs long-term security considerations, leading users to prioritize memorability over strength. Additionally, we identify key psychological biases that contribute to security procrastination and resistance to adopting more secure authentication practices, such as password managers and multi-factor authentication. The study contributes to human-centered security by bridging the gap between security awareness and action, offering practical insights to design user-friendly authentication policies that align with real-world decision-making tendencies.",
+  "doi": "10.48550/arxiv.2607.19586",
+  "url": "https://arxiv.org/abs/2607.19586",
+  "venue": "arXiv",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "2607.19586",
+  "id": "PAP-b0bdfeb3fe58",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:35Z"
+  }
+ },
+ {
+  "title": "Post-quantum secure server-aided password-based authentication using Module-LWE",
+  "authors": [
+   "Shanu Poddar",
+   "Sai Sandilya Konduru",
+   "Sweta Mishra"
+  ],
+  "publication_date": "2026-07-15",
+  "abstract": "Password-based authentication systems remain the most widely used method for user verification despite being highly susceptible to offline dictionary attacks. To mitigate such attacks, server-aided password-based authentication schemes utilize an independent server, which helps to harden the credentials to be stored on the website database. Existing server-aided password-based authentication schemes rely on number-theoretic assumptions that are vulnerable to quantum-enabled adversaries and incorporate complex computations such as bilinear pairings, exponentiation, and Zero-Knowledge Proofs. In this work, we introduce a novel post-quantum secure server-aided password-based authentication scheme based on the Module Learning With Errors (M-LWE) problem. A defining feature of our protocol is its complete operational transparency as it integrates with existing web interfaces without requiring users to modify their login behaviour or perform additional computation. To ensure long-term resilience, our scheme includes a transparent key rotation mechanism that allows service providers to update the entire credential database with a fresh secret key without user intervention. We provide a formal security analysis in the Real-or-Random (RoR) framework. This analysis demonstrates that our protocol's resistance to offline dictionary attacks reduces to the underlying hardness of the M-LWE problem, and the system achieves forward secrecy through a key rotation mechanism. Through an optimized Number Theoretic Transformation (NTT)-based implementation for faster polynomial multiplications, our empirical analysis demonstrates high computational efficiency, with average registration and authentication latencies of 0.88 ms and 0.96 ms, respectively.",
+  "doi": "10.1038/s41598-026-61825-8",
+  "url": "https://doi.org/10.1038/s41598-026-61825-8",
+  "venue": "Scientific Reports",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6f3c652fbc57",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "In this work, we introduce a novel post-quantum secure server-aided password-based authentication scheme based on the Module Learning With Errors (M-LWE) problem.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:40Z"
+  }
+ },
+ {
+  "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
+  "authors": [
+   "nashwa sabita purdaya"
+  ],
+  "publication_date": "2026-07-13",
+  "abstract": "This dataset contains raw Lighthouse audit reports (JSON format) and summary results for a web performance optimization study on the Browse and Audio Preview pages of BeatHive, a web-based digital sound asset marketplace. The dataset includes:- baseline/: 5 raw Lighthouse JSON reports per page plus summary, captured before optimization (2026-07-06)- post-optimization/: 5 raw Lighthouse JSON reports per page plus summary, captured against a production build with optimizations applied (lazy loading of images and audio sources, reduced JavaScript execution, improved caching strategy)- lighthouse-audit.js: the audit runner script used to collect measurements, included for reproducibility- README.md: full methodology, lab configuration, code changes made, and a before/after comparison of Lighthouse Performance score, First Contentful Paint (FCP), Largest Contentful Paint (LCP), Total Blocking Time (TBT), Speed Index, and Cumulative Layout Shift (CLS) This dataset supports the study \"Performance Optimization of Browse and Audio Preview Pages in BeatHive Web-Based Digital Sound Asset Marketplace Using Lighthouse Audit and Core Web Vitals.\" All measurements were collected under a fixed lab configuration (same device, browser, and network setting) for baseline and post-optimization audits.",
+  "doi": "10.6084/m9.figshare.32975429",
+  "url": "https://figshare.com/articles/dataset/Lighthouse_Audit_Dataset_Browse_and_Audio_Preview_Page_Performance_in_BeatHive_Digital_Sound_Asset_Marketplace_Baseline_and_Post-Optimization_/32975429",
+  "venue": "Figshare",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-de2983a66057",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-09T22:43:19Z"
+  }
+ },
+ {
+  "title": "Mixture-of-Experts Deep Reinforcement Learning for Reliability-Constrained Energy-Efficient PDCCH Monitoring in Internet of Thing Device",
+  "authors": [
+   "Yue Xiu",
+   "Ning Wei",
+   "Zixian Song",
+   "Tianyu Liu"
+  ],
+  "publication_date": "2026-07-07",
+  "abstract": "The continuous monitoring of the physical downlink control channel (PDCCH) is a major source of energy consumption in fifth-generation (5G) Internet of thing device (IoT-D), since the UE has to blindly detect downlink control information even when no valid scheduling grant is present. Although predictive dynamic power management can reduce unnecessary receiver activity by skipping PDCCH monitoring in grant-free slots, aggressive sleeping may lead to missed grants and degrade reception reliability. To address this tradeoff, this paper formulates UE-side PDCCH monitoring as a reliability-constrained long-term energy minimization problem. Specifically, the IoT-D determines, before observing the actual scheduling outcome, whether to monitor the PDCCH or switch the receiver chain into a low-power state. The objective is to minimize the long-term average energy consumption, including receiver operating energy, component switching energy, and prediction-related computational energy, while ensuring that the false negative rate of scheduling-grant detection remains below a prescribed threshold. The resulting problem is non-convex due to the bursty and temporally correlated nature of grant arrivals, and the binary monitoring decisions coupled by a long-term reliability constraint. To solve this problem, we propose a mixture-of-experts input-output hidden Markov model (MoE-IOHMM)-based predictive monitoring scheme, where multiple IO-HMM experts capture heterogeneous grant-arrival patterns and a gating network adaptively combines their predictions. Simulation results show that the proposed scheme effectively reduces IoT-D-side energy consumption compared with always-on PDCCH monitoring and conventional predictive baselines, while maintaining the false negative rate below the prescribed reliability threshold.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.06084",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.06084",
+  "id": "PAP-12b7b2d4262f",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this tradeoff, this paper formulates UE-side PDCCH monitoring as a reliability-constrained long-term energy minimization problem.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Automated Feedback Generation for Evaluating and Enhancing Student Learning Behavior",
+  "authors": [
+   "Esraa Sabri Mohamed",
+   "Yasser Fouad",
+   "Usama A. Aburawash",
+   "Nermeen Mahmoud Kashef"
+  ],
+  "publication_date": "2026-07-01",
+  "abstract": "Automated feedback systems for programming education typically score student work without assessing feedback quality or its effect on learning. This paper presents a four-stage closed-loop pipeline that grounds deep reinforcement learning (DRL)-driven feedback rewriting in actual student learning outcomes. A rubric-based Scoring Model evaluates code against a self-expanding Reference Pool of validated student solutions; a parameter-efficient Feedback Generator produces feedback via Quantized Low-Rank Adaptation (QLoRA); a dual-signal Feedback Critic measures learning gain and novelty before delivery; and a Validation Gate resolves ambiguous cases through large language model (LLM) judging while generating reward signals. A DRL-guided Feedback Rewriter then refines feedback using student re-attempt gain as reward. On a public Python code review dataset, the Scoring Model reaches a Pearson correlation of 0.51 and a root-mean-square error of 0.351, a 55.8% improvement over prior work; the Feedback Generator reduces perplexity by 32.7% and raises BERTScore F1 by 69.5%; and the Feedback Critic and Rewriter show consistent positive learning gain and measurable policy improvement over training.",
+  "doi": "10.1109/iciaai68486.2026.11762026",
+  "url": "https://doi.org/10.1109/iciaai68486.2026.11762026",
+  "venue": "",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e2fff80b6d2b",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a four-stage closed-loop pipeline that grounds deep reinforcement learning (DRL)-driven feedback rewriting in actual student learning outcomes.",
+  "methodology": [
+   "large language model",
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:29Z"
+  }
+ },
+ {
+  "title": "No Rules: Can Removing Password Creation Rules Improve Password Memorability and Security?",
+  "authors": [
+   "Naomi Woods"
+  ],
+  "publication_date": "2026-06-15",
+  "abstract": "Many users have significant issues in remembering all their passwords. There are several authentication technologies available on the market to help with these issues, for instance, password managers. However, many users still choose to rely solely on their memory. Creating and recalling multiple strong passwords often leads many users to adopt insecure password practices, such as, creating weak passwords and writing passwords down. Insecure behaviours result in substantial security breaches and financial losses. Therefore, password creation requirements imposing complexity (e.g., X number of higher and lower case letters, numbers and special characters), and length (e.g., X number of characters) are implemented to ensure that users create passwords with a standard or minimum level of strength. Previous research has examined password memory and security issues, suggesting various ways to improve memorability. Furthermore, previous research has also examined users’ perceptions and interactions when attempting to meet password creation requirements, and the impact they have on users’ password management. Previous results suggest that users struggle to meet password creation rules and often circumvent security by, for instance, reusing the same password or modifying passwords for multiple accounts, which is a significant security issue unto itself. In this study, we will examine whether removing the complexity password creation rules will have beneficial effects on memorability and security. Using a mixed-method study, we will examine password creation and recall, using an online laboratory study, observing the strength of the passwords, and whether focusing solely on creating and not meeting rules will improve password memorability. Follow-up questionnaires will measure user perceptions and attitudes, and interviews will be conducted to deeper examine motivations for digital security while not imposing rules. The results will have important implications for research and practice, and especially for professionals who make recommendations and guidance for password management. This is because, improving password memorability and security could reduce insecure password behaviours and reduce financial losses associated with passwords.",
+  "doi": "10.34190/eccws.25.1.4690",
+  "url": "https://doi.org/10.34190/eccws.25.1.4690",
+  "venue": "European Conference on Cyber Warfare and Security",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ac05db05a347",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, we will examine whether removing the complexity password creation rules will have beneficial effects on memorability and security.",
+  "methodology": [
+   "questionnaire",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:41Z"
+  }
+ },
+ {
+  "title": "Understanding Password Preferences, Memorability, and Security through a Human-Centered Lens",
+  "authors": [
+   "Duru Paker",
+   "Süleyman Özdel",
+   "Enkelejda Kasneci"
+  ],
+  "publication_date": "2026-05-31",
+  "abstract": "Passwords remain the primary authentication method, yet user-created passwords are often the weakest due to the security–usability trade-off. Although AI-based password generators are emerging, little is known about their effectiveness and user perceptions. This eye-tracking study examined how behavior during password creation, selection, and memorization relates to objective and subjective password quality. Four password models, three AI-based (DeepSeek-API, ChatGPT-API, PassGPT) and one rule-based random generator, generated suggestions from participants’ self-generated passwords across four website contexts. Eye movements were recorded throughout the experiment. Results confirm the expected trade-off between AI-generated password strength and human memorability but also reveal a novel behavioral link. Despite stronger AI-generated passwords, participants favored self-generated ones. Notably, visual attention to contextual cues was significantly correlated with higher password entropy. This suggests that security is shaped not only by the generation tool but also by users’ visual engagement with contextual cues, highlighting the potential of attention-driven security design.",
+  "doi": "10.1145/3797246.3803036",
+  "url": "https://doi.org/10.1145/3797246.3803036",
+  "venue": "ACM Symposium on Eye Tracking Research and Applications (ETRA)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7a859542cae1",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:37Z"
+  }
+ },
+ {
+  "title": "Fine-Tuning Models for Automated Code Review Feedback",
+  "authors": [
+   "Smitha S Kumar",
+   "Michael A. Lones",
+   "Manuel Maarek",
+   "Hind Zantout"
+  ],
+  "publication_date": "2026-05-12",
+  "abstract": "Large Language Models have introduced new possibilities for programming education through personalized support, content creation, and automated feedback. While recent studies have demonstrated the potential for feedback generation, many techniques rely on proprietary models, raising concerns about cost, computational demands, and the ethical implications of sharing student code. Open LLMs provide an alternative approach, but they do not currently have the capabilities of proprietary models. To address this problem, we investigate whether parameter-efficient fine-tuning (PEFT) and prompt engineering, both of which distil knowledge from a dataset derived from a large, more capable model, can be used to adapt and enhance the quality of feedback generated by the open LLM Code Llama. Feedback quality on buggy Java code was assessed using a combination of student evaluation, manual annotation and the automated metrics BLEU, ROUGE, and BERTScore. Our findings indicate that PEFT leads to notable improvements in feedback quality and significantly outperforms prompt engineering, providing an avenue for developing freely deployable feedback tools that can be effectively used to guide student learning. Student evaluation indicates that learners value the PEFT model's feedback and see it as being equally effective as the proprietary ChatGPT model. Participants suggested that incorporating additional explanation for technical terms in the PEFT model's feedback could be more beneficial. This study demonstrates that fine-tuned models can effectively support critical thinking and guide the design of scalable pedagogical systems.",
+  "doi": "10.48550/arxiv.2605.12610",
+  "url": "https://arxiv.org/abs/2605.12610",
+  "venue": "arXiv",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "2605.12610",
+  "id": "PAP-b0c2235a5e66",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this problem, we investigate whether parameter-efficient fine-tuning (PEFT) and prompt engineering, both of which distil knowledge from a dataset derived from a large, more capable model, can be used to adapt and enhance the quality of feedback generated by the open LLM Code Llama.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:29Z"
+  }
+ },
+ {
+  "title": "Design and Implementation of a Rule-Based Expert System for Automated Code Review",
+  "authors": [
+   "sameh alkhdraa"
+  ],
+  "publication_date": "2026-05-04",
+  "abstract": "This project presents the design and implementation of a rule-based expert system for automated code review. The system aims to assist developers, particularly beginners, in identifying common programming errors and improving overall code quality. The proposed system analyzes source code written in Python and Java by applying a predefined set of rules that simulate expert knowledge. It is capable of detecting issues such as incorrect syntax usage, improper comparisons, formatting violations, and common logical mistakes. The system is developed using Python and provides a simple web-based interface built with Streamlit, allowing users to input code, select the programming language, and receive immediate feedback. Additionally, the system generates a structured report and supports exporting the analysis results as a PDF document. This project focuses on simplicity, usability, and educational value, offering a lightweight alternative to complex industrial tools. It is particularly suitable for students and beginner developers who need quick and clear feedback without requiring advanced configuration or technical expertise. This work was conducted at Arab International University (AIU), Syria. The official website of the university is: https://www.aiu.edu.sy",
+  "doi": "10.5281/zenodo.20020529",
+  "url": "https://doi.org/10.5281/zenodo.20020529",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-71773c7a10c3",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This work was conducted at Arab International University (AIU), Syria.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-09T22:43:29Z"
+  }
+ },
+ {
+  "title": "An Intelligent Machine Learning Framework for Password Strength and Security System",
+  "authors": [
+   "Davies Isobo Nelson",
+   "Cookey Ibiere Boma",
+   "Godspower Oraye",
+   "Deedam Futune B."
+  ],
+  "publication_date": "2026-04-30",
+  "abstract": "Password-based authentication remains the primary security mechanism for protecting user accounts and sensitive information, yet weak password selection continues as a pervasive global vulnerability. Traditional rule-based password strength meters exhibit significant limitations in adapting to emerging attack strategies and identifying subtle vulnerability patterns. This study presents an intelligent Long Short-Term Memory (LSTM) based framework for password strength classification that addresses these shortcomings through advanced Deep Learning techniques. The proposed system integrates a bidirectional LSTM network with comprehensive feature extraction pipelines incorporating Shannon entropy calculations, pattern recognition metrics, and statistical analysis to assess password security across weak, medium, and strong classifications. The framework was trained and validated on a diverse dataset of 1,000,000 passwords compiled from breach databases and synthetic sources, partitioned into 70% training, 15% validation, and 15% testing sets. The experimental results for the system demonstrate exceptional performance with 96.8% accuracy, outperforming traditional rule-based systems by 23.4 percentage points and commercial password meters by 12.1-18.5 percentage points. The system achieves 98.3% recall for weak password detection with only 1.7% false negative rate, compared to 8.8-13.9% for commercial solutions. Field deployment with 500 users over 30 days validated practical impact, showing 40.7% higher password entropy, 204.3% improvement in strong password adoption, and 69.5% reduction in dictionary word usage. The lightweight architecture (4.7 MB model size, 1.8ms inference time) enables real-time integration into web applications and enterprise authentication systems. The framework provides actionable, context-aware security recommendations and achieves detection rates exceeding 94% across diverse attack vectors including dictionary attacks, keyboard patterns, sequential characters, and previously breached credentials. The study demonstrates that LSTM-based approaches significantly enhance password security assessment capabilities and effectively guide users toward adopting stronger authentication practices.",
+  "doi": "10.47191/ijmcr/v14i4.11",
+  "url": "https://doi.org/10.47191/ijmcr/v14i4.11",
+  "venue": "International Journal of Mathematics And Computer Research",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e7e0b9d2fa92",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an intelligent Long Short-Term Memory (LSTM) based framework for password strength classification that addresses these shortcomings through advanced Deep Learning techniques.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [
+   "Traditional rule-based password strength meters exhibit significant limitations in adapting to emerging attack strategies and identifying subtle vulnerability patterns."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "An Empirical Analysis of Mobile Energy Consumption Across User Configurations",
+  "authors": [
+   "Wellington Oliveira"
+  ],
+  "publication_date": "2026-04-28",
+  "abstract": "Mobile devices have become ubiquitous tools for communication, entertainment, and productivity, yet battery autonomy remains a constraint. While energy-saving tips exist, they are often generic, anecdotal, or focused on software development rather than end-user behavior, leaving users to rely on grey literature or tacit knowledge to optimize their device energy consumption, lacking the academic rigor to ensure their effectiveness. This research aims to bridge the gap between technical energy analysis and practical user application by quantifying the energy consumption of different user-controlled parameters. Employing an automated monitoring framework, a series of user interface tests that simulate realistic usage patterns across popular applications (i.e., WhatsApp, Instagram, TikTok, and YouTube) was conducted. The objective is to have a systematic evaluation of the energy impact of user-controllable factors, including device settings, such as screen brightness, refresh rate, connectivity status, interface themes, and battery-saving profiles, combined with more app-specific variables (e.g., video resolution and message size). By analyzing over 12,000 data points, this paper quantifies the real-world impact of common settings, revealing the trade-offs between user experience and device autonomy.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2604.25587",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.25587",
+  "id": "PAP-a3f502193d80",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This research aims to bridge the gap between technical energy analysis and practical user application by quantifying the energy consumption of different user-controlled parameters.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Chatbot-Based Assessment of Code Understanding in Automated Programming Assessment Systems",
+  "authors": [
+   "Eduard Frankford",
+   "Erik Cikalleshi",
+   "Ruth Breu"
+  ],
+  "publication_date": "2026-04-08",
+  "abstract": "Large Language Models (LLMs) challenge conventional automated programming assessment because students can now produce functionally correct code without demonstrating corresponding understanding. This paper makes two contributions. First, it reports a saturation-based scoping review of conversational assessment approaches in programming education. The review identifies three dominant architectural families: rule-based or template-driven systems, LLM-based systems, and hybrid systems. Across the literature, conversational agents appear promising for scalable feedback and deeper probing of code understanding, but important limitations remain around hallucinations, over-reliance, privacy, integrity, and deployment constraints. Second, the paper synthesizes these findings into a Hybrid Socratic Framework for integrating conversational verification into Automated Programming Assessment Systems (APASs). The framework combines deterministic code analysis with a dual-agent conversational layer, knowledge tracking, scaffolded questioning, and guardrails that tie prompts to runtime facts. The paper also discusses practical safeguards against LLM-generated explanations, including proctored deployment modes, randomized trace questions, stepwise reasoning tied to concrete execution states, and local-model deployment options for privacy-sensitive settings. Rather than replacing conventional testing, the framework is intended as a complementary layer for verifying whether students understand the code they submit.",
+  "doi": "10.48550/arxiv.2604.07304",
+  "url": "http://arxiv.org/abs/2604.07304",
+  "venue": "arXiv",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "2604.07304",
+  "id": "PAP-64efc51fa7fc",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper makes two contributions.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [
+   "Across the literature, conversational agents appear promising for scalable feedback and deeper probing of code understanding, but important limitations remain around hallucinations, over-reliance, privacy, integrity, and deployment constraints."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:29Z"
+  }
+ },
+ {
+  "title": "Automated Code Style Checker for Student Projects",
+  "authors": [
+   "Raya Yasmin"
+  ],
+  "publication_date": "2026-03-24",
+  "abstract": "The increasing importance of coding standards and best practices within academic and professional programming environments highlights the necessity for effective automated code review systems. This project, Automated Code Style Checker for Student Projects, focuses on designing and developing a Python-based tool that automatically detects and fixes basic code style violations, particularly for student-written code. The tool integrates a custom rules engine for specific style checks, while also leveraging widely used tools such as Flake8 and autopep8 to provide a comprehensive assessment and auto-correction framework. The research addresses the gap in lightweight, adaptable, and educationally focused code style tools that not only enforce standards like PEP8 but also benchmark the performance of detection and fixing mechanisms. The project methodology involved designing a dual interface (CLI and GUI), implementing static code analysis using Python’s AST module, and providing real-time feedback. Extensive benchmarking was conducted to evaluate execution time and memory usage across the custom tool, Flake8, and autopep8. Results demonstrate that the custom tool offers faster and lighter violation detection compared to standard tools, while successfully identifying naming, indentation, import order, and formatting issues. The findings highlight the potential of combining custom educational checkers with industrial-grade tools to improve code quality in academic environments. The report discusses the challenges faced during development, including AST manipulation complexities and balancing automatic fixing safety with educational feedback. Future recommendations include expanding custom rule sets, deeper integration into learning management systems, and exploring machine learning models for adaptive code review.",
+  "doi": "10.5281/zenodo.19210151",
+  "url": "https://doi.org/10.5281/zenodo.19210151",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-871eb65bae94",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-09T22:43:27Z"
+  }
+ },
+ {
+  "title": "Web Performance Optimization: Strategies and Technologies to Improve User Experience",
+  "authors": [
+   "Gregorio Sebastián Gualavisí González",
+   "Edwin Ramos-Zurita",
+   "Gavilanez López Lisbeth Alexandra",
+   "Gualavisi González María Isabel"
+  ],
+  "publication_date": "2026-03-12",
+  "abstract": "Web performance optimization has become a fundamental concern in modern web development as digital platforms continue to grow in complexity and scale. Users increasingly expect websites and web applications to load quickly and respond immediately to interactions, regardless of the device or network conditions being used. However, the rapid expansion of multimedia content, dynamic frameworks, and data-intensive services has significantly increased the computational and network demands placed on web systems. As a result, inefficiently optimized websites often experience longer loading times, increased server resource consumption, and reduced user satisfaction. These issues can negatively impact user engagement, search engine visibility, and overall system efficiency. This study examines the importance of web performance optimization and explores a variety of techniques designed to improve the speed, responsiveness, and efficiency of modern web applications. The research focuses on key optimization strategies including resource compression, file minification, browser caching, lazy loading of media resources, image optimization, and the implementation of Content Delivery Networks (CDNs). These methods aim to reduce the volume of data transmitted between servers and clients while improving resource management within the browser environment. Additionally, the study analyzes how front-end and back-end optimization practices contribute to the overall performance of web systems. On the client side, techniques such as asynchronous resource loading, script deferral, and efficient CSS delivery can significantly improve page rendering speed and interactivity. On the server side, performance improvements can be achieved through optimized database queries, efficient API design, server-side caching, and scalable infrastructure deployment. The integration of these strategies helps minimize latency and enhances the overall efficiency of web services. The research also highlights the role of modern performance measurement tools, including web auditing platforms and browser-based diagnostics, which enable developers to evaluate performance metrics such as page load time, time to first byte, and largest contentful paint. These metrics provide valuable insights into performance bottlenecks and guide the implementation of optimization strategies.",
+  "doi": "10.5281/zenodo.18989692",
+  "url": "https://doi.org/10.5281/zenodo.18989692",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ef8f5d53b8dc",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines the importance of web performance optimization and explores a variety of techniques designed to improve the speed, responsiveness, and efficiency of modern web applications.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-09T22:43:16Z"
+  }
+ },
+ {
+  "title": "Enhancing Asynchronous Code Review in Programming Education: A Systematic Literature Review of Visual-Contextual Feedback Systems",
+  "authors": [
+   "Muhammad Rizqi Jamhari",
+   "Agus Juhana"
+  ],
+  "publication_date": "2026-03-11",
+  "abstract": "Asynchronous code review in programming education frequently suffers from disorganized, text-heavy feedback that increases learners' extraneous cognitive load and complicates error identification. Despite the growing adoption of visual and contextual annotation tools, the literature remains fragmented, and no systematic synthesis has established their comparative effectiveness. Following PRISMA 2020 guidelines, we searched five databases (Scopus, Web of Science, IEEE Xplore, ERIC, and ACM Digital Library) in September 2025, yielding 987 initial records. After rigorous screening, 35 peer-reviewed studies published between 2015 and 2025 were included to evaluate the impact of these tools on learner comprehension, workflow efficiency, and instructor workload. The synthesized empirical data indicate that situating visual feedback adjacent to code significantly reduces extraneous cognitive load measured via validated instruments like NASA-TLX and accelerates syntax error remediation (RQ1, RQ2). Furthermore, automated visual grading frameworks reduce instructor evaluation latency by 12% to 58% in large cohorts while maintaining a constant grading load, though initial configuration time and a lack of pedagogical depth for nuanced design choices remain primary constraints (RQ3). These findings suggest that educators should adopt hybrid feedback architectures, pairing automated visual triage with human oversight to maximize both operational efficiency and pedagogical depth.",
+  "doi": "10.24036/jtip.v19i1.1091",
+  "url": "https://doi.org/10.24036/jtip.v19i1.1091",
+  "venue": "Jurnal Teknologi Informasi dan Pendidikan",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8a1332159eda",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Taint Analysis for Graph APIs Focusing on Broken Access Control",
+  "authors": [
+   "Leen Lambers",
+   "Lucas Sakizloglou",
+   "Taisiya Khakharova",
+   "Fernando Orejas"
+  ],
+  "publication_date": "2026-03-10",
+  "abstract": "We present the first systematic approach to static and dynamic taint analysis for Graph APIs focusing on broken access control. The approach comprises the following. We taint nodes of the Graph API if they represent data requiring specific privileges in order to be retrieved or manipulated, and identify API calls which are related to sources and sinks. Then, we statically analyze whether a tainted information flow between API source and sink calls occurs. To this end, we model the API calls using graph transformation rules. We subsequently use Critical Pair Analysis to automatically analyze potential dependencies between rules representing source calls and rules representing sink calls. We distinguish direct from indirect tainted information flow and argue under which conditions the Critical Pair Analysis is able to detect not only direct, but also indirect tainted flow. The static taint analysis (i) identifies flows that need to be further reviewed, since tainted nodes may be created by an API call and used or manipulated by another API call later without having the necessary privileges, and (ii) can be used to systematically design dynamic security tests for broken access control. The dynamic taint analysis checks if potential broken access control risks detected during the static taint analysis really occur. We apply the approach to a part of the GitHub GraphQL API. The application illustrates that our analysis supports the detection of two types of broken access control systematically: the case where users of the API may not be able to access or manipulate information, although they should be able to do so; and the case where users (or attackers) of the API may be able to access/manipulate information that they should not.",
+  "doi": "10.46298/lmcs-22(1:18)2026",
+  "url": "https://doi.org/10.46298/lmcs-22(1:18)2026",
+  "venue": "Logical Methods in Computer Science",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-684e614b80cf",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "We present the first systematic approach to static and dynamic taint analysis for Graph APIs focusing on broken access control.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:34Z"
+  }
+ },
+ {
+  "title": "Assessment of Display Performance and Comparative Evaluation of Web Map Libraries for Extensive 3D Geospatial Data",
+  "authors": [
+   "Toshikazu Seto",
+   "Yohei Shiwaku",
+   "Takayuki Miyauchi",
+   "Daisuke Yoshida",
+   "Yuichiro Nishimura"
+  ],
+  "publication_date": "2026-02-27",
+  "abstract": "Large-scale 3D geospatial data visualization has become increasingly critical for the development of the digital society infrastructure in Japan. This study conducted a comprehensive performance evaluation of two major WebGL-based web mapping libraries, CesiumJS and MapLibre GL JS, using large-scale 3D point-cloud data from the VIRTUAL SHIZUOKA and PLATEAU building models. The research employs standardized 3D Tiles 1.1, and Mapbox Vector Tiles (MVT) formats, comparing performance across different data scales (2nd and 3rd grid levels) using Core Web Vitals metrics, including First Contentful Paint (FCP), Largest Contentful Paint (LCP), Speed Index, Total Blocking Time (TBT), and Cumulative Layout Shift (CLS). The results demonstrate that MVT-based building visualization with MapLibre GL JS achieves optimal performance (FCP 0.8s, TBT 0ms), whereas MapLibre GL JS combined with deck.gl shows superior performance for large-scale point cloud processing (TBT: 3ms, CesiumJS: 21,357ms). This study provides data-driven selection guidelines for appropriate technology choices according to use cases, establishing reproducible performance evaluation frameworks for 3D web mapping technologies during the WebGPU and OGC 3D Tiles 1.1 standardization era.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.23660",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.23660",
+  "id": "PAP-80921137a464",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This study conducted a comprehensive performance evaluation of two major WebGL-based web mapping libraries, CesiumJS and MapLibre GL JS, using large-scale 3D point-cloud data from the VIRTUAL SHIZUOKA and PLATEAU building models.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:14Z"
+  }
+ },
+ {
+  "title": "Experimental Analysis of Server-Side Caching for Web Performance",
+  "authors": [
+   "Mohammad Umar",
+   "Bharat Tripathi"
+  ],
+  "publication_date": "2026-02-03",
+  "abstract": "Performance in web applications is a key aspect of user experience and system scalability. Among the different techniques used to improve web application performance, caching has been widely used. While caching has been widely explored in web performance optimization literature, there is a lack of experimental work that explores the effect of simple inmemory caching in small-scale web applications. This paper fills this research gap by experimentally comparing the performance of two server-side web application configurations: one without caching and another with in-memory caching and a fixed time-tolive. The performance evaluation was conducted using a lightweight web server framework, and response times were measured using repeated HTTP requests under identical environmental conditions. The results show a significant reduction in response time for cached requests, and the findings of this paper provide valuable insights into the effectiveness of simple server-side caching in improving web application performance making it suitable for educational environments and small-scale web applications where simplicity and reproducibility are critical.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.06074",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.06074",
+  "id": "PAP-d2524b5421f2",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper fills this research gap by experimentally comparing the performance of two server-side web application configurations: one without caching and another with in-memory caching and a fixed time-tolive.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:14Z"
+  }
+ },
+ {
+  "title": "Cyber Safe or Cyber Risk? An assessment of student practises in password security, phishing and social engineering",
+  "authors": [
+   "Akash Kumar",
+   "Priyadarsi Nanda"
+  ],
+  "publication_date": "2026-02-03",
+  "abstract": "Universities are attractive targets for cyberattacks due to open networks and a large number of users, primarily students. This research examines cybersecurity practices among higher-education students, focusing on three areas: password security, phishing awareness, and social-engineering vulnerability. A survey of 146 students from various Australian universities revealed that while students have a moderate awareness of cybersecurity dangers, their practices are inconsistent. High rates of password reuse and poor complexity were noted, and many participants struggled to identify phishing indicators. Postgraduate students generally demonstrated better cybersecurity behaviours compared to undergraduates. Additionally, previous cybersecurity training was linked to improved detection of social engineering, though the effect was limited. Participants expressed a strong interest in practical cybersecurity training, preferring interactive and self-directed methods over traditional lectures. The findings underscore the need for systematic, behaviour-based interventions and structured cybersecurity education within institutions. Future research should explore causal factors, test training interventions, and conduct crosscultural comparisons to enhance the understanding of cybersecurity practices among students.",
+  "doi": "10.36227/techrxiv.177015935.56095390/v1",
+  "url": "https://doi.org/10.36227/techrxiv.177015935.56095390/v1",
+  "venue": "TechRxiv",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-52477235e7be",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This research examines cybersecurity practices among higher-education students, focusing on three areas: password security, phishing awareness, and social-engineering vulnerability.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "Future research should explore causal factors, test training interventions, and conduct crosscultural comparisons to enhance the understanding of cybersecurity practices among students."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:36Z"
+  }
+ },
+ {
+  "title": "Evaluating the Use of LLMs for Automated DOM-Level Resolution of Web Performance Issues",
+  "authors": [
+   "Gideon Peters",
+   "SayedHassan Khatoonabadi",
+   "Emad Shihab"
+  ],
+  "publication_date": "2026-01-09",
+  "abstract": "Users demand fast, seamless webpage experiences, yet developers often struggle to meet these expectations within tight constraints. Performance optimization, while critical, is a time-consuming and often manual process. One of the most complex tasks in this domain is modifying the Document Object Model (DOM), which is why this study focuses on it. Recent advances in Large Language Models (LLMs) offer a promising avenue to automate this complex task, potentially transforming how developers address web performance issues. This study evaluates the effectiveness of nine state-of-the-art LLMs for automated web performance issue resolution. For this purpose, we first extracted the DOM trees of 15 popular webpages (e.g., Facebook), and then we used Lighthouse to retrieve their performance audit reports. Subsequently, we passed the extracted DOM trees and corresponding audits to each model for resolution. Our study considers 7 unique audit categories, revealing that LLMs universally excel at SEO & Accessibility issues. However, their efficacy in performance-critical DOM manipulations is mixed. While high-performing models like GPT-4.1 delivered significant reductions in areas like Initial Load, Interactivity, and Network Optimization (e.g., 46.52% to 48.68% audit incidence reductions), others, such as GPT-4o-mini, notably underperformed, consistently. A further analysis of these modifications showed a predominant additive strategy and frequent positional changes, alongside regressions particularly impacting Visual Stability.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.05502",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.05502",
+  "id": "PAP-ed6ea4a118b1",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "One of the most complex tasks in this domain is modifying the Document Object Model (DOM), which is why this study focuses on it.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:14Z"
+  }
+ },
+ {
+  "title": "RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian",
+  "authors": [
+   "Kla Tantithamthavorn",
+   "Yaotian Zou",
+   "Andy Wong",
+   "Michael Gupta",
+   "Zhe Wang",
+   "Mike Buller",
+   "Ryan Jiang",
+   "Matthew Watson",
+   "Minwoo Jeong",
+   "Kun Chen",
+   "Ming Wu"
+  ],
+  "publication_date": "2026-01-03",
+  "abstract": "Large Language Models (LLMs)-powered code review automation has the potential to transform code review workflows. Despite the advances of LLM-powered code review comment generation approaches, several practical challenges remain for designing enterprise-grade code review automation tools. In particular, this paper aims at answering the practical question: how can we design a review-guided, context-aware, quality-checked code review comment generation without fine-tuning? In this paper, we present RovoDev Code Reviewer, an enterprise-grade LLM-based code review automation tool designed and deployed at scale within Atlassian's development ecosystem with seamless integration into Atlassian's Bitbucket. Through the offline, online, user feedback evaluations over a one-year period, we conclude that RovoDev Code Reviewer is effective in generating code review comments that could lead to code resolution for 38.70% (i.e., comments that triggered code changes in the subsequent commits); and offers the promise of accelerating feedback cycles (i.e., decreasing the PR cycle time by 30.8%), alleviating reviewer workload (i.e., reducing the number of human-written comments by 35.6%), and improving overall software quality (i.e., finding errors with actionable suggestions).",
+  "doi": "10.1145/3786583.3786851",
+  "url": "https://arxiv.org/abs/2601.01129",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.01129",
+  "id": "PAP-afa4af910fed",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "In particular, this paper aims at answering the practical question: how can we design a review-guided, context-aware, quality-checked code review comment generation without fine-tuning?",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:24Z"
+  }
+ },
+ {
+  "title": "Automated Rubric-Based Classification of Student Peer Code Review Feedback",
+  "authors": [
+   "Theresia Devi Indriasari",
+   "Yohanes Sigit Purnomo W.P."
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Student peer code review feedback often does not align with rubric criteria. This reduces its value for learning. This study develops automated methods to classify student peer code review feedback in Bahasa Indonesia. The classification uses seven labels. Six labels represent rubric criteria for code quality in introductory programming courses, namely Variable for naming clarity, Expression for expressions and data types, Control Flow for program logic and exception handling, Comments for code documentation, Layout and Formatting for readability and structure, and Decomposition for modularization and task separation. One additional label captures general feedback. A dataset of 2281 student feedback was created. The data were collected through peer code review activities in an introductory programming course at a higher education institution. The dataset was validated with high agreement between raters (Cohen’s Kappa = 0.9463). Three methods were tested: machine learning, deep learning, and few-shot prompting with large language models. Random Forest with count vectorization gave the best results. It reached an F1-score of 0.9430. This result was higher than that of recurrent convolutional neural networks with FastText embeddings (F1-score = 0.9113) and few-shot prompting (F1-score = 0.852). The results show that classical machine learning with token features can be more effective than complex models. These findings provide a foundation for integrating automated classification into peer code review tools, supporting more consistent, rubric-based feedback in computing education.",
+  "doi": "10.18178/ijiet.2026.16.5.2598",
+  "url": "https://doi.org/10.18178/ijiet.2026.16.5.2598",
+  "venue": "International Journal of Information and Education Technology",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a5d3b995ebb1",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This study develops automated methods to classify student peer code review feedback in Bahasa Indonesia.",
+  "methodology": [
+   "convolutional neural network",
+   "large language model",
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:25Z"
+  }
+ },
+ {
+  "title": "Cipher‐Guard: A Machine Learning Model for Adaptive and Context‐Aware Password Security",
+  "authors": [
+   "Mohammed Naif Alatawi"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "This research aims to enhance password security by designing, training and testing Cipher‐Guard, a machine learning (ML) algorithm that incorporates complex features and techniques derived from proven feature engineering. The current model is inherently built on the equations of mathematical modelling concerning complexity metrics of passwords and contextualisation. This is in terms of password length (PL), entropy (E) and the character set diversity (CSD) of the passwords, as well as contextual embeddings such as user‐specific password history (UPH) and temporal patterns (TPs). A simulation of the data matrix was created, containing 1000 records, which formed the basis of the model and a thorough exploratory data analysis (EDA). The proposed model demonstrates interpretability and credibility in distinguishing patterns related to password complexity metrics, yielding promising formative results in the specified evaluation metrics. PL, E and CSD were analysed thoroughly, and the importance of increasing password security was identified. Specific contextual embeddings were identified as UPH and TPs, which reflect the model’s ability to adapt to the particular user’s actions. Including adversarial training features also helped protect the model from potential manipulations through a proactive defence plan. Moreover, the enhancement of cryptographic principles, which include hashing and salting, also improved the dataset security, thereby increasing the standard practice within the industry. The metrics involved in the comparative assessment included receiver operating characteristic‐area under the curve (ROC‐AUC), learning curves, confusion matrix, precision matrix and precision‐recall curves, among others. Cipher‐Guard performed consistently well across these parameters, which has reinforced its authenticity in strengthening password protection. However, to appreciate such findings, certain constraints need to be well addressed, such as the quality of the chosen dataset, some ethical concerns raised in the study and the fact that new threats are constantly emerging. Recommendations for enhancing continuous dataset monitoring and establishing an ethical framework for the case are also suggested. The research directions broaden future possibilities for research while emphasising continuous model updating, individual‐centred protection and compatibility with other emerging technologies. Therefore, Cipher‐Guard represents a significant advancement in password protection and offers a promising prospect for flexible and personalised security in the modern era.",
+  "doi": "10.1049/ise2/3930060",
+  "url": "https://doi.org/10.1049/ise2/3930060",
+  "venue": "IET Information Security",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-28b0427a36ce",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This research aims to enhance password security by designing, training and testing Cipher‐Guard, a machine learning (ML) algorithm that incorporates complex features and techniques derived from proven feature engineering.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:37Z"
+  }
+ },
+ {
+  "title": "Adaptable Teastore with Energy Consumption Awareness: A Case Study",
+  "authors": [
+   "Henrique De Medeiros",
+   "Denisse Muñante",
+   "Sophie Chabridon",
+   "César Perdigão Batista",
+   "Denis Conan"
+  ],
+  "publication_date": "2025-12-29",
+  "abstract": "[Context and Motivation] Global energy consumption has been steadily increasing in recent years, with data centers emerging as major contributors. This growth is largely driven by the widespread migration of applications to the Cloud, alongside a rising number of users consuming digital content. Dynamic adaptation (or self-adaptive) approaches appear as a way to reduce, at runtime and under certain constraints, the energy consumption of software applications. [Question/Problem] Despite efforts to make energy-efficiency a primary goal in the dynamic adaptation of software applications, there is still a gap in understanding how to equip these self-adaptive software systems (SAS), which are dynamically adapted at runtime, with effective energy consumption monitoring tools that enable energy-awareness. Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud. EnCoMSAS enables the evaluation of energy consumption of SAS variants at runtime. It allows to integrate energy-efficiency as a main goal in the analysis and execution of new adaptation plans for the SAS. In order to evaluate the effectiveness of EnCoMSAS and investigate its impact on the overall energy consumption of the SAS ecosystem, we conduct an empirical study by using the Adaptable TeaStore case study. Adaptable TeaStore is a self-adaptive extension of the TeaStore application, a microservice benchmarking application. For this study, we focus on the recommender service of Adaptable TeaStore. Regarding the experiments, we first equip Adaptable TeaStore with EnCoMSAS. Next, we execute Adaptable TeaStore by varying workload conditions that simulate users interactions. Finally, we use EnCoMSAS for gathering and assessing the energy consumption of the recommender algorithms of Adaptable TeaStore. To run these experiments, we use nodes of the Grid5000 testbed. [Results] The results show that EnCoMSAS is effective in collecting energy consumption of software applications for enabling dynamic adaptation at runtime. The observed correlation between CPU usage and energy consumption collected by EnCoMSAS provides evidence supporting the validity of the collected energy measurements. Moreover, we point out, through EnCoMSAS, that energy consumption is influenced not only by the algorithmic complexity but also by the characteristics of the deployment environment. Finally, the results show that the impact of EnCoMSAS on the overall energy consumption of the SAS ecosystem is comparatively modest with respect to the entire set of the TeaStore applications microservices.",
+  "doi": "10.4204/eptcs.438.6",
+  "url": "https://arxiv.org/abs/2512.23498",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.23498",
+  "id": "PAP-12b8a16579ba",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud.",
+  "methodology": [],
+  "limitations": [
+   "Furthermore, the extent to which such an energy consumption monitoring tool impacts the overall energy consumption of the SAS ecosystem has not yet been thoroughly explored. [Methodology] To address this gap, we introduce the EnCoMSAS (Energy Consumption Monitoring for Self-Adaptive Systems) tool that allows to gather the energy consumed by distributed software applications deployed, for instance, in the Cloud."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "BacAlarm: Mining and Simulating Composite API Traffic to Prevent Broken Access Control Violations",
+  "authors": [
+   "Yanjing Yang",
+   "He Zhang",
+   "Bohan Liu",
+   "Jinwei Xu",
+   "Jinghao Hu",
+   "Liming Dong",
+   "Zhewen Mao",
+   "Dongxue Pan"
+  ],
+  "publication_date": "2025-12-23",
+  "abstract": "Broken Access Control (BAC) violations, which consistently rank among the top five security risks in the OWASP API Security Top 10, refer to unauthorized access attempts arising from BAC vulnerabilities, whose successful exploitation can impose significant risks on exposed application programming interfaces (APIs). In recent years, learning-based methods have demonstrated promising prospects in detecting various types of malicious activities. However, in real-network operation and maintenance scenarios, leveraging learning-based methods for BAC detection faces two critical challenges. Firstly, under the RESTful API design principles, most systems omit recording composite traffic for performance, and together with ethical and legal bans on directly testing real-world systems, this leads to a critical shortage of training data for detecting BAC violations. Secondly, common malicious behaviors such as SQL injection typically generate individual access traffic that is inherently anomalous. In contrast, BAC is usually composed of multiple correlated access requests that appear normal when examined in isolation. To tackle these problems, we introduce \\BAC, an approach for establishing a BAC violation detection model by generating and utilizing API traffic data. The \\BAC consists of an API Traffic Generator and a BAC Detector. Experimental results show that \\BAC outperforms current state-of-the-art invariant-based and learning-based methods with the $\\text{F}_1$ and MCC improving by 21.2\\% and 24.1\\%.",
+  "doi": "10.48550/arxiv.2512.19997",
+  "url": "https://arxiv.org/abs/2512.19997",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2512.19997",
+  "id": "PAP-8dde48887bce",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To tackle these problems, we introduce \\BAC, an approach for establishing a BAC violation detection model by generating and utilizing API traffic data.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Password-Activated Shutdown Protocols for Misaligned Frontier Agents",
+  "authors": [
+   "Kai Williams",
+   "Rohan Subramani",
+   "Francis Rhys Ward"
+  ],
+  "publication_date": "2025-11-29",
+  "abstract": "Frontier AI developers may fail to align or control highly-capable AI agents. In many cases, it could be useful to have emergency shutdown mechanisms which effectively prevent misaligned agents from carrying out harmful actions in the world. We introduce password-activated shutdown protocols (PAS protocols) -- methods for designing frontier agents to implement a safe shutdown protocol when given a password. We motivate PAS protocols by describing intuitive use-cases in which they mitigate risks from misaligned systems that subvert other control efforts, for instance, by disabling automated monitors or self-exfiltrating to external data centres. PAS protocols supplement other safety efforts, such as alignment fine-tuning or monitoring, contributing to defence-in-depth against AI risk. We provide a concrete demonstration in SHADE-Arena, a benchmark for AI monitoring and subversion capabilities, in which PAS protocols supplement monitoring to increase safety with little cost to performance. Next, PAS protocols should be robust to malicious actors who want to bypass shutdown. Therefore, we conduct a red-team blue-team game between the developers (blue-team), who must implement a robust PAS protocol, and a red-team trying to subvert the protocol. We conduct experiments in a code-generation setting, finding that there are effective strategies for the red-team, such as using another model to filter inputs, or fine-tuning the model to prevent shutdown behaviour. We then outline key challenges to implementing PAS protocols in real-life systems, including: security considerations of the password and decisions regarding when, and in which systems, to use them. PAS protocols are an intuitive mechanism for increasing the safety of frontier AI. We encourage developers to consider implementing PAS protocols prior to internal deployment of particularly dangerous systems to reduce loss-of-control risks.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.03089",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.03089",
+  "id": "PAP-d7a97bb8433e",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce password-activated shutdown protocols (PAS protocols) -- methods for designing frontier agents to implement a safe shutdown protocol when given a password.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:35Z"
+  }
+ },
+ {
+  "title": "Frontend Performance Optimization of Large-Scale E-commerce Landing Pages: A Comprehensive Analysis",
+  "authors": [
+   "Yasodhara Srinivas Aluri"
+  ],
+  "publication_date": "2025-11-27",
+  "abstract": "The frontend performance characteristics of large-scale e-commerce landing pages significantly impact user engagement, conversion rates, and revenue generation, yet systematic client-side optimization approaches remain underexplored in contemporary frontend development literature. This article examines the implementation of comprehensive frontend performance optimization strategies for high-traffic retail landing pages, demonstrating how systematic application of critical rendering path optimization, advanced client-side resource loading patterns, and modern browser capabilities can achieve substantial improvements in Core Web Vitals metrics and user experience indicators. The investigation reveals how strategic implementation of client-side rendering optimizations, intelligent frontend resource prioritization mechanisms, and progressive image loading systems enables significant landing page performance improvements in First Contentful Paint metrics and Largest Contentful Paint measurements. Advanced frontend API request optimization and intelligent client-side caching strategies demonstrate a meaningful reduction in network request overhead while maintaining responsive user interfaces. Performance benchmarking indicates that systematic frontend optimization implementations achieve improved Google Lighthouse performance scores while providing smooth user experiences across diverse device capabilities. Beyond technical metrics, organizational impact evaluations reveal that optimized frontend implementations generate notable improvement in user engagement rates and conversion velocity compared to baseline implementations. The article establishes that frontend performance optimization represents not merely a technical enhancement but a strategic business enabler that directly influences user experience and competitive positioning within the e-commerce ecosystem.",
+  "doi": "10.22399/ijcesen.4372",
+  "url": "https://doi.org/10.22399/ijcesen.4372",
+  "venue": "International Journal of Computational and Experimental Science and Engineering",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c6172ecd8827",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This article examines the implementation of comprehensive frontend performance optimization strategies for high-traffic retail landing pages, demonstrating how systematic application of critical rendering path optimization, advanced client-side resource loading patterns, and modern browser capabilities can achieve substantial improvements in Core Web Vitals metrics and user experience indicators.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:24Z"
+  }
+ },
+ {
+  "title": "Energy consumption assessment of a Virtual Reality Remote Rendering application over 5G networks",
+  "authors": [
+   "Roberto Viola",
+   "Mikel Irazola",
+   "José Ramón Juárez",
+   "Minh Nguyen",
+   "Alexander Zoubarev",
+   "Alexander Futasz",
+   "Louay Bassbouss",
+   "Amr A. AbdelNabi",
+   "Javier Fernández Hidalgo"
+  ],
+  "publication_date": "2025-10-29",
+  "abstract": "This paper investigates the energy implications of remote rendering for Virtual Reality (VR) applications within a real 5G testbed. Remote rendering enables lightweight devices to access high-performance graphical content by offloading computationally intensive tasks to Cloud-native Network Functions (CNFs) running on remote servers. However, this approach raises concerns regarding energy consumption across the various network components involved, including the remote computing node, the 5G Core, the Radio Access Network (RAN), and the User Equipment (UE). This work proposes and evaluates two complementary energy monitoring solutions, one hardware-based and one software-based, to measure energy consumption at different system levels. A VR remote renderer, deployed as CNF and leveraging the Media over QUIC (MoQ) protocol, is used as test case for assessing its energy footprint under different multimedia and network configurations. The results provide critical insights into the trade-off between energy consumption and performance of a real-world VR application running in a 5G environment.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2510.25357",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.25357",
+  "id": "PAP-7a4c639c5886",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates the energy implications of remote rendering for Virtual Reality (VR) applications within a real 5G testbed.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Runtime Energy Monitoring for RISC-V Soft-Cores",
+  "authors": [
+   "Alberto Scionti",
+   "Paolo Savio",
+   "Francesco Lubrano",
+   "Olivier Terzo",
+   "Marco Ferretti",
+   "Florin Apopei",
+   "Juri Bellucci",
+   "Ennio Spano",
+   "Luca Carriere"
+  ],
+  "publication_date": "2025-09-30",
+  "abstract": "Energy efficiency is one of the major concern in designing advanced computing infrastructures. From single nodes to large-scale systems (data centers), monitoring the energy consumption of the computing system when applications run is a critical task. Designers and application developers often rely on software tools and detailed architectural models to extract meaningful information and determine the system energy consumption. However, when a design space exploration is required, designers may incur in continuous tuning of the models to match with the system under evaluation. To overcome such limitations, we propose a holistic approach to monitor energy consumption at runtime without the need of running complex (micro-)architectural models. Our approach is based on a measurement board coupled with a FPGA-based System-on-Module. The measuring board captures currents and voltages (up to tens measuring points) driving the FPGA and exposes such values through a specific memory region. A running service reads and computes energy consumption statistics without consuming extra resources on the FPGA device. Our approach is also scalable to monitoring of multi-nodes infrastructures (clusters). We aim to leverage this framework to perform experiments in the context of an aeronautical design application; specifically, we will look at optimizing performance and energy consumption of a shallow artificial neural network on RISC-V based soft-cores.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.26065",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.26065",
+  "id": "PAP-da8fd208382c",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To overcome such limitations, we propose a holistic approach to monitor energy consumption at runtime without the need of running complex (micro-)architectural models.",
+  "methodology": [],
+  "limitations": [
+   "To overcome such limitations, we propose a holistic approach to monitor energy consumption at runtime without the need of running complex (micro-)architectural models."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Humanizing Automated Programming Feedback: Fine-Tuning Generative Models with Student-Written Feedback",
+  "authors": [
+   "Victor-Alexandru Pădurean",
+   "Tung Phung",
+   "Nachiket Kotalwar",
+   "Michael Liut",
+   "Juho Leinonen",
+   "Paul C. Denny",
+   "Adish Kumar Singla"
+  ],
+  "publication_date": "2025-09-12",
+  "abstract": "The growing need for automated and personalized feedback in programming education has led to recent interest in leveraging generative AI for feedback generation. However, current approaches tend to rely on prompt engineering techniques in which predefined prompts guide the AI to generate feedback. This can result in rigid and constrained responses that fail to accommodate the diverse needs of students and do not reflect the style of human-written feedback from tutors or peers. In this study, we explore learnersourcing as a means to fine-tune language models for generating feedback that is more similar to that written by humans, particularly peer students. Specifically, we asked students to act in the flipped role of a tutor and write feedback on programs containing bugs. We collected approximately 1,900 instances of student-written feedback on multiple programming problems and buggy programs. To establish a baseline for comparison, we analyzed a sample of 300 instances based on correctness, length, and how the bugs are described. Using this data, we fine-tuned open-access generative models, specifically Llama3 and Phi3. Our findings indicate that fine-tuning models on learnersourced data not only produces feedback that better matches the style of feedback written by students, but also improves accuracy compared to feedback generated through prompt engineering alone, even though some student-written feedback is incorrect. This surprising finding highlights the potential of student-centered fine-tuning to improve automated feedback systems in programming education.",
+  "doi": "10.48550/arxiv.2509.10647",
+  "url": "http://arxiv.org/abs/2509.10647",
+  "venue": "arXiv",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "2509.10647",
+  "id": "PAP-a15ccd86466a",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, we explore learnersourcing as a means to fine-tune language models for generating feedback that is more similar to that written by humans, particularly peer students.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:31Z"
+  }
+ },
+ {
+  "title": "A Multi-Modal Autoencoder for Unsupervised Anomaly Detection in Building Energy Consumption",
+  "authors": [
+   "Ivan Torlakov"
+  ],
+  "publication_date": "2025-09-10",
+  "abstract": "Our investigation introduces a novel multi-modal autoencoder architecture designed for unsupervised detection of anomalies in commercial building energy consumption. The proposed model ingests three complementary data streams: (1) hourly load windows processed through stacked 1D-CNN layers to extract local spatial features, (2) bidirectional LSTM layers augmented with a multi-head attention mechanism to capture and weight critical temporal dependencies, and (3) dense embeddings of static building metadata to provide contextual information. These representations are fused into a compact latent vector from which a mirrored decoder reconstructs the original consumption sequence. Anomalies are identified when reconstruction error exceeds a dynamically determined threshold based on validation-set statistics. Evaluated on the LEAD1.0 dataset of commercial buildings, our approach achieves superior F1-scores at both point- and sequence-level detection compared to single-branch and vanilla autoencoder baselines. The fusion of spatial, temporal, and contextual modalities demonstrates robust performance for real-time energy monitoring applications in smart grids.",
+  "doi": "10.1109/bulef66320.2025.11298947",
+  "url": "https://doi.org/10.1109/bulef66320.2025.11298947",
+  "venue": "Electrical Engineering Faculty Conference (BulEF)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b589c22263a8",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Energy Injection Identification enabled Disaggregation with Deep Multi-Task Learning",
+  "authors": [
+   "Xudong Wang",
+   "Guoming Tang",
+   "Junyu Xue",
+   "Srinivasan Keshav",
+   "Tongxin Li",
+   "Chris Ding"
+  ],
+  "publication_date": "2025-08-20",
+  "abstract": "Non-Intrusive Load Monitoring (NILM) offers a cost-effective method to obtain fine-grained appliance-level energy consumption in smart homes and building applications. However, the increasing adoption of behind-the-meter (BTM) energy sources such as solar panels and battery storage poses new challenges for conventional NILM methods that rely solely on at-the-meter data. The energy injected from the BTM sources can obscure the power signatures of individual appliances, leading to a significant decrease in NILM performance. To address this challenge, we present DualNILM, a deep multi-task learning framework designed for the dual tasks of appliance state recognition and injected energy identification. Using a Transformer-based architecture that integrates sequence-to-point and sequence-to-sequence strategies, DualNILM effectively captures multiscale temporal dependencies in the aggregate power consumption patterns, allowing for accurate appliance state recognition and energy injection identification. Extensive evaluation on self-collected and synthesized datasets demonstrates that DualNILM maintains an excellent performance for dual tasks in NILM, much outperforming conventional methods. Our work underscores the framework's potential for robust energy disaggregation in modern energy systems with renewable penetration. Synthetic photovoltaic augmented datasets with realistic injection simulation methodology are open-sourced at https://github.com/MathAdventurer/PV-Augmented-NILM-Datasets.",
+  "doi": "10.1145/3744255.3798113",
+  "url": "https://arxiv.org/abs/2508.14600",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.14600",
+  "id": "PAP-8615134709c4",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this challenge, we present DualNILM, a deep multi-task learning framework designed for the dual tasks of appliance state recognition and injected energy identification.",
+  "methodology": [
+   "transformer",
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "HarmonyGuard: Toward Safety and Utility in Web Agents via Adaptive Policy Enhancement and Dual-Objective Optimization",
+  "authors": [
+   "Yurun Chen",
+   "Xavier Hu",
+   "Yuhan Liu",
+   "Keting Yin",
+   "Juncheng Li",
+   "Zhuosheng Zhang",
+   "Shengyu Zhang"
+  ],
+  "publication_date": "2025-08-06",
+  "abstract": "Large language models enable agents to autonomously perform tasks in open web environments. However, as hidden threats within the web evolve, web agents face the challenge of balancing task performance with emerging risks during long-sequence operations. Although this challenge is critical, current research remains limited to single-objective optimization or single-turn scenarios, lacking the capability for collaborative optimization of both safety and utility in web environments. To address this gap, we propose HarmonyGuard, a multi-agent collaborative framework that leverages policy enhancement and objective optimization to jointly improve both utility and safety. HarmonyGuard features a multi-agent architecture characterized by two fundamental capabilities: (1) Adaptive Policy Enhancement: We introduce the Policy Agent within HarmonyGuard, which automatically extracts and maintains structured security policies from unstructured external documents, while continuously updating policies in response to evolving threats. (2) Dual-Objective Optimization: Based on the dual objectives of safety and utility, the Utility Agent integrated within HarmonyGuard performs the Markovian real-time reasoning to evaluate the objectives and utilizes metacognitive capabilities for their optimization. Extensive evaluations on multiple benchmarks show that HarmonyGuard improves policy compliance by up to 38% and task completion by up to 20% over existing baselines, while achieving over 90% policy compliance across all tasks. Our project is available here: https://github.com/YurunChen/HarmonyGuard.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.04010",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.04010",
+  "id": "PAP-786481e36019",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this gap, we propose HarmonyGuard, a multi-agent collaborative framework that leverages policy enhancement and objective optimization to jointly improve both utility and safety.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:14Z"
+  }
+ },
+ {
+  "title": "Not Here, Go There: Analyzing Redirection Patterns on the Web",
+  "authors": [
+   "Kritika Garg",
+   "Sawood Alam",
+   "Dietrich Ayala",
+   "Michele C. Weigle",
+   "Michael L. Nelson"
+  ],
+  "publication_date": "2025-07-29",
+  "abstract": "URI redirections are integral to web management, supporting structural changes, SEO optimization, and security. However, their complexities affect usability, SEO performance, and digital preservation. This study analyzed 11 million unique redirecting URIs, following redirections up to 10 hops per URI, to uncover patterns and implications of redirection practices. Our findings revealed that 50% of the URIs terminated successfully, while 50% resulted in errors, including 0.06% exceeding 10 hops. Canonical redirects, such as HTTP to HTTPS transitions, were prevalent, reflecting adherence to SEO best practices. Non-canonical redirects, often involving domain or path changes, highlighted significant web migrations, rebranding, and security risks. Notable patterns included \"sink\" URIs, where multiple redirects converged, ranging from traffic consolidation by global websites to deliberate \"Rickrolling.\" The study also identified 62,000 custom 404 URIs, almost half being soft 404s, which could compromise SEO and user experience. These findings underscore the critical role of URI redirects in shaping the web while exposing challenges such as outdated URIs, server instability, and improper error handling. This research offers a detailed analysis of URI redirection practices, providing insights into their prevalence, types, and outcomes. By examining a large dataset, we highlight inefficiencies in redirection chains and examine patterns such as the use of \"sink\" URIs and custom error pages. This information can help webmasters, researchers, and digital archivists improve web usability, optimize resource allocation, and safeguard valuable online content.",
+  "doi": "10.1145/3717867.3717925",
+  "url": "https://arxiv.org/abs/2507.22019",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.22019",
+  "id": "PAP-2464e40a580b",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This study analyzed 11 million unique redirecting URIs, following redirections up to 10 hops per URI, to uncover patterns and implications of redirection practices.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:14Z"
+  }
+ },
+ {
+  "title": "BACFuzz: Exposing the Silence on Broken Access Control Vulnerabilities in Web Applications",
+  "authors": [
+   "I Putu Arya Dharmaadi",
+   "Mohannad Alhanahnah",
+   "Van-Thuan Pham",
+   "Fadi Mohsen",
+   "Fatih Turkmen"
+  ],
+  "publication_date": "2025-07-21",
+  "abstract": "Broken Access Control (BAC) remains one of the most critical and widespread vulnerabilities in web applications, allowing attackers to access unauthorized resources or perform privileged actions. Despite its severity, BAC is underexplored in automated testing due to key challenges: the lack of reliable oracles and the difficulty of generating semantically valid attack requests. We introduce BACFuzz, the first gray-box fuzzing framework specifically designed to uncover BAC vulnerabilities, including Broken Object-Level Authorization (BOLA) and Broken Function-Level Authorization (BFLA) in PHP-based web applications. BACFuzz combines LLM-guided parameter selection with runtime feedback and SQL-based oracle checking to detect silent authorization flaws. It employs lightweight instrumentation to capture runtime information that guides test generation, and analyzes backend SQL queries to verify whether unauthorized inputs flow into protected operations. Evaluated on 20 real-world web applications, including 15 CVE cases and 2 known benchmarks, BACFuzz detects 16 of 17 known issues and uncovers 26 previously unknown BAC vulnerabilities with low false positive rates. All identified issues have been responsibly disclosed, and artifacts will be publicly released.",
+  "doi": "10.48550/arxiv.2507.15984",
+  "url": "https://arxiv.org/abs/2507.15984",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "arxiv_id": "2507.15984",
+  "id": "PAP-b7f72e97cced",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce BACFuzz, the first gray-box fuzzing framework specifically designed to uncover BAC vulnerabilities, including Broken Object-Level Authorization (BOLA) and Broken Function-Level Authorization (BFLA) in PHP-based web applications.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Energy consumption optimization and self-powered environmental monitoring design for low-carbon smart buildings",
+  "authors": [
+   "Yuhan Dai",
+   "Mingtong Chen",
+   "Zhengbao Yang"
+  ],
+  "publication_date": "2025-07-21",
+  "abstract": "Despite the growing emphasis on intelligent buildings as a cornerstone of sustainable urban development, significant energy inefficiencies persist due to suboptimal design, material choices, and user behavior. The applicability of integrated Building Information Modeling (BIM) and solarpowered environmental monitoring systems for energy optimization in low-carbon smart buildings remains underexplored. Can BIM-driven design improvements, combined with photovoltaic systems, achieve substantial energy savings while enabling self-powered environmental monitoring? This study conducts a case analysis on a retrofitted primary school building in Guangdong, China, utilizing BIM-based energy simulations, material optimization, and solar technology integration. The outcomes reveal that the proposed approach reduced annual energy consumption by 40.68%, with lighting energy use decreasing by 36.59%. A rooftop photovoltaic system demonstrated a payback period of 7.46 years while powering environmental sensors autonomously. Hardware system integrates sensors and an ARDUINO-based controller to detect environmental factors like rainfall, temperature, and air quality. It is powered by a 6W solar panel and a 2200 mAh/7.4 V lithium battery to ensure stable operation. This study underscores the potential of BIM and solar energy integration to transform traditional buildings into energy-efficient, self-sustaining smart structures. Further research can expand the scalability of these methods across diverse climates and building typologies.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.15169",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.15169",
+  "id": "PAP-3f560bf4a68c",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This study conducts a case analysis on a retrofitted primary school building in Guangdong, China, utilizing BIM-based energy simulations, material optimization, and solar technology integration.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Rethinking Broken Object Level Authorization Attacks Under Zero Trust Principle",
+  "authors": [
+   "Anbin Wu",
+   "Zhiyong Feng",
+   "Ruitao Feng",
+   "Zhenchang Xing",
+   "Yang Liu"
+  ],
+  "publication_date": "2025-07-03",
+  "abstract": "RESTful APIs facilitate data exchange between applications, but they also expose sensitive resources to potential exploitation. Broken Object Level Authorization (BOLA) is the top vulnerability in the OWASP API Security Top 10, exemplifies a critical access control flaw where attackers manipulate API parameters to gain unauthorized access. To address this, we propose BOLAZ, a defense framework grounded in zero trust principles. BOLAZ analyzes the data flow of resource IDs, pinpointing BOLA attack injection points and determining the associated authorization intervals to prevent horizontal privilege escalation. Our approach leverages static taint tracking to categorize APIs into producers and consumers based on how they handle resource IDs. By mapping the propagation paths of resource IDs, BOLAZ captures the context in which these IDs are produced and consumed, allowing for precise identification of authorization boundaries. Unlike defense methods based on common authorization models, BOLAZ is the first authorization-guided method that adapts defense rules based on the system's best-practice authorization logic. We validate BOLAZ through empirical research on 10 GitHub projects. The results demonstrate BOLAZ's effectiveness in defending against vulnerabilities collected from CVE and discovering 35 new BOLA vulnerabilities in the wild, demonstrating its practicality in real-world deployments.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.02309",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.02309",
+  "id": "PAP-4287e983a0a1",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this, we propose BOLAZ, a defense framework grounded in zero trust principles.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:32Z"
+  }
+ },
+ {
+  "title": "Hybrid Forecasting-Anomaly Detection Approach for Smart Building Energy Monitoring",
+  "authors": [
+   "Morcos Metry",
+   "Saima Sharma",
+   "Sama Allawi",
+   "Robert S. Balog",
+   "Rabab Benotsmane"
+  ],
+  "publication_date": "2025-06-20",
+  "abstract": "Smart buildings rely on continuous monitoring and data-driven decision-making to optimize energy consumption, reduce operational costs, and detect faults early. In this context, energy forecasting enables proactive control and anomaly detection. This paper presents a hybrid machine-learning framework for short-term energy forecasting and anomaly detection using electrical measurements in innovative building environments. The proposed approach integrates real-world voltage and current data collected over 50 days to develop a real-time predictive model for active power consumption and identify abnormal behavior. The forecasting module is based on a Long Short-Term Memory (LSTM) neural network trained to predict active power using temporal and electrical features. The model achieved a Mean Squared Error (MSE) of 0.0007 and a Mean Absolute Error (MAE) of 0.012, demonstrating high accuracy in capturing short-term power fluctuations. A subsequent anomaly detection module based on an LSTM Autoencoder computes reconstruction errors to detect deviations from normal behavior. A total of 401 anomalies were detected based on reconstruction error thresholds, with strong agreement between forecast residuals and reconstruction-based anomalies. The results confirm the effectiveness of combining LSTM-based forecasting with unsupervised anomaly detection to enhance energy awareness and identify power quality issues, such as high harmonic distortion and low power factor. The proposed hybrid system enables interpretable diagnostics by pinpointing the root causes of anomalies, contributing to more intelligent, sustainable, and scalable building energy management solutions.",
+  "doi": "10.1109/isie62713.2025.11124675",
+  "url": "https://doi.org/10.1109/isie62713.2025.11124675",
+  "venue": "IEEE International Symposium on Industrial Electronics (ISIE)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ff7af7f72f8b",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a hybrid machine-learning framework for short-term energy forecasting and anomaly detection using electrical measurements in innovative building environments.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
+  "title": "Dimensionality Reduction on IoT Monitoring Data of Smart Building for Energy Consumption Forecasting",
+  "authors": [
+   "Konstantinos Koutras",
+   "Agorakis Bompotas",
+   "Constantinos Halkiopoulos",
+   "Athanasios Kalogeras",
+   "Christos Alexakos"
+  ],
+  "publication_date": "2025-06-19",
+  "abstract": "The Internet of Things (IoT) plays a major role today in smart building infrastructures, from simple smart-home applications, to more sophisticated industrial type installations. The vast amounts of data generated from relevant systems can be processed in different ways revealing important information. This is especially true in the era of edge computing, when advanced data analysis and decision-making is gradually moving to the edge of the network where devices are generally characterised by low computing resources. In this context, one of the emerging main challenges is related to maintaining data analysis accuracy even with less data that can be efficiently handled by low resource devices. The present work focuses on correlation analysis of data retrieved from a pilot IoT network installation monitoring a small smart office by means of environmental and energy consumption sensors. The research motivation was to find statistical correlation between the monitoring variables that will allow the use of machine learning (ML) prediction algorithms for energy consumption reducing input parameters. For this to happen, a series of hypothesis tests for the correlation of three different environmental variables with the energy consumption were carried out. A total of ninety tests were performed, thirty for each pair of variables. In these tests, p-values showed the existence of strong or semi-strong correlation with two environmental variables, and of a weak correlation with a third one. Using the proposed methodology, we manage without examining the entire data set to exclude weak correlated variables while keeping the same score of accuracy.",
+  "doi": "10.1109/isc257844.2023.10293689",
+  "url": "https://arxiv.org/abs/2506.22468",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2506.22468",
+  "id": "PAP-98e410cfd339",
+  "first_seen": "2026-12-10",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-09T22:43:43Z"
+  }
+ },
+ {
   "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
   "authors": [
    "Claudio Salvatore Arcidiacono",
@@ -118,7 +2250,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:42:39Z"
+   "checked_at": "2026-12-09T22:43:54Z"
   }
  },
  {
@@ -276,7 +2408,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:09Z"
+   "checked_at": "2026-12-09T22:44:03Z"
   }
  },
  {
@@ -566,7 +2698,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:42:43Z"
+   "checked_at": "2026-12-09T22:43:57Z"
   }
  },
  {
@@ -648,7 +2780,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:42:38Z"
+   "checked_at": "2026-12-09T22:43:52Z"
   }
  },
  {
@@ -933,7 +3065,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:03Z"
+   "checked_at": "2026-12-09T22:43:59Z"
   }
  },
  {
@@ -1022,7 +3154,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:42:41Z"
+   "checked_at": "2026-12-09T22:43:55Z"
   }
  },
  {
@@ -1101,7 +3233,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:00Z"
+   "checked_at": "2026-12-09T22:43:57Z"
   }
  },
  {
@@ -1140,7 +3272,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:06Z"
+   "checked_at": "2026-12-09T22:44:01Z"
   }
  },
  {
@@ -1647,7 +3779,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-08T19:43:04Z"
+   "checked_at": "2026-12-09T22:44:00Z"
   }
  },
  {
@@ -1768,7 +3900,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:12Z"
+   "checked_at": "2026-12-09T22:44:06Z"
   }
  },
  {
@@ -1854,7 +3986,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:11Z"
+   "checked_at": "2026-12-09T22:44:04Z"
   }
  },
  {
@@ -2799,7 +4931,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:15Z"
+   "checked_at": "2026-12-09T22:44:09Z"
   }
  },
  {
@@ -3012,7 +5144,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:14Z"
+   "checked_at": "2026-12-09T22:44:08Z"
   }
  },
  {
@@ -3969,7 +6101,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:18Z"
+   "checked_at": "2026-12-09T22:44:11Z"
   }
  },
  {
@@ -4723,7 +6855,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:16Z"
+   "checked_at": "2026-12-09T22:44:10Z"
   }
  },
  {
@@ -9424,7 +11556,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:22Z"
+   "checked_at": "2026-12-09T22:44:15Z"
   }
  },
  {
@@ -9882,7 +12014,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:55Z"
+   "checked_at": "2026-12-09T22:43:51Z"
   }
  },
  {
@@ -10047,7 +12179,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:20Z"
+   "checked_at": "2026-12-09T22:44:13Z"
   }
  },
  {
@@ -10801,7 +12933,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:42Z"
+   "checked_at": "2026-12-09T22:43:44Z"
   }
  },
  {
@@ -10919,16 +13051,18 @@
   ],
   "limitations": [],
   "verification": {
-   "status": "Partially verified",
-   "confidence": "Medium",
-   "flags": [],
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-07T20:58:43Z"
+   "checked_at": "2026-12-09T22:43:50Z"
   }
  },
  {

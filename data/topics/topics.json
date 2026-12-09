@@ -1,5 +1,55 @@
 [
  {
+  "id": "web-vitals",
+  "name": "Front-end performance regressions",
+  "domain": "Interdisciplinary",
+  "problem": "Small teams notice slow pages only after users complain.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-10",
+  "last_searched": "2026-12-10",
+  "paper_count": 10
+ },
+ {
+  "id": "code-review-aid",
+  "name": "Review support for beginner code",
+  "domain": "Interdisciplinary",
+  "problem": "Beginner programmers wait long for feedback on their code.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-10",
+  "last_searched": "2026-12-10",
+  "paper_count": 10
+ },
+ {
+  "id": "api-security",
+  "name": "Authorisation mistakes in web APIs",
+  "domain": "Cybersecurity",
+  "problem": "Web APIs often let one user read another user's data.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-10",
+  "last_searched": "2026-12-10",
+  "paper_count": 10
+ },
+ {
+  "id": "password-habits",
+  "name": "Helping users adopt safer sign-in habits",
+  "domain": "Cybersecurity",
+  "problem": "People reuse passwords and ignore safer sign-in options.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-10",
+  "last_searched": "2026-12-10",
+  "paper_count": 10
+ },
+ {
+  "id": "energy-monitor",
+  "name": "Understanding electricity use in hostels and homes",
+  "domain": "Edge AI/IoT",
+  "problem": "Residents see a monthly bill but not what caused it.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-10",
+  "last_searched": "2026-12-10",
+  "paper_count": 10
+ },
+ {
   "id": "txn-anomaly",
   "name": "Understandable fraud alerts for digital payments",
   "domain": "AI/ML",

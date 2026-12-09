@@ -898,5 +898,45 @@
   "date": "2026-12-09",
   "run_id": "DISC-2026-12-09-a6a22a",
   "status": "published"
+ },
+ {
+  "id": "UPD-08d8a5d9765d",
+  "idea_id": "IDEA-web-vitals",
+  "kind": "reference",
+  "text": "New related paper: Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-vitals).",
+  "quote": "",
+  "source": {
+   "id": "PAP-fd9fb551a769",
+   "title": "Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization",
+   "url": "https://arxiv.org/abs/2611.19319",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-09T22:54:30Z",
+  "date": "2026-12-10",
+  "run_id": "DISC-2026-12-10-2b5a84",
+  "status": "published"
+ },
+ {
+  "id": "UPD-6985ff3d564d",
+  "idea_id": "IDEA-code-review-aid",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Project Zion",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (code-review-aid).",
+  "quote": "",
+  "source": {
+   "id": "EV-e8e5cda2ef68",
+   "title": "Project Zion",
+   "url": "https://zenodo.org/records/24781920",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-09T22:54:30Z",
+  "date": "2026-12-10",
+  "run_id": "DISC-2026-12-10-2b5a84",
+  "status": "published"
  }
 ]

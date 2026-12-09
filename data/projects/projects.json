@@ -1,5 +1,286 @@
 [
  {
+  "id": "PRJ-b9d32d09a653",
+  "topic_id": "api-security",
+  "aspect_id": "indic",
+  "gap_id": "GAP-b9d32d09a653",
+  "first_seen": "2026-12-10",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Access-control test generator for your own APIs (focus: Indian languages and Indian context)",
+  "objectives": [
+   "Reproduce a baseline for authorisation mistakes in web apis",
+   "Address Indian languages and Indian context",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Cybersecurity",
+  "priority_area": "Personal productivity",
+  "problem": "Web APIs often let one user read another user's data.",
+  "target_users": [
+   "Student developers",
+   "Small software teams"
+  ],
+  "existing_approaches": [
+   "Manual testing",
+   "General scanners"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A tool that builds authorisation tests from an API description and runs them only against a local test instance.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "API description import",
+   "Role matrix",
+   "Test generator",
+   "Local runner",
+   "Findings report"
+  ],
+  "technology_stack": [
+   "Python",
+   "FastAPI",
+   "pytest"
+  ],
+  "dataset_requirements": [
+   "Deliberately vulnerable practice apps and the team's own APIs"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
+    "url": "https://zenodo.org/records/24850825"
+   },
+   {
+    "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
+    "url": "https://zenodo.org/records/21627535"
+   },
+   {
+    "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
+    "url": "https://zenodo.org/records/24331042"
+   },
+   {
+    "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
+    "url": "https://zenodo.org/records/23058750"
+   },
+   {
+    "name": "CaughtOffside Football News Corpus",
+    "url": "https://zenodo.org/records/23400299"
+   }
+  ],
+  "data_collection": "Test only systems you own, in an isolated environment.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Parsing and role model"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Test generation"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Reporting"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Evaluation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Share of seeded flaws found",
+   "False positive rate",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for authorisation mistakes in web apis with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Must never be run against systems without permission",
+   "Limited API styles",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-23af50fae0cf",
+   "PAP-779fb980530a",
+   "PAP-15f1b0563949",
+   "PAP-d2a89e10a0c0",
+   "PAP-9b6c1beb81d2",
+   "PAP-8fe6015eb5f3"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-c5441070aae2",
+  "topic_id": "password-habits",
+  "aspect_id": "field",
+  "gap_id": "GAP-c5441070aae2",
+  "first_seen": "2026-12-10",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Sign-in safety coach with a usability study (focus: real-world field evaluation)",
+  "objectives": [
+   "Reproduce a baseline for helping users adopt safer sign-in habits",
+   "Address real-world field evaluation",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Cybersecurity",
+  "priority_area": "Personal productivity",
+  "problem": "People reuse passwords and ignore safer sign-in options.",
+  "target_users": [
+   "Students",
+   "Families"
+  ],
+  "existing_approaches": [
+   "Awareness posters",
+   "Password managers"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A local-only checklist app that explains safer options and measures whether people adopt them.",
+  "key_innovation": "A staged field pilot with consenting users is part of the design, with failures logged and published. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Onboarding questions",
+   "Local checklist",
+   "Explanations",
+   "Reminder",
+   "Study export"
+  ],
+  "technology_stack": [
+   "React",
+   "IndexedDB"
+  ],
+  "dataset_requirements": [
+   "Consented study responses"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Data from: The impact of mating systems and dispersal on fine-scale genetic structure at maternally, paternally and biparentally inherited markers",
+    "url": "https://zenodo.org/records/4939364"
+   },
+   {
+    "name": "A Dataset for the Internet Security Awareness Among Employees in Local Government Authorities in Tanzania",
+    "url": "https://zenodo.org/records/24403069"
+   }
+  ],
+  "data_collection": "Never collect passwords; record only self-reported actions.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Study design"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Application"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Content"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Analysis and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Adoption rate after two weeks",
+   "System Usability Scale score",
+   "Task completion rate, error types and System Usability Scale score from a pilot"
+  ],
+  "expected_outcome": "A working prototype for helping users adopt safer sign-in habits with a measured evaluation of real-world field evaluation.",
+  "risks": [
+   "Self-reports may be inaccurate",
+   "Short study window",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-64aea1f02369",
+   "PAP-bd2c607d0d2b",
+   "PAP-b0bdfeb3fe58",
+   "PAP-6f3c652fbc57",
+   "PAP-ac05db05a347",
+   "PAP-7a859542cae1"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-2b2026feaa20",
   "topic_id": "txn-anomaly",
   "aspect_id": "lowcost",

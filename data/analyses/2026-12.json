@@ -2543,5 +2543,503 @@
   "input_tokens": 352,
   "output_tokens": 2105,
   "first_seen": "2026-12-09"
+ },
+ {
+  "id": "ANA-6ffbed5b12ab",
+  "paper_id": "PAP-23af50fae0cf",
+  "relevance": "high",
+  "content_hash": "429e0b1718c8",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To introduce Ichnia, a novel black-box approach that detects broken access control (BAC) vulnerabilities in Web applications using semantic effect oracles.",
+    "quote": "In this paper, we present Ichnia, a novel black-box approach for detecting BAC vulnerabilities in Web applications."
+   },
+   "problem": {
+    "text": "Existing black-box methods miss unauthorized operations that alter application state or available user actions without generating distinct responses or traceable value propagation.",
+    "quote": "However, these approaches can miss unauthorized operations that change application state or the actions available to users without producing distinctive responses or observable value propagation."
+   },
+   "methodology": [
+    {
+     "text": "Ichnia introduces a semantic effect oracle to determine if unauthorized operations alter protected state.",
+     "quote": "Ichnia introduces a semantic effect oracle that determines whether unauthorized operations change protected application state."
+    },
+    {
+     "text": "It infers expected postconditions of operations from Web interactions.",
+     "quote": "Ichnia first infers the expected postconditions of operations from Web interactions."
+    },
+    {
+     "text": "It utilizes postconditions to direct the discovery of executable verification paths using state observations and behavioral probes.",
+     "quote": "Next, it uses these postconditions to guide the discovery of executable verification paths through state observations and behavioral probes."
+    },
+    {
+     "text": "It validates verification paths via authorized executions and applies the resulting oracles during unauthorized differential testing.",
+     "quote": "Finally, it validates these paths through authorized executions and applies the resulting oracles in unauthorized differential testing."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "An evaluation set of 20 real-world Web applications built using Java, PHP, and Go.",
+     "quote": "We evaluate Ichnia on 20 real-world Web applications developed in Java, PHP, and Go."
+    }
+   ],
+   "results": [
+    {
+     "text": "Ichnia detected 103 BAC vulnerabilities (including 31 previously unknown ones), significantly outperforming existing state-of-the-art approaches.",
+     "quote": "Ichnia successfully detects 103 BAC vulnerabilities, including 31 previously unknown ones, significantly outperforming state-of-the-art approaches."
+    },
+    {
+     "text": "18 new CVE IDs were assigned based on the disclosed vulnerabilities.",
+     "quote": "To date, 18 new CVE IDs have been assigned."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Java, PHP, and Go programming languages used in the evaluated Web applications.",
+     "quote": "developed in Java, PHP, and Go."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:45:27Z",
+  "input_tokens": 433,
+  "output_tokens": 1929,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-3aa41cc5f631",
+  "paper_id": "PAP-779fb980530a",
+  "relevance": "high",
+  "content_hash": "0296f2905e62",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Examine web API weaknesses through the lens of the OWASP API Security Top 10 (2023) and evaluate a hardened implementation against common vulnerability vectors.",
+    "quote": "This paper examines web API weaknesses through the lens of the OWASP API Security Top 10 (2023)."
+   },
+   "problem": {
+    "text": "Flaws in web API implementation such as missing authorization checks or excessive data exposure allow unauthorized access to sensitive user data and functionalities while appearing successful from the client perspective.",
+    "quote": "A missing authorization check, a reply that exposes ten fields when two were requested, or a forgotten endpoint can let an attacker read or do things that were never meant for them."
+   },
+   "methodology": [
+    {
+     "text": "Developed a Python testbed featuring unhardened and hardened versions of endpoints corresponding to OWASP vulnerability classes.",
+     "quote": "To study them, we wrote a compact, self-contained Python testbed whose design follows the vulnerability patterns of deliberately insecure projects such as vAPI and crAPI. Each endpoint is implemented in two versions, an unhardened one and a hardened one, so an identical request can be replayed against both and the outcomes compared."
+    },
+    {
+     "text": "Ran automated trials (N=100 per vector) testing exploit vectors across seven API vulnerability classes against both unhardened and hardened builds.",
+     "quote": "An automated harness executed repeated trials (N=100 per vector) across seven vulnerability classes: Broken Object Level Authorization (BOLA), Broken Authentication, Broken Object Property Level Authorization (BOPLA, covering both excessive data exposure and mass assignment), Unrestricted Resource Consumption, Broken Function Level Authorization (BFLA), Server-Side Request Forgery (SSRF) and Security Misconfiguration."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The hardened API build successfully blocked 100% of exploit attempts across all seven vulnerability classes with negligible runtime latency overhead (under 0.01 ms per request).",
+     "quote": "In all seven classes the hardened build defeated every exploit attempt (0% exploit success), at an added cost of less than 0.01 ms per request."
+    },
+    {
+     "text": "The hardened build produced zero false positives when tested against legitimate object-level authorization requests.",
+     "quote": "For the one test vector where a matched benignowner baseline was also run (object-level authorization, N=100), the hardened build never rejected a legitimate request (0% false positives);"
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Benign-request baselines were not instrumented for six out of the seven tested vulnerability classes in this evaluation round.",
+     "quote": "we did not instrument an equivalent benign-request baseline for the other six classes in this round, and we are explicit about that scope throughout the paper."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Python",
+     "quote": "Python"
+    },
+    {
+     "text": "OWASP API Security Top 10 (2023)",
+     "quote": "OWASP API Security Top 10 (2023)"
+    },
+    {
+     "text": "OAuth 2.0",
+     "quote": "OAuth 2.0"
+    },
+    {
+     "text": "OpenID Connect",
+     "quote": "OpenID Connect"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:45:46Z",
+  "input_tokens": 588,
+  "output_tokens": 2429,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-20cdcc452db3",
+  "paper_id": "PAP-64aea1f02369",
+  "relevance": "high",
+  "content_hash": "e324e070e668",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper investigates the extent to which security-related behaviours in daily student life have the potential to become security-increasing habits.",
+    "quote": "This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits."
+   },
+   "problem": {
+    "text": "Most security interventions rely on conscious actions that require high cognitive effort, whereas security actions are often habitual and can be security-decreasing, such as reusing passwords.",
+    "quote": "Yet, most security interventions rely on conscious actions which require a high level of cognitive effort of the users for a directed action."
+   },
+   "methodology": [
+    {
+     "text": "The authors conducted a one-week diary study with 34 university students to capture daily security-critical behaviours.",
+     "quote": "We conducted a one-week diary study with 34 university students."
+    },
+    {
+     "text": "Behavours reported by students were classified using methods from behavioural science.",
+     "quote": "The students reported 568 security-critical behaviours in their student and personal lives which we classified using methods from behavioural science."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset of 568 self-reported security-critical behaviours from 34 university students across student and personal contexts.",
+     "quote": "The students reported 568 security-critical behaviours in their student and personal lives which we classified using methods from behavioural science."
+    }
+   ],
+   "results": [
+    {
+     "text": "The study identified which security behaviours were performed frequently, indicating potential for habit formation, and which were performed automatically, suggesting established habits.",
+     "quote": "Our results show which behaviours were performed more frequently, making them candidates for habits, and also which of these behaviours were already performed more automatically, suggesting that students might already have formed habits for these."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:46:34Z",
+  "input_tokens": 368,
+  "output_tokens": 2217,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-7d3b48d4115e",
+  "paper_id": "PAP-15f1b0563949",
+  "relevance": "high",
+  "content_hash": "1c1a44b89b28",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Design and implement FLINT, a neuro-symbolic framework for detecting broken access control (BAC) in server-side web applications without relying on language- or framework-specific rules.",
+    "quote": "In this paper, we design and implement FLINT, a neuro-symbolic framework that detects BAC in server-side web applications without language- or framework-specific rules."
+   },
+   "problem": {
+    "text": "Existing broken access control detectors have significant gaps: static analyzers require language/framework-specific rules, dynamic testers only check exercised endpoints, and LLM auditors leave final verdicts to an error-prone model.",
+    "quote": "Static analyzers are tied to one language or framework, dynamic testers cover only the endpoints they manage to exercise, and LLM-based auditors leave the final verdict to an error-prone model."
+   },
+   "methodology": [
+    {
+     "text": "Separate proposal from verdict by using an LLM to flag data access needing protection while relying on symbolic verification to clear checks.",
+     "quote": "Our key insight is to separate the proposal from the verdict -- an LLM may flag any data access as needing a guard, but only a symbolically verified check can clear it."
+    },
+    {
+     "text": "Use a neural component to enumerate endpoints and perform demand-driven code slicing to generate authorization certificates with claims grounded in cited code.",
+     "quote": "The neural component enumerates every endpoint and distills each, via demand-driven code slicing, into an authorization certificate whose claims are all grounded in cited code."
+    },
+    {
+     "text": "Use a symbolic component to verify claimed checks via origin tracing and lattice-based interprocedural dataflow analysis.",
+     "quote": "The symbolic component verifies each claimed check through origin tracing and a lattice-based interprocedural dataflow analysis, so that no access is cleared on the model's word."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Popular real-world open-source server-side web applications including Gitea, Grafana, and Strapi.",
+     "quote": "popular real-world open-source applications, including Gitea, Grafana, and Strapi"
+    }
+   ],
+   "results": [
+    {
+     "text": "FLINT detected 112 zero-day, exploitable BAC vulnerabilities in real-world applications, with 30 found in projects with over 20,000 GitHub stars.",
+     "quote": "FLINT detected 112 zero-day, exploitable BAC vulnerabilities, 30 of them in projects with over 20,000 GitHub stars."
+    },
+    {
+     "text": "Vulnerabilities were disclosed to developers, with Mattermost confirming the report and assigning a CVE identifier.",
+     "quote": "Mattermost, for example, has already confirmed our report and is assigning a CVE identifier."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "FLINT framework",
+     "quote": "FLINT, a neuro-symbolic framework"
+    },
+    {
+     "text": "Large Language Models (LLMs)",
+     "quote": "an LLM"
+    },
+    {
+     "text": "Demand-driven code slicing",
+     "quote": "demand-driven code slicing"
+    },
+    {
+     "text": "Origin tracing and lattice-based interprocedural dataflow analysis",
+     "quote": "origin tracing and a lattice-based interprocedural dataflow analysis"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:51:53Z",
+  "input_tokens": 428,
+  "output_tokens": 2517,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-7e93c0c81c6e",
+  "paper_id": "PAP-fd9fb551a769",
+  "relevance": "low",
+  "content_hash": "3dd7862255f6",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper proposes treating jailbreak attacks and safety guardrails as two populations evolving against each other using multi-criterion competitive co-evolution.",
+    "quote": "We propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker probing a fixed defense."
+   },
+   "problem": {
+    "text": "Open web agents encounter continuously adapting adversaries, rendering single-tested defenses vulnerable over time.",
+    "quote": "Agents on the open web will face adversaries that keep adapting, so a defense that is only tested once will eventually be found and broken."
+   },
+   "methodology": [
+    {
+     "text": "Two-population competitive co-evolution with alternating evolution cycles, cross-play evaluation, and multi-criterion optimization.",
+     "quote": "two-population competitive co-evolution with alternating evolution cycles and cross-play evaluation"
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Resolving open problems required to adapt wargame strategy optimization co-evolution to agentic web safety.",
+     "quote": "lay out the open problems that stand between the wargame version of this idea and an agentic web version of it."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Language model safety",
+     "quote": "language model safety"
+    },
+    {
+     "text": "Competitive co-evolution",
+     "quote": "two-population competitive co-evolution"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:52:08Z",
+  "input_tokens": 353,
+  "output_tokens": 1836,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-3031c54c178a",
+  "paper_id": "PAP-d2a89e10a0c0",
+  "relevance": "high",
+  "content_hash": "a97783c632c4",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to introduce BACGUARD, a reverse proxy system that enforces access control rules on unmodified applications without relying on application-embedded logic.",
+    "quote": "This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications."
+   },
+   "problem": {
+    "text": "Access control mechanisms embedded in application logic can contain missing or incorrect authorization checks that remain undetected by external systems, leading to vulnerabilities like Broken Access Control.",
+    "quote": "Traditional mechanisms depend on logic embedded in the application, referencing relational database information such as permissions, roles, or ownership. However, missing or incorrect checks can go undetected by external systems, leaving applications vulnerable."
+   },
+   "methodology": [
+    {
+     "text": "BACGUARD reconstructs authorization rules by combining authenticated user data from session stores with object ownership from relational database schemas using database joins.",
+     "quote": "BACGUARD reconstructs authorization relations by leveraging authenticated user data from session stores and object ownership from relational schemas."
+    },
+    {
+     "text": "When access control violations are only visible within response data, a language model is utilized as a fallback mechanism.",
+     "quote": "In cases where access control violations are only apparent in response data, such as cross-user data leakage, a language model is used as a fallback."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Six applications, including versions containing known security vulnerabilities.",
+     "quote": "Evaluations on six applications, including those with known vulnerabilities"
+    }
+   ],
+   "results": [
+    {
+     "text": "BACGUARD successfully blocked all tested attacks while maintaining a false-positive rate under 0.7%, outperforming Web Application Firewalls.",
+     "quote": "Evaluations on six applications, including those with known vulnerabilities, demonstrate that BACGUARD's hybrid deterministic and language model-based approach blocks all tested attacks with a false-positive rate below 0.7%."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Reverse proxy architecture",
+     "quote": "a reverse proxy designed to enforce authorization for unmodified applications"
+    },
+    {
+     "text": "Language models",
+     "quote": "a language model is used as a fallback"
+    },
+    {
+     "text": "Session stores and relational database schemas",
+     "quote": "authenticated user data from session stores and object ownership from relational schemas"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:52:22Z",
+  "input_tokens": 396,
+  "output_tokens": 1595,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-f5758ffad1b8",
+  "paper_id": "PAP-9b6c1beb81d2",
+  "relevance": "high",
+  "content_hash": "38c1bb962824",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To construct BAC-Bench, the first benchmark for studying and evaluating LLM performance on repairing broken access control (BAC) vulnerabilities.",
+    "quote": "We construct BAC-Bench, the first benchmark for BAC repair, consisting of 46 real-world BAC vulnerabilities drawn from six widely used web applications spanning four programming languages."
+   },
+   "problem": {
+    "text": "Broken access control (BAC) is a severe logic vulnerability requiring a deep understanding of application access-control models and business semantics, which traditional automated repair techniques handle poorly, and there is no standard benchmark to study LLM performance on BAC repair.",
+    "quote": "Unlike memory-safety vulnerabilities, BAC is a logic vulnerability whose repair demands a deep understanding of an application's access-control model and business semantics, which traditional automated vulnerability repair techniques handle poorly. Large language models (LLMs) open a promising avenue for this problem, but no standard benchmark exists for studying how well they repair BAC vulnerabilities."
+   },
+   "methodology": [
+    {
+     "text": "Created BAC-Bench comprising 46 real-world vulnerabilities across six web applications and four programming languages, providing runtime sandboxes, PoC validation programs, and functional tests for each.",
+     "quote": "We construct BAC-Bench, the first benchmark for BAC repair, consisting of 46 real-world BAC vulnerabilities drawn from six widely used web applications spanning four programming languages. Each vulnerability is equipped with a sandboxed runtime environment, a PoC validation program and a functional test program."
+    },
+    {
+     "text": "Developed a repair-strategy framework defining BAC patches along four dimensions: Position, Coverage, Mechanism, and Content.",
+     "quote": "We further propose a BAC repair-strategy framework that characterizes any BAC patch along four dimensions, Position, Coverage, Mechanism, and Content."
+    },
+    {
+     "text": "Evaluated eight base LLMs and two commercial LLM agents on BAC-Bench using single-turn evaluation as well as minimal scaffolds (Apply-Feedback and Navigate-and-Locate).",
+     "quote": "Evaluating eight base LLMs and two commercial LLM agents on BAC-Bench, we find that single-turn base LLMs repair 37.68% of the vulnerabilities on average, while two minimal scaffolds, Apply-Feedback and Navigate-and-Locate, raise this average to 66.03%"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "BAC-Bench, a benchmark containing 46 real-world BAC vulnerabilities from six web applications across four programming languages.",
+     "quote": "BAC-Bench, the first benchmark for BAC repair, consisting of 46 real-world BAC vulnerabilities drawn from six widely used web applications spanning four programming languages."
+    }
+   ],
+   "results": [
+    {
+     "text": "Single-turn base LLMs successfully repair an average of 37.68% of vulnerabilities, while scaffolded approaches raise the average repair rate to 66.03%, with the best base LLM reaching 75.36% and the best agent reaching 78.99%.",
+     "quote": "single-turn base LLMs repair 37.68% of the vulnerabilities on average, while two minimal scaffolds, Apply-Feedback and Navigate-and-Locate, raise this average to 66.03%, with the best base LLM reaching 75.36%, close to the 78.99% of the best agent."
+    },
+    {
+     "text": "LLM-generated patches outperformed official patches in some cases, including inadvertently resolving a zero-day vulnerability.",
+     "quote": "Notably, some LLM-generated patches surpass the official patches, and one incidentally closed a zero-day vulnerability that had lain dormant for three years."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Large Language Models (LLMs) and LLM agents",
+     "quote": "Evaluating eight base LLMs and two commercial LLM agents on BAC-Bench"
+    },
+    {
+     "text": "Apply-Feedback and Navigate-and-Locate scaffolding techniques",
+     "quote": "two minimal scaffolds, Apply-Feedback and Navigate-and-Locate"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:52:37Z",
+  "input_tokens": 447,
+  "output_tokens": 2509,
+  "first_seen": "2026-12-10"
+ },
+ {
+  "id": "ANA-b158cf75a931",
+  "paper_id": "PAP-87b035666f14",
+  "relevance": "high",
+  "content_hash": "e984b818c129",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Develop a web-based online coding judge that integrates programming practice, automated evaluation, and academic assessment into a unified workflow.",
+    "quote": "CodeArena is a web-based online coding judge designed to combine programming practice, automated evaluation, and academic assessment in a single workflow."
+   },
+   "problem": {
+    "text": "Traditional programming assessment relies on repetitive manual checking, which slows down feedback delivery to learners and lacks consistency.",
+    "quote": "CodeArena is intended to reduce repetitive manual checking, provide faster and more consistent feedback, preserve submission history, and support programming exercises and contests in an academic environment."
+   },
+   "methodology": [
+    {
+     "text": "Implemented a system architecture separating user interface, application logic, data management, and code evaluation into distinct components.",
+     "quote": "The design separates user interaction, application logic, data management, and code evaluation so that each responsibility can be developed and maintained independently."
+    },
+    {
+     "text": "Designed a backend workflow that receives user code, retrieves problem test data, executes evaluation, logs outcomes, and responds with clear feedback.",
+     "quote": "When a submission is received, the backend validates the request, associates the source code with the selected problem, retrieves the configured test data, executes the evaluation process, records the outcome, and returns a clear result to the learner."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The system automates code evaluation to deliver faster, consistent feedback to students while simplifying administration and assessment tracking.",
+     "quote": "CodeArena is intended to reduce repetitive manual checking, provide faster and more consistent feedback, preserve submission history, and support programming exercises and contests in an academic environment."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "The paper outlines potential future extensions to the system.",
+     "quote": "The paper presents the system requirements, architecture, implementation workflow, functional testing approach, limitations, and possible extensions."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "React",
+     "quote": "React-based frontend"
+    },
+    {
+     "text": "Java Spring Boot REST services",
+     "quote": "Java Spring Boot REST services"
+    },
+    {
+     "text": "MySQL",
+     "quote": "MySQL for persistent storage"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-09T22:52:51Z",
+  "input_tokens": 331,
+  "output_tokens": 2160,
+  "first_seen": "2026-12-10"
  }
 ]
