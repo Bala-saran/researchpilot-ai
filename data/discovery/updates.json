@@ -938,5 +938,85 @@
   "date": "2026-12-10",
   "run_id": "DISC-2026-12-10-2b5a84",
   "status": "published"
+ },
+ {
+  "id": "UPD-ba40102c840f",
+  "idea_id": "IDEA-cold-chain",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Cold-Chain Logistics IoT Dataset for Spoilage Risk and Shelf-Life Monitoring",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cold-chain).",
+  "quote": "",
+  "source": {
+   "id": "EV-d830f6dfd102",
+   "title": "Cold-Chain Logistics IoT Dataset for Spoilage Risk and Shelf-Life Monitoring",
+   "url": "https://zenodo.org/records/18065413",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-11T00:40:25Z",
+  "date": "2026-12-11",
+  "run_id": "DISC-2026-12-11-5f1c78",
+  "status": "published"
+ },
+ {
+  "id": "UPD-9640367c12d8",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): FWNet Wood Waste Dataset: A Hierarchical Image Collection for Furniture Manufacturing Recycling",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "EV-913dcdb83ada",
+   "title": "FWNet Wood Waste Dataset: A Hierarchical Image Collection for Furniture Manufacturing Recycling",
+   "url": "https://zenodo.org/records/20674124",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-11T00:40:25Z",
+  "date": "2026-12-11",
+  "run_id": "DISC-2026-12-11-5f1c78",
+  "status": "published"
+ },
+ {
+  "id": "UPD-bcba0aa5f6a1",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): NIR-MFCO dataset: Near-infrared-based false-color images of post-consumer plastics at different material flow compositions and material flow presentations",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "EV-a53c8d1a03db",
+   "title": "NIR-MFCO dataset: Near-infrared-based false-color images of post-consumer plastics at different material flow compositions and material flow presentations",
+   "url": "https://zenodo.org/records/7638775",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-11T00:40:25Z",
+  "date": "2026-12-11",
+  "run_id": "DISC-2026-12-11-5f1c78",
+  "status": "published"
+ },
+ {
+  "id": "UPD-0e6bbabeee9f",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): AI4WasteRecognition open datasets v1: video segmentation of sorted waste and 24 GHz FMCW radar measurements",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "EV-66d0b1b9f24e",
+   "title": "AI4WasteRecognition open datasets v1: video segmentation of sorted waste and 24 GHz FMCW radar measurements",
+   "url": "https://zenodo.org/records/24187950",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-11T00:40:25Z",
+  "date": "2026-12-11",
+  "run_id": "DISC-2026-12-11-5f1c78",
+  "status": "published"
  }
 ]

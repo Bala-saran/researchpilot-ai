@@ -3353,5 +3353,699 @@
    "input_tokens": 981,
    "output_tokens": 2842
   }
+ },
+ "7f2e66373434": {
+  "data": {
+   "objective": {
+    "text": "The study aims to present an Explainable Artificial Intelligence of Things (XAIoT) framework that integrates IoT sensing, anomaly detection, temperature forecasting, risk assessment, and actionable recommendations for cold chain monitoring.",
+    "quote": "This study presents an Explainable Artificial Intelligence of Things framework that connects IoT sensing, anomaly detection, temperature forecasting, bounded risk assessment, and operator-oriented recommendations."
+   },
+   "problem": {
+    "text": "Existing cold chain monitoring systems are primarily reactive and lack predictive and explainable decision support features.",
+    "quote": "Conventional cold chain monitoring systems are mainly reactive and provide limited predictive and explainable decision support."
+   },
+   "methodology": [
+    {
+     "text": "Developing a physical prototype to validate sensing, communication, visualization, and decision-support workflows.",
+     "quote": "A physical prototype validated the sensing, communication, visualization, and decision-support pathway"
+    },
+    {
+     "text": "Conducting a seven-day labeled simulation to evaluate scenarios involving cooling failures and prolonged door openings using models like Isolation Forest, Prophet, ARIMA, and Persistence.",
+     "quote": "a seven-day labeled simulation evaluated prolonged door-opening and cooling-failure scenarios."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A seven-day labeled simulation dataset containing door-opening and cooling-failure events.",
+     "quote": "a seven-day labeled simulation evaluated prolonged door-opening and cooling-failure scenarios."
+    }
+   ],
+   "results": [
+    {
+     "text": "At a 7% contamination threshold, the Isolation Forest model reached an F1-score of 0.781, a recall of 0.928, and successfully detected all 6 injected anomaly events.",
+     "quote": "At the selected 7% contamination setting, the Isolation Forest achieved an F1-score of 0.781 and a recall of 0.928 and detected all six injected events."
+    },
+    {
+     "text": "Prophet provided advance warning of critical temperature exceedances by 49 minutes, outperforming ARIMA's 36 minutes, whereas Persistence offered no advance warning.",
+     "quote": "Prophet provided 49 min of warning, compared with 36 min for ARIMA."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Long-term real-world field validation is necessary to confirm impacts on energy consumption, product loss, emissions, and operating costs.",
+     "quote": "Effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Future research should conduct long-term field validation to measure operational cost savings, emission reductions, product loss prevention, and energy efficiency.",
+     "quote": "Effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Isolation Forest",
+     "quote": "Isolation Forest"
+    },
+    {
+     "text": "Prophet",
+     "quote": "Prophet"
+    },
+    {
+     "text": "ARIMA",
+     "quote": "ARIMA"
+    },
+    {
+     "text": "Persistence",
+     "quote": "Persistence"
+    },
+    {
+     "text": "IoT sensing",
+     "quote": "IoT sensing"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:36:02Z",
+   "prompt_version": "1",
+   "input_tokens": 375,
+   "output_tokens": 1858
+  }
+ },
+ "003fd30023df": {
+  "data": {
+   "objective": {
+    "text": "The study aimed to prioritize feature-level satisfaction within a mobile adherence application to predict sustained medication adherence among patients with chronic diseases.",
+    "quote": "This study aimed to prioritize feature-level satisfactions within a mobile adherence application that predict sustained medication adherence among patients with chronic diseases."
+   },
+   "problem": {
+    "text": "Managing chronic diseases requires sustained medication adherence, but digital adherence tools frequently exhibit variable long-term effectiveness.",
+    "quote": "Sustained medication adherence is critical for managing chronic diseases, yet digital adherence tools often demonstrate variable long-term effectiveness."
+   },
+   "methodology": [
+    {
+     "text": "Recruited adults with chronic conditions and low baseline adherence, assessing adherence using MMAS-8 at baseline, 3 months, and 6 months.",
+     "quote": "This study was conducted among adults with diabetes, hypertension, asthma or heart failure who had low baseline adherence (Morisky Medication Adherence Scale [MMAS-8<6]. Adherence was assessed using the MMAS-8 at baseline, 3 months (early adherence) and 6 months (sustained adherence)."
+    },
+    {
+     "text": "Measured feature satisfaction at 6 months with MASS and analyzed feature direct effects using SEM while adjusting for baseline and early adherence.",
+     "quote": "Feature satisfaction was evaluated at 6 months using the Mobile Adherence Satisfaction Scale (MASS). Structural Equation Modeling (SEM) was applied to test direct feature effects on sustained adherence, adjusting for baseline and early adherence."
+    },
+    {
+     "text": "Applied Combined Importance-Performance Map Analysis (cIPMA) to evaluate feature necessity, importance, and performance.",
+     "quote": "Combined Importance-Performance Map Analysis (cIPMA) were used to assess feature necessity, importance and performance."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Study cohort of 463 adult participants with chronic diseases.",
+     "quote": "A total of 463 participants (mean age 55.2 years, 54.2% female) were included."
+    }
+   ],
+   "results": [
+    {
+     "text": "SEM accounted for 32% of the variance in sustained adherence, with early adherence having the strongest effect.",
+     "quote": "SEM explained 32% of the variance in sustained adherence. Early adherence exerted the strongest influence (β=0.36, P<0.001)."
+    },
+    {
+     "text": "Personal health record, missed-dose reminders, refill reminders, and caregiver monitoring significantly predicted sustained adherence.",
+     "quote": "Among features, personal health record (β=0.25, P<0.001), missed-dose reminders (β=0.29, P=0.01), refill reminders (β=0.24, P=0.03) and caregiver monitoring (β=0.17, P<0.001) were significant predictors."
+    },
+    {
+     "text": "cIPMA showed personal health record, missed-dose reminders, and refill reminders as key influential features, while caregiver monitoring showed moderate importance but lowest performance.",
+     "quote": "cIPMA highlighted personal health record (importance = 0.25, performance = 71.7), missed-dose reminders (0.29, 65.1), and refill reminders (0.24, 63.9) as most influential features, with caregiver monitoring (0.17, 50.3) showing moderate importance but lowest performance."
+    },
+    {
+     "text": "Necessity condition analysis identified the personal health record feature as a necessary condition for achieving high adherence.",
+     "quote": "Necessity condition analysis confirmed the personal health record as a necessary condition for high adherence (CE-FDH=71.7%, d=0.17, P=0.02)."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Mobile adherence applications / mHealth interventions",
+     "quote": "mobile adherence application"
+    },
+    {
+     "text": "Morisky Medication Adherence Scale (MMAS-8)",
+     "quote": "Morisky Medication Adherence Scale [MMAS-8"
+    },
+    {
+     "text": "Mobile Adherence Satisfaction Scale (MASS)",
+     "quote": "Mobile Adherence Satisfaction Scale (MASS)"
+    },
+    {
+     "text": "Structural Equation Modeling (SEM)",
+     "quote": "Structural Equation Modeling (SEM)"
+    },
+    {
+     "text": "Combined Importance-Performance Map Analysis (cIPMA)",
+     "quote": "Combined Importance-Performance Map Analysis (cIPMA)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:36:24Z",
+   "prompt_version": "1",
+   "input_tokens": 638,
+   "output_tokens": 3239
+  }
+ },
+ "233b2a47dc8c": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to summarize 24 recent studies across textile waste identification and circular recovery to identify research gaps, and to propose the Textile Waste Intelligence Platform for classifying fabric type and fibre composition using image analysis.",
+    "quote": "This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps. We then developed a Textile Waste Intelligence Platform, an AI-based system that will help classify the fabric type and fibre composition through image analysis, rate it for recyclability and complete circularity, and proposed a recovery route with an estimated environmental value, based on the synthesis."
+   },
+   "problem": {
+    "text": "Manual sorting methods for textile waste are cumbersome, inefficient, and ineffective for blended, contaminated, or dark-coloured fabrics because fibre composition cannot be identified by the naked eye.",
+    "quote": "fibre composition is not usually apparent to the naked eye of the garment, sorting is still predominantly manual, and the manual methods used for the process are cumbersome and inefficient, and presently do not work with blended, contaminated or dark coloured fabrics."
+   },
+   "methodology": [
+    {
+     "text": "Extracted accuracy measures from 24 reviewed studies on classification into a unified accuracy framework to evaluate accuracy drops across sample conditions.",
+     "quote": "In addition to the narrative synthesis, we extract all accuracy measures from each of the reviewed studies on classification and combine them in one common accuracy framework and quantify a gap which none of the source studies compares itself with."
+    },
+    {
+     "text": "Designed an AI-driven Textile Waste Intelligence Platform that uses image analysis to classify fabric type, assess recyclability, and suggest recovery routes.",
+     "quote": "We then developed a Textile Waste Intelligence Platform, an AI-based system that will help classify the fabric type and fibre composition through image analysis, rate it for recyclability and complete circularity, and proposed a recovery route with an estimated environmental value, based on the synthesis."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Classification accuracy decreases by a mean of 42.2 percentage points when shifting from clean single-fibre samples to blended, contaminated, or post-consumer waste.",
+     "quote": "The accuracy drops by a mean decrease of 42.2 percentage points (range 26.6–60.9) when the same method and protocol; clean single-fibre samples change to blended, contaminated or actual post-consumer waste for all 13 accuracy decreases that were aggregated."
+    },
+    {
+     "text": "The condition of the input sample causes a larger drop in classification accuracy than choosing RGB imaging over spectral imaging.",
+     "quote": "A second comparison reveals the condition penalty is significantly greater than the 8–10 point penalty for selecting RGB imaging over spectral imaging, meaning realised accuracy is more dependent on condition of the input than the sensing technology itself."
+    },
+    {
+     "text": "Reviewed literature displays disjointed efforts in classification, sustainability scoring, and recycling routes, with no literature describing algorithms for batch pricing and trading.",
+     "quote": "The other two patterns that repeat are disjointed classification research and disjointed sustainability scoring on incompatible system boundaries and disjointed research on recycling routes. There are no reviewed papers describing any algorithm for pricing and trading a classified batch after it has been created."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The platform prototype has not yet been validated on real waste streams and lacks performance data.",
+     "quote": "Although this is a working prototype, the platform is not yet validated on actual waste streams, the validation process is described in Section 5.5 and no performance data for this platform are claimed in this paper."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Executing the platform validation process on actual waste streams.",
+     "quote": "the validation process is described in Section 5.5"
+    }
+   ],
+   "technologies": [
+    {
+     "text": "AI-based image analysis",
+     "quote": "AI-based system that will help classify the fabric type and fibre composition through image analysis"
+    },
+    {
+     "text": "RGB imaging",
+     "quote": "RGB imaging"
+    },
+    {
+     "text": "Spectral imaging",
+     "quote": "spectral imaging"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:36:47Z",
+   "prompt_version": "1",
+   "input_tokens": 591,
+   "output_tokens": 3466
+  }
+ },
+ "820d6cfb8d8a": {
+  "data": {
+   "objective": {
+    "text": "The chapter aims to explore the evolving role of IoT in the cold chain ecosystem, covering its technological components, benefits, implementation challenges, and future scope.",
+    "quote": "This chapter explores the evolving role of IoT in the cold chain ecosystem, its technological components, benefits, implementation challenges, and future scope, providing a comprehensive overview for researchers, industry professionals, and policymakers."
+   },
+   "problem": {
+    "text": "Maintaining optimal environmental conditions across the supply chain is a persistent challenge, as traditional methods are often inefficient, costly, and prone to human error.",
+    "quote": "maintaining optimal environmental conditions throughout the supply chain remains a persistent challenge. Traditional methods have often been inefficient, costly, and prone to human error."
+   },
+   "methodology": [],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Internet of Things (IoT) technologies",
+     "quote": "Internet of Things (IoT) technologies"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:37:04Z",
+   "prompt_version": "1",
+   "input_tokens": 288,
+   "output_tokens": 1690
+  }
+ },
+ "0d9d787344d5": {
+  "data": {
+   "objective": {
+    "text": "The objective was to evaluate how air ventilation and pallet wrapping film impact product temperature.",
+    "quote": "The objective was to evaluate the influence of air ventilation and pallet wrapping film on product temperature."
+   },
+   "problem": {
+    "text": "Managing the temperature evolution of heat-generating soft cheeses within pallets during export transport.",
+    "quote": "investigate the temperature evolution of heat-generating soft cheeses within pallets during export cold chain."
+   },
+   "methodology": [
+    {
+     "text": "Four homogeneous pallets of soft cheese were instrumented at bottom, medium, and top levels using temperature probes inside the production factory.",
+     "quote": "In the production factory, four homogeneous pallets of soft cheese were instrumented with temperature probes placed at three levels (bottom, medium, and top)."
+    },
+    {
+     "text": "Monitored the temperature across a 13-day export cold chain route from France to Northern Europe.",
+     "quote": "Temperature was monitored over a 13 days export cold chain from France to Northern Europe."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Pallets located in well-ventilated areas had temperatures approximately 3°C lower than those placed in less ventilated areas.",
+     "quote": "The results clearly highlight the effect of ventilation: pallets placed in a well-ventilated area showed temperatures approximately 3{\\textdegree}C lower than those in less ventilated zones."
+    },
+    {
+     "text": "Maintaining adequate pallet ventilation before loading into refrigerated transport vehicles is essential.",
+     "quote": "The study also underlines the importance of maintaining good ventilation of pallets before loading them into refrigerated transport vehicles."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The impact of wrapping film is unclear and lacks definitive conclusions.",
+     "quote": "However, the effect of wrapping film remains unclear and does not allow definitive conclusions."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Temperature probes",
+     "quote": "temperature probes"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:37:21Z",
+   "prompt_version": "1",
+   "input_tokens": 306,
+   "output_tokens": 2224
+  }
+ },
+ "a662039c7d85": {
+  "data": {
+   "objective": {
+    "text": "The objective is to combine lecture processing with ERP functionality to reduce manual note-taking, improve access to missed lecture content, and organize classroom information and academic management.",
+    "quote": "By integrating lecture processing with ERP functionality, the system aims to reduce manual note-taking, improve access to missed lecture content, and provide an organized platform for managing classroom information and academic activities."
+   },
+   "problem": {
+    "text": "Students may miss critical concepts during fast-paced lectures, and absent students have restricted access to class content.",
+    "quote": "During fast-paced lectures, students may miss important concepts, and those who are absent may have limited access to the content discussed in class."
+   },
+   "methodology": [
+    {
+     "text": "Converts spoken classroom audio into text, extracts keywords and topics, and generates summaries and PDF notes.",
+     "quote": "The system converts classroom speech into text, processes lecture transcripts to identify important keywords and topics, and generates concise summaries and structured PDF notes."
+    },
+    {
+     "text": "Provides centralized lecture storage along with role-based dashboards for students, teachers, and administrators.",
+     "quote": "It also provides centralized lecture storage and role-based dashboards for Students, Teachers, and Administrators."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Automatic Speech Recognition for converting classroom speech to text.",
+     "quote": "Automatic Speech Recognition (ASR)"
+    },
+    {
+     "text": "Natural Language Processing for transcript processing, keyword extraction, and summarization.",
+     "quote": "Natural Language Processing (NLP)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:37:36Z",
+   "prompt_version": "1",
+   "input_tokens": 328,
+   "output_tokens": 1705
+  }
+ },
+ "c3ec430d42bc": {
+  "data": {
+   "objective": {
+    "text": "The objective of this paper is to propose a low-power IoT-based traceability node for real-time monitoring of cold-chain shipments, specifically for perishable agricultural products such as mangoes.",
+    "quote": "This paper proposes a low-power IoT-based traceability node for real-time monitoring of cold-chain shipments, particularly for perishable agricultural products such as mangoes."
+   },
+   "problem": {
+    "text": "Remote agricultural and cold-chain environments require low-cost monitoring solutions to fulfill the demand for reliable and transparent farm-to-fork traceability.",
+    "quote": "The increasing demand for transparent and reliable farm-to-fork traceability requires low-cost monitoring solutions capable of operating in remote agricultural and cold-chain environments."
+   },
+   "methodology": [
+    {
+     "text": "The architecture integrates temperature, humidity, and ethylene gas sensors alongside GPS, LoRa, and encrypted local storage for continuous data logging.",
+     "quote": "The proposed system integrates temperature, humidity, and ethylene gas sensors with GPS, LoRa communication, and encrypted local storage to continuously record environmental and shipment-related information."
+    },
+    {
+     "text": "A store-and-forward mechanism stores sensor readings, timestamps, and locations locally in encrypted memory during network interruptions, syncing via MQTT to cloud and blockchain platforms once reconnected.",
+     "quote": "During network outages, sensor measurements, location data, and timestamps are securely stored in local encrypted memory using a store-and-forward mechanism, thereby reducing data loss and connectivity blind spots."
+    },
+    {
+     "text": "Solar or thermal energy harvesting is integrated to supply power and extend operational life.",
+     "quote": "The system also incorporates solar or thermal energy harvesting to extend operational lifetime and reduce maintenance requirements."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The store-and-forward mechanism using local encrypted memory reduces data loss and connectivity blind spots during outages.",
+     "quote": "thereby reducing data loss and connectivity blind spots."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "GPS",
+     "quote": "GPS"
+    },
+    {
+     "text": "LoRa Communication",
+     "quote": "LoRa communication"
+    },
+    {
+     "text": "Blockchain",
+     "quote": "blockchain"
+    },
+    {
+     "text": "MQTT Protocol",
+     "quote": "MQTT"
+    },
+    {
+     "text": "Temperature, humidity, and ethylene gas sensors",
+     "quote": "temperature, humidity, and ethylene gas sensors"
+    },
+    {
+     "text": "Solar or thermal energy harvesting",
+     "quote": "solar or thermal energy harvesting"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:37:52Z",
+   "prompt_version": "1",
+   "input_tokens": 401,
+   "output_tokens": 2016
+  }
+ },
+ "a57d0cc031e1": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to present and evaluate the first real-world deployment of a fog-deployed LSTM-GRU model for predicting cold-room temperatures in fresh fruit and vegetable cold chains using edge hardware without relying on the cloud.",
+    "quote": "To the best of the authors' knowledge, this paper presents its first real-world deployment. A fog-deployed LSTM-GRU model predicted cold-room temperature using LoRaWAN sensor data collected from a South African apple cold-storage facility with induced cold-chain breaks."
+   },
+   "problem": {
+    "text": "Fresh fruits and vegetables break down quickly due to cold-chain failures, and while machine learning can help, cloud inference suffers from latency and data loss, whereas fog-based solutions had previously only been tested in simulation.",
+    "quote": "Fresh fruits and vegetables (FFVs) are highly perishable, and cold-chain breaks contribute significantly to global food waste. While Machine Learning (ML) can enable proactive intervention, cloud-based inference faces challenges such as latency and data loss. Fog computing addresses these issues but has been tested only in simulation for FFV cold-chain temperature prediction."
+   },
+   "methodology": [
+    {
+     "text": "Deployed an LSTM-GRU model on a Raspberry Pi 4 that operates without cloud dependency, taking LoRaWAN sensor inputs and triggering conditional SHAP explainability only when a break is predicted.",
+     "quote": "A fog-deployed LSTM-GRU model predicted cold-room temperature using LoRaWAN sensor data collected from a South African apple cold-storage facility with induced cold-chain breaks. Running entirely on a Raspberry Pi 4 with no cloud dependency, the system generated conditional SHAP explanations only when a break is predicted."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Sensor data collected via LoRaWAN from an apple cold-storage facility in South Africa where cold-chain breaks were induced.",
+     "quote": "LoRaWAN sensor data collected from a South African apple cold-storage facility with induced cold-chain breaks."
+    }
+   ],
+   "results": [
+    {
+     "text": "The fog system predicts temperature with a 0.2°C MAE, 555 ms latency, and consumes around 0.2 kWh per day (~0.7 Wh per prediction).",
+     "quote": "The deployed system predicts cold-room temperature with an MAE of 0.2°C at roughly 0.2 kWh per day ($\\\\approx 0.7$ Wh per prediction). Predictions were delivered in under one second (555 ms), dominated by network and messaging rather than computation, with conditional explanations adding modest cost."
+    },
+    {
+     "text": "SHAP explanation overhead increases CPU usage by 28%, and temperature, humidity, and their interaction were identified as primary prediction drivers.",
+     "quote": "SHAP consumes 28% more CPU but is well within the hardware's capacity. The model attributes its predictions primarily to temperature, humidity, and their interaction."
+    },
+    {
+     "text": "The deployment demonstrated fault resilience and local operation during internet outages, but exposed a sensor-triggered single point of failure.",
+     "quote": "Critically, the deployment surfaced what simulation cannot: a sensor-triggered single point of failure, alongside genuine resilience, autonomous recovery from infrastructure faults and continued operation through internet loss."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The physical deployment revealed a single point of failure triggered by sensors.",
+     "quote": "Critically, the deployment surfaced what simulation cannot: a sensor-triggered single point of failure"
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Planned work includes implementing asynchronous sensor fusion, commercial cold-chain testing, exploring alternative model architectures, and doing causal analysis.",
+     "quote": "Future work includes asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "LSTM-GRU model",
+     "quote": "LSTM-GRU model"
+    },
+    {
+     "text": "LoRaWAN",
+     "quote": "LoRaWAN"
+    },
+    {
+     "text": "Raspberry Pi 4",
+     "quote": "Raspberry Pi 4"
+    },
+    {
+     "text": "SHAP",
+     "quote": "SHAP"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:38:13Z",
+   "prompt_version": "1",
+   "input_tokens": 472,
+   "output_tokens": 3031
+  }
+ },
+ "92d75bc3dc1f": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Explainable Eligibility Criteria Breakdown",
+     "not_addressed": "Providing detailed breakdowns of satisfied versus unsatisfied conditions and explicit reasons behind recommendations is often missing from recommendation platforms.",
+     "why_it_matters": "Clear explainability helps applicants understand precise eligibility requirements and the specific rationale behind eligibility status or recommendations.",
+     "evidence": [
+      {
+       "paper_id": "PAP-869d0df2dde1",
+       "quote": "An explainable results mechanism is proposed to show the eligibility conditions satisfied, the conditions not satisfied, and the reasons behind each recommendation."
+      }
+     ]
+    },
+    {
+     "title": "Multi-modal and Multi-lingual User Accessibility",
+     "not_addressed": "Accessibility features like voice-based interactive chatbots and localized multi-language support are underexplored in scheme discovery systems.",
+     "why_it_matters": "Voice interaction and multi-lingual capabilities broaden system accessibility for diverse student demographics across different regions and literacy levels.",
+     "evidence": [
+      {
+       "paper_id": "PAP-b01f17429cc6",
+       "quote": "It also provides deadline reminders at 1, 3, and 7 days, in-app and email notifications, an AI chatbot with voice input, downloadable PDF summaries, and multi-language support (English, Hindi, Tamil)."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:38:32Z",
+   "prompt_version": "1",
+   "input_tokens": 553,
+   "output_tokens": 2268
+  }
+ },
+ "5b2a7cfb6fba": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Benign-Request Baseline Coverage Across Vulnerability Classes",
+     "not_addressed": "Evaluating benign-request baselines and false-positive behavior across all API vulnerability vectors beyond single object-level authorization tests.",
+     "why_it_matters": "Without testing benign traffic against all API security vectors, it remains unverified whether automated security controls introduce unacceptable false positives in production environments.",
+     "evidence": [
+      {
+       "paper_id": "PAP-779fb980530a",
+       "quote": "we did not instrument an equivalent benign-request baseline for the other six classes in this round, and we are explicit about that scope throughout the paper."
+      }
+     ]
+    },
+    {
+     "title": "Fallback Analysis for Response-Side Authorization Violations",
+     "not_addressed": "Systematic enforcement and detection of authorization flaws that only manifest within response data payloads, such as cross-user data leakage.",
+     "why_it_matters": "Deterministic checks using session stores and relational schemas can miss dynamic access violations that appear only when response content is generated.",
+     "evidence": [
+      {
+       "paper_id": "PAP-d2a89e10a0c0",
+       "quote": "In cases where access control violations are only apparent in response data, such as cross-user data leakage, a language model is used as a fallback."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:38:55Z",
+   "prompt_version": "1",
+   "input_tokens": 1617,
+   "output_tokens": 3707
+  }
+ },
+ "e55a236d4135": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Long-Term Field and Commercial Validation of Predictive Monitoring",
+     "not_addressed": "The long-term effects of monitoring systems on energy consumption, operational costs, product loss, and emissions, as well as full-scale commercial cold chain deployments, remain unvalidated.",
+     "why_it_matters": "Short-term simulations or localized test deployments do not demonstrate the multi-variable financial, operational, and environmental impacts of predictive cold chain monitoring in real-world commercial environments.",
+     "evidence": [
+      {
+       "paper_id": "PAP-1395cf44a08e",
+       "quote": "Effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation."
+      },
+      {
+       "paper_id": "PAP-0ce019026ce2",
+       "quote": "Future work includes asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
+      }
+     ]
+    },
+    {
+     "title": "Impact of Pallet Packaging Materials on Thermal Performance",
+     "not_addressed": "The specific contribution of packaging materials like wrapping film on temperature regulation and airflow restriction around perishable cargo pallets is not clearly understood.",
+     "why_it_matters": "Understanding how wrapping film interacts with ventilation and ambient temperature is critical to optimizing pallet packaging configurations and preventing thermal hotspots during transit.",
+     "evidence": [
+      {
+       "paper_id": "PAP-92f3a7930a34",
+       "quote": "However, the effect of wrapping film remains unclear and does not allow definitive conclusions."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:39:15Z",
+   "prompt_version": "1",
+   "input_tokens": 1154,
+   "output_tokens": 2695
+  }
+ },
+ "056287c4c14d": {
+  "data": {
+   "title": "Long-Term Field and Commercial Validation of Predictive Monitoring in Cold Chains",
+   "problem": "Perishable goods spoil when temperature problems go unnoticed in transit.",
+   "existing_research": "PAP-1395cf44a08e indicates that effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation. PAP-0ce019026ce2 identifies future work including asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis.",
+   "opportunity": "Long-Term Field and Commercial Validation of Predictive Monitoring. The long-term effects of monitoring systems on energy consumption, operational costs, product loss, and emissions, as well as full-scale commercial cold chain deployments, remain unvalidated.",
+   "proposed_solution": "A six-month engineering project to perform full-scale commercial cold chain deployment and long-term field validation of predictive monitoring systems, incorporating asynchronous sensor fusion, alternative model architectures, and causal analysis to monitor and prevent perishable goods spoilage.",
+   "key_innovation": "Integration of asynchronous sensor fusion, alternative model architectures, and causal analysis within a commercial cold chain deployment framework.",
+   "data_collection": "Long-term field validation collecting sensor data during commercial cold chain deployment to track temperature problems, product loss, energy consumption, operating costs, and emissions.",
+   "hardware": "Sensors for asynchronous sensor fusion and monitoring systems in transit.",
+   "expected_outcome": "Validation of the long-term effects of predictive monitoring systems on product loss, energy consumption, operating costs, and emissions in commercial cold chain deployments.",
+   "estimated_cost": "Not specified",
+   "target_users": [
+    "Commercial cold chain operators",
+    "Perishable goods logistics managers"
+   ],
+   "objectives": [
+    "Deploy predictive monitoring systems in commercial cold chain operations.",
+    "Conduct long-term field validation on product loss, energy consumption, operating costs, and associated emissions.",
+    "Implement asynchronous sensor fusion, alternative model architectures, and causal analysis."
+   ],
+   "methodology": [
+    "Asynchronous sensor fusion",
+    "Alternative model architectures",
+    "Causal analysis",
+    "Commercial cold chain deployment"
+   ],
+   "architecture": [
+    "Asynchronous sensor fusion pipeline",
+    "Alternative predictive model architectures"
+   ],
+   "datasets": [
+    "Commercial cold chain deployment field dataset measuring temperature, product loss, energy consumption, operating costs, and emissions"
+   ],
+   "technology_stack": [
+    "Predictive monitoring systems",
+    "Asynchronous sensor fusion tools",
+    "Alternative model architectures",
+    "Causal analysis framework"
+   ],
+   "evaluation_metrics": [
+    "Product loss",
+    "Energy consumption",
+    "Operating costs",
+    "Emissions"
+   ],
+   "limitations": [
+    "The long-term effects of monitoring systems on energy consumption, operational costs, product loss, and emissions, as well as full-scale commercial cold chain deployments, remain unvalidated prior to field testing."
+   ],
+   "team": [
+    "Member 1: Commercial Cold Chain Deployment Lead",
+    "Member 2: Asynchronous Sensor Fusion Engineer",
+    "Member 3: Alternative Model Architectures Specialist",
+    "Member 4: Causal Analysis & Field Validation Analyst"
+   ],
+   "roadmap": [
+    "Month 1: Plan full-scale commercial cold chain deployment and define predictive monitoring parameters.",
+    "Month 2: Implement asynchronous sensor fusion for tracking temperature problems in transit.",
+    "Month 3: Construct and evaluate alternative model architectures for predictive monitoring.",
+    "Month 4: Apply causal analysis to evaluate variables influencing perishable goods spoilage.",
+    "Month 5: Conduct long-term field validation across active commercial cold chain routes.",
+    "Month 6: Analyze systemic impacts on product loss, energy consumption, operating costs, and emissions."
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-11T00:39:41Z",
+   "prompt_version": "1",
+   "input_tokens": 246,
+   "output_tokens": 4315
+  }
  }
 }

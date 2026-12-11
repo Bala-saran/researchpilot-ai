@@ -1,5 +1,287 @@
 [
  {
+  "id": "PRJ-53b416e5ac68",
+  "topic_id": "cold-chain",
+  "aspect_id": "offline",
+  "gap_id": "GAP-53b416e5ac68",
+  "first_seen": "2026-12-11",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Low-cost temperature logger with offline alerts (focus: offline or on-device operation)",
+  "objectives": [
+   "Reproduce a baseline for temperature monitoring for perishable goods",
+   "Address offline or on-device operation",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Edge AI/IoT",
+  "priority_area": "Personal productivity",
+  "problem": "Perishable goods spoil when temperature problems go unnoticed in transit.",
+  "target_users": [
+   "Dairy cooperatives",
+   "Small food distributors"
+  ],
+  "existing_approaches": [
+   "Manual thermometer checks",
+   "Commercial loggers"
+  ],
+  "research_gap": "Hypothesis. 0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A sensor node that records temperature, alerts locally and syncs when connected.",
+  "key_innovation": "Core function runs on the user's device and synchronises only when a connection is available. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Sensor node",
+   "Local alert",
+   "Store and forward",
+   "Dashboard"
+  ],
+  "technology_stack": [
+   "ESP32",
+   "C++",
+   "Python"
+  ],
+  "dataset_requirements": [
+   "Readings from the team's test runs"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Fatty acid oxidation: A neglected factor in understanding the adjustment of mitochondrial function to cold temperatures",
+    "url": "https://zenodo.org/records/7303585"
+   },
+   {
+    "name": "Europe Cold Chain Logistics Market 2025 To 2034",
+    "url": "https://zenodo.org/records/14683870"
+   },
+   {
+    "name": "Data from: Emergence timing and fitness consequences of variation in seed oil composition in Arabidopsis thaliana",
+    "url": "https://zenodo.org/records/4959101"
+   },
+   {
+    "name": "Temperature change elicits lipidome adaptation in the simple organisms Mycoplasma mycoides and JCVI-syn3B",
+    "url": "https://zenodo.org/records/11212798"
+   },
+   {
+    "name": "Temporal variation of Radon measurements in three wells in the Phlegraean Fields, using LR-115 Type II Nuclear Track Detector",
+    "url": "https://zenodo.org/records/6564378"
+   }
+  ],
+  "data_collection": "Test with a cool box under controlled conditions.",
+  "hardware": "ESP32 board, temperature sensor, cool box and power bank (needed for measurements).",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Hardware"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Firmware"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Dashboard"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Testing and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Alert delay",
+   "Data loss after disconnection",
+   "On-device latency, model size and task success with the network disabled"
+  ],
+  "expected_outcome": "A working prototype for temperature monitoring for perishable goods with a measured evaluation of offline or on-device operation.",
+  "risks": [
+   "Sensor accuracy",
+   "Not certified for medical use",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 2,000–6,000 (planning estimate, not a quotation)",
+  "feasibility": "Medium",
+  "references": [
+   "PAP-1395cf44a08e",
+   "PAP-c53ea40f9b6d",
+   "PAP-92f3a7930a34",
+   "PAP-f841c52502a7",
+   "PAP-0ce019026ce2",
+   "PAP-323b8d2ef655"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-806c766df1a6",
+  "topic_id": "medical-reminder",
+  "aspect_id": "indic",
+  "gap_id": "GAP-806c766df1a6",
+  "first_seen": "2026-12-11",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Accessible medication reminder with carer summary (focus: Indian languages and Indian context)",
+  "objectives": [
+   "Reproduce a baseline for medication adherence support",
+   "Address Indian languages and Indian context",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Healthcare Technology",
+  "priority_area": "Personal productivity",
+  "problem": "Older people on several medicines can forget or confuse doses.",
+  "target_users": [
+   "Elderly people",
+   "Family carers"
+  ],
+  "existing_approaches": [
+   "Alarms",
+   "Pill boxes",
+   "Commercial apps"
+  ],
+  "research_gap": "Hypothesis. 1 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "An app with large, local-language reminders and a summary the user chooses to share.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Schedule entry",
+   "Reminders",
+   "Dose confirmation",
+   "Consent-based summary"
+  ],
+  "technology_stack": [
+   "Kotlin",
+   "SQLite"
+  ],
+  "dataset_requirements": [
+   "Consented usability feedback"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Data Generated for \"Behavioral Economics Trial To Enhance Regulation of Blood Pressure\"",
+    "url": "https://zenodo.org/records/18683103"
+   },
+   {
+    "name": "Supplementary materials for Exploring Reach Measurements in Complex Healthcare Interventions in LMICs: A systematic Review",
+    "url": "https://zenodo.org/records/17525245"
+   },
+   {
+    "name": "Data and Code for: Digital Health Interventions via Mobile Apps and Patient Portals – A Systematic Review and Meta-analysis of Medication Adherence",
+    "url": "https://zenodo.org/records/15728883"
+   }
+  ],
+  "data_collection": "Use invented schedules in testing; involve a clinician for safety wording.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "User research"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Reminder engine"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Accessibility"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Usability study and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Task success for older users",
+   "Missed-reminder rate in tests",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for medication adherence support with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Not a medical device",
+   "Phone settings can block alarms",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-6a495eb2ef52",
+   "PAP-1021f9687e2a",
+   "PAP-6f8f7fe2bc22",
+   "PAP-7603c3316535"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-b9d32d09a653",
   "topic_id": "api-security",
   "aspect_id": "indic",

@@ -404,5 +404,57 @@
    "status": "Per-run request limit reached",
    "pending": 284
   }
+ },
+ {
+  "id": "RUN-2026-12-11T00:32:09Z-06b75f",
+  "date": "2026-12-11",
+  "started_at": "2026-12-11T00:32:09Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "cold-chain",
+   "medical-reminder",
+   "expense-sense",
+   "lecture-captions",
+   "waste-sorting"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-11T00:35:55Z",
+  "new_papers": 50,
+  "duplicates_skipped": 9,
+  "new_gaps": 11,
+  "new_projects": 2,
+  "report": "reports/daily/2026-12-11.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 1,
+   "projects": 0,
+   "status": "Per-run request limit reached",
+   "pending": 326
+  }
  }
 ]

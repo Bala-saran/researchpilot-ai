@@ -56,7 +56,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-09T22:52:51Z"
+  "analysed_at": "2026-12-11T00:38:13Z"
  },
  {
   "id": "phishing",
@@ -121,7 +121,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-09T22:52:51Z"
+  "analysed_at": "2026-12-11T00:38:13Z"
  },
  {
   "id": "open-data-quality",
@@ -143,7 +143,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-09T22:53:45Z"
+  "analysed_at": "2026-12-11T00:38:13Z"
  },
  {
   "id": "transit",
@@ -164,7 +164,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-09T22:52:51Z"
+  "analysed_at": "2026-12-11T00:38:13Z"
  },
  {
   "id": "water-leak",
@@ -220,7 +220,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-09T22:52:51Z"
+  "analysed_at": "2026-12-11T00:38:13Z"
  },
  {
   "id": "cloud-cost",
@@ -238,6 +238,72 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-09T22:53:11Z"
+  "analysed_at": "2026-12-11T00:38:13Z"
+ },
+ {
+  "id": "scholarship-finder",
+  "name": "Eligibility discovery for student schemes",
+  "papers_compared": [
+   "PAP-869d0df2dde1",
+   "PAP-b01f17429cc6",
+   "PAP-2eb50acfa561"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {},
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-11T00:38:32Z"
+ },
+ {
+  "id": "api-security",
+  "name": "Authorisation mistakes in web APIs",
+  "papers_compared": [
+   "PAP-23af50fae0cf",
+   "PAP-779fb980530a",
+   "PAP-15f1b0563949",
+   "PAP-d2a89e10a0c0",
+   "PAP-9b6c1beb81d2"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "An evaluation set of 20 real-world Web applications built using Java, PHP, and Go.": [
+    "PAP-23af50fae0cf"
+   ],
+   "Popular real-world open-source server-side web applications including Gitea, Grafana, and Strapi.": [
+    "PAP-15f1b0563949"
+   ],
+   "Six applications, including versions containing known security vulnerabilities.": [
+    "PAP-d2a89e10a0c0"
+   ],
+   "BAC-Bench, a benchmark containing 46 real-world BAC vulnerabilities from six web applications across four programming languages.": [
+    "PAP-9b6c1beb81d2"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-11T00:38:55Z"
+ },
+ {
+  "id": "cold-chain",
+  "name": "Temperature monitoring for perishable goods",
+  "papers_compared": [
+   "PAP-1395cf44a08e",
+   "PAP-c53ea40f9b6d",
+   "PAP-92f3a7930a34",
+   "PAP-f841c52502a7",
+   "PAP-0ce019026ce2"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "A seven-day labeled simulation dataset containing door-opening and cooling-failure events.": [
+    "PAP-1395cf44a08e"
+   ],
+   "Sensor data collected via LoRaWAN from an apple cold-storage facility in South Africa where cold-chain breaks were induced.": [
+    "PAP-0ce019026ce2"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-11T00:39:15Z"
  }
 ]

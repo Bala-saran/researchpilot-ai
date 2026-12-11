@@ -1,5 +1,55 @@
 [
  {
+  "id": "cold-chain",
+  "name": "Temperature monitoring for perishable goods",
+  "domain": "Edge AI/IoT",
+  "problem": "Perishable goods spoil when temperature problems go unnoticed in transit.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-11",
+  "last_searched": "2026-12-11",
+  "paper_count": 10
+ },
+ {
+  "id": "medical-reminder",
+  "name": "Medication adherence support",
+  "domain": "Healthcare Technology",
+  "problem": "Older people on several medicines can forget or confuse doses.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-11",
+  "last_searched": "2026-12-11",
+  "paper_count": 10
+ },
+ {
+  "id": "expense-sense",
+  "name": "Making sense of irregular household income",
+  "domain": "AI/ML",
+  "problem": "People with irregular income find monthly budgeting tools unhelpful.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-11",
+  "last_searched": "2026-12-11",
+  "paper_count": 10
+ },
+ {
+  "id": "lecture-captions",
+  "name": "Searchable captions for recorded lectures",
+  "domain": "NLP",
+  "problem": "Students cannot search long recorded lectures, and captions are often missing.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-11",
+  "last_searched": "2026-12-11",
+  "paper_count": 10
+ },
+ {
+  "id": "waste-sorting",
+  "name": "Waste segregation guidance",
+  "domain": "Computer Vision",
+  "problem": "People are unsure how to separate waste, so recyclables get mixed.",
+  "priority_area": "Personal productivity",
+  "first_seen": "2026-12-11",
+  "last_searched": "2026-12-11",
+  "paper_count": 10
+ },
+ {
   "id": "web-vitals",
   "name": "Front-end performance regressions",
   "domain": "Interdisciplinary",

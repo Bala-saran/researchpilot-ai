@@ -1,5 +1,2099 @@
 [
  {
+  "title": "A Scenario-Driven IoT–AI Approach for Predictive Cold Chain Monitoring and Decision Support in Smart Warehousing Systems",
+  "authors": [
+   "Saleh Y. Alghamdi",
+   "Amr A. Zamel",
+   "Boshra Taha"
+  ],
+  "publication_date": "2026-11-25",
+  "abstract": "Conventional cold chain monitoring systems are mainly reactive and provide limited predictive and explainable decision support. This study presents an Explainable Artificial Intelligence of Things framework that connects IoT sensing, anomaly detection, temperature forecasting, bounded risk assessment, and operator-oriented recommendations. A physical prototype validated the sensing, communication, visualization, and decision-support pathway, while a seven-day labeled simulation evaluated prolonged door-opening and cooling-failure scenarios. At the selected 7% contamination setting, the Isolation Forest achieved an F1-score of 0.781 and a recall of 0.928 and detected all six injected events. Although Persistence achieved the lowest point-forecast errors under stable conditions, it provided no advance warning of critical temperature exceedance. Prophet provided 49 min of warning, compared with 36 min for ARIMA. The principal contribution is a traceable operational methodology that connects minute- and event-level anomaly detection with predictive warning, bounded risk assessment, and explainable Action–Mode–Reason recommendations. The results demonstrate the framework’s feasibility for timely, risk-informed cold chain monitoring under the evaluated conditions. Effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation.",
+  "doi": "10.3390/su182312001",
+  "url": "https://doi.org/10.3390/su182312001",
+  "venue": "Sustainability",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1395cf44a08e",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an Explainable Artificial Intelligence of Things framework that connects IoT sensing, anomaly detection, temperature forecasting, bounded risk assessment, and operator-oriented recommendations.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:53Z"
+  }
+ },
+ {
+  "title": "Prioritization of Mobile Application Features for Sustained Medication Adherence",
+  "authors": [
+   "Rajat Rana",
+   "Baharudin Ibrahim",
+   "Hasniza Zaman Huri",
+   "Izyan A. Wahab",
+   "Kayatri Govindaraju",
+   "Mohd Syamir Mohamad Shukeri",
+   "Tooba Malik",
+   "Siew Chin Ong"
+  ],
+  "publication_date": "2026-11-24",
+  "abstract": "BACKGROUND: Sustained medication adherence is critical for managing chronic diseases, yet digital adherence tools often demonstrate variable long-term effectiveness. Understanding which application features most strongly drive adherence is essential for optimizing mhealth intervention design. OBJECTIVES: This study aimed to prioritize feature-level satisfactions within a mobile adherence application that predict sustained medication adherence among patients with chronic diseases. METHOD: This study was conducted among adults with diabetes, hypertension, asthma or heart failure who had low baseline adherence (Morisky Medication Adherence Scale [MMAS-8<6]. Adherence was assessed using the MMAS-8 at baseline, 3 months (early adherence) and 6 months (sustained adherence). Feature satisfaction was evaluated at 6 months using the Mobile Adherence Satisfaction Scale (MASS). Structural Equation Modeling (SEM) was applied to test direct feature effects on sustained adherence, adjusting for baseline and early adherence. Combined Importance-Performance Map Analysis (cIPMA) were used to assess feature necessity, importance and performance. RESULTS: A total of 463 participants (mean age 55.2 years, 54.2% female) were included. SEM explained 32% of the variance in sustained adherence. Early adherence exerted the strongest influence (β=0.36, P<0.001). Among features, personal health record (β=0.25, P<0.001), missed-dose reminders (β=0.29, P=0.01), refill reminders (β=0.24, P=0.03) and caregiver monitoring (β=0.17, P<0.001) were significant predictors. cIPMA highlighted personal health record (importance = 0.25, performance = 71.7), missed-dose reminders (0.29, 65.1), and refill reminders (0.24, 63.9) as most influential features, with caregiver monitoring (0.17, 50.3) showing moderate importance but lowest performance. Necessity condition analysis confirmed the personal health record as a necessary condition for high adherence (CE-FDH=71.7%, d=0.17, P=0.02). CONCLUSION: The effect of feature-level satisfaction was heterogeneous, where personal health record, missed-dose reminders, refill reminders and caregiver monitoring emerged as key determinants of sustained adherence, indicating that reliability and informational functions should be prioritized when designing mobile adherence interventions.",
+  "doi": "10.1055/a-3004-6142",
+  "url": "https://doi.org/10.1055/a-3004-6142",
+  "venue": "Applied Clinical Informatics",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6a495eb2ef52",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "OBJECTIVES: This study aimed to prioritize feature-level satisfactions within a mobile adherence application that predict sustained medication adherence among patients with chronic diseases.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:58Z"
+  }
+ },
+ {
+  "title": "AI-Driven Textile Waste Classification and Circular Recovery: A Survey of Computer Vision, Recycling and Policy Literature and a Proposed Platform Architecture",
+  "authors": [
+   "SRIVARDHAN S",
+   "Thoufeeq M",
+   "Yeshwanth Balaji B",
+   "Vidhiya S"
+  ],
+  "publication_date": "2026-11-19",
+  "abstract": "The textile industry and others that use it (such as the retail sector and after-use) produce large amounts of waste at each phase of the value chain, with the majority of this waste going to landfill or incineration. The motives are not mysterious but practical: fibre composition is not usually apparent to the naked eye of the garment, sorting is still predominantly manual, and the manual methods used for the process are cumbersome and inefficient, and presently do not work with blended, contaminated or dark coloured fabrics. This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps. We then developed a Textile Waste Intelligence Platform, an AI-based system that will help classify the fabric type and fibre composition through image analysis, rate it for recyclability and complete circularity, and proposed a recovery route with an estimated environmental value, based on the synthesis. In addition to the narrative synthesis, we extract all accuracy measures from each of the reviewed studies on classification and combine them in one common accuracy framework and quantify a gap which none of the source studies compares itself with. The accuracy drops by a mean decrease of 42.2 percentage points (range 26.6–60.9) when the same method and protocol; clean single-fibre samples change to blended, contaminated or actual post-consumer waste for all 13 accuracy decreases that were aggregated. A second comparison reveals the condition penalty is significantly greater than the 8–10 point penalty for selecting RGB imaging over spectral imaging, meaning realised accuracy is more dependent on condition of the input than the sensing technology itself. The other two patterns that repeat are disjointed classification research and disjointed sustainability scoring on incompatible system boundaries and disjointed research on recycling routes. There are no reviewed papers describing any algorithm for pricing and trading a classified batch after it has been created. Although this is a working prototype, the platform is not yet validated on actual waste streams, the validation process is described in Section 5.5 and no performance data for this platform are claimed in this paper.",
+  "doi": "10.21203/rs.3.rs-11059454/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11059454/v1",
+  "venue": "Research Square",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ec5a2697c051",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:25Z"
+  }
+ },
+ {
+  "title": "IoT‐Enabled Cold Chain Tracking and Monitoring",
+  "authors": [
+   "P. Srividya",
+   "A. Siddharth"
+  ],
+  "publication_date": "2026-10-12",
+  "abstract": "The cold chain industry is undergoing a substantial transformation with the integration of Internet of Things (IoT) technologies. As the global demand for the safe storage and transportation of temperature-sensitive goods continues to rise, maintaining optimal environmental conditions throughout the supply chain remains a persistent challenge. Traditional methods have often been inefficient, costly, and prone to human error. IoT-enabled solutions are now offering a paradigm shift by enabling real-time monitoring, data-driven decision-making, and greater operational visibility. These advancements are redefining best practices in cold chain logistics, presenting new opportunities to enhance efficiency, reduce losses, and ensure product integrity across diverse sectors, including food, pharmaceuticals, and biotechnology. This chapter explores the evolving role of IoT in the cold chain ecosystem, its technological components, benefits, implementation challenges, and future scope, providing a comprehensive overview for researchers, industry professionals, and policymakers.",
+  "doi": "10.1002/9781394403431.ch6",
+  "url": "https://doi.org/10.1002/9781394403431.ch6",
+  "venue": "Wiley eBooks",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c53ea40f9b6d",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:53Z"
+  }
+ },
+ {
+  "title": "Experimental Investigation of Heat-generating Cheese Pallets During an International Export Cold Chain",
+  "authors": [
+   "Dihia Aguenihanai",
+   "Jean Moureh",
+   "Yasmine Salehy",
+   "Yvanne Paviet-Salomon",
+   "Evelyne Derens-Bertheau"
+  ],
+  "publication_date": "2026-09-28",
+  "abstract": "This study presents an industrial experiment conducted with a dairy partner to investigate the temperature evolution of heat-generating soft cheeses within pallets during export cold chain. In the production factory, four homogeneous pallets of soft cheese were instrumented with temperature probes placed at three levels (bottom, medium, and top). Temperature was monitored over a 13 days export cold chain from France to Northern Europe. The objective was to evaluate the influence of air ventilation and pallet wrapping film on product temperature. The results clearly highlight the effect of ventilation: pallets placed in a well-ventilated area showed temperatures approximately 3{\\textdegree}C lower than those in less ventilated zones. The study also underlines the importance of maintaining good ventilation of pallets before loading them into refrigerated transport vehicles. However, the effect of wrapping film remains unclear and does not allow definitive conclusions. This field study provides practical recommendations for better conditioning of heat-generating products in the cold chain.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.35301",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.35301",
+  "id": "PAP-92f3a7930a34",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an industrial experiment conducted with a dairy partner to investigate the temperature evolution of heat-generating soft cheeses within pallets during export cold chain.",
+  "methodology": [
+   "field study"
+  ],
+  "limitations": [
+   "However, the effect of wrapping film remains unclear and does not allow definitive conclusions."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:41Z"
+  }
+ },
+ {
+  "title": "AI-Based Classroom Lecture Analyzer and ERP System Using Speech Recognition and Natural Language Processing",
+  "authors": [
+   "Korva Srikar",
+   "V Harsha Shastri"
+  ],
+  "publication_date": "2026-09-25",
+  "abstract": "Classroom teaching generates a large amount of spoken information that students are expected to understand and record through manual note-taking. During fast-paced lectures, students may miss important concepts, and those who are absent may have limited access to the content discussed in class. Teachers also require efficient methods for maintaining digital lecture records and monitoring academic progress. This paper presents an AI-Based Classroom Lecture Analyzer and ERP System that combines Automatic Speech Recognition (ASR), Natural Language Processing (NLP), and academic management functionalities in a unified platform. The system converts classroom speech into text, processes lecture transcripts to identify important keywords and topics, and generates concise summaries and structured PDF notes. It also provides centralized lecture storage and role-based dashboards for Students, Teachers, and Administrators. The proposed system further supports syllabus completion tracking and lecture effectiveness analysis to assist academic monitoring. By integrating lecture processing with ERP functionality, the system aims to reduce manual note-taking, improve access to missed lecture content, and provide an organized platform for managing classroom information and academic activities.",
+  "doi": "10.55248/gengpi.07.0926.3028",
+  "url": "https://doi.org/10.55248/gengpi.07.0926.3028",
+  "venue": "International Journal of Research Publication and Reviews",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-337af125d697",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an AI-Based Classroom Lecture Analyzer and ERP System that combines Automatic Speech Recognition (ASR), Natural Language Processing (NLP), and academic management functionalities in a unified platform.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:22Z"
+  }
+ },
+ {
+  "title": "IoT-Based Smart Cold-Chain Monitoring and Traceability Using GPS, LoRa and Blockchain",
+  "authors": [
+   "Mr. P. Sriram",
+   "Mr. B. Arun Prakash"
+  ],
+  "publication_date": "2026-09-21",
+  "abstract": "The increasing demand for transparent and reliable farm-to-fork traceability requires low-cost monitoring solutions capable of operating in remote agricultural and cold-chain environments. This paper proposes a low-power IoT-based traceability node for real-time monitoring of cold-chain shipments, particularly for perishable agricultural products such as mangoes. The proposed system integrates temperature, humidity, and ethylene gas sensors with GPS, LoRa communication, and encrypted local storage to continuously record environmental and shipment-related information. GPS provides location and timestamp information without requiring direct Internet connectivity, while LoRa enables long-range, low-power communication between the sensing node and a gateway. During network outages, sensor measurements, location data, and timestamps are securely stored in local encrypted memory using a store-and-forward mechanism, thereby reducing data loss and connectivity blind spots. The system also incorporates solar or thermal energy harvesting to extend operational lifetime and reduce maintenance requirements. Once network connectivity is restored, the stored data can be synchronized to a cloud/server platform using MQTT and subsequently integrated with a blockchain or decentralized ledger to improve data integrity and traceability. In addition, mango-count information is incorporated to provide product-level tracking. The proposed architecture combines environmental monitoring, location tracking, local data resilience, low-power communication, and secure digital traceability in a single cost-effective platform suitable for small and medium-scale agricultural supply chains.",
+  "doi": "10.67313/slijms.2026.62",
+  "url": "https://doi.org/10.67313/slijms.2026.62",
+  "venue": "Stanzaleaf International Journal of Multidisciplinary Studies",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f841c52502a7",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a low-power IoT-based traceability node for real-time monitoring of cold-chain shipments, particularly for perishable agricultural products such as mangoes.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:54Z"
+  }
+ },
+ {
+  "title": "Real-World Deployment and Performance Characterisation of Fog-Based Deep Learning for Cold-Chain Temperature Prediction over LoRaWAN",
+  "authors": [
+   "Jeremiah Taguta",
+   "Jean Frederic Isingizwe Nturambirwe",
+   "Clement Nthambazale Nyirenda"
+  ],
+  "publication_date": "2026-09-12",
+  "abstract": "Fresh fruits and vegetables (FFVs) are highly perishable, and cold-chain breaks contribute significantly to global food waste. While Machine Learning (ML) can enable proactive intervention, cloud-based inference faces challenges such as latency and data loss. Fog computing addresses these issues but has been tested only in simulation for FFV cold-chain temperature prediction. To the best of the authors' knowledge, this paper presents its first real-world deployment. A fog-deployed LSTM-GRU model predicted cold-room temperature using LoRaWAN sensor data collected from a South African apple cold-storage facility with induced cold-chain breaks. Running entirely on a Raspberry Pi 4 with no cloud dependency, the system generated conditional SHAP explanations only when a break is predicted. The deployed system predicts cold-room temperature with an MAE of 0.2°C at roughly 0.2 kWh per day ($\\approx 0.7$ Wh per prediction). Predictions were delivered in under one second (555 ms), dominated by network and messaging rather than computation, with conditional explanations adding modest cost. SHAP consumes 28% more CPU but is well within the hardware's capacity. The model attributes its predictions primarily to temperature, humidity, and their interaction. Critically, the deployment surfaced what simulation cannot: a sensor-triggered single point of failure, alongside genuine resilience, autonomous recovery from infrastructure faults and continued operation through internet loss. These are the first published deployment benchmarks for fog-based temperature prediction in FFV cold chains, establishing that explainable temperature forecasting is feasible on resource-constrained edge hardware. Future work includes asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2609.14036",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2609.14036",
+  "id": "PAP-0ce019026ce2",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "To the best of the authors' knowledge, this paper presents its first real-world deployment.",
+  "methodology": [
+   "LSTM",
+   "simulation"
+  ],
+  "limitations": [
+   "Future work includes asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:41Z"
+  }
+ },
+ {
+  "title": "Development and Usability Validation of a Custom Medication Adherence Mobile Application for Chronic Disease Patients in Resource-Constrained Settings: A User-Centred Mixed-Methods Study",
+  "authors": [
+   "Gagan Devaraje Urs",
+   "Sumanth M",
+   "Ashok P",
+   "U R Rakshith"
+  ],
+  "publication_date": "2026-08-25",
+  "abstract": "Abstract Background: Mobile health applications offer a scalable platform for medication adherence support in chronic disease management; however, most available tools are designed without systematic attention to the usability constraints of rural, low-literacy populations in low- and middle-income countries. This study describes the user-centred development and formal usability validation of a custom medication adherence application designed specifically for chronic disease patients in resource-constrained ambulatory care settings in southern India. Methods: The study was conducted in two phases. Phase 1 involved user-centred development of the Android application, incorporating voice-prompted bilingual (Kannada and English) medication reminders, customisable dosing schedules, drug information, disease-specific educational content, and low-bandwidth offline functionality. Phase 2 involved formal usability evaluation using the System Usability Scale (SUS) in a consecutive subgroup of 20 participants from the parent interventional study after a minimum of 30 days of application use. Results: The application was successfully developed and deployed, incorporating five core modules tailored to the barrier profile of the target population. Among 20 usability evaluators, the mean SUS score was 91.75 (SD = 3.76; median = 92.50; range 80.0–95.0). Eighty-five percent of evaluators (n = 17) achieved excellent usability ratings (SUS ≥90); the remaining 15% (n = 3) achieved good ratings (SUS 80–89.9). No participant scored below 80. Conclusions: The application achieved exceptional usability across a predominantly rural, low-literacy, elderly user population, establishing the efficacy of user-centred design and bilingual voice-guided features in bridging the digital literacy gap for mHealth tool adoption in low-income settings. These findings support the application's readiness for integration into structured pharmacist-led telehealth programmes and its potential for scale-up within national digital health frameworks. Keywords: mobile application; usability; System Usability Scale; medication adherence; mHealth; user-centred design; chronic disease; rural India; low-bandwidth; voice prompts",
+  "doi": "10.5281/zenodo.22093661",
+  "url": "https://doi.org/10.5281/zenodo.22093661",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1021f9687e2a",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study describes the user-centred development and formal usability validation of a custom medication adherence application designed specifically for chronic disease patients in resource-constrained ambulatory care settings in southern India.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:32:56Z"
+  }
+ },
+ {
+  "title": "Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning",
+  "authors": [
+   "Sahil Al Farib",
+   "Momota Ahsana Meem",
+   "Sheikh Redwanul Islam",
+   "Md. Tanvir Raihan"
+  ],
+  "publication_date": "2026-08-04",
+  "abstract": "Lecture videos distribute knowledge across speech, slide text, diagrams, equations, and presentation order, which transcript-only retrieval does not fully preserve. This paper presents an evidence-grounded multimodal pipeline that transcribes lectures, selects semantic anchors, applies optical character recognition (OCR), and uses a vision-language model to extract only concepts and typed relationships supported by transcript, OCR, or visual evidence. Mentions are validated and canonicalized into a provenance-rich knowledge graph. On three neural-network lectures, the pipeline processed 3,118 frames, 756 transcript segments, and 559 anchors. It retained 1,022 concept and 312 relationship mentions, yielding 172 canonical concepts and 282 relationships with 90.38% endpoint coverage. A preliminary three question retrieval test achieved 100% top-1 and top-3 accuracy and 100% mean top-5 recall. The contribution is an auditable construction method rather than a state-of-the-art performance claim.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2608.03161",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2608.03161",
+  "id": "PAP-0ebb6906e100",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an evidence-grounded multimodal pipeline that transcribes lectures, selects semantic anchors, applies optical character recognition (OCR), and uses a vision-language model to extract only concepts and typed relationships supported by transcript, OCR, or visual evidence.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:16Z"
+  }
+ },
+ {
+  "title": "Efficient Waste Sorting for Circular Economy: A Confidence-guided comparison between One-Vs-All and One-Vs-Rest Classification Strategies with Human-in-the-Loop for Automated Waste Sorting",
+  "authors": [
+   "Mohammed Fahad Ali",
+   "Dominique Briechle",
+   "Marit Briechle-Mathiszig",
+   "Tobias Geger",
+   "Andreas Rausch"
+  ],
+  "publication_date": "2026-07-02",
+  "abstract": "The complexity of waste disposal regulations across European countries poses significant challenges for the residents and hinders the transition to a Circular Economy. In Germany, the proper sorting and disposal of household waste remains challenging across municipalities. Consequently, substantially reducing incorrectly disposed waste is vital for improving waste management and advancing the Circular Economy. AI-based waste sorting solutions can support residents through user-friendly tools, such as mobile applications, that guide proper waste disposal. To be effective in supporting the Circular Economy, however, these solutions must be configurable to reflect the specific waste sorting scheme of individual municipalities in Germany. In the scope of this work, an evaluation and analysis are performed of two prominent classification strategies: OvA and OvR. The research uses a dataset constructed in alignment with the waste categories and sorting scheme of the city of Goslar in Germany. Moreover, this work aims to extend beyond the overall performance by examining the behavior of OvA and OvR classification strategies in identifying samples likely to be misclassified. These classification strategies are compared by applying varying confidence thresholds to identify uncertain samples for subsequent human review. This evaluation aims to balance the number of misclassifications against the human effort required for data annotation.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.02230",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.02230",
+  "id": "PAP-0904effe60d5",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "In the scope of this work, an evaluation and analysis are performed of two prominent classification strategies: OvA and OvR.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "Comparative Analysis of Unsupervised Methods for Anomaly Detection in IoT-Based Pharmaceutical Cold Chain Temperature",
+  "authors": [
+   "Yusof Zaky",
+   "Alva Hendi Muhammad"
+  ],
+  "publication_date": "2026-06-30",
+  "abstract": "Maintaining vaccines within the 2°C–8°C range throughout cold chain storage and distribution is essential, since temperature excursions can degrade their biological potency. The growth of IoT-enabled sensors now allows continuous temperature data collection, opening the door to automated anomaly detection via time-series analysis. This research compares several unsupervised approaches for spotting temperature anomalies in an IoT-based pharmaceutical cold chain setup, benchmarking Isolation Forest against three deep learning architectures: Autoencoder, LSTM, and LSTM-Attention. Using roughly 8,640 temperature readings collected at 5-minute intervals over 30 days, the data were normalized with Min-Max Scaling and structured into sequences via a sliding window technique. Performance was assessed using precision, recall, and F1-score, alongside MAE and RMSE for prediction accuracy. Results showed Isolation Forest outperforming the other models (precision: 0.686, recall: 0.418, F1-score: 0.520) while also being the fastest to train and run. The deep learning models underperformed, likely limited by dataset size, making Isolation Forest the more practical choice for balancing detection accuracy with computational cost.",
+  "doi": "10.26905/jtmi.v12i1.17062",
+  "url": "https://doi.org/10.26905/jtmi.v12i1.17062",
+  "venue": "Jurnal Teknologi dan Manajemen Informatika",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-323b8d2ef655",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This research compares several unsupervised approaches for spotting temperature anomalies in an IoT-based pharmaceutical cold chain setup, benchmarking Isolation Forest against three deep learning architectures: Autoencoder, LSTM, and LSTM-Attention.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:55Z"
+  }
+ },
+ {
+  "title": "EcoBin: A Two-Stage Deep Convolutional Neural Network for Contamination-Aware Waste Classification",
+  "authors": [
+   "Raghav Senthil Kumar"
+  ],
+  "publication_date": "2026-06-14",
+  "abstract": "Waste classification models have become highly accurate at sorting waste, often exceeding 95% on benchmark datasets. However, these models fail to account for contamination in recyclable waste. We present EcoBin, a two-stage deep convolutional neural network that classifies household waste by its disposal pathway and that explicitly accounts for contamination. The first stage is a base waste classifier built on an EfficientNetV2-S backbone that assigns each of the thirty waste categories in our dataset to one of four disposal pathways. The second stage is a contamination classifier that inspects any item routed toward recycling and overrides the decision to garbage when contamination is detected. Because no public dataset of contaminated recyclables exists, we synthesize one by segmenting images of clean recyclable objects with a U2-Net model and compositing realistic contamination textures onto their surfaces. The first stage achieves 87.42% test accuracy and a 96.13% pathway-adjusted accuracy. Meanwhile, the contamination stage distinguishes clean from contaminated items with a 0.99 ROC-AUC. On a test set of contaminated recyclables, the complete pipeline routes 24 of 25 items correctly, compared with only 1 of 25 for the base classifier alone. A McNemar's test confirms that the improvement contributed by the contamination stage is statistically significant (p < 0.001).",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2606.15547",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2606.15547",
+  "id": "PAP-250f1d12d60d",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "We present EcoBin, a two-stage deep convolutional neural network that classifies household waste by its disposal pathway and that explicitly accounts for contamination.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "Guidelines for an algorithmic model of management, strategic planning, and the development of mobile applications to support adherence to medications",
+  "authors": [],
+  "publication_date": "2026-06-08",
+  "abstract": "The guidelines for the model represent a body of knowledge outlining the sequence of actions required to address tasks related to management, strategic planning, and the development of mobile applications aimed at supporting medication adherence. The guidelines do not constitute a methodology or a fixed conceptual framework of actions; rather, they serve as a foundation upon which each organization can apply specific functions, stages of the overall cycle, tools, methods, and templates necessary for application development, its strategic planning, and strategy management. The proposed algorithmic model is a comprehensive system consisting of interconnected preparatory, core, and final blocks. It demonstrates a certain degree of flexibility in the requirements for final products and is built on an Agile approach throughout the entire cycle of strategic planning and mobile application development. The model contributes to improving the quality, accessibility, and timeliness of medical and pharmaceutical care, particularly in the formation, strengthening, and enhancement of medication adherence. The model is intended for clients and developers of mobile applications; it is oriented toward end users, intermediate users, stakeholders, and other interested parties. Some of its elements may also be applied to the management, strategic planning, and development of mobile applications not related to supporting medication adherence.",
+  "doi": "10.12731/er01012.08062026",
+  "url": "https://doi.org/10.12731/er01012.08062026",
+  "venue": "",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-60170c063392",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Missing authors"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
+  "title": "Mobile Health Applications for Medication Adherence Among Elderly Patients",
+  "authors": [
+   "Yuki Tanaka"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "Medication nonadherence among older adults is a persistent and costly challenge, contributing to disease progression, avoidable hospitalizations, and excess mortality. Mobile health (mHealth) applications—combining smartphones, wearables, and connected pill organizers—offer a scalable, patient-centered strategy to address complex adherence barriers such as polypharmacy, sensory and cognitive decline, transportation limitations, and fragmented care. This manuscript examines the promise and practical design of mHealth adherence tools for elderly patients, synthesizing current evidence and proposing a rigorous, ethics-aware protocol for a randomized, pragmatic trial in community and primary-care settings. We review behavioral and human-factors design principles (COM-B, Health Belief Model, self-determination theory), accessibility features (large fonts, high contrast, voice interfaces, offline mode), and clinical workflows (pharmacist counseling, medication synchronization, refill automation). Our methodology outlines a two-arm trial comparing a geriatric-optimized app—featuring adaptive reminders, simplified schedules, caregiver integration, side-effect triage, and pharmacist chat—against enhanced usual care with printed schedules and telephonic reminders. Primary outcomes include proportion of days covered (PDC) and Morisky Medication Adherence Scale (MMAS-8) scores; secondary outcomes include disease-specific biomarkers, acute care utilization, and user experience metrics. The protocol details recruitment, randomization, blinding of outcome assessors, data governance, and a safety/alert algorithm for potential adverse drug events. We also present a mock analysis template illustrating interpretable result reporting (e.g., adjusted mean differences in PDC, number needed to treat for achieving PDC ≥80%). We argue that elderly-first mHealth design, embedded within pharmacist-led care pathways and supported by caregiver partnerships, can materially improve adherence while preserving autonomy and privacy. The proposed framework is intended to be practical, reproducible, and adaptable across resource contexts.",
+  "doi": "",
+  "url": "https://ijmrias.org/index.php/ijmrias/article/view/54",
+  "venue": "International Journal of Medical Research And Innovation in Applied Science (IJMRIAS)",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6f8f7fe2bc22",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [
+   "Mobile health (mHealth) applications—combining smartphones, wearables, and connected pill organizers—offer a scalable, patient-centered strategy to address complex adherence barriers such as polypharmacy, sensory and cognitive decline, transportation limitations, and fragmented care."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:32:58Z"
+  }
+ },
+ {
+  "title": "EVALUATION OF REAL-TIME SPEECH RECOGNITION ACCURACY IN INTERACTIVE VIDEO MEDIA FOR DEAF STUDENTS",
+  "authors": [
+   "Hilman Nuril Hadi",
+   "Adnan Zulkarnain"
+  ],
+  "publication_date": "2026-05-31",
+  "abstract": "Deafness is a type of disability characterized by partial or complete hearing loss in one or both ears. Deaf students in higher education face several critical challenges: (1) dependence on oral communication they cannot directly access, (2) limited sign language interpreters in regular classrooms, (3) the absence of media that converts speech into real-time text while displaying the speaker's facial expressions. These conditions cause deaf students to struggle with following explanations, engaging in discussions, and participating actively in the learning process. However, individuals with hearing impairment tend to rely on visual learning, whereas the majority of instructional information is delivered through oral communication. This research aims to develop interactive media based on speech recognition and real-time video as a solution to improve communication in the learning process of deaf students. The novelty of this research lies in the integration of web-based speech recognition with a multi-actor interface (instructor, student, and general user) specifically designed for inclusive education in higher education settings, distinguishing it from conventional solutions. The method used is Research and Development (R&D) with the stages of needs analysis, system design, implementation, and functional testing and performance testing using Word Error Rate (WER). The overall average WER was 19.70%, with the range of WER being 14.05% (from the minimum of 13.22% to the maximum of 27.27%). The results showed that all system features performed as required, and an average WER indicated a good level of accuracy for interactive educational contexts.",
+  "doi": "10.33480/jitk.v11i4.7933",
+  "url": "https://doi.org/10.33480/jitk.v11i4.7933",
+  "venue": "JITK (Jurnal Ilmu Pengetahuan dan Teknologi Komputer)",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-dbd86e91c10c",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This research aims to develop interactive media based on speech recognition and real-time video as a solution to improve communication in the learning process of deaf students.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:22Z"
+  }
+ },
+ {
+  "title": "FinBoardBench: Benchmarking Dynamic Wealth Management and Strategic Financial Reasoning of LLMs via Board Game Simulations",
+  "authors": [
+   "Xuesi Hu",
+   "Peng Wang",
+   "Jinpeng Miao",
+   "Xilin Tao",
+   "Caiwei Li",
+   "Yue Ma",
+   "Jie He",
+   "Qiancheng Zhang",
+   "Yuntao Zou",
+   "Dagang Li"
+  ],
+  "publication_date": "2026-05-27",
+  "abstract": "Recently, large language models (LLMs) have achieved superior performance in static financial reasoning and simple dynamic trading tasks. However, existing static financial benchmarks are insufficient to assess the dynamic wealth management and financial decision-making capabilities of LLMs in real-world environments. To bridge this gap, we present FinBoardBench, an evaluation suite based on three classic financial board games: Cashflow, Acquire, and Monopoly. FinBoardBench assesses a comprehensive set of financial skills, including personal cash flow management with debt balancing, corporate investment and acquisition forecasting, and competitive trade negotiations with asset auctions. Our experiments with 9 advanced LLMs reveal that while exhibiting basic long-term planning and investment logic, they fail to effectively leverage complex interactions for profit, and their strong static reasoning performance does not transform into successful dynamic decision-making. Notably, they tend to prioritize immediate asset acquisition over maintaining sufficient liquidity, making them vulnerable to financial crises triggered by random events. We hope that FinBoardBench can provide a valuable reference for more intelligent LLM-based decision-making systems in the future.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.27896",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2605.27896",
+  "id": "PAP-60169718bb3b",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "To bridge this gap, we present FinBoardBench, an evaluation suite based on three classic financial board games: Cashflow, Acquire, and Monopoly.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
+  "title": "Data-Driven Analysis of Lecture Capture Automated Speech Recognition (ASR) Transcript Accuracy",
+  "authors": [
+   "Steve Garwood"
+  ],
+  "publication_date": "2026-05-23",
+  "abstract": "Data-Driven Analysis of Lecture Capture Automated Speech Recognition (ASR) Transcript Accuracy. To increase the accessibility and utility of lecture capture recordings, schools may utilize automated speech recognition (ASR) to generate closed captions and transcripts. But, how accurate are these systems? This study analyzed 50 ASR-generated transcripts using word error rate (WER) and sought to determine factors that affect accuracy. Only 19 of 50 (38%) transcripts met the 99% accuracy standard required by the Americans with Disabilities Act (ADA). The lecturer's accent was the most significant factor affecting accuracy, though medical terminology and jargon also posed challenges. These findings suggest system improvements and manual review are necessary to ensure students receive accurate information",
+  "doi": "10.6084/m9.figshare.32388057",
+  "url": "https://doi.org/10.6084/m9.figshare.32388057",
+  "venue": "Figshare",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-58493e7b6ad6",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study analyzed 50 ASR-generated transcripts using word error rate (WER) and sought to determine factors that affect accuracy.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:34:17Z"
+  }
+ },
+ {
+  "title": "The Effect of Self-Control and Income Level on The Personal Financial Management of Students at Itebis Pgri Dewantara Jombang",
+  "authors": [
+   "Lintang Agustin",
+   "Novita Mardiani"
+  ],
+  "publication_date": "2026-05-07",
+  "abstract": "Research aim: This study aims to analyze the influence of self-control and income level on the personal financial management of working students at ITEBIS PGRI Dewantara Jombang Design/Methode/Approach: This research employs a quantitative approach with an explanatory design using a verificative method. The population consists of 1,295 active students, with a sample of 93 respondents selected using the Slovin formula and stratified random sampling technique. Data were collected through questi onnaires and analyzed using multiple linear regression with SPSS version 24. Research Finding: The results indicate that self-control has a positive and significant effect on personal financial management. Similarly, income level also has a positive and significant effect on personal financial management. Theoretical contribution/Originality: This study contributes to the development of financial behavior theory by emphasizing the role of psychological factors (self-control) and economic factors (income level) in shaping personal financial management among working students, particularly at ITEBIS PGRI Dewantara Jombang an area that has received relatively limited attention in previous research and reinforces the relationship between these two variables in fostering more purposeful financial behavior. Practitionel/Policy implication: The findings indicate that students need to improve their self-control and manage their income effectively to enhance their financial management. Educational institutions may also consider integrating financial literacy and self-control development programs into the curriculum to foster more disciplined and responsible financial behavior. Research limitation: This study is limited to students at a single institution, which may affect the generalizability of the findings. Additionally, the use of self-reported questionnaires may introduce response bias.",
+  "doi": "10.29407/bdarep22",
+  "url": "https://doi.org/10.29407/bdarep22",
+  "venue": "Proceeding Kilisuci International Conference on Economic & Business",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4b0b125cc8e8",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "Research aim: This study aims to analyze the influence of self-control and income level on the personal financial management of working students at ITEBIS PGRI Dewantara Jombang Design/Methode/Approach: This research employs a quantitative approach with an explanatory design using a verificative method.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [
+   "Research limitation: This study is limited to students at a single institution, which may affect the generalizability of the findings."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:16Z"
+  }
+ },
+ {
+  "title": "Data-Driven Analysis of Lecture Capture Transcript Accuracy of the Biomedical Foundations Course using Automated Speech Recognition",
+  "authors": [
+   "Eleni Papadopoulos",
+   "Shaniece Lawrence",
+   "Steve Garwood",
+   "Dawn Shell",
+   "Jacqueline Giacobbe"
+  ],
+  "publication_date": "2026-05-06",
+  "abstract": "To increase the accessibility and utility of lecture capture recordings, schools may utilize automated speech recognition (ASR) to generate closed-captions and transcripts. But, how accurate are these systems? This study analyzed 50 ASR-generated transcripts using word error rate (WER) and further sought to determine factors that impact accuracy. Only 19 of 50 (38%) transcripts met the 99% accuracy standard required by the Americans with Disabilities Act (ADA). The lecturer's accent was the most significant factor affecting accuracy, though medical jargon also presented a challenge. These findings suggest system improvements and manual review are necessary to ensure students receive accurate information.",
+  "doi": "",
+  "url": "https://rdw.rowan.edu/stratford_research_day/2026/may6and7/23",
+  "venue": "Rowan Digitals Works (Rowan University)",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-19a537cf9892",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study analyzed 50 ASR-generated transcripts using word error rate (WER) and further sought to determine factors that impact accuracy.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:34:18Z"
+  }
+ },
+ {
+  "title": "AccessLearnAI: A Survey on Natural Language Processing and Deep Learning Techniques for Lecture Accessibility",
+  "authors": [
+   "Anita Patil",
+   "Jagadevi Puranikmath",
+   "Saraswath H D",
+   "Vishal Mundewadi",
+   "Siddesha C",
+   "Adarsh Gouda"
+  ],
+  "publication_date": "2026-05-03",
+  "abstract": "This document titled “AccessLearnAI: A Survey on Natural Language Processing and Deep Learning Techniques for Lecture Accessibility” presents a comprehensive study on how Artificial Intelligence can improve inclusive education. The paper explores the use of Natural Language Processing (NLP) and Deep Learning (DL) techniques to convert lecture content into multiple accessible formats such as captions, simplified text, audio narration, and Braille for students with visual, hearing, and cognitive impairments. It reviews key technologies including Automatic Speech Recognition, text simplification models, neural text-to-speech systems, and Braille conversion methods. The study analyzes advanced models like Whisper, BERT, and T5 based on performance, computational efficiency, and language adaptability. Additionally, the paper proposes a unified framework called AccessLearnAI, designed to integrate these technologies into a single system for enhanced lecture accessibility. The document also highlights major challenges such as computational cost, lack of regional language support, and evaluation limitations. Overall, this survey aims to support the development of intelligent, accessible, and inclusive learning systems for modern education.",
+  "doi": "10.5281/zenodo.19999606",
+  "url": "https://doi.org/10.5281/zenodo.19999606",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8cd7934ed334",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "survey",
+   "BERT"
+  ],
+  "limitations": [
+   "The document also highlights major challenges such as computational cost, lack of regional language support, and evaluation limitations."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:34:21Z"
+  }
+ },
+ {
+  "title": "MediTrack: A Mobile Health Application for Medication Adherence and Health Record Management",
+  "authors": [
+   "Vinayak Shantha Nayak"
+  ],
+  "publication_date": "2026-04-30",
+  "abstract": "Medication non-adherence and fragmented personal health record management remain significant challenges in modern healthcare systems. This paper presents MediTrack, an integrated mobile health (mHealth) application designed to assist users in managing medication schedules and maintaining organized personal health records within a unified architecture. The system is developed using Flutter and Firebase services, enabling an offline-first healthcare model with features such as automated medication reminders, digital record storage, and prescription scanning. Additionally, an AIassisted interaction layer integrated via OpenAI API provides basic health assistance and user interaction support. The system was evaluated through functional testing and a pilot usability study involving 10 users over 3 days. Results demonstrate high reminder accuracy (99.6%), efficient data synchronization, and strong user satisfaction. The findings suggest that integrated mobile health platforms can significantly improve patient engagement. The results highlight the effectiveness of unified digital healthcare solutions in improving medication adherence and simplifying personal health management.",
+  "doi": "10.22214/ijraset.2026.79368",
+  "url": "https://doi.org/10.22214/ijraset.2026.79368",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7603c3316535",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents MediTrack, an integrated mobile health (mHealth) application designed to assist users in managing medication schedules and maintaining organized personal health records within a unified architecture.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:07Z"
+  }
+ },
+ {
+  "title": "Analysis of Personal Data Exposure in Thailand",
+  "authors": [
+   "Suphannee Sivakorn",
+   "Sasawat Malaivongs",
+   "Nuttaya Rujiratanapat"
+  ],
+  "publication_date": "2026-04-26",
+  "abstract": "In the digital era, personal data, particularly sensitive identifiers such as the Social Security Number and National Identification Number, has become a highly valuable asset, raising significant concerns regarding privacy and security. This study examines the risks associated with the online exposure of the Thai National Identification Number, a key element of identity verification in both governmental and commercial transactions. Similar to the Social Security Number in the United States, this unique identifier is crucial for various legal, financial, and welfare-related activities. However, the increasing digitization of personal records has heightened its vulnerability to unauthorized access and misuse, particularly through search engines that inadvertently index sensitive information. This research identifies publicly exposed Thai National Identification Numbers across major search engines, assessing the potential threats to individual privacy and national security. The study reveals the exposure of over 1.2 million unique National Identification Numbers, along with other highly sensitive personal data, e.g., addresses, contact details, employment status, disability status, and health information. Notably, the analysis indicates that a significant majority of these exposures originate from the Thai government sector websites, highlighting critical vulnerabilities in public data management practices. This widespread exposure not only increases the risk of identity theft and financial fraud but also underscores the urgent need for enhanced cybersecurity measures, stricter regulatory enforcement, and improved data governance within government agencies to prevent future breaches. Addressing these issues is essential to safeguarding citizens' personal information and ensuring compliance with Thailand's data protection laws in an increasingly digitized world.",
+  "doi": "10.1007/s10207-026-01270-w",
+  "url": "https://arxiv.org/abs/2604.23538",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2604.23538",
+  "id": "PAP-4db205c76442",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines the risks associated with the online exposure of the Thai National Identification Number, a key element of identity verification in both governmental and commercial transactions.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
+  "title": "A Comprehensive Review of Temperature Monitoring and Cold-Chain Integrity Across IoT in Vaccine Storage",
+  "authors": [
+   "Yashwanth L",
+   "Ritika S Ghattad",
+   "Sinchana Chetan",
+   "Sneha S Shrigiri",
+   "Narendra Kumar S"
+  ],
+  "publication_date": "2026-02-28",
+  "abstract": "Cold chain monitoring is a system that uses technology to monitor and maintain the temperature required for the storage and preservation of temperature-sensitive goods such as food and medicines. This paper summaries the effects and relation between vaccines and temperature and discuss the wide range of technologies used in the implementation of cold chain monitoring. While vaccines require temperatures between 2°C and 8°C to remain potent, maintaining this temperature throughout the vaccine supply chain is challenging. Technologies such as digital data loggers (DDLs), calibrated thermometers, and wireless sensors are used to monitor temperature by obtaining real-time readings and implementing corrective responses when temperatures exceed the optimal range. Therefore, fluctuations in the measured temperature relative to the optimal temperature directly affect the vaccine and its effectiveness.",
+  "doi": "10.35940/ijese.c2639.14030226",
+  "url": "https://doi.org/10.35940/ijese.c2639.14030226",
+  "venue": "International Journal of Emerging Science and Engineering",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-dfaa2a066607",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper summaries the effects and relation between vaccines and temperature and discuss the wide range of technologies used in the implementation of cold chain monitoring.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:48Z"
+  }
+ },
+ {
+  "title": "An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment",
+  "authors": [
+   "Maimoona Jafar",
+   "Syed Imran Ali",
+   "Ahsan Saadat",
+   "Muhammad Bilal",
+   "Shah Khalid"
+  ],
+  "publication_date": "2026-02-14",
+  "abstract": "Environmental pollution is a critical global issue, with recycling emerging as one of the most viable solutions. This study focuses on waste segregation, a crucial step in recycling processes to obtain raw material. Recent advancements in computer vision have significantly contributed to waste classification and recognition. In waste segregation, segmentation masks are essential for robots to accurately localize and pick objects from conveyor belts. The complexity of real-world waste environments, characterized by deformed items without specific patterns and overlapping objects, further complicates waste segmentation tasks. This paper proposes an Ensemble Learning approach to improve segmentation accuracy by combining high performing segmentation models, U-Net and FPN, using a weighted average method. U-Net excels in capturing fine details and boundaries in segmentation tasks, while FPN effectively handles scale variation and context in complex environments, and their combined masks result in more precise predictions. The dataset used closely mimics real-life waste scenarios, and preprocessing techniques were applied to enhance feature learning for deep learning segmentation models. The ensemble model, referred to as EL-4, achieved an IoU value of 0.8306, an improvement over U-Net's 0.8065, and reduced Dice loss to 0.09019 from FPN's 0.1183. This study could contribute to the efficiency of waste sorting at Material Recovery Facility, facilitating better raw material acquisition for recycling with minimal human intervention and enhancing the overall throughput.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.13681",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.13681",
+  "id": "PAP-18b9ffcf6438",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study focuses on waste segregation, a crucial step in recycling processes to obtain raw material.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "GlobalWasteData: A Large-Scale, Integrated Dataset for Robust Waste Classification and Environmental Monitoring",
+  "authors": [
+   "Misbah Ijaz",
+   "Saif Ur Rehman Khan",
+   "Abd Ur Rehman",
+   "Tayyaba Asif",
+   "Sebastian Vollmer",
+   "Andreas Dengel",
+   "Muhammad Nabeel Asim"
+  ],
+  "publication_date": "2026-02-07",
+  "abstract": "The growing amount of waste is a problem for the environment that requires efficient sorting techniques for various kinds of waste. An automated waste classification system is used for this purpose. The effectiveness of these Artificial Intelligence (AI) models depends on the quality and accessibility of publicly available datasets, which provide the basis for training and analyzing classification algorithms. Although several public waste classification datasets exist, they remain fragmented, inconsistent, and biased toward specific environments. Differences in class names, annotation formats, image conditions, and class distributions make it difficult to combine these datasets or train models that generalize well to real world scenarios. To address these issues, we introduce the GlobalWasteData (GWD) archive, a large scale dataset of 89,807 images across 14 main categories, annotated with 68 distinct subclasses. We compile this novel integrated GWD archive by merging multiple publicly available datasets into a single, unified resource. This GWD archive offers consistent labeling, improved domain diversity, and more balanced class representation, enabling the development of robust and generalizable waste recognition models. Additional preprocessing steps such as quality filtering, duplicate removal, and metadata generation further improve dataset reliability. Overall, this dataset offers a strong foundation for Machine Learning (ML) applications in environmental monitoring, recycling automation, and waste identification, and is publicly available to promote future research and reproducibility.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2602.07463",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2602.07463",
+  "id": "PAP-6cb683c7adb0",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these issues, we introduce the GlobalWasteData (GWD) archive, a large scale dataset of 89,807 images across 14 main categories, annotated with 68 distinct subclasses.",
+  "methodology": [],
+  "limitations": [
+   "Overall, this dataset offers a strong foundation for Machine Learning (ML) applications in environmental monitoring, recycling automation, and waste identification, and is publicly available to promote future research and reproducibility."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "AI-Enabled Waste Classification as a Data-Driven Decision Support Tool for Circular Economy and Urban Sustainability",
+  "authors": [
+   "Julius Sechang Mboli",
+   "Omolara Aderonke Ogungbemi"
+  ],
+  "publication_date": "2026-01-30",
+  "abstract": "Efficient waste sorting is crucial for enabling circular-economy practices and resource recovery in smart cities. This paper evaluates both traditional machine-learning (Random Forest, SVM, AdaBoost) and deep-learning techniques including custom CNNs, VGG16, ResNet50, and three transfer-learning models (DenseNet121, EfficientNetB0, InceptionV3) for binary classification of 25 077 waste images (80/20 train/test split, augmented and resized to 150x150 px). The paper assesses the impact of Principal Component Analysis for dimensionality reduction on traditional models. DenseNet121 achieved the highest accuracy (91 %) and ROC-AUC (0.98), outperforming the best traditional classifier by 20 pp. Principal Component Analysis (PCA) showed negligible benefit for classical methods, whereas transfer learning substantially improved performance under limited-data conditions. Finally, we outline how these models integrate into a real-time Data-Driven Decision Support System for automated waste sorting, highlighting potential reductions in landfill use and lifecycle environmental impacts.)",
+  "doi": "10.1109/isc266238.2025.11293327",
+  "url": "https://arxiv.org/abs/2601.22418",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.22418",
+  "id": "PAP-b27f6c815b81",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper evaluates both traditional machine-learning (Random Forest, SVM, AdaBoost) and deep-learning techniques including custom CNNs, VGG16, ResNet50, and three transfer-learning models (DenseNet121, EfficientNetB0, InceptionV3) for binary classification of 25 077 waste images (80/20 train/test split, augmented and resized to 150x150 px).",
+  "methodology": [
+   "random forest",
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "Pisets: A Robust Speech Recognition System for Lectures and Interviews",
+  "authors": [
+   "Ivan Bondarenko",
+   "Daniil Grebenkin",
+   "Oleg Sedukhin",
+   "Mikhail Klementev",
+   "Roman Derunets",
+   "Lyudmila Budneva"
+  ],
+  "publication_date": "2026-01-26",
+  "abstract": "This work presents a speech-to-text system \"Pisets\" for scientists and journalists which is based on a three-component architecture aimed at improving speech recognition accuracy while minimizing errors and hallucinations associated with the Whisper model. The architecture comprises primary recognition using Wav2Vec2, false positive filtering via the Audio Spectrogram Transformer (AST), and final speech recognition through Whisper. The implementation of curriculum learning methods and the utilization of diverse Russian-language speech corpora significantly enhanced the system's effectiveness. Additionally, advanced uncertainty modeling techniques were introduced, contributing to further improvements in transcription quality. The proposed approaches ensure robust transcribing of long audio data across various acoustic conditions compared to WhisperX and the usual Whisper model. The source code of \"Pisets\" system is publicly available at GitHub: https://github.com/bond005/pisets.",
+  "doi": "10.18653/v1/2025.naacl-industry.74",
+  "url": "https://arxiv.org/abs/2601.18415",
+  "venue": "arXiv preprint",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.18415",
+  "id": "PAP-710657fbc15a",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents a speech-to-text system \"Pisets\" for scientists and journalists which is based on a three-component architecture aimed at improving speech recognition accuracy while minimizing errors and hallucinations associated with the Whisper model.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:16Z"
+  }
+ },
+ {
+  "title": "Learning to Speak English with AI-Based Speech Recognition: An Autonomous Learning for EMI Students",
+  "authors": [
+   "Awwalia Fitrotin Izza",
+   "Vina Darissurayya"
+  ],
+  "publication_date": "2026-01-18",
+  "abstract": "Learning to speak English fluently is widely recognized as one of the most challenging aspects of language learning. AI tools provide a low-pressure environment for practice, which enhances fluency and learner confidence, crucial for EMI students’ speaking performance. Therefore, this study intends to describe how students feel about using AI-based speech recognition to enhance speaking skills. Besides, it is to outline the challenge faced by students when using AI-based speech recognition as autonomous learning tools. This study employed qualitative methodology and descriptive research design. Ten students of Arabic Education of Islamic University in Central Java, Indonesia in the academic year 2025/2026 participated in this study. They were students of International Class Program that used English as a Medium of Instruction in teaching learning process. Interviews and documentation were used as data gathering methods. Data reduction, data display, and conclusion drawing or verification were done using data analysis techniques. Based on the findings, students view AI-based speech recognition as tools for autonomous learning to support their learning in speaking outside the classroom. Further, it can help them improve their vocabulary, pronunciation, and grammar as well as confidence in speaking and demonstrate enhanced quality of discussion during classroom activity. However, the use of AI-based speech recognition has some challenges, such as limited free features, insufficient offline capability, and an excessive dependency on instant feedback and internet limited access.",
+  "doi": "10.54371/jiip.v9i1.10420",
+  "url": "https://doi.org/10.54371/jiip.v9i1.10420",
+  "venue": "JIIP - Jurnal Ilmiah Ilmu Pendidikan",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ad055176d339",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "Therefore, this study intends to describe how students feel about using AI-based speech recognition to enhance speaking skills.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "Enhancing Financial Literacy and Management through Goal-Directed Design and Gamification in Personal Finance Application",
+  "authors": [
+   "Phuong Lien To"
+  ],
+  "publication_date": "2026-01-13",
+  "abstract": "This study explores the development of a financial management application for young people using Alan Cooper's Goal-Directed Design method. Through interviews, surveys, and usability testing, the application was designed to improve financial literacy by combining personalised features and gamification. Findings highlight the effectiveness of gamified learning and tailored experiences in encouraging better financial behaviour among young users.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2601.08640",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2601.08640",
+  "id": "PAP-9f7eb33286f5",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study explores the development of a financial management application for young people using Alan Cooper's Goal-Directed Design method.",
+  "methodology": [
+   "survey",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
+  "title": "Cold Chain Monitoring with IoT Sensors: A Data-Driven Approach to Reducing Spoilage in Temperature-Sensitive Supply Chains",
+  "authors": [
+   "Maurice Efiom Eyo",
+   "C. C. Okwara",
+   "Chidinma Favour Ekejiuba",
+   "Osita Valentine Okwara"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Spoilage of temperature-sensitive goods such as food and pharmaceuticals remains a persistent challenge in cold chain logistics. Traditional monitoring methods often lack the granularity and responsiveness required to prevent quality degradation during transport and storage. This paper investigates the application of Internet of Things (IoT) sensors for real time monitoring and control within the cold chain. We develop a conceptual framework that integrates IoT enabled sensing, cloud-based analytics, and decision support systems to mitigate spoilage risks. Empirical data are drawn from logistics operations involving perishable foods and vaccines across multiple geographic zones. Using mixed methods that combine time series analysis, machine learning, and system modeling, the study demonstrates how IoT data streams improve visibility, responsiveness, and traceability. The paper identifies key implementation challenges, such as data integration and infrastructure limitations, and suggests pathways for future research. Findings offer actionable insights for logistics firms, policymakers, and technology providers seeking to build more resilient and responsive cold chain systems.",
+  "doi": "10.37745/bjesr.2013/vol14n117",
+  "url": "https://doi.org/10.37745/bjesr.2013/vol14n117",
+  "venue": "British Journal of Earth Sciences Research",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-34b1ff73fa98",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates the application of Internet of Things (IoT) sensors for real time monitoring and control within the cold chain.",
+  "methodology": [],
+  "limitations": [
+   "The paper identifies key implementation challenges, such as data integration and infrastructure limitations, and suggests pathways for future research."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [
+    "Source URL not found"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": false,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:49Z"
+  }
+ },
+ {
+  "title": "IOT COLD CHAIN TRACKER OF VACCINE TRANSPORTATION",
+  "authors": [
+   "Gopinath P",
+   "Dhanush B",
+   "Jyothi krishna M",
+   "Mohamed Sahil M"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "To Ensure the safe transportation of vaccines has become a critical global challenge, as temperature deviations during storage and transit can severely reduce vaccine potency and effectiveness. Traditional cold chain monitoring relies on manual checks and delayed reporting, which are prone to human error, data gaps, and the inability to respond immediately to temperature breaches. To overcome these limitations, the IoT Cold Chain Tracker for Vaccine Transportation introduces an intelligent, automated, and real-time monitoring framework designed to maintain the integrity of vaccines throughout their journey from manufacturing centers to healthcare facilities. In this system, each vaccine container is equipped with an IoT-based sensor module that continuously measures key environmental parameters such as temperature, humidity, and container movement. These sensors communicate real-time data to a cloud platform through GSM, Wi-Fi, or LoRaWAN networks. Whenever a container experiences improper handling, temperature fluctuation, or route deviation, the system instantly records the event in a centralized database with time, location, and sensor details. This generates a complete digital audit trail of the vaccine’s environmental history. A user-friendly real-time monitoring dashboard provides live updates of all vaccine shipments, displaying environmental conditions, geographic location, and any alerts. This enables authorities to instantly detect abnormalities, take corrective action and ensure compliance with cold chain standards.",
+  "doi": "10.5281/zenodo.24433872",
+  "url": "https://doi.org/10.5281/zenodo.24433872",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b5d5bb57e1d6",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [
+   "To overcome these limitations, the IoT Cold Chain Tracker for Vaccine Transportation introduces an intelligent, automated, and real-time monitoring framework designed to maintain the integrity of vaccines throughout their journey from manufacturing centers to healthcare facilities."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:32:52Z"
+  }
+ },
+ {
+  "title": "Evaluation of the Quality of Mobile Health Applications for Medication Adherence in Iran",
+  "authors": [
+   "Mahnaz Samadbeik",
+   "Ali Garavand",
+   "Atefeh Abtin",
+   "Cirruse Salehnasab"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Background & aim: Mobile health(mHealth) applications have emerged as pivotal tools for enhancing medication adherence, leveraging high accessibility and the widespread penetration of smartphones. The clinical effectiveness of these tools is directly influenced by their quality in terms of design, functionality, data security, and user experience. Despite the growing adoption of mHealth in Iran, systematic evaluations of these applications remain scarce. This study aimed to identify and assess the quality of medication adherence applications available in the Iranian market. Methods: This was a descriptive, cross-sectional, and applied study conducted in 2022. Applications were identified through the Cafe Bazaar platform using the keywords \"drug,\" \"pharmacy,\" and \"medication reminder.\" Following a screening process, eight eligible applications were selected for detailed evaluation. Data were collected using a researcher-developed functional checklist and the standardized Mobile Application Rating Scale (MARS). Assessment was performed by four independent raters (two health information technology specialists, one clinical pharmacist, and one epidemiologist). Inter-rater reliability was analyzed using Cohen’s kappa coefficient. Results: From an initial pool of 1,336 applications, eight met the inclusion criteria. While more than half of the evaluated apps were up-to-date and all featured basic data security, multi-user support, and offline reminders, significant gaps were identified. Critical features—including robust privacy protection policies, adherence scoring systems, and comprehensive statistical adherence reports—were absent across all evaluated applications. Overall, the quality of the applications was heterogeneous, with only a limited few possessing the majority of expected functional and operational capabilities. Conclusion: Our findings indicate that while mHealth applications for medication adherence in Iran provide basic functionalities, they fall significantly short of international standards and lack critical features. The absence of privacy safeguards and longitudinal adherence feedback are major deficiencies. Development of these tools requires a more rigorous adherence to evidence-based design and security protocols to ensure both user trust and clinical utility.",
+  "doi": "",
+  "url": "https://doaj.org/article/005ebea26567424fabe4bb606a8a108c",
+  "venue": "Armaghane Danesh",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-620c13a1c497",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aimed to identify and assess the quality of medication adherence applications available in the Iranian market.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:32:58Z"
+  }
+ },
+ {
+  "title": "The Role of Automatic Speech Recognition Live Captions in Synchronous In-Person Learning Environments: A Study on Accuracy Rate",
+  "authors": [
+   "Krista M. Rey"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The purpose of this study was to examine the accuracy rate of Automatic Speech Recognition (ASR) live captions in an in-person synchronous classroom setting and the perceptions of participants experiencing them. The reduction in the workforce of Communication Access Realtime Translation (CART) captioners, improvements in ASR, and previous studies suggesting benefits for all learners have left educators, institutions, and policymakers wondering if ASR live captions can ethically meet accessibility requirements under the Americans with Disabilities Act (ADA) and also benefit typically hearing and English Language Learners (ELL). Two general undergraduate education classes were selected to evaluate the accuracy rate of ASR live captions using the Number, Error, and Recognition (NER) model. Participants in each class were given a Likert survey with three scales and an open-ended question assessing perceived usefulness, perceived ease of use, and perceived reliance. Findings show ASR live captions meet the 98% accuracy threshold suggested by the NER model, however, there was an increase in serious errors compared to previous studies. Participants had a neutral to slightly positive perception of the ASR live captions when used in this setting with females favoring it more than males in the scale of perceived usefulness. These findings contribute to the literature on ethical best practices and practical considerations in using ASR live captions in an in-person synchronous classroom setting to promote inclusive learning environments.",
+  "doi": "",
+  "url": "https://digitalcommons.georgefox.edu/edd/267",
+  "venue": "Digital Commons - George Fox University (George Fox University)",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f0a78ce8134a",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "The purpose of this study was to examine the accuracy rate of Automatic Speech Recognition (ASR) live captions in an in-person synchronous classroom setting and the perceptions of participants experiencing them.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:34:20Z"
+  }
+ },
+ {
+  "title": "Recycle AId: Training an Artificial Intelligence Model Based on Computer Vision for Solid Waste Classification",
+  "authors": [
+   "Mateo Meléndez-Villadiego",
+   "Mónica Huerta",
+   "Juan D. Manzur-Urueta",
+   "Orlando Sierra González",
+   "Valeria Oliveros-Corredor",
+   "César Viloria-Núñez",
+   "Diana Rueda-Delgado"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "By 2030 and 2050, global solid waste generation is expected to reach 2.01 and 3.40 billion tons per year, respectively. Despite the continuous increase in solid waste production and growing environmental awareness, inadequate education on waste reduction and proper handling practices remains a significant challenge. Improper waste classification contributes to environmental pollution through hazardous waste infiltration into the soil and leads to resource losses when recyclable materials are improperly discarded. To address these challenges, this work proposes a solid waste classification model based on computer vision techniques. The model is designed to classify waste materials into four categories: cardboard, metal, paper, and plastic. Training was performed using a hybrid dataset that combines the publicly available TrashNet dataset with custom images captured under real-world conditions in a specialized enclosure that simulates operational environments. Variants of the ResNet architecture, specifically ResNet-50 and ResNet-152, were fine-tuned using transfer learning to leverage pre-trained image classification layers and optimize performance for the classification task. Experimental results showthat the proposed model achieves precision values of 87.1%, 70.2%, 76.3%, and 70.2% for metal, paper, plastic, and cardboard, respectively.",
+  "doi": "10.1109/access.2026.3662988",
+  "url": "https://doi.org/10.1109/access.2026.3662988",
+  "venue": "IEEE Access",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-18fa4af8b5ed",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these challenges, this work proposes a solid waste classification model based on computer vision techniques.",
+  "methodology": [
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:25Z"
+  }
+ },
+ {
+  "title": "Effect of Using Mobile Application on Knowledge and Medication Adherence for Patients Undergoing Cardiac Surgery",
+  "authors": [
+   "Esraa Ezzat Abdelkareem",
+   "Magda Ahmed Mohammed",
+   "Mohammed Mahmoud Ahmed",
+   "Attyiat Hassan Hussein"
+  ],
+  "publication_date": "2025-12-16",
+  "abstract": "Background: Patients undergoing cardiac surgery often face challenges in adhering to medications and retaining knowledge, increasing the risk of complications and readmissions. Mobile applications can support self-management, learning, and medication reminders. Aim: to evaluate the effect of using a mobile application on knowledge and medication adherence for patients undergoing cardiac surgery. Design: Quasi-experimental research design (study and control). Setting: The study was conducted at Assiut University Heart Hospital, Egypt. Sample: Purposive sample of 200 adult patients. Tools: Three tools were used: (I) Patient assessment sheet, (II) System Usability Scale (SUS), and (III) Morisky Medication Adherence Scale. Results: There was a statistically significant difference between the two groups regarding total knowledge score, system usability, and medication adherence before and after using the mobile application. The study group demonstrated significant improvements in knowledge at 1 month (Mean ± SD: 25.62 ± 2.38) compared to (Mean ± SD: 2.22 ± 6.64) in the control group, and 3 months postoperatively (23.80 ± 3.60 vs. 2.89 ± 6.23, p < .001), prospectively. Medication adherence was higher in the study group at 1 month (87%) and 3 months (94%) compared to the control group (26% and 22%, p < .001). System usability scores were consistently high, with 98–99% reporting the application as easy to use and likely to be frequently used. Conclusion: Using a mobile application following cardiac surgery significantly improved patients’ knowledge, medication adherence, and perceived usability. Recommendation: Mobile applications and educational booklets should be incorporated into postoperative care to enhance adherence and reduce complications.",
+  "doi": "10.21608/asnj.2025.436212.2195",
+  "url": "https://doi.org/10.21608/asnj.2025.436212.2195",
+  "venue": "Assiut Scientific Nursing Journal",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0c30e4822d0f",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:05Z"
+  }
+ },
+ {
+  "title": "A Mobile Application Framework for Medication Adherence and Real-Time Health Monitoring",
+  "authors": [
+   "Baswaraju Swathi",
+   "Amit Jagadeesh Achari",
+   "Bharath B",
+   "Narayan Prashant Naik",
+   "Srinivas K S"
+  ],
+  "publication_date": "2025-12-12",
+  "abstract": "Medication non-adherence is a critical global issue, particularly among patients with chronic illnesses. Failure to adhere to prescribed regimens leads to poor treatment outcomes and higher healthcare costs. Mobile health applications are increasingly used to improve adherence through timely reminders, health tracking, AI guidance, and secure data sharing. This study presents Namma Medic, a React Native-based mobile application designed to enhance medication adherence and general health monitoring. Key features include medication tracking, hydration reminders, integration with Google Fit for activity tracking, an AI-powered voice assistant, and secure doctor-sharing mechanisms. A four-week pilot study with 25 participants demonstrates significant adherence improvements (67.3% to 89.7%, p:0.001) and evaluates the app's effectiveness in promoting healthy lifestyle habits.",
+  "doi": "10.1109/punecon67554.2025.11379142",
+  "url": "https://doi.org/10.1109/punecon67554.2025.11379142",
+  "venue": "IEEE Pune Section International Conference (PuneCon)",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4092ba2e3bb8",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents Namma Medic, a React Native-based mobile application designed to enhance medication adherence and general health monitoring.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:06Z"
+  }
+ },
+ {
+  "title": "MoneyTrax:Smart Financial Awareness and Resource Management Tool",
+  "authors": [
+   "Tomar, Archit"
+  ],
+  "publication_date": "2025-12-10",
+  "abstract": "With the growing need for financial awareness amongstudents, managing personal finances efficiently has become amajor challenge. Manual expense tracking and generic budgetingtools often fail to meet the unique financial habits of youngindividuals with irregular income sources. This paper presentsMoneyTrex, an AI-powered personal finance managementsystem that leverages machine learning and natural languageprocessing (NLP) to automate expense tracking, provideintelligent financial insights, and promote disciplined savinghabits. Key features include AI-based expense categorization,OCR-enabled bill scanning, goal-based savings management, androommate expense sharing. The system is developed using SpringBoot, React.js, and MySQL, ensuring scalability and securitythrough JWT authentication and SSL encryption. Experimentalevaluation demonstrates that MoneyTrex effectively enhancesfinancial awareness and simplifies expense managemen",
+  "doi": "10.5281/zenodo.17885510",
+  "url": "https://doi.org/10.5281/zenodo.17885510",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ef2dc23b35c5",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presentsMoneyTrex, an AI-powered personal finance managementsystem that leverages machine learning and natural languageprocessing (NLP) to automate expense tracking, provideintelligent financial insights, and promote disciplined savinghabits.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-11T00:34:11Z"
+  }
+ },
+ {
+  "title": "On the existence of personal equilibria",
+  "authors": [
+   "Laurence Carassus",
+   "Miklós Rásonyi"
+  ],
+  "publication_date": "2025-12-09",
+  "abstract": "We consider an investor who, while maximizing his/her expected utility, also compares the outcome to a reference entity. We recall the notion of personal equilibrium and show that, in a multistep, generically incomplete financial market model such an equilibrium indeed exists, under appropriate technical assumptions.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.08348",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.08348",
+  "id": "PAP-64ef6b3ded88",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
+  "title": "Adhera: A Human-Centered Health Informatics Solution for Reducing Informal Caregiver Burden through Improved Medication Adherence",
+  "authors": [
+   "Zhiyin Zhou"
+  ],
+  "publication_date": "2025-12-03",
+  "abstract": "The growing global population of older adults, combined with ongoing healthcare workforce shortages, has increased reliance on informal caregivers, including family members and friends who provide unpaid support to individuals with chronic illnesses. Among their daily responsibilities, medication management remains one of the most demanding and error-prone tasks. Non-adherence to prescribed regimens not only undermines patient outcomes but also intensifies caregiver stress, anxiety, and fatigue. Although digital health technologies have proliferated to address adherence, most solutions focus exclusively on patients and neglect the informational and emotional needs of caregivers. This paper introduces Adhera, a caregiver-inclusive health informatics system designed to support medication adherence while reducing caregiver burden. Using a mixed-methods research design that included fifteen semi-structured caregiver interviews, sixty-five survey responses, and five pharmacist consultations, this study identified three primary challenges: caregiver stress related to uncertainty about medication intake, fragmented communication with healthcare professionals, and distrust in existing digital tools. Informed by the CeHRes Roadmap 2.0 and the Triple Bottom Line by Design and Culture (TBLD+C) framework, as well as recent co-design studies involving caregivers, Adhera integrates a sensor-equipped smart pill organizer with a mobile companion application that records intake events, sends real-time reminders, and provides caregivers with synchronized adherence data. Preliminary evaluation suggests that Adhera enhances visibility, improves caregiver confidence, and streamlines medication routines. This study contributes to the field of health informatics by demonstrating how human-centered design and collaborative frameworks can align technical innovation with empathy-driven care.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.03878",
+  "venue": "arXiv preprint",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.03878",
+  "id": "PAP-de6ecdad42e5",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces Adhera, a caregiver-inclusive health informatics system designed to support medication adherence while reducing caregiver burden.",
+  "methodology": [
+   "survey",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:55Z"
+  }
+ },
+ {
+  "title": "THE INFLUENCE OF FINANCIAL LITERACY, LIFESTYLE AND PERSONAL INCOME ON FINANCIAL MANAGEMENT IN GENERATION Z IN SOUTH JAKARTA",
+  "authors": [
+   "MIA WAHYU NURAINI",
+   "Theresia Priadani",
+   "Yunus Handoko"
+  ],
+  "publication_date": "2025-11-01",
+  "abstract": "This study aims to determine and analyze the influence of financial literacy, lifestyle, and personal income on financial management among Generation Z in South Jakarta. Study results show that digital developments have made Generation Z more open to accessing information, thereby improving financial management. However, other studies indicate that Generation Z has limited ability in financial management. Therefore, the topic of financial management becomes interesting to explore. South Jakarta was chosen as the research object because its population is predominantly Generation Z. In addition, South Jakarta is also a hub for youth trends in various aspects, particularly lifestyle, fashion, and social gathering spots. The quantitative research method used is non-probability with a random sampling technique, and the sample size was determined using the Cooper and Emory formula, totaling 100 respondents. Data were collected through questionnaires and analyzed using SPSS 27. The research results indicate that financial literacy has an influence on financial management. Lifestyle also has a proven influence on financial management. Personal income has an influence on financial management as well. Simultaneous testing results also show that financial literacy, lifestyle, and personal income have a collective influence on financial management.",
+  "doi": "10.36526/sosioedukasi.v14i4.6053",
+  "url": "https://doi.org/10.36526/sosioedukasi.v14i4.6053",
+  "venue": "SOSIOEDUKASI JURNAL ILMIAH ILMU PENDIDIKAN DAN SOSIAL",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6d87d5ff91dd",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to determine and analyze the influence of financial literacy, lifestyle, and personal income on financial management among Generation Z in South Jakarta.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:13Z"
+  }
+ },
+ {
+  "title": "The Effect of Financial Literacy, Income, Financial Self-Efficacy, and Locus of Control on the Financial Management",
+  "authors": [
+   "Muhammad Zidan Faqihuddin",
+   "Betanika Nila Nirbita"
+  ],
+  "publication_date": "2025-10-31",
+  "abstract": "This study aims to determine the influence of financial literacy, income, financial self-efficacy and locus of control on students' financial management behavior. This study uses a quantitative method. The population used in this study were students of the Accounting Study Program, Faculty of Vocational Studies, Yogyakarta State University. Sampling was carried out using a purposive sampling technique of 100 respondents. The data collection method used a questionnaire distributed online. This study uses multiple linear regression analysis techniques with SPSS 26 software. The results of the study show that (1) Financial literacy has a significance value of 0.000 < 0.05, which means that financial literacy has a positive effect on students' financial management behavior. (2) Income has a significance value of 0.031 < 0.05, which means that income has a positive effect on students' financial management behavior. (3) Financial self-efficacy has a significance value of 0.000 < 0.05, which means that financial self-efficacy has a positive effect on students' financial management behavior. (4) Locus of control has a significance value of 0.022 < 0.05, which means that locus of control has a positive effect on students' financial management behavior.",
+  "doi": "10.15294/eeaj.v14i3.33797",
+  "url": "https://doi.org/10.15294/eeaj.v14i3.33797",
+  "venue": "Economic Education Analysis Journal",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-773169b441af",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to determine the influence of financial literacy, income, financial self-efficacy and locus of control on students' financial management behavior.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:15Z"
+  }
+ },
+ {
+  "title": "HybridSOMSpikeNet: A Deep Model with Differentiable Soft Self-Organizing Maps and Spiking Dynamics for Waste Classification",
+  "authors": [
+   "Debojyoti Ghosh",
+   "Adrijit Goswami"
+  ],
+  "publication_date": "2025-10-23",
+  "abstract": "Accurate waste classification is vital for achieving sustainable waste management and reducing the environmental footprint of urbanization. Misclassification of recyclable materials contributes to landfill accumulation, inefficient recycling, and increased greenhouse gas emissions. To address these issues, this study introduces HybridSOMSpikeNet, a hybrid deep learning framework that integrates convolutional feature extraction, differentiable self-organization, and spiking-inspired temporal processing to enable intelligent and energy-efficient waste classification. The proposed model employs a pre-trained ResNet-152 backbone to extract deep spatial representations, followed by a Differentiable Soft Self-Organizing Map (Soft-SOM) that enhances topological clustering and interpretability. A spiking neural head accumulates temporal activations over discrete time steps, improving robustness and generalization. Trained on a ten-class waste dataset, HybridSOMSpikeNet achieved a test accuracy of 97.39%, outperforming several state-of-the-art architectures while maintaining a lightweight computational profile suitable for real-world deployment. Beyond its technical innovations, the framework provides tangible environmental benefits. By enabling precise and automated waste segregation, it supports higher recycling efficiency, reduces contamination in recyclable streams, and minimizes the ecological and operational costs of waste processing. The approach aligns with global sustainability priorities, particularly the United Nations Sustainable Development Goals (SDG 11 and SDG 12), by contributing to cleaner cities, circular economy initiatives, and intelligent environmental management systems.",
+  "doi": "10.1016/j.compeleceng.2026.111660",
+  "url": "https://arxiv.org/abs/2510.20669",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.20669",
+  "id": "PAP-bb4210637542",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these issues, this study introduces HybridSOMSpikeNet, a hybrid deep learning framework that integrates convolutional feature extraction, differentiable self-organization, and spiking-inspired temporal processing to enable intelligent and energy-efficient waste classification.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "Towards Accurate and Efficient Waste Image Classification: A Hybrid Deep Learning and Machine Learning Approach",
+  "authors": [
+   "Ngoc-Bao-Quang Nguyen",
+   "Tuan-Minh Do",
+   "Cong-Tam Phan",
+   "Thi-Thu-Hong Phan"
+  ],
+  "publication_date": "2025-10-22",
+  "abstract": "Automated image-based garbage classification is a critical component of global waste management; however, systematic benchmarks that integrate Machine Learning (ML), Deep Learning (DL), and efficient hybrid solutions remain underdeveloped. This study provides a comprehensive comparison of three paradigms: (1) machine learning algorithms using handcrafted features, (2) deep learning architectures, including ResNet variants and EfficientNetV2S, and (3) a hybrid approach that utilizes deep models for feature extraction combined with classical classifiers such as Support Vector Machine and Logistic Regression to identify the most effective strategy. Experiments on three public datasets - TrashNet, Garbage Classification, and a refined Household Garbage Dataset (with 43 corrected mislabels)- demonstrate that the hybrid method consistently outperforms the others, achieving up to 100% accuracy on TrashNet and the refined Household set, and 99.87% on Garbage Classification, thereby surpassing state-of-the-art benchmarks. Furthermore, feature selection reduces feature dimensionality by over 95% without compromising accuracy, resulting in faster training and inference. This work establishes more reliable benchmarks for waste classification and introduces an efficient hybrid framework that achieves high accuracy while reducing inference cost, making it suitable for scalable deployment in resource-constrained environments.",
+  "doi": "10.1016/j.asej.2026.104062",
+  "url": "https://arxiv.org/abs/2510.21833",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2510.21833",
+  "id": "PAP-f5e5cc1f8a14",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study provides a comprehensive comparison of three paradigms: (1) machine learning algorithms using handcrafted features, (2) deep learning architectures, including ResNet variants and EfficientNetV2S, and (3) a hybrid approach that utilizes deep models for feature extraction combined with classical classifiers such as Support Vector Machine and Logistic Regression to identify the most effective strategy.",
+  "methodology": [
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "The Role of Pre-recorded Lecture Length and Captioning in Shaping Business Students’ Learning and Engagement",
+  "authors": [
+   "Shahadat Hossain",
+   "Florian Meier"
+  ],
+  "publication_date": "2025-09-24",
+  "abstract": "Online education has seen substantial growth over the last few years, particularly in the context of the COVID-19 pandemic. The objective of this study was to investigate the impact of pre-recorded lecture duration and the availability of captioning on student engagement and learning effectiveness during the pandemic. Data was collected through a survey of both undergraduate and postgraduate business students at a British university’s partnership campus in Qatar. The results show that students prefer shorter recordings and perceive them as more useful for their learning. Furthermore, students indicated that captions are a very useful addition to pre-recorded video lectures, and that they use both video and captions together to enhance their learning experience. The findings offer valuable insights into the preferences and experiences of students within the context of an online learning environment. Pre-recorded short lectures with captions offer an advantageous learning environment for students, which educators can consider adopting in post-pandemic teaching practices as a more permanent feature.",
+  "doi": "10.54536/ajet.v4i4.5691",
+  "url": "https://doi.org/10.54536/ajet.v4i4.5691",
+  "venue": "American Journal of Education and Technology",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-299b9b70bd0f",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "The objective of this study was to investigate the impact of pre-recorded lecture duration and the availability of captioning on student engagement and learning effectiveness during the pandemic.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:19Z"
+  }
+ },
+ {
+  "title": "Synthesizing Behaviorally-Grounded Reasoning Chains: A Data-Generation Framework for Personal Finance LLMs",
+  "authors": [
+   "Akhil Theerthala"
+  ],
+  "publication_date": "2025-09-17",
+  "abstract": "Personalized financial advice requires consideration of user goals, constraints, risk tolerance, and jurisdiction. Prior LLM work has focused on support systems for investors and financial planners. Simultaneously, numerous recent studies examine broader personal finance tasks, including budgeting, debt management, retirement, and estate planning, through agentic pipelines that incur high maintenance costs, yielding less than 25% of their expected financial returns. In this study, we introduce a novel and reproducible framework that integrates relevant financial context with behavioral finance studies to construct supervision data for end-to-end advisors. Using this framework, we create a 19k sample reasoning dataset and conduct a comprehensive fine-tuning of the Qwen-3-8B model on the dataset. Through a held-out test split and a blind LLM-jury study, we demonstrate that through careful data curation and behavioral integration, our 8B model achieves performance comparable to significantly larger baselines (14-32B parameters) across factual accuracy, fluency, and personalization metrics while incurring 80% lower costs than the larger counterparts.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.14180",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.14180",
+  "id": "PAP-3fc7ba6d127a",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, we introduce a novel and reproducible framework that integrates relevant financial context with behavioral finance studies to construct supervision data for end-to-end advisors.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
+  "title": "Health Care Waste Classification Using Deep Learning Aligned with Nepal's Bin Color Guidelines",
+  "authors": [
+   "Suman Kunwar",
+   "Prabesh Rai"
+  ],
+  "publication_date": "2025-08-10",
+  "abstract": "The increasing number of Health Care facilities in Nepal has added up the challenges on managing health care waste (HCW). Improper segregation and disposal of HCW leads to contamination, spreading of infectious diseases and risk for waste handlers. This study benchmarks the state of the art waste classification models: ResNeXt-50, EfficientNet-B0, MobileNetV3-S, YOLOv8-n and YOLOv5-s using stratified 5-fold cross-validation technique on combined HCW data. YOLOv5-s achieved the highest accuracy (95.06%) but fell short with the YOLOv8-n model in inference speed with few milliseconds. The EfficientNet-B0 showed promising results of 93.22% accuracy but took the highest inference time. Following a repetitive ANOVA test to confirm the statistical significance, the best performing model (YOLOv5-s) was deployed to the web with bin color mapped using Nepal's HCW management standards. Further work is suggested to address data limitation and ensure localized context.",
+  "doi": "10.70530/kuset.v19i3.687",
+  "url": "https://arxiv.org/abs/2508.07450",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.07450",
+  "id": "PAP-6e25195723e0",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This study benchmarks the state of the art waste classification models: ResNeXt-50, EfficientNet-B0, MobileNetV3-S, YOLOv8-n and YOLOv5-s using stratified 5-fold cross-validation technique on combined HCW data.",
+  "methodology": [],
+  "limitations": [
+   "Further work is suggested to address data limitation and ensure localized context."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:24Z"
+  }
+ },
+ {
+  "title": "IoT-Enabled Cold Chain Monitoring for Vaccine Transportation",
+  "authors": [
+   "S. Sujiya",
+   "Pandreti Praveen",
+   "D Prithika.",
+   "E Priyadharshini"
+  ],
+  "publication_date": "2025-08-01",
+  "abstract": "The introduction of an IoT-enabled cold chain monitoring system has significantly shown that such a system can be successful and effective in ensuring temperature integrity in the transportation of vaccines during distribution. By incorporating sensors like the DS18B20 digital temperature sensor and applying micro controllers like ESP32 for real time data acquisition the system will ensure accurate monitoring of environmental and storage temperatures. The recorded data have revealed that the temperature level in the internal vaccine box did not exceed the safe level of 2°C to 8°C despite the ambient temperature fluctuating as much as 6°C over a 10-hour period. This reliability level is necessary for maintaining the effectiveness of the vaccine, especially for remote and hot places. The ability of the system to post live alerts in the event of a temperature breach is one of those essential nuances of safety that allows one to take corrective measures forthwith. Moreover, in comparison to traditional methods, the proposed solution has 12% percent rise in temperature stability and a 9% improvement in response time in the simulated logistics disruption.",
+  "doi": "10.1109/icriset64803.2025.11252403",
+  "url": "https://doi.org/10.1109/icriset64803.2025.11252403",
+  "venue": "International Conference on Recent Innovation in Science Engineering and Technology (ICRISET)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6dafd92f8c22",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:50Z"
+  }
+ },
+ {
+  "title": "Enhanced knowledge retention through MedScrab: an interactive mobile game",
+  "authors": [
+   "Don Roosan",
+   "Tiffany Khao",
+   "Huong Phan",
+   "Yan Li"
+  ],
+  "publication_date": "2025-07-03",
+  "abstract": "Noncompliance with medication regimens poses an immense challenge in the management of chronic diseases, often resulting in exacerbated health complications and recurrent hospital admissions. Addressing this gap, our team designed an innovative mobile game aimed at bolstering medication adherence and information retention within the general population. Employing Amazon Mechanical Turk, participants were enlisted and allocated into two cohorts: one engaged with our mobile game and the other perused an informational pamphlet about medication. Both cohorts underwent a pre-intervention quiz, followed by their respective interventions, and concluded with a post-intervention quiz. Primary outcome measures included the difference in quiz scores and the game play duration. The investigation encompassed 243 participants with homogenous baseline attributes. Participants interacting with the mobile game depicted a significant enhancement in their post-intervention scores compared to the pre-intervention scores. We observed a notable correlation of 0.346 (p<0.001) with a robust medium effect size of 0.641 (0.503 - 0.779). Although the duration of game play and post-intervention scores didn't exhibit a direct correlation, a tendency towards superior post-intervention scores was evident among participants who dedicated more time to the game. The interactive mobile game we developed exhibits potential as an engaging instrument for empowering patients and caregivers. Providing critical medication information and the potential side effects in a manner that increases retention would thereby mitigate medication noncompliance. Future research endeavors should focus on optimizing and broadening the application of such mobile interfaces to fortify public health initiatives.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2507.03032",
+  "venue": "arXiv preprint",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2507.03032",
+  "id": "PAP-027d847af559",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "The interactive mobile game we developed exhibits potential as an engaging instrument for empowering patients and caregivers.",
+  "methodology": [],
+  "limitations": [
+   "Future research endeavors should focus on optimizing and broadening the application of such mobile interfaces to fortify public health initiatives."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:32:55Z"
+  }
+ },
+ {
+  "title": "A User-Centric, Privacy-Preserving, and Verifiable Ecosystem for Personal Data Management and Utilization",
+  "authors": [
+   "Osama Zafar",
+   "Mina Namazi",
+   "Yuqiao Xu",
+   "Youngjin Yoo",
+   "Erman Ayday"
+  ],
+  "publication_date": "2025-06-27",
+  "abstract": "In the current paradigm of digital personalized services, the centralized management of personal data raises significant privacy concerns, security vulnerabilities, and diminished individual autonomy over sensitive information. Despite their efficiency, traditional centralized architectures frequently fail to satisfy rigorous privacy requirements and expose users to data breaches and unauthorized access risks. This pressing challenge calls for a fundamental paradigm shift in methodologies for collecting, storing, and utilizing personal data across diverse sectors, including education, healthcare, and finance. This paper introduces a novel decentralized, privacy-preserving architecture that handles heterogeneous personal information, ranging from educational credentials to health records and financial data. Unlike traditional models, our system grants users complete data ownership and control, allowing them to selectively share information without compromising privacy. The architecture's foundation comprises advanced privacy-enhancing technologies, including secure enclaves and federated learning, enabling secure computation, verification, and data sharing. The system supports diverse functionalities, including local computation, model training, and privacy-preserving data sharing, while ensuring data credibility and robust user privacy.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2506.22606",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2506.22606",
+  "id": "PAP-b31b77c4336b",
+  "first_seen": "2026-12-11",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces a novel decentralized, privacy-preserving architecture that handles heterogeneous personal information, ranging from educational credentials to health records and financial data.",
+  "methodology": [
+   "federated learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-11T00:34:09Z"
+  }
+ },
+ {
   "title": "Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection in Web Applications",
   "authors": [
    "Ruozhao Yang",
@@ -420,7 +2514,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:18Z"
+   "checked_at": "2026-12-11T00:34:45Z"
   }
  },
  {
@@ -586,7 +2680,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:19Z"
+   "checked_at": "2026-12-11T00:34:46Z"
   }
  },
  {
@@ -835,7 +2929,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:29Z"
+   "checked_at": "2026-12-11T00:34:49Z"
   }
  },
  {
@@ -1000,7 +3094,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:27Z"
+   "checked_at": "2026-12-11T00:34:47Z"
   }
  },
  {
@@ -1040,7 +3134,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:16Z"
+   "checked_at": "2026-12-11T00:34:43Z"
   }
  },
  {
@@ -8095,7 +10189,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:28Z"
+   "checked_at": "2026-12-11T00:34:30Z"
   }
  },
  {
@@ -8175,7 +10269,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:23Z"
+   "checked_at": "2026-12-11T00:34:27Z"
   }
  },
  {
@@ -8746,7 +10840,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:32Z"
+   "checked_at": "2026-12-11T00:34:35Z"
   }
  },
  {
@@ -8870,7 +10964,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:35Z"
+   "checked_at": "2026-12-11T00:34:39Z"
   }
  },
  {
@@ -9282,7 +11376,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:30Z"
+   "checked_at": "2026-12-11T00:34:34Z"
   }
  },
  {
@@ -9528,7 +11622,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:34Z"
+   "checked_at": "2026-12-11T00:34:38Z"
   }
  },
  {
@@ -10078,7 +12172,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:26Z"
+   "checked_at": "2026-12-11T00:34:30Z"
   }
  },
  {
@@ -10488,7 +12582,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-08T19:43:24Z"
+   "checked_at": "2026-12-11T00:34:28Z"
   }
  },
  {
@@ -11006,7 +13100,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:37Z"
+   "checked_at": "2026-12-11T00:34:41Z"
   }
  },
  {
@@ -11595,7 +13689,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:25Z"
+   "checked_at": "2026-12-11T00:34:28Z"
   }
  },
  {
@@ -11934,7 +14028,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:28Z"
+   "checked_at": "2026-12-11T00:34:32Z"
   }
  },
  {
@@ -12014,7 +14108,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:51Z"
+   "checked_at": "2026-12-11T00:34:51Z"
   }
  },
  {
@@ -12425,7 +14519,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-08T19:43:32Z"
+   "checked_at": "2026-12-11T00:34:36Z"
   }
  },
  {
@@ -12933,7 +15027,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:44Z"
+   "checked_at": "2026-12-11T00:34:49Z"
   }
  },
  {
@@ -13051,18 +15145,16 @@
   ],
   "limitations": [],
   "verification": {
-   "status": "Requires manual verification",
-   "confidence": "Low",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:50Z"
+   "checked_at": "2026-12-11T00:34:50Z"
   }
  },
  {
