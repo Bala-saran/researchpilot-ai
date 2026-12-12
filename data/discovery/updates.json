@@ -1258,5 +1258,205 @@
   "date": "2026-12-12",
   "run_id": "DISC-2026-12-12-c12a7f",
   "status": "published"
+ },
+ {
+  "id": "UPD-683a5fb63b8d",
+  "idea_id": "IDEA-msme-inventory",
+  "kind": "reference",
+  "text": "New related paper: Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (msme-inventory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-47db9fec57e9",
+   "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
+   "url": "https://doi.org/10.1177/10591478261511731",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-9c970eb76e2c",
+  "idea_id": "IDEA-msme-inventory",
+  "kind": "reference",
+  "text": "New related paper: Koopman-enhanced offline reinforcement learning for robust multi-echelon inventory control under demand distribution shift",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (msme-inventory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-f61163eb687e",
+   "title": "Koopman-enhanced offline reinforcement learning for robust multi-echelon inventory control under demand distribution shift",
+   "url": "https://doi.org/10.1108/mscra-06-2026-0107",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7a7af4db888b",
+  "idea_id": "IDEA-msme-inventory",
+  "kind": "reference",
+  "text": "New related paper: Data-Driven Application of the Newsvendor Model for Retail Inventory Optimization Using Forecast–Error Demand Estimation",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (msme-inventory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-411634ea8152",
+   "title": "Data-Driven Application of the Newsvendor Model for Retail Inventory Optimization Using Forecast–Error Demand Estimation",
+   "url": "https://doi.org/10.46254/ba08.20250372",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-dfa6ae2e48d2",
+  "idea_id": "IDEA-air-quality",
+  "kind": "reference",
+  "text": "New related paper: Modus+: A Probabilistic Machine Learning Framework for Calibration of Low-Cost Air Quality Sensor Networks",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-89377581c174",
+   "title": "Modus+: A Probabilistic Machine Learning Framework for Calibration of Low-Cost Air Quality Sensor Networks",
+   "url": "https://doi.org/10.5194/egusphere-egu26-1368",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-e85e2b324125",
+  "idea_id": "IDEA-air-quality",
+  "kind": "reference",
+  "text": "New related paper: A review of machine learning approaches for improving calibration and performance of low-cost air quality sensor networks",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-067da2d98975",
+   "title": "A review of machine learning approaches for improving calibration and performance of low-cost air quality sensor networks",
+   "url": "https://doi.org/10.1108/sr-10-2025-0761",
+   "kind": "paper",
+   "origin": "Crossref, OpenAlex"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-a1fd7330bd2c",
+  "idea_id": "IDEA-air-quality",
+  "kind": "reference",
+  "text": "New related paper: Exploring Environmental and Temporal Performances of Machine Learning Models for Calibration of a Low-Cost PM2.5 Sensor",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-67f266ee2953",
+   "title": "Exploring Environmental and Temporal Performances of Machine Learning Models for Calibration of a Low-Cost PM2.5 Sensor",
+   "url": "https://doi.org/10.1007/s44408-026-00094-6",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-bd0351d47441",
+  "idea_id": "IDEA-grievance",
+  "kind": "reference",
+  "text": "New related paper: The Role of Grievance Redress Officer for Implementing Grievance Redress System in Bangladesh",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (grievance).",
+  "quote": "",
+  "source": {
+   "id": "PAP-bb0026f40dc8",
+   "title": "The Role of Grievance Redress Officer for Implementing Grievance Redress System in Bangladesh",
+   "url": "https://doi.org/10.36609/bjpa.v33i1.1249",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-d6cbeaafdafe",
+  "idea_id": "IDEA-grievance",
+  "kind": "reference",
+  "text": "New related paper: AI-Driven Citizen Grievance Redressal System",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (grievance).",
+  "quote": "",
+  "source": {
+   "id": "PAP-da340c7c9797",
+   "title": "AI-Driven Citizen Grievance Redressal System",
+   "url": "https://doi.org/10.5281/zenodo.21306793",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-d71187353439",
+  "idea_id": "IDEA-road-damage",
+  "kind": "reference",
+  "text": "New related paper: Road pothole detection algorithm based on improved YOLOv10n",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (road-damage).",
+  "quote": "",
+  "source": {
+   "id": "PAP-60f982a6e013",
+   "title": "Road pothole detection algorithm based on improved YOLOv10n",
+   "url": "https://doi.org/10.1088/2631-8695/ae02e3",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
+ },
+ {
+  "id": "UPD-32423508df6b",
+  "idea_id": "IDEA-web-a11y",
+  "kind": "reference",
+  "text": "New related paper: TECHNOPHOBIA AND DIGITAL LITERACY IN DIGITAL ZAKAT WEBSITE DESIGN: A REVIEW OF BARRIERS, DESIGN STRATEGIES, AND RESEARCH GAPS",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-a11y).",
+  "quote": "",
+  "source": {
+   "id": "PAP-12e346d9e8a8",
+   "title": "TECHNOPHOBIA AND DIGITAL LITERACY IN DIGITAL ZAKAT WEBSITE DESIGN: A REVIEW OF BARRIERS, DESIGN STRATEGIES, AND RESEARCH GAPS",
+   "url": "https://doi.org/10.35631/jistm.1144022",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T23:26:09Z",
+  "date": "2026-12-13",
+  "run_id": "DISC-2026-12-13-1a2637",
+  "status": "published"
  }
 ]

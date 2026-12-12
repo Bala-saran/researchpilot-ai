@@ -50,7 +50,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T00:56:31Z"
+  "analysed_at": "2026-12-12T23:24:29Z"
  },
  {
   "id": "phishing",
@@ -114,7 +114,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T00:57:16Z"
+  "analysed_at": "2026-12-12T23:24:29Z"
  },
  {
   "id": "open-data-quality",
@@ -136,28 +136,72 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:38:13Z"
+  "analysed_at": "2026-12-12T23:25:05Z"
  },
  {
   "id": "transit",
   "name": "Bus arrival information where tracking is sparse",
   "papers_compared": [
+   "PAP-acaa3f83860f",
    "PAP-bd391d756370",
+   "PAP-4b96ad070670",
    "PAP-36aa9fb4090b",
-   "PAP-e04789c0c6fd"
+   "PAP-e04789c0c6fd",
+   "PAP-24390c4e0086",
+   "PAP-5f396967a9d2"
   ],
-  "recurring_limitations": [],
-  "possible_conflicts": [],
+  "recurring_limitations": [
+   {
+    "summary": "Evaluations are frequently restricted to single routes or lack original empirical testing, limiting claims regarding broad applicability.",
+    "evidence": [
+     {
+      "paper_id": "PAP-acaa3f83860f",
+      "quote": "No original experimental results or measured prediction improvements are claimed in this study."
+     },
+     {
+      "paper_id": "PAP-4b96ad070670",
+      "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "Studies disagree on the impact and necessity of integrating weather data for short-term bus arrival time prediction.",
+    "evidence": [
+     {
+      "paper_id": "PAP-24390c4e0086",
+      "quote": "Variable importance analysis highlighted instantaneous speed and recent travel history as dominant predictors, while weather showed minimal short-term impact."
+     },
+     {
+      "paper_id": "PAP-e04789c0c6fd",
+      "quote": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+     }
+    ]
+   }
+  ],
   "dataset_coverage": {
+   "Historical and operational transportation data": [
+    "PAP-acaa3f83860f"
+   ],
+   "GTFS and GTFS-Realtime transit feeds for schedules and vehicle positions": [
+    "PAP-acaa3f83860f"
+   ],
+   "Dataset consisting of 8,834 GPS records from 293 trips on Route 86.": [
+    "PAP-4b96ad070670"
+   ],
    "Metropolitan Transportation Authority (MTA) Service Interface for Real-time Information (SIRI) telemetry data.": [
     "PAP-36aa9fb4090b"
    ],
    "GPS and weather datasets collected from three bus routes in Kolkata, covering over 4,000 trips.": [
     "PAP-e04789c0c6fd"
+   ],
+   "Over 2.7 million operational records collected over one month from Line 144 in Tabriz, Iran.": [
+    "PAP-24390c4e0086"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:38:13Z"
+  "analysed_at": "2026-12-12T23:24:47Z"
  },
  {
   "id": "water-leak",
@@ -213,7 +257,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:38:13Z"
+  "analysed_at": "2026-12-12T23:25:04Z"
  },
  {
   "id": "cloud-cost",
@@ -231,7 +275,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:38:13Z"
+  "analysed_at": "2026-12-12T23:25:05Z"
  },
  {
   "id": "scholarship-finder",
@@ -245,7 +289,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:38:32Z"
+  "analysed_at": "2026-12-12T23:25:05Z"
  },
  {
   "id": "api-security",
@@ -274,7 +318,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:38:55Z"
+  "analysed_at": "2026-12-12T23:25:05Z"
  },
  {
   "id": "cold-chain",
@@ -297,6 +341,27 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-11T00:39:15Z"
+  "analysed_at": "2026-12-12T23:25:05Z"
+ },
+ {
+  "id": "road-damage",
+  "name": "Road damage mapping from phones",
+  "papers_compared": [
+   "PAP-0409862c30d1",
+   "PAP-741d984b9fbb",
+   "PAP-b8a94edeb8d9"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "Road pole dataset": [
+    "PAP-741d984b9fbb"
+   ],
+   "The Bridgestone Dataset (BS Dataset) contains pothole bounding-box annotations alongside accelerometer and GPS telemetry signals.": [
+    "PAP-b8a94edeb8d9"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-12T23:25:04Z"
  }
 ]

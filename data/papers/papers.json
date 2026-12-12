@@ -1,5 +1,1374 @@
 [
  {
+  "title": "Smart Road Pothole Detection: A Low-Cost Ultrasonic Robot for Early Pothole Warning",
+  "authors": [
+   "Monisha M",
+   "Prerana M K",
+   "Priyanka B V",
+   "Raksharani S",
+   "Aravinda Thejas Chandra"
+  ],
+  "publication_date": "2026-11-25",
+  "abstract": "Potholes endanger road users and damage vehicles, yet they are usually found through slow manual surveys or only after a vehicle has struck them. This paper presents a low-cost autonomous pothole detection robot built around an Arduino UNO. A downward-facing HC-SR04 ultrasonic sensor measures the distance to the road surface, and the detection decision rests entirely on this distance: a sudden rise above calibrated thresholds is treated as a possible pothole. An SW-420 vibration sensor is fitted only as an auxiliary input. Green, blue and red LEDs and a buzzer signal normal, warning and potential-pothole conditions, and an L298N driver moves the DC gear motors. The prototype passed all four unit, three validation and ten functional test cases and succeeded in 13 of 15 experimental trials (86.67%); both failures were caused by loose connections. Because no normal-road cases were recorded, false-alarm performance remains unmeasured. The results indicate that inexpensive ultrasonic ranging is a practical basis for early pothole warning under controlled conditions.",
+  "doi": "10.55248/gengpi.07.1126.39008",
+  "url": "https://doi.org/10.55248/gengpi.07.1126.39008",
+  "venue": "International Journal of Research Publication and Reviews",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0409862c30d1",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a low-cost autonomous pothole detection robot built around an Arduino UNO.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:50Z"
+  }
+ },
+ {
+  "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
+  "authors": [
+   "Harsha Chamara Hewage",
+   "Bahman Rostami-Tabar",
+   "Aris Syntetos",
+   "Federico Liberatore",
+   "G. Milano"
+  ],
+  "publication_date": "2026-11-20",
+  "abstract": "Lost sales due to stockouts and service interruptions create a major challenge for demand forecasting in family planning supply chains. When demand is censored, forecasts become biased, reinforcing cycles of understocking and unmet need. Existing models often ignore this distortion or treat all censoring mechanisms uniformly, limiting their decision relevance in operational settings. We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction. Unlike existing approaches, TCKF explicitly distinguishes between partial censoring (stockouts) and full censoring (interruptions or no-stock-received periods), enabling context-sensitive state updates. It also adapts to prolonged uncertainty through dynamic process-noise inflation and generates distribution-free prediction intervals, avoiding restrictive assumptions about error distributions. We evaluate performance using both synthetic and real-world data from the family planning program in Côte d’Ivoire, and we assess the impact on public health outcomes. Across both settings, TCKF consistently outperforms benchmark methods in forecast accuracy, considering both point and probabilistic forecasts, as well as in downstream inventory performance. Moreover, our results show how improvements in forecast accuracy can translate into better product availability and enhanced public health outcomes. This work bridges a critical gap between forecasting and inventory control and offers a scalable solution for supply chains facing censored demand.",
+  "doi": "10.1177/10591478261511731",
+  "url": "https://doi.org/10.1177/10591478261511731",
+  "venue": "Production and Operations Management",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-47db9fec57e9",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:17Z"
+  }
+ },
+ {
+  "title": "Machine Learning Field Calibration of a Low-Cost Carbon Nanotube Sensor Array Utilizing Near-Road Ambient Ozone Measurements",
+  "authors": [
+   "Gautam Naishadham",
+   "Elena Bekyarova",
+   "Krishna Naishadham"
+  ],
+  "publication_date": "2026-11-19",
+  "abstract": "Real-time monitoring of environmental pollutants, such as ozone and particulate matter, using low-cost sensors, has become increasingly important in various fields, including wearable devices, public health and occupational safety. Nanotechnology-based sensors offer significant advantages over commercial metal oxide semiconductor and electrochemical sensors, including low-temperature operation, low power consumption, enhanced sensitivity, and chemical functionalization of nanomaterials for selective gas detection. In this study, we integrate carbon nanotube (CNT) sensors based on thin films of three novel functionalized nanomaterials into a compact five-element sensor array and conduct ambient ozone measurements at a near-road location in downtown Atlanta, an area characterized by high vehicular emissions. Three distinct ozone-sensitive functionalized CNTs are investigated, namely, (a) Pt-CNT, comprising pristine CNTs decorated with platinum nanoparticles (~2 nm in diameter); (b) PBD-CNT, a composite of pristine CNTs and polybutadiene (PBD); and (c) ODA-CNT, comprising pristine CNTs covalently modified with octadecylamine (ODA) functional groups. The ambient measurements are performed during summer when the ozone levels are high due to abundant sunshine and high concentrations of precursor pollutants emitted by vehicular traffic. The field data comprising impedance magnitude and phase responses of the five sensors are analyzed using machine learning regression employing ensembles of gradient-boosted and random forest decision trees with blocked cross-validation. The sensor array is collocated with a precision ozone monitor, which provides the reference ambient ozone concentrations to calibrate the CNT sensor elements. Prediction on an unseen data block (not used in training and cross-validation) reveals that the array discriminates ambient ozone levels above 20 ppb with RMSE",
+  "doi": "10.3390/s26227301",
+  "url": "https://doi.org/10.3390/s26227301",
+  "venue": "Sensors",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ad9f207afb32",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, we integrate carbon nanotube (CNT) sensors based on thin films of three novel functionalized nanomaterials into a compact five-element sensor array and conduct ambient ozone measurements at a near-road location in downtown Atlanta, an area characterized by high vehicular emissions.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:31Z"
+  }
+ },
+ {
+  "title": "Koopman-enhanced offline reinforcement learning for robust multi-echelon inventory control under demand distribution shift",
+  "authors": [
+   "Bailing Zhang"
+  ],
+  "publication_date": "2026-10-26",
+  "abstract": "Purpose Multi-echelon inventory optimization (MEIO) under demand distribution shift remains an open challenge in supply chain management. Classical rule-based policies are effective when calibrated online but cannot exploit historical data structure. This paper investigates whether a Koopman operator world model, applied as a structured latent dynamics model within an offline reinforcement learning (RL) framework, can improve the out-of-distribution (OOD) robustness of learned inventory policies and reduce temporal difference (TD)-target variance during training. Design/methodology/approach We propose Koopman-enhanced Multi-Echelon Inventory Optimization (K-MEIO), a two-stage framework combining a Deep Koopman World Model (DKWM) with Implicit Q-Learning (IQL). The DKWM learns a finite-dimensional linear embedding of the multi-echelon inventory dynamics, enabling analytically tractable TD targets with 12.4% lower variance than direct next-state encoding. The Koopman-enhanced Implicit Q-Learning policy is trained entirely on simulated offline transitions calibrated from University of California, Irvine Online Retail and Rossmann Store Sales demand statistics. Ablation experiments across five expectile values, three training seeds, and three OOD stress scenarios are reported, together with full cost breakdowns. Findings Under standard evaluation, K-MEIO achieves service level 0.995 with zero capacity violations. Across three training seeds, K-MEIO achieves OOD robustness ratio 0.861 ± 0.039 under a 3× promotional demand spike and 0.882 ± 0.058 under a permanent demand mean shift, compared to 0.762 ± 0.153 and 0.842 ± 0.093 for vanilla IQL. K-MEIO shows consistently lower seed-to-seed variance, suggesting more stable training dynamics. A historically calibrated base-stock policy (Hist-BSP) outperforms all offline methods in both standard and stress evaluations. Cost breakdown confirms that K-MEIO's degradation under stress is driven entirely by stockout cost, not excess inventory. Research limitations/implications The offline dataset consists of simulated transitions calibrated using real retail demand statistics, not actual historical inventory records. The Koopman spectral radius constraint is a regularization device and does not constitute a formal stability guarantee for the true inventory system. The 12.4% variance reduction produces modest but consistent OOD robustness gains across seeds. Practical implications In supply chain contexts where promotional demand spikes or demand mean shifts are common and online policy recalibration is impractical, K-MEIO offers more stable policy behavior than vanilla IQL (seed std. ±0.039 vs. ± 0.153 in S1). A historically calibrated BSP remains a competitive offline benchmark and should be the primary comparison point. Originality/value This paper provides the first systematic evaluation of Koopman-structured TD targets for offline inventory RL under demand distribution shift, with direct measurement of TD-tar",
+  "doi": "10.1108/mscra-06-2026-0107",
+  "url": "https://doi.org/10.1108/mscra-06-2026-0107",
+  "venue": "Modern Supply Chain Research and Applications",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f61163eb687e",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates whether a Koopman operator world model, applied as a structured latent dynamics model within an offline reinforcement learning (RL) framework, can improve the out-of-distribution (OOD) robustness of learned inventory policies and reduce temporal difference (TD)-target variance during training.",
+  "methodology": [
+   "reinforcement learning"
+  ],
+  "limitations": [
+   "Research limitations/implications The offline dataset consists of simulated transitions calibrated using real retail demand statistics, not actual historical inventory records."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:25Z"
+  }
+ },
+ {
+  "title": "Development and Experimental Evaluation of Models for Infrastructure-Domain Classification and Related-Complaint Retrieval in Citizen Complaints",
+  "authors": [
+   "Daniyar Rakhimzhanov",
+   "Aigul Adamova",
+   "Aigerim Mansurova",
+   "Aiganym Mansurova",
+   "Dana Satvaldina"
+  ],
+  "publication_date": "2026-10-08",
+  "abstract": "Citizen complaint platforms generate large volumes of multilingual textual data that can support urban service management, yet conventional text-based representations typically analyze each complaint independently and do not explicitly capture relationships with the surrounding urban context. This study investigates whether relational information can complement semantic text representations for the thematic analysis of citizen complaints. A multi-view heterogeneous graph was constructed from municipal requests collected through the iKOMEK109 service in Astana, Kazakhstan, integrating complaint texts with annotated urban entities, spatial and contextual entity relations, and semantic complaint–complaint relations. Entity, Spatial, and Semantic graph views were evaluated using R-GCN, HGT, and an attention-based multi-view R-GCN configuration, with BGE-M3 embeddings and Logistic Regression serving as the text-only baseline. The representations were evaluated for infrastructure-domain classification and related-complaint retrieval. The bidirectional Multi-View R-GCN achieved a mean Macro F1-score of 0.7615 ± 0.0221 across three model-initialization seeds on the reference partition. However, a non-graph baseline combining complaint-text and directly linked entity embeddings achieved a Macro F1-score of 0.7810 on the same partition, compared with 0.7220 for the text-only baseline and 0.7381 for the R-GCN in the fixed-seed comparison, indicating that part of the observed benefit arises from additional entity information rather than graph propagation alone. Repeated-split analysis across five stratified data partitions further showed that the relative performance differences were sensitive to data partitioning. Under fine-grained human relevance assessment, BGE-M3 and the Hybrid representation achieved comparable retrieval performance. The corrected two-hop Hybrid representation obtained MRR@10 = 0.7596 compared with 0.7628 for BGE-M3, while producing small numerical improvements in Precision and NDCG. Query-level paired bootstrap confidence intervals included zero for all evaluated metrics, and paired permutation tests found no statistically significant differences, indicating that the graph-derived signal did not provide a statistically reliable retrieval advantage over the text representation.",
+  "doi": "10.3390/info17100995",
+  "url": "https://doi.org/10.3390/info17100995",
+  "venue": "Information",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bb71151afb50",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates whether relational information can complement semantic text representations for the thematic analysis of citizen complaints.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:35Z"
+  }
+ },
+ {
+  "title": "TECHNOPHOBIA AND DIGITAL LITERACY IN DIGITAL ZAKAT WEBSITE DESIGN: A REVIEW OF BARRIERS, DESIGN STRATEGIES, AND RESEARCH GAPS",
+  "authors": [
+   "Jasmin Ilyani Ahmad",
+   "Noor Hasnita Abdul Talib",
+   "Farahdina Fazial",
+   "Muhammad Saiful Islam Ismail"
+  ],
+  "publication_date": "2026-09-20",
+  "abstract": "Limited digital literacy is an empirically confirmed barrier for adopting digital zakat, whereas technophobia constitutes a probable psychological barrier that has not been sufficiently investigated in relation to digital zakat. These factors are especially important for digital zakat websites since users need to combine their technological, financial, and religious skills. The aim of this narrative review is to provide synthesis of the literature on the adoption of digital zakat, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context. The literature review shows that there are existing connections between digital zakat adoption and digital literacy, facilitating conditions, trust, system quality, and information quality. There are also existing connections between technophobia and lower perceived ease of use and digital media literacy in other digital settings. As a result of the synthesis, the following potential barriers have been identified: navigation complexity, lack of guidance on how to perform procedures, problems with error recovery, security concerns, and mistrust toward institutions. The following design implications have been identified: simplified navigation, contextual guidance, design for accessibility, education of users, security information, and error recovery. However, the connection between the above-mentioned design interventions and website-level usability and technophobia has not been sufficiently researched empirically. Therefore, future research needs to experimentally validate interventions at the website level using diverse samples of users with limited digital literacy and non-users.",
+  "doi": "10.35631/jistm.1144022",
+  "url": "https://doi.org/10.35631/jistm.1144022",
+  "venue": "Journal of Information System and Technology Management",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-12e346d9e8a8",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "The aim of this narrative review is to provide synthesis of the literature on the adoption of digital zakat, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context.",
+  "methodology": [],
+  "limitations": [
+   "Limited digital literacy is an empirically confirmed barrier for adopting digital zakat, whereas technophobia constitutes a probable psychological barrier that has not been sufficiently investigated in relation to digital zakat.",
+   "However, the connection between the above-mentioned design interventions and website-level usability and technophobia has not been sufficiently researched empirically.",
+   "Therefore, future research needs to experimentally validate interventions at the website level using diverse samples of users with limited digital literacy and non-users."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:57Z"
+  }
+ },
+ {
+  "title": "Benchmarking Yolov8n, Yolov11n, and Yolov12n for Smart Road Pothole Detection",
+  "authors": [
+   "Ilham Arif Febriansyah",
+   "Eko Darmanto",
+   "Pratomo Setiaji"
+  ],
+  "publication_date": "2026-08-24",
+  "abstract": "Road potholes present a considerable threat to traffic safety, highlighting the need for precise and efficient automatic detection in road-monitoring systems. Although recent research has utilized various YOLO-based models for detecting potholes, there is a scarcity of comparative evaluations of the newest lightweight YOLO architectures under uniform experimental conditions. This study seeks to evaluate the performance of YOLOv8n, YOLOv11n, and YOLOv12n in the context of smart road pothole detection. A quantitative experimental approach was applied using the road pole dataset. Each model underwent training using identical preprocessing, training configurations, and evaluation protocols. Performance metrics included Precision, Recall, mAP50, mAP50–95, inference time, and computational efficiency. The experimental findings indicate that YOLOv11n delivered the best overall results, achieving 90.02% precision, 90.25% mAP50, and 48.35% mAP50–95, along with the quickest inference time of 3.13 ms and the highest end-to-end processing speed. Although YOLOv12n recorded the highest recall at 86.11%, its overall detection performance and computational efficiency were inferior to those of YOLOv11n. These results suggest that YOLOv11n offers the most balanced compromise between detection accuracy and computational efficiency, providing empirical support for choosing lightweight object detection models for intelligent road-monitoring systems.",
+  "doi": "10.29408/edumatic.v10i2.35908",
+  "url": "https://doi.org/10.29408/edumatic.v10i2.35908",
+  "venue": "Edumatic: Jurnal Pendidikan Informatika",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-741d984b9fbb",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study seeks to evaluate the performance of YOLOv8n, YOLOv11n, and YOLOv12n in the context of smart road pothole detection.",
+  "methodology": [
+   "object detection",
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:53Z"
+  }
+ },
+ {
+  "title": "BS Dataset: A Tailor-Made Urban Road Pothole Dataset for Real-Time Detection and Safety-Oriented Monitoring",
+  "authors": [
+   "Roberto Benedetti",
+   "Valerio Bortolotto"
+  ],
+  "publication_date": "2026-08-20",
+  "abstract": "Road surface hazards remain a persistent concern for vehicle safety, passenger comfort, and the operational continuity of transport infrastructure. Among these hazards, potholes are particularly significant because they can cause tire damage, suspension wear, wheel misalignment, and sudden vehicle instability. In addition to direct mechanical damage, potholes may reduce driving comfort, increase maintenance costs, and degrade traffic efficiency in urban environments where roads are heavily used and rapidly deteriorate. For these reasons, the timely detection of potholes is an important requirement for road safety and infrastructure management. This work presents a tailor-made dataset for road pothole detection in urban environments, referred to as the Bridgestone Dataset (BS Dataset). The dataset was designed to support object detection from vehicle-mounted imagery collected from a test vehicle under realistic road conditions, thereby aligning the training data more closely with the target deployment scenario. The resulting dataset is intended to support real-time monitoring systems for road hazard detection and maintenance planning. The dataset was also designed as a multimodal resource. In addition to pothole bounding-box annotations, it provides accelerometer and GPS signals to characterize the vehicle dynamics during operation which might help identifying hazard severity and the potential risk to the vehicle. To collect the dataset, the authors developed a smartphone application, which supports the acquisition of both images and vehicle telemetry by leveraging the device’s internal sensors.",
+  "doi": "10.3390/s26165267",
+  "url": "https://doi.org/10.3390/s26165267",
+  "venue": "Sensors",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b8a94edeb8d9",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents a tailor-made dataset for road pothole detection in urban environments, referred to as the Bridgestone Dataset (BS Dataset).",
+  "methodology": [
+   "object detection"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:53Z"
+  }
+ },
+ {
+  "title": "The Role of Grievance Redress Officer for Implementing Grievance Redress System in Bangladesh",
+  "authors": [
+   "Mohammad Mamun"
+  ],
+  "publication_date": "2026-07-30",
+  "abstract": "For ensuring better service delivery, accountability and transparency, the government of Bangladesh has formulated and published Grievance Redress Guideline in 2015 which was revised in 2018. The main goals and objectives of introducing GRS are to enhance the quality of services, reducing visit, cost and suffering; and developing proactive and people centric mentality among the government officials including to prevent the recurrent happening of complaints through maintaining a scientific database of GRS (institutional repository). Under this system, the government appointed Grievance Redress Officer, Appellate Authority and established high level Cell to monitor and implement GRS all over the country. However, there is no study on whether the role of Grievance Redress Officer sufficient and proper to reduce the dissatisfaction and anger of citizens and readdress the grievances faced by service seekers for enhancing government services is yet to explore. Hence, the main objectives of the study were to explore Grievance Redress Officer’s role in implementing GRS in Bangladesh; and find out effect of Grievance Redress Officer’s role in implementing of GRS through applied qualitative approach and for collecting primary data Semi-structured Interview (In-depth) and Focus group discussion, Key Informant Interview and Analyzed some selected cases critically. Findings of the study reveals that the GRS valued and empower the citizens and held accountable of the government officials which is mandatory for the establishing good governance and transparency. However, due to lack of awareness of citizens and concern officials and not following guideline properly during appointment of Grievance Redress Officer and Appellate Authority, lack of training, motivation for the officials and harassing tendency of some ill-motive people, the country cannot in cash the full benefit of the system. Therefore, competent authority should take necessary steps to address the above-mentioned issues for getting the full benefit of the GRS and developing a people centric administration.",
+  "doi": "10.36609/bjpa.v33i1.1249",
+  "url": "https://doi.org/10.36609/bjpa.v33i1.1249",
+  "venue": "Bangladesh Journal of Public Administration",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bb0026f40dc8",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:43Z"
+  }
+ },
+ {
+  "title": "Deep Learning-Based Road Damage Detection and Classification Using Computer Vision",
+  "authors": [
+   "Calvin Arsento",
+   "Nadia Weningrum"
+  ],
+  "publication_date": "2026-07-30",
+  "abstract": "Road damage detection is essential for supporting efficient road infrastructure inspection, yet conventional visual assessment is time-consuming and may produce inconsistent results when dealing with diverse pavement distress patterns. This study aims to comparatively evaluate YOLOv8s, YOLOv10s, YOLOv11s, and an optimized YOLOv11s configuration for detecting and classifying longitudinal cracks, transverse cracks, alligator cracks, and potholes using the RDD2022 dataset. A quantitative experimental approach was employed using 55,007 annotated damage instances, with all models trained under consistent experimental conditions and evaluated using precision, recall, F1-score, mAP@50, mAP@50–95, and inference time. The results show a progressive improvement across the evaluated configurations, with optimized YOLOv11s achieving the highest performance at 83.4% precision, 80.9% recall, 82.1% F1-score, 88.4% mAP@50, and 59.6% mAP@50–95, with an inference time of 8.7 ms. Class-specific analysis showed that longitudinal cracks achieved the highest F1-score of 85.5%, whereas alligator cracks recorded the lowest at 79.7%, with the largest classification confusion occurring between potholes and alligator cracks. The novelty of this study lies in the systematic cross-generation comparison of YOLOv8s, YOLOv10s, YOLOv11s, and optimized YOLOv11s under consistent experimental conditions while jointly examining overall performance, class-specific behavior, classification errors, and inference efficiency. The study contributes a detailed characterization of model performance across heterogeneous road-damage categories and provides quantitative evidence for selecting an effective YOLO configuration for automated road infrastructure inspection.",
+  "doi": "10.51903/bxvt9389",
+  "url": "https://doi.org/10.51903/bxvt9389",
+  "venue": "Jurnal Rekayasa Sipil dan Arsitektur",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a58002d4cf18",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to comparatively evaluate YOLOv8s, YOLOv10s, YOLOv11s, and an optimized YOLOv11s configuration for detecting and classifying longitudinal cracks, transverse cracks, alligator cracks, and potholes using the RDD2022 dataset.",
+  "methodology": [
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:56Z"
+  }
+ },
+ {
+  "title": "AI-Driven Citizen Grievance Redressal System",
+  "authors": [
+   "B Sree Saranya",
+   "Kocharlakota Lalitha Rani",
+   "P Mahendra Varma",
+   "Unnava Charmikka"
+  ],
+  "publication_date": "2026-07-11",
+  "abstract": "The system proposed is an AI-based system for resolving citizen complaints. This system is designed to make the process of filing complaints with government agencies simpler and more effectiveThis powerful system harnesses the capabilities of Natural Language Processing, Sentiment Analysis, Machine Learning, AI-driven Chatbots, and Voice-to-Text technologies to deliver exceptional results. This system enables citizens to file their complaints with government agencies in a simple and effective manner. A citizen can file a complaint with the government agencies in three ways: by writing a statement, by speaking, and by interacting with a chatbot. After filing a complaint, the system analyzes the complaint written by the citizen. This system utilizes Natural Language Processing techniques for analyzing the complaint. This system categorizes the complaints based on the types of complaints and also based on the priority levels. This system utilizes Machine Learning technologies for automatically routing the complaints to the concerned government agencies. This system also enables local residents to file complaints in their local language. A user-friendly chatbot interface is provided that helps users navigate the complaint filing process. This interface provides users with information on how to file grievances and track the status of their case and follow-up activities. By using historical grievance data, the system improves its classification and decision-making mechanisms. This ultimately improves the routing mechanisms. Thus, the platform helps automate the complaint management process.",
+  "doi": "10.5281/zenodo.21306793",
+  "url": "https://doi.org/10.5281/zenodo.21306793",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-da340c7c9797",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-12T23:19:33Z"
+  }
+ },
+ {
+  "title": "AI-BASED PUBLIC COMPLAINT PRIORITIZATION SYSTEM USING NLP AND MACHINE LEARNING",
+  "authors": [
+   "Roshni Shivprasad Prajapati",
+   "Shveti Chandan"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "Public complaint platforms receive free-text grievances that require initial assessment before they can be routed to service departments. This paper presents an end-to-end decision-support prototype that predicts four urgency levels (Critical, High, Medium, and Low), assigns one of 31 service categories, and maps the predicted category to a predefined department. Urgency prediction combines word- and character-level TF-IDF with class-balanced Logistic Regression; category prediction uses TF-IDF with Linear SVM. Evaluation on 14,516 unique complaint texts used stratified five-fold validation and out-of-fold analysis. The urgency model achieved 67.42% accuracy and 58.72% Macro F1, while the category model achieved 95.94% accuracy and 96.57% Macro F1. An 80% confidence threshold flags lower confidence urgency predictions for human review. The models are integrated into a Flask application with SQLite storage, dashboard analytics, complaint tracking, and status management. Results show category assignment is more consistent than urgency estimation, and confidence can support triage without replacing human judgement.",
+  "doi": "10.56975/ijrti.v11i12.304468",
+  "url": "https://doi.org/10.56975/ijrti.v11i12.304468",
+  "venue": "International Journal for Research Trends and Innovation",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f192578ff4e5",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an end-to-end decision-support prototype that predicts four urgency levels (Critical, High, Medium, and Low), assigns one of 31 service categories, and maps the predicted category to a predefined department.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:34Z"
+  }
+ },
+ {
+  "title": "Smart Road Monitoring: Deep Neural Network-Based Pothole Detection",
+  "authors": [
+   "Prathamesh Yuvraj Otari"
+  ],
+  "publication_date": "2026-05-31",
+  "abstract": "Road surface damage, especially potholes, has become a major issue affecting transportation safety, vehicle maintenance, and traffic management. Manual road inspection methods are time-consuming, costly, and inefficient for monitoring large road networks. To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time. A customized dataset containing various road conditions is collected, preprocessed, and annotated for training the YOLOv8 model. The model learns important pothole features such as shape, texture, and surface irregularities to achieve accurate detection under different environmental conditions including shadows, uneven lighting, and complex road surfaces.YOLOv8 is selected due to its high detection accuracy, faster inference speed, and efficient real-time object detection capability. The trained model detects potholes by generating bounding boxes with confidence scores, enabling quick identification of damaged road regions. The proposed system reduces manual inspection effort, improves maintenance response time, and enhances road safety by supporting early pothole detection.Experimental results demonstrate that the proposed YOLOv8-based approach provides reliable and efficient pothole detection with improved performance suitable for intelligent transportation and smart city applications. The system offers a scalable, cost-effective, and automated solution for modern road infrastructure monitoring and maintenance management.",
+  "doi": "10.22214/ijraset.2026.82397",
+  "url": "https://doi.org/10.22214/ijraset.2026.82397",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8b41db1d44fb",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time.",
+  "methodology": [
+   "object detection"
+  ],
+  "limitations": [
+   "To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:55Z"
+  }
+ },
+ {
+  "title": "Demand Forecasting Accuracy and Inventory Performance: A Comparison of Forecasting Models",
+  "authors": [
+   "The Korean Production And Operations Management Society",
+   "Sehwan Lim"
+  ],
+  "publication_date": "2026-05-30",
+  "abstract": "Accurate demand forecasting is a crucial factor in preventing stockouts, reducing operational uncertainty for businesses, and minimizing unnecessary inventory. Many firms struggle to forecast irregular product demand, and recently, machine learning-based demand forecasting has played a significant role in solving this problem. However, there is insufficient discussion on the impact of improved demand forecasting accuracy on firm performance. Demand forecasting accuracy metrics alone cannot reveal the effects on actual inventory management and business operations after inventory purchases. To achieve performance goals, firms must select an appropriate demand forecasting model after forecasting, considering actual demand and inventory management patterns. To this end, this study applied equipment spare parts demand data to five demand forecasting models to forecast whether demand would occur. Next, based on the demand forecast results, the purchasing cost, overage cost, and underage cost incurred when operating inventory for 10 months were compared to present a comprehensively superior forecast model. This demonstrates that even if a demand forecast model has excellent accuracy metrics, its use may not necessarily be suitable depending on the company's financial and inventory management circumstances.",
+  "doi": "10.32956/kopoms.2026.37.2.277",
+  "url": "https://doi.org/10.32956/kopoms.2026.37.2.277",
+  "venue": "Korean Production and Operations Management Society",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d9834af7231c",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "To this end, this study applied equipment spare parts demand data to five demand forecasting models to forecast whether demand would occur.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:20Z"
+  }
+ },
+ {
+  "title": "Effect Of Temperature And Humidity On Low-Cost Air Quality Sensor Readings",
+  "authors": [
+   "Kholmatov Oybek",
+   "Khakimov Akbar"
+  ],
+  "publication_date": "2026-05-16",
+  "abstract": "Low-cost air quality sensors are increasingly used in environmental monitoring networks, but their readings change when temperature and humidity change, even if the actual pollution level stays the same. This paper investigates how much temperature and relative humidity affect the readings of three common sensor types — an optical particle counter for PM2.5, a metal-oxide gas sensor for NO₂, and an electrochemical sensor for CO₂. Sensors were placed in a controlled chamber and exposed to six combinations of temperature (15–35 °C) and relative humidity (30–90%). Results show that measurement error grows significantly at high humidity levels, with PM2.5 error reaching nearly 9 µg/m³ at 85% relative humidity compared to 1.2 µg/m³ at 30%. A simple linear correction formula is proposed that reduces this error by up to 74%. The findings confirm that environmental compensation is necessary for reliable low-cost sensor deployments.",
+  "doi": "10.37547/ajast/volume06issue05-25",
+  "url": "https://doi.org/10.37547/ajast/volume06issue05-25",
+  "venue": "American Journal of Applied Science and Technology",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-30a91d721f36",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates how much temperature and relative humidity affect the readings of three common sensor types — an optical particle counter for PM2.5, a metal-oxide gas sensor for NO₂, and an electrochemical sensor for CO₂.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:31Z"
+  }
+ },
+ {
+  "title": "Fashion Inventory Management and Demand Forecasting Using Gradient Boosted Trees",
+  "authors": [
+   "N. M Shahane -",
+   "Asma Fatima",
+   "Shreya Karode",
+   "Nikita Jadhav",
+   "Shrushti Jadhav"
+  ],
+  "publication_date": "2026-04-21",
+  "abstract": "Efficient inventory management and accurate demand forecasting are persistent challenges in the fashion retail industry. Traditional forecasting methods often fail to account for the complex interplay between product attributes, and customer preferences, leading to issues such as overstocking, stockouts, and missed sales opportunities. These inefficiencies increase operational costs and negatively impact customer satisfaction. This project presents a machine learning–based framework to predict monthly product demand by analyzing historical sales data and product attributes. The proposed system applies Gradient Boosted Trees (LightGBM) to predict demand based on product attributes including type,color, and category. By forecasting sales volumes at the product and attribute level, the approach provides retailers with actionable insights to recognize high-demand products, optimize inventory levels, and improve decision-making. The results demonstrate enhanced predictive accuracy compared to conventional methods, enabling more efficient and customer-centric inventory management.",
+  "doi": "10.63363/aijfr.2026.v07i02.5138",
+  "url": "https://doi.org/10.63363/aijfr.2026.v07i02.5138",
+  "venue": "Advanced International Journal for Research",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-65149e1e263a",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:24Z"
+  }
+ },
+ {
+  "title": "INTELLIGENT DEMAND FORECASTING FOR INVENTORY OPTIMIZATION IN A SCALABLE MULTI-VENDOR E-COMMERCE BACKEND",
+  "authors": [
+   "Meenakshi I, Raina Suha, Keerthika Reddy, Sirisha P Vemuri Akhila",
+   "Raina Suha",
+   "Keerthika Reddy",
+   "Sirisha P Vemuri Akhila"
+  ],
+  "publication_date": "2026-04-19",
+  "abstract": "E-commerce in today's world requires backend services capable of managing the simultaneous demands of a multi-vendor product catalogue, decentralized authentication, and safe payment transaction flows. In this paper, a backend solution for a multi-vendor platform is developed using PostgreSQL on Supabase as the infrastructure, with the authorization layer based on role-based access through Row-Level Security. This implementation ensures non-duplication of product entries in a normalized scheme while modelling sellers' relationship to products as a many-to-many association. Product discovery,cart-related actions, and order life cycle are handled through a REST API layer. Forecasting components that provide demand predictions and inventory recommendations are added by a weighted ensemble of statistical and ML-based models. Payments are carried out by Razorpay, with the security achieved through HMAC-SHA256 signature verification and a role-sensitive UI separates retailer portals from customer browsing activities. Quantitatively, query time for products is below 200ms and accuracy for payment verification reached 99.4%. The research introduces viable patterns for serverless Backend-as-a-Service (BaaS) architectures, which support enterprise-grade performance without the burden of direct infrastructure management.",
+  "doi": "10.65726/ijrsat.2026.v26.i04.18",
+  "url": "https://doi.org/10.65726/ijrsat.2026.v26.i04.18",
+  "venue": "International Journal for Research In Science & Advanced Technologies",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5c89419d629e",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, a backend solution for a multi-vendor platform is developed using PostgreSQL on Supabase as the infrastructure, with the authorization layer based on role-based access through Row-Level Security.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:16Z"
+  }
+ },
+ {
+  "title": "Inventory Segmentation and Demand Forecasting as Tools Supporting Sustainable Resource Management in a Manufacturing Company",
+  "authors": [
+   "Mariusz Niekurzak",
+   "Jerzy Mikulik"
+  ],
+  "publication_date": "2026-04-19",
+  "abstract": "This study investigates the integration of ABC/XYZ (value-based classification/demand variability classification) inventory classification with demand forecasting models (ETS—Error, Trend, Seasonality, ARIMA—AutoRegressive Integrated Moving Average, Prophet—type of additive model) in a manufacturing enterprise to support sustainable resource management. The research aims to evaluate the inventory structure, demand variability, and forecasting accuracy across different material categories. The results confirm a strong concentration of inventory value in A-class items and significant differences in forecast accuracy across ABC/XYZ segments. While AX items generally exhibit lower forecast errors, notable exceptions highlight the need for additional diagnostic analysis. The findings demonstrate that integrating classification and forecasting improves inventory decision-making, reduces excess stock, and supports sustainable resource utilization. The proposed approach provides practical guidance for optimizing inventory management in industrial environments.",
+  "doi": "10.3390/su18084047",
+  "url": "https://doi.org/10.3390/su18084047",
+  "venue": "Sustainability",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a8019c4b77e3",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates the integration of ABC/XYZ (value-based classification/demand variability classification) inventory classification with demand forecasting models (ETS—Error, Trend, Seasonality, ARIMA—AutoRegressive Integrated Moving Average, Prophet—type of additive model) in a manufacturing enterprise to support sustainable resource management.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:18Z"
+  }
+ },
+ {
+  "title": "AQ-MultiCal: An Interactive No-Code Machine Learning Platform for Low-Cost Air Quality Sensor Calibration and Comparative Model Analysis",
+  "authors": [
+   "Mehmet Taştan",
+   "Eren Cihan Karsu Asal",
+   "Hayrettin Gökozan"
+  ],
+  "publication_date": "2026-04-14",
+  "abstract": "The high installation and operational costs of reference-grade air quality monitoring systems have accelerated the widespread adoption of low-cost sensors (LCS). However, their susceptibility to environmental influences, temporal drift, and measurement uncertainty necessitates robust calibration approaches to ensure reliable measurements. Although machine learning (ML)-based calibration methods have been widely investigated, most existing implementations rely on static analytical workflows and require programming expertise, which limits their accessibility for many domain specialists. To simplify and standardize the calibration process for low-cost air quality sensors, this study presents Air Quality Multi-Model Calibration (AQ-MultiCal), an interactive, no-code platform. The platform provides a unified environment for evaluating 14 regression models, performing automated hyperparameter optimization, and conducting comparative performance analysis through an intuitive graphical interface supported by interactive visualization tools. The platform is validated using CO2 measurements collected from January and February 2025. Experimental results indicate that the optimized k-nearest neighbors (kNN) model achieved the best performance, with a coefficient of determination of R2 = 0.990 with low prediction error. These results demonstrate that AQ-MultiCal enables accurate sensor calibration and systematic comparison of ML models while improving the accessibility of ML-based calibration through an open-source platform designed for domain experts without programming expertise.",
+  "doi": "10.3390/s26082398",
+  "url": "https://doi.org/10.3390/s26082398",
+  "venue": "Sensors",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a8553456ef13",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "To simplify and standardize the calibration process for low-cost air quality sensors, this study presents Air Quality Multi-Model Calibration (AQ-MultiCal), an interactive, no-code platform.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:27Z"
+  }
+ },
+ {
+  "title": "A Study on Demand Analysis and Forecasting and its Impact on Inventory Management in Supply Chain Logistics",
+  "authors": [
+   "Vaibhav gupta"
+  ],
+  "publication_date": "2026-04-06",
+  "abstract": "Modern supply chains operate within an increasingly globalized and unpredictable marketplace where the margin for error is razor-thin. Demand Analysis and Forecasting have emerged as the backbone of strategic and operational success, serving as the primary link between market requirements and logistical execution. The ability to anticipate customer needs with high precision is fundamental to maintaining a lean supply chain, as it directly governs the most critical aspects of business operations: procurement, production scheduling, and inventory optimization.",
+  "doi": "10.55041/ijsmt.v2i4.010",
+  "url": "https://doi.org/10.55041/ijsmt.v2i4.010",
+  "venue": "International Journal of Science, Strategic Management and Technology",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-549fcd08d3d1",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:21Z"
+  }
+ },
+ {
+  "title": "Improving Multi-Class Public Complaint Classification with LSTM, Word2Vec, and Random Oversampling",
+  "authors": [
+   "Azza Nimasari",
+   "Galuh Wilujeng Saraswati",
+   "Erba Lutfina"
+  ],
+  "publication_date": "2026-04-02",
+  "abstract": "Digital transformation in the public sector encourages local governments to enhance service quality through online complaint management systems. However, the high volume of incoming complaints and significant data imbalance across 31 Organisasi Perangkat Daerah (OPD) pose challenges for efficient manual classification, often resulting in delays and misclassification. This study proposes an automated text classification model that integrates Long Short-Term Memory (LSTM), Word2Vec, and Random Oversampling (ROS), optimized using the Adam algorithm. The novelty of this research lies in the integration of sequential modeling and imbalance handling to address an extreme multi-class classification problem involving 31 OPD categories within a highly imbalanced dataset. The research stages include text preprocessing, word embedding construction using Word2Vec, data balancing through ROS, and model training using LSTM. Experimental results show that the proposed model achieves an accuracy of 0.72, with macro-average precision, recall, and F1-score of 0.67, 0.67, and 0.66, respectively. Considering the complexity of classifying 31 classes and the presence of severe data imbalance, the macro F1-score of 0.66 indicates that the model is reasonably effective in capturing classification patterns, although performance is not yet evenly distributed across all classes. Overall, the combination of LSTM, Word2Vec, and ROS demonstrates potential as a baseline approach for automating public complaint classification in complex multi-class scenarios. The proposed model can improve the accuracy and speed of complaint distribution to the appropriate OPD, thereby enhancing the efficiency and responsiveness of public service delivery compared to conventional manual methods.",
+  "doi": "10.33395/sinkron.v10i2.15975",
+  "url": "https://doi.org/10.33395/sinkron.v10i2.15975",
+  "venue": "sinkron",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-325d42a470f6",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposes an automated text classification model that integrates Long Short-Term Memory (LSTM), Word2Vec, and Random Oversampling (ROS), optimized using the Adam algorithm.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:50Z"
+  }
+ },
+ {
+  "title": "Machine Learning Calibration Transfer for Low-Cost Air Quality Sensors: Distance-Based Uncertainty Quantification in a Hybrid Urban Monitoring Network",
+  "authors": [
+   "Petar Zhivkov",
+   "Stefka Fidanova"
+  ],
+  "publication_date": "2026-03-26",
+  "abstract": "Low-cost air quality sensors enable dense urban monitoring networks but require calibration against reference-grade instruments. While machine learning calibration is well-established for co-located sensor pairs, applying these calibrations to sensors deployed far from any reference station—the operational reality for most network sensors—lacks systematic methodology. We address this gap using 24 months of hourly data (August 2023–July 2025) from Sofia, Bulgaria, where five official reference stations (Executive Environmental Agency) operate alongside 22 AirThings low-cost sensors, four of which are co-located. Random Forest models achieved R2∈(0.53,0.75) across PM2.5, PM10, NO2, and O3, representing from 40% (for O3) to 408% (for PM2.5) improvement over Multiple Linear Regression baselines. Using leave-one-station-out spatial cross-validation, we derived pollutant-specific uncertainty growth rates (α) from 3.84% to 5.62% per km, characterizing how calibration uncertainty increases with distance from reference stations (statistically significant for PM10 and O3, p<0.05). Applied to 18 non-co-located sensors, the framework generated 1.2 million calibrated hourly measurements with 95% prediction intervals over the study period. Co-location sites spaced 6 km apart achieve a less than 30% uncertainty increase at network midpoints, within EU Air Quality Directive thresholds for indicative monitoring. These empirically derived α parameters enable network planners to predict measurement reliability at arbitrary sensor locations without ground-truth validation, providing evidence-based guidance for cost-effective hybrid monitoring network design.",
+  "doi": "10.3390/atmos17040335",
+  "url": "https://doi.org/10.3390/atmos17040335",
+  "venue": "Atmosphere",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-08addad13de3",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:29Z"
+  }
+ },
+ {
+  "title": "Modus+: A Probabilistic Machine Learning Framework for Calibration of Low-Cost Air Quality Sensor Networks",
+  "authors": [
+   "Harry James",
+   "Stephen Stratton",
+   "Adam M. Sykulski"
+  ],
+  "publication_date": "2026-03-13",
+  "abstract": "Low-cost air quality sensors (LCS) are increasingly used to complement regulatory monitoring, but their wider adoption is constrained by challenges in data quality and calibration. To address this, we developed Modus+, a novel probabilistic machine learning framework for network calibration and quality assurance. Modus+ maintains indicative-class measurements suitable for public health communication and policy applications while eliminating the need for resource-intensive co-location with a reference. Modus+ integrates diverse inputs – including satellite data, nearby reference monitors, and local meteorology – to generate probabilistic pollution predictions at each sensor location that serve as a proxy for a co-located reference. Where inputs lack predictive power, prediction intervals widen, providing an explicit quantification of uncertainty in space and time. Comparing predictions with LCS measurements, the system derives simple linear calibrations with confidence intervals on the slope, intercept and bias at the relevant limit value. This enables an evidence-based decision on whether and how to correct individual sensors, while preserving traceability to the underlying measurements. The framework is pollutant and sensor-agnostic and can be applied across diverse networks and operating conditions. We validated Modus+ through a three-year co-location study and a case study of its operational deployment within the Transport for Greater Manchester (TfGM) sensor network. Twelve low-cost PM sensors were co-located at four reference sites between 2022 and 2025, and for rolling 12-week periods we compared relative expanded uncertainty from (i) uncorrected data, (ii) calibration using short-term co-location (10 days), (iii) calibration using full co-location data, and (iv) Modus+ network calibration. Modus+ significantly improves performance compared to uncorrected data and short-term co-location and achieves the 50% relative expanded uncertainty criterion for indicative measurements. Through our ongoing deployment across the TfGM network, stakeholders have gained a robust understanding of how pollution levels change across the region. This information is being used to explore the impact of local pollution sources, such as domestic wood burning, and aid public engagement.",
+  "doi": "10.5194/egusphere-egu26-1368",
+  "url": "https://doi.org/10.5194/egusphere-egu26-1368",
+  "venue": "EGU General Assembly Conference Abstracts",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-89377581c174",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this, we developed Modus+, a novel probabilistic machine learning framework for network calibration and quality assurance.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:27Z"
+  }
+ },
+ {
+  "title": "Enhancing Inventory Planning in Retail SMES through Data‑Driven Demand Forecasting",
+  "authors": [
+   "Smrati Singh"
+  ],
+  "publication_date": "2026-03-11",
+  "abstract": "Retail small and medium enterprises (SMEs) face persistent challenges in balancing inventory availability against excessive holding costs. Forecasting errors directly translate into stockouts, lost sales, and inefficient capital utilization. This paper presents an end‑to‑end, SME‑oriented framework that integrates demand forecasting with inventory control and cost‑based performance evaluation. Using five years of daily sales data from the Kaggle Store Item Demand dataset, we compare simple heuristic baselines, classical exponential smoothing, and machine learning (ML) forecasting models. Forecast accuracy is evaluated using time‑series cross‑validation, and forecasts are converted into safety stock and reorder point decisions under a continuous review policy. A daily inventory simulation incorporating holding and stockout costs is used to quantify business impact. Results demonstrate that ML‑based forecasting consistently improves service levels and reduces total inventory‑related costs compared to traditional moving‑average heuristics, highlighting the practical value of data‑driven planning for SMEs.",
+  "doi": "10.58806/ijiissh.2026.v3i3n01",
+  "url": "https://doi.org/10.58806/ijiissh.2026.v3i3n01",
+  "venue": "International Journal of innovative inventions in Social Science and Humanities",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a32c4f6ca104",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an end‑to‑end, SME‑oriented framework that integrates demand forecasting with inventory control and cost‑based performance evaluation.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:18Z"
+  }
+ },
+ {
+  "title": "A review of machine learning approaches for improving calibration and performance of low-cost air quality sensor networks",
+  "authors": [
+   "Chaohua Yan"
+  ],
+  "publication_date": "2026-02-05",
+  "abstract": "Purpose This review critically examines the use of machine learning (ML) for calibrating low-cost air quality sensors (LCSs), which, despite their growing deployment for high-resolution monitoring, suffer from significant accuracy limitations. This paper aims to synthesize recent advances, evaluate methodological strengths and weaknesses and clarify ongoing debates regarding the reliability, transparency and generalizability of ML-based calibration strategies. Design/methodology/approach Drawing on more than 90 peer-reviewed studies published between 2013 and early 2024, identified through structured searches in Web of Science, Scopus, IEEE Xplore and Google Scholar using combinations of keywords such as “low-cost air quality sensor,” “machine learning calibration,” “drift correction” and “transferability,” this review surveys calibration approaches applied to major sensor types (optical, electrochemical, metal-oxide semiconductor and nondispersive infrared) across pollutants such as particulate matter, ozone and nitrogen dioxide. Both traditional regressions and advanced ML models are analyzed. The review highlights methodological practices, performance benchmarks and controversies regarding overfitting, model transferability and the role of ancillary variables. Findings Evidence demonstrates that ML calibration can reduce error metrics by more than 50% and raise correlation with reference monitors to R2 values exceeding 0.8–0.9. For optical particulate matter sensors, cross-study evaluations commonly report postcalibration R2 in the 0.8–0.95 range with slopes close to unity under long-term colocation, whereas calibrated electrochemical gas sensors for NO2 and O3 more typically achieve R2 between about 0.6 and 0.9, with larger site-to-site variability. Case studies from diverse environments illustrate how neural networks and gradient boosting often outperform simpler models when sufficient training data are available, while regression approaches remain robust and comparatively stable under limited-data conditions. However, challenges such as sensor drift, lack of standardized protocols and limited generalizability across sites persist. Transparency concerns, particularly with black-box models, further complicate adoption in regulatory settings. Originality/value By synthesizing results across pollutants, algorithms and deployment contexts, this review offers a balanced appraisal of ML’s potential and limitations for LCS calibration. It identifies best practices, emphasizes the importance of training data and validation strategies, and underscores emerging hybrid methods that integrate sensor physics with data-driven models. The analysis provides guidance for researchers, practitioners and policymakers seeking to enhance the reliability and scalability of low-cost sensor networks for air quality management.",
+  "doi": "10.1108/sr-10-2025-0761",
+  "url": "https://doi.org/10.1108/sr-10-2025-0761",
+  "venue": "Sensor Review",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-067da2d98975",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper aims to synthesize recent advances, evaluate methodological strengths and weaknesses and clarify ongoing debates regarding the reliability, transparency and generalizability of ML-based calibration strategies.",
+  "methodology": [
+   "gradient boosting",
+   "survey"
+  ],
+  "limitations": [
+   "Purpose This review critically examines the use of machine learning (ML) for calibrating low-cost air quality sensors (LCSs), which, despite their growing deployment for high-resolution monitoring, suffer from significant accuracy limitations.",
+   "Originality/value By synthesizing results across pollutants, algorithms and deployment contexts, this review offers a balanced appraisal of ML’s potential and limitations for LCS calibration."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:25Z"
+  }
+ },
+ {
+  "title": "Exploring Environmental and Temporal Performances of Machine Learning Models for Calibration of a Low-Cost PM2.5 Sensor",
+  "authors": [
+   "Roshan Wathore",
+   "Sharvari Wanjari",
+   "Abhishek Chakraborty",
+   "Nitin Labhasetwar"
+  ],
+  "publication_date": "2026-02-01",
+  "abstract": "Abstract Introduction Low-cost particulate matter sensors (LCPMS) require calibration for reliable PM 2.5 measurements. We propose a novel data-analytic framework to evaluate machine learning (ML) calibration approaches for fine particulate matter (PM 2.5 ) across the complete environmental and temporal scales relevant to the geographic location via a long-term co-location study in Vishakhapatnam, India. Methods We compared Random Forest (RF) and eXtreme Gradient Boosting (XGB) models while systematically incorporating temperature (T), relative humidity (RH), hour of day (HD), and month of year (MY) variables against baseline linear regression (LR) models. Additionally, a hybrid ensemble LR model combining the best-performing ML models was also explored. Overall model performance was assessed against the United States Environmental Protection Agency (USEPA) recommended performance metrics for low-cost PM₂.₅ sensors. In addition, the developed models were evaluated across environmental (T and RH) and temporal (TD and MY) scales by binning the respective variables. Categorical accuracies across air quality index (AQI) categories are also explored. Results and Discussion The best ML model reduced RMSE by 58% compared to the baseline LR model; the hybrid model performed better with a 63% reduction in RMSE compared to the baseline. The hybrid model exhibited the least errors across most environmental and temporal conditions, while satisfying the USEPA performance criteria. Conclusions The hybrid ensemble approach mitigates environmental and temporal variability effects on measurement accuracy, improving PM 2.5 quantification in diverse field conditions. Our framework provides a robust, computationally efficient approach that is sensor-model agnostic and adaptable to various target pollutants and calibration methodologies. Graphical abstract",
+  "doi": "10.1007/s44408-026-00094-6",
+  "url": "https://doi.org/10.1007/s44408-026-00094-6",
+  "venue": "Aerosol and Air Quality Research",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-67f266ee2953",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose a novel data-analytic framework to evaluate machine learning (ML) calibration approaches for fine particulate matter (PM 2.5 ) across the complete environmental and temporal scales relevant to the geographic location via a long-term co-location study in Vishakhapatnam, India.",
+  "methodology": [
+   "random forest",
+   "gradient boosting"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:29Z"
+  }
+ },
+ {
+  "title": "Artificial Intelligence–Driven Demand Forecasting and Inventory Performance in Omnichannel Supply Chains: The Contingent Roles of Data Quality, Demand Volatility, and Organizational Analytics Maturity",
+  "authors": [
+   "Shahab Atashzay"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "This study examined the effect of artificial intelligence–driven demand forecasting on inventory performance in omnichannel supply chains and tested the moderating roles of data quality, demand volatility, and organizational analytics maturity. A quantitative cross-sectional study was conducted among 312 managers, supervisors, analysts, and specialists employed in omnichannel organizations in Tehran, Iran. Data were collected using a structured questionnaire measuring artificial intelligence–driven demand forecasting, inventory performance, data quality, demand volatility, and organizational analytics maturity. The measurement model and structural relationships were analyzed using partial least squares structural equation modeling with 5,000 bootstrap resamples. Reliability, convergent validity, discriminant validity, multicollinearity, explanatory power, predictive relevance, effect sizes, and interaction effects were assessed. Artificial intelligence–driven demand forecasting had a significant positive effect on inventory performance (β = 0.421, p < 0.001). Data quality (β = 0.263, p < 0.001) and organizational analytics maturity (β = 0.196, p < 0.001) positively predicted inventory performance, whereas demand volatility had a significant negative effect (β = −0.148, p < 0.001). Data quality strengthened the forecasting–performance relationship (β = 0.163, p < 0.001), while demand volatility weakened it (β = −0.121, p = 0.001). Organizational analytics maturity also amplified the positive effect of artificial intelligence forecasting (β = 0.142, p = 0.001). The final model explained 61.2% of the variance in inventory performance and demonstrated acceptable predictive relevance and fit. Artificial intelligence–driven demand forecasting improves inventory performance in omnichannel supply chains, but its benefits are greatest when organizations possess high-quality integrated data and mature analytics capabilities and are reduced under highly volatile demand conditions.",
+  "doi": "10.61838/jmbs.388",
+  "url": "https://doi.org/10.61838/jmbs.388",
+  "venue": "Journal of Management and Business Solutions",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0a727ce2f4a6",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examined the effect of artificial intelligence–driven demand forecasting on inventory performance in omnichannel supply chains and tested the moderating roles of data quality, demand volatility, and organizational analytics maturity.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:23Z"
+  }
+ },
+ {
+  "title": "A Data-Quality Audit of a Public Low-Cost Sensor Co-location Dataset and the Consequences for Machine-Learning Calibration",
+  "authors": [
+   "Reginald Ogu"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Public co-location datasets are increasingly used to develop and benchmark machine-learning calibrations for low-cost air quality sensors, yet they are rarely audited before use. We audited an openly licensed dataset from Valencia, Spain, in which two ZPHS01B sensor nodes were co-located with a regulatory station for 237 days, and measured how its defects change calibration results. The audit found reference ozone values up to 97,336 µg m⁻³, several of them exact squares or cubes of plausible concentrations; constant sentinel-like negative values in the reference CO series; a humidity column that duplicates PM₁; hourly files that do not match the 10-minute files; low-cost CO and NO₂ channels that were effectively dead; stuck ozone output in up to 79 % of a node’s monthly records; and two “independent” nodes whose records are identical for the first eight weeks. The evaluation design mattered most. A gradient-boosting model given the date as a feature scored R² = 0.83 on a random 90/10 split but R² = −0.22 on the final tenth of the record. Leaving quality control out or keeping stuck segments shifted results further. We propose a short audit checklist for publishers and users of co-location data.",
+  "doi": "10.18535/ijsrm/v14i10.ec08",
+  "url": "https://doi.org/10.18535/ijsrm/v14i10.ec08",
+  "venue": "International Journal of Scientific Research and Management (IJSRM)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a6db2eb5f2ca",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "We propose a short audit checklist for publishers and users of co-location data.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:30Z"
+  }
+ },
+ {
+  "title": "Data-Driven Application of the Newsvendor Model for Retail Inventory Optimization Using Forecast–Error Demand Estimation",
+  "authors": [
+   "Md Shoaib Mahmud",
+   "Salman Ibrahim Saad",
+   "Mahmudul Hassan Miazi"
+  ],
+  "publication_date": "2025-12-20",
+  "abstract": "Retail inventory decisions often rely on managerial intuition or static rules even when rich demand forecasts and contextual data are available. This study applies the single-period newsvendor model to a retail dataset comprising 73,100 product-store-day observations containing demand forecasts, pricing, promotions, weather, and competitor information. We construct an empirical demand distribution using a forecast-error framework supported by highly accurate forecasts (correlation ≈ 0.997 with actual demand). Procurement, holding, and shortage costs are estimated using retail-appropriate assumptions, enabling calculation of the critical fractile and optimal daily stock levels. Results reveal a substantial gap between cost-optimal recommendations and actual retailer behavior: the retailer maintains near-zero stock-outs (≈0.7%) while the model-optimal policies would reduce inventory by 60-70% achieving approximately 48% cost savings. This discrepancy suggests a loss-averse newsvendor behavior where retailers implicitly prioritize service level over cost efficiency. The findings demonstrate how classical models benefit from modern forecast-based estimation and highlight opportunities for reducing costs through calibrated shortage cost assumptions and multi-period inventory strategies.",
+  "doi": "10.46254/ba08.20250372",
+  "url": "https://doi.org/10.46254/ba08.20250372",
+  "venue": "International Conference on Industrial Engineering and Operations Management (IEOM)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-411634ea8152",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study applies the single-period newsvendor model to a retail dataset comprising 73,100 product-store-day observations containing demand forecasts, pricing, promotions, weather, and competitor information.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:17Z"
+  }
+ },
+ {
+  "title": "Road pothole detection algorithm based on improved YOLOv10n",
+  "authors": [
+   "Wenjuan Gu",
+   "Xinyi Ruan",
+   "Xiaobao Liu",
+   "Yang Zou",
+   "Yixin Huang"
+  ],
+  "publication_date": "2025-09-17",
+  "abstract": "Abstract Road pothole detection is crucial for traffic safety, road maintenance efficiency, service life extension, and intelligent transportation system development. This paper proposes DDW-YOLOv10n, an advanced algorithm to address the accuracy and irregular pothole detection issues. Firstly, the Dynamic Sampling (DySample) module is integrated to enhance the neck’s feature fusion from a point-sampling perspective. Secondly, a new detection head fuses DCNv3 with Dynamic Head, combining attention mechanisms and leveraging DCNv3’s dynamic sampling for better irregular defect prediction. Finally, the MPDIoU loss is optimized via Wise-IoU v3, using a dynamic, non-monotonic mechanism with gradient enhancement for precise localization, improving detection accuracy and model convergence. Compared with the original YOLOv10n, DDW-YOLOv10n achieves 1.8% increase in mAP@0.5, reaching 83.4%, and 5.7% improvement in accuracy, attaining 88.2%, while decreasing the number of parameters. Compared with mainstream object detection algorithms (Faster R-CNN, SSD, YOLO series and RT-DETR.), DDW-YOLOv10n exhibits superior performance in terms of both accuracy and model weight, demonstrating the optimal overall detection capabilities in complex environments, which exhibits significant potential for application in automated road condition monitoring.",
+  "doi": "10.1088/2631-8695/ae02e3",
+  "url": "https://doi.org/10.1088/2631-8695/ae02e3",
+  "venue": "Engineering Research Express",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-60f982a6e013",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes DDW-YOLOv10n, an advanced algorithm to address the accuracy and irregular pothole detection issues.",
+  "methodology": [
+   "object detection",
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:20:55Z"
+  }
+ },
+ {
+  "title": "Assessing Machine Learning model and Transfer Learning for calibration of air quality Low-Cost Sensor Networks",
+  "authors": [
+   "Sahar Masmoudi",
+   "M. Tossa",
+   "Nathalie Redon",
+   "Laurent Spinelle",
+   "Alicia Gressent",
+   "Tatiana Macé",
+   "Sabine Crunaire"
+  ],
+  "publication_date": "2025-08-31",
+  "abstract": "Fine particulate matter (PM) is a highly hazardous urban air pollutant associated with significant health risks. Even at low concentrations, it can contribute to chronic and acute respiratory and cardiovascular diseases. For public health, their monitoring in ambient air is essential. Recently, low-cost sensors (LCS) have been widely deployed in various environments to monitor PM concentrations, advancing applications in citizen science, mobile monitoring, and pollution mapping (Zimmerman, 2022). However, reliability and performances of LCS are influenced by environmental factors (humidity, temperature, etc) and particles properties. To address these challenges, in-situ real-time calibration becomes a critical component of the quality assurance and quality control process. Developing a correction model requires deployment of sensors alongside reference instrument. While traditional linear regression models are widely used for calibration, they often fail to capture non-linearities, leading to potential errors. To overcome these limitations, Machine Learning (ML) and deep learning approaches have gained significant interest (Villanueva et al., 2023). This study addresses the challenge of ensuring accurate and reliable measurements from LCS used to monitor fine particulate matter (PM2.5) in ambient air. To tackle this issue, use of ML models was explored for in-situ calibration of LCS with focusing on both performances and transferability to remote locations. The SensEURcity dataset, collected in Antwerp (Van Poppel et al., 2023) has been leveraged. It includes PM2.5 measurements from LCS continuously collocated with an urban reference station (REF-801) as well as measurements with partial collocation. The dataset includes measurements, temperature, and relative humidity, gathered at a one-minute resolution for sensors and 1-hour resolution for reference instruments. The methodology of this study is summarized in Figure 1. Several ML models, including multiple linear regression, random forests, and Long Short-Term Memory (LSTM) networks, were evaluated for their ability to calibrate sensor data. Among these, the LSTM model outperformed others, achieving the lowest Root Mean Square Error (RMSE) of 8.79 μg/m³ (Figure 2). The LSTM's ability to capture temporal dependencies in the data is particularly effective for correcting sensor drift. The study also investigates the transferability of the LSTM model to sensors deployed on large urban areas. Results highlight significant improvements in data reliability, with an Intraclass Correlation Coefficient (ICC) (Qai et al., 2023) exceeding 0.75 and a substantial reduction in normalized RMSE (nRMSE) after calibration.",
+  "doi": "",
+  "url": "https://hal.science/hal-05540219",
+  "venue": "HAL",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e62f12f993e2",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This study addresses the challenge of ensuring accurate and reliable measurements from LCS used to monitor fine particulate matter (PM2.5) in ambient air.",
+  "methodology": [
+   "random forest",
+   "LSTM"
+  ],
+  "limitations": [
+   "To overcome these limitations, Machine Learning (ML) and deep learning approaches have gained significant interest (Villanueva et al., 2023)."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-12T23:19:26Z"
+  }
+ },
+ {
+  "title": "Design and Evaluation of a Scalable Data Pipeline for AI-Driven Air Quality Monitoring in Low-Resource Settings",
+  "authors": [
+   "Richard Sserujongi",
+   "Daniel Ogenrwot",
+   "Nicholas Niwamanya",
+   "Noah Nsimbe",
+   "Martin Bbaale",
+   "Benjamin Ssempala",
+   "Noble Mutabazi",
+   "Raja Fidel Wabinyai",
+   "Deo Okure",
+   "Engineer Bainomugisha"
+  ],
+  "publication_date": "2025-08-20",
+  "abstract": "The increasing adoption of low-cost environmental sensors and AI-enabled applications has accelerated the demand for scalable and resilient data infrastructures, particularly in data-scarce and resource-constrained regions. This paper presents the design, implementation, and evaluation of the AirQo data pipeline: a modular, cloud-native Extract-Transform-Load (ETL) system engineered to support both real-time and batch processing of heterogeneous air quality data across urban deployments in Africa. It is Built using open-source technologies such as Apache Airflow, Apache Kafka, and Google BigQuery. The pipeline integrates diverse data streams from low-cost sensors, third-party weather APIs, and reference-grade monitors to enable automated calibration, forecasting, and accessible analytics. We demonstrate the pipeline's ability to ingest, transform, and distribute millions of air quality measurements monthly from over 400 monitoring devices while achieving low latency, high throughput, and robust data availability, even under constrained power and connectivity conditions. The paper details key architectural features, including workflow orchestration, decoupled ingestion layers, machine learning-driven sensor calibration, and observability frameworks. Performance is evaluated across operational metrics such as resource utilization, ingestion throughput, calibration accuracy, and data availability, offering practical insights into building sustainable environmental data platforms. By open-sourcing the platform and documenting deployment experiences, this work contributes a reusable blueprint for similar initiatives seeking to advance environmental intelligence through data engineering in low-resource settings.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.14451",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.14451",
+  "id": "PAP-cb866553caf5",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents the design, implementation, and evaluation of the AirQo data pipeline: a modular, cloud-native Extract-Transform-Load (ETL) system engineered to support both real-time and batch processing of heterogeneous air quality data across urban deployments in Africa.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:25Z"
+  }
+ },
+ {
+  "title": "Public Complaint Management Information System Based on Complaint Topic Classification Using the Naive Bayes Model",
+  "authors": [
+   "Wildan Khotibul Umam Nasrulloh",
+   "Cahyo Hermanto",
+   "Ikbal Jamaludin",
+   "Lilis Emalia"
+  ],
+  "publication_date": "2025-08-05",
+  "abstract": "Superior public service is an essential component of community life. Pasirkaliki Village faces considerable hurdles in managing public grievances, including inefficiencies and complications in prioritizing complaints according to their urgency. This research proposes the creation of a Public Complaint Management Information System utilising the Naive Bayes method within the CodeIgniter Framework to address these challenges. The Naive Bayes method is selected for its efficacy in classifying data, enabling the identification of patterns and trends in incoming complaints. This system aims to enhance the efficiency and precision of complaint management, deliver swifter and more accurate responses, and ultimately improve public satisfaction with the services. The findings of this research are anticipated to enhance the provision of responsive and high-quality public services in Pasirkaliki Village.",
+  "doi": "10.55208/hasgnc24",
+  "url": "https://doi.org/10.55208/hasgnc24",
+  "venue": "Journal of Economics, Management, and Entrepreneurship",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-93b5e51bcf36",
+  "first_seen": "2026-12-13",
+  "analysis_basis": "abstract-only",
+  "objective": "This research proposes the creation of a Public Complaint Management Information System utilising the Naive Bayes method within the CodeIgniter Framework to address these challenges.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T23:19:37Z"
+  }
+ },
+ {
   "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
   "authors": [
    "Seyed Mohammad Sanjari",
@@ -1212,7 +2581,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-11T00:34:09Z"
+   "checked_at": "2026-12-12T23:20:59Z"
   }
  },
  {
@@ -1251,7 +2620,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:32:58Z"
+   "checked_at": "2026-12-12T23:20:58Z"
   }
  },
  {
@@ -1378,7 +2747,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:17Z"
+   "checked_at": "2026-12-12T23:21:02Z"
   }
  },
  {
@@ -1464,7 +2833,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:18Z"
+   "checked_at": "2026-12-12T23:21:03Z"
   }
  },
  {
@@ -1511,7 +2880,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:21Z"
+   "checked_at": "2026-12-12T23:21:04Z"
   }
  },
  {
@@ -2021,7 +3390,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:32:58Z"
+   "checked_at": "2026-12-12T23:20:58Z"
   }
  },
  {
@@ -2060,7 +3429,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:20Z"
+   "checked_at": "2026-12-12T23:21:03Z"
   }
  },
  {
@@ -2225,7 +3594,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:11Z"
+   "checked_at": "2026-12-12T23:21:01Z"
   }
  },
  {
@@ -10823,7 +12192,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:30Z"
+   "checked_at": "2026-12-12T23:21:07Z"
   }
  },
  {
@@ -10903,7 +12272,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:27Z"
+   "checked_at": "2026-12-12T23:21:06Z"
   }
  },
  {
@@ -11474,7 +12843,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:35Z"
+   "checked_at": "2026-12-12T23:21:13Z"
   }
  },
  {
@@ -11598,7 +12967,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:39Z"
+   "checked_at": "2026-12-12T23:21:17Z"
   }
  },
  {
@@ -12010,7 +13379,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:34Z"
+   "checked_at": "2026-12-12T23:21:12Z"
   }
  },
  {
@@ -12256,7 +13625,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:38Z"
+   "checked_at": "2026-12-12T23:21:15Z"
   }
  },
  {
@@ -12806,7 +14175,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:30Z"
+   "checked_at": "2026-12-12T23:21:09Z"
   }
  },
  {
@@ -13217,7 +14586,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-11T00:34:28Z"
+   "checked_at": "2026-12-12T23:21:06Z"
   }
  },
  {
@@ -13735,7 +15104,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:41Z"
+   "checked_at": "2026-12-12T23:21:18Z"
   }
  },
  {
@@ -14324,7 +15693,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:28Z"
+   "checked_at": "2026-12-12T23:21:07Z"
   }
  },
  {
@@ -14663,7 +16032,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:32Z"
+   "checked_at": "2026-12-12T23:21:11Z"
   }
  },
  {
@@ -15154,7 +16523,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:36Z"
+   "checked_at": "2026-12-12T23:21:14Z"
   }
  },
  {

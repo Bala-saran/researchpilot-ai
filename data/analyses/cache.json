@@ -4775,5 +4775,645 @@
    "input_tokens": 1632,
    "output_tokens": 4058
   }
+ },
+ "0a60d87b5ea6": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to present a low-cost autonomous pothole detection robot centered around an Arduino UNO for early pothole warning.",
+    "quote": "This paper presents a low-cost autonomous pothole detection robot built around an Arduino UNO."
+   },
+   "problem": {
+    "text": "Potholes endanger road users and damage vehicles, but traditional identification relies on slow manual surveys or happens after collisions.",
+    "quote": "Potholes endanger road users and damage vehicles, yet they are usually found through slow manual surveys or only after a vehicle has struck them."
+   },
+   "methodology": [
+    {
+     "text": "Mounting a downward-facing HC-SR04 ultrasonic sensor to detect potholes based on sudden increases in measured distance to the road surface beyond calibrated thresholds.",
+     "quote": "A downward-facing HC-SR04 ultrasonic sensor measures the distance to the road surface, and the detection decision rests entirely on this distance: a sudden rise above calibrated thresholds is treated as a possible pothole."
+    },
+    {
+     "text": "Including an SW-420 vibration sensor as an auxiliary secondary input.",
+     "quote": "An SW-420 vibration sensor is fitted only as an auxiliary input."
+    },
+    {
+     "text": "Using LEDs and a buzzer for status alerts (normal, warning, potential-pothole) and an L298N driver for controlling DC gear motors.",
+     "quote": "Green, blue and red LEDs and a buzzer signal normal, warning and potential-pothole conditions, and an L298N driver moves the DC gear motors."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The prototype passed four unit, three validation, and ten functional test cases, and succeeded in 13 out of 15 experimental trials (86.67%).",
+     "quote": "The prototype passed all four unit, three validation and ten functional test cases and succeeded in 13 of 15 experimental trials (86.67%); both failures were caused by loose connections."
+    },
+    {
+     "text": "Demonstrated that low-cost ultrasonic ranging is a viable solution for early pothole warning under controlled conditions.",
+     "quote": "The results indicate that inexpensive ultrasonic ranging is a practical basis for early pothole warning under controlled conditions."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "False-alarm rates could not be measured because no normal-road test cases were recorded.",
+     "quote": "Because no normal-road cases were recorded, false-alarm performance remains unmeasured."
+    },
+    {
+     "text": "Failures in testing were caused by loose connections.",
+     "quote": "both failures were caused by loose connections."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Arduino UNO",
+     "quote": "Arduino UNO"
+    },
+    {
+     "text": "HC-SR04 ultrasonic sensor",
+     "quote": "HC-SR04 ultrasonic sensor"
+    },
+    {
+     "text": "SW-420 vibration sensor",
+     "quote": "SW-420 vibration sensor"
+    },
+    {
+     "text": "L298N driver",
+     "quote": "L298N driver"
+    },
+    {
+     "text": "DC gear motors",
+     "quote": "DC gear motors"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:22:32Z",
+   "prompt_version": "1",
+   "input_tokens": 342,
+   "output_tokens": 3017
+  }
+ },
+ "636d55d8dbf5": {
+  "data": {
+   "objective": {
+    "text": "The authors propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework combining a Tobit Kalman filter with conformal prediction.",
+    "quote": "We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction."
+   },
+   "problem": {
+    "text": "Demand forecasting in family planning supply chains suffers from lost sales due to stockouts and service interruptions, causing censored demand that leads to biased forecasts, understocking, and unmet needs, while existing models fail to properly handle varied censoring mechanisms.",
+    "quote": "Lost sales due to stockouts and service interruptions create a major challenge for demand forecasting in family planning supply chains. When demand is censored, forecasts become biased, reinforcing cycles of understocking and unmet need. Existing models often ignore this distortion or treat all censoring mechanisms uniformly, limiting their decision relevance in operational settings."
+   },
+   "methodology": [
+    {
+     "text": "Integrates a Tobit Kalman filter with conformal prediction to address censored demand.",
+     "quote": "integrates a Tobit Kalman filter with conformal prediction"
+    },
+    {
+     "text": "Distinguishes between partial censoring from stockouts and full censoring from service interruptions or periods with no stock received.",
+     "quote": "explicitly distinguishes between partial censoring (stockouts) and full censoring (interruptions or no-stock-received periods), enabling context-sensitive state updates"
+    },
+    {
+     "text": "Adapts to uncertainty via dynamic process-noise inflation and yields distribution-free prediction intervals.",
+     "quote": "adapts to prolonged uncertainty through dynamic process-noise inflation and generates distribution-free prediction intervals, avoiding restrictive assumptions about error distributions"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Synthetic data and real-world data from the family planning program in Côte d’Ivoire.",
+     "quote": "synthetic and real-world data from the family planning program in Côte d’Ivoire"
+    }
+   ],
+   "results": [
+    {
+     "text": "TCKF outperforms benchmark methods in both point and probabilistic forecast accuracy and inventory performance.",
+     "quote": "TCKF consistently outperforms benchmark methods in forecast accuracy, considering both point and probabilistic forecasts, as well as in downstream inventory performance."
+    },
+    {
+     "text": "Improvements in forecast accuracy yield enhanced product availability and public health outcomes.",
+     "quote": "results show how improvements in forecast accuracy can translate into better product availability and enhanced public health outcomes."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Truncated conformal Kalman filter (TCKF)",
+     "quote": "truncated conformal Kalman filter (TCKF)"
+    },
+    {
+     "text": "Tobit Kalman filter",
+     "quote": "Tobit Kalman filter"
+    },
+    {
+     "text": "Conformal prediction",
+     "quote": "conformal prediction"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:22:49Z",
+   "prompt_version": "1",
+   "input_tokens": 392,
+   "output_tokens": 2496
+  }
+ },
+ "766ddcbe1f2f": {
+  "data": {
+   "objective": {
+    "text": "The objective of this study is to perform machine learning field calibration of a compact five-element carbon nanotube (CNT) sensor array using near-road ambient ozone measurements.",
+    "quote": "In this study, we integrate carbon nanotube (CNT) sensors based on thin films of three novel functionalized nanomaterials into a compact five-element sensor array and conduct ambient ozone measurements at a near-road location in downtown Atlanta, an area characterized by high vehicular emissions."
+   },
+   "problem": {
+    "text": "Low-cost sensor elements require field calibration against reference precision air quality monitors to enable accurate real-time environmental pollutant monitoring.",
+    "quote": "The sensor array is collocated with a precision ozone monitor, which provides the reference ambient ozone concentrations to calibrate the CNT sensor elements."
+   },
+   "methodology": [
+    {
+     "text": "Integrated three distinct ozone-sensitive functionalized CNT materials (Pt-CNT, PBD-CNT, and ODA-CNT) into a five-element sensor array.",
+     "quote": "In this study, we integrate carbon nanotube (CNT) sensors based on thin films of three novel functionalized nanomaterials into a compact five-element sensor array and conduct ambient ozone measurements at a near-road location in downtown Atlanta, an area characterized by high vehicular emissions."
+    },
+    {
+     "text": "Collocated the sensor array with a precision ozone monitor to collect field data of impedance magnitude and phase responses during summer.",
+     "quote": "The sensor array is collocated with a precision ozone monitor, which provides the reference ambient ozone concentrations to calibrate the CNT sensor elements."
+    },
+    {
+     "text": "Applied machine learning regression using ensembles of gradient-boosted and random forest decision trees with blocked cross-validation.",
+     "quote": "The field data comprising impedance magnitude and phase responses of the five sensors are analyzed using machine learning regression employing ensembles of gradient-boosted and random forest decision trees with blocked cross-validation."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Ambient near-road ozone field data collected in downtown Atlanta, comprising impedance magnitude and phase responses of the sensor array.",
+     "quote": "The field data comprising impedance magnitude and phase responses of the five sensors are analyzed using machine learning regression employing ensembles of gradient-boosted and random forest decision trees with blocked cross-validation."
+    }
+   ],
+   "results": [
+    {
+     "text": "The calibrated array successfully discriminates ambient ozone concentrations above 20 ppb on an unseen test data block.",
+     "quote": "Prediction on an unseen data block (not used in training and cross-validation) reveals that the array discriminates ambient ozone levels above 20 ppb with RMSE"
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Carbon Nanotube (CNT) Sensors (Pt-CNT, PBD-CNT, ODA-CNT)",
+     "quote": "Three distinct ozone-sensitive functionalized CNTs are investigated, namely, (a) Pt-CNT, comprising pristine CNTs decorated with platinum nanoparticles (~2 nm in diameter); (b) PBD-CNT, a composite of pristine CNTs and polybutadiene (PBD); and (c) ODA-CNT, comprising pristine CNTs covalently modified with octadecylamine (ODA) functional groups."
+    },
+    {
+     "text": "Gradient-boosted decision trees",
+     "quote": "ensembles of gradient-boosted and random forest decision trees with blocked cross-validation."
+    },
+    {
+     "text": "Random forest decision trees",
+     "quote": "ensembles of gradient-boosted and random forest decision trees with blocked cross-validation."
+    },
+    {
+     "text": "Precision ozone monitor",
+     "quote": "The sensor array is collocated with a precision ozone monitor, which provides the reference ambient ozone concentrations to calibrate the CNT sensor elements."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:23:06Z",
+   "prompt_version": "1",
+   "input_tokens": 470,
+   "output_tokens": 2488
+  }
+ },
+ "dc8fb2f4742b": {
+  "data": {
+   "objective": {
+    "text": "This study investigates whether a Koopman operator world model applied as a structured latent dynamics model within an offline reinforcement learning framework can enhance the out-of-distribution robustness of learned inventory policies and lower temporal difference target variance during training.",
+    "quote": "This paper investigates whether a Koopman operator world model, applied as a structured latent dynamics model within an offline reinforcement learning (RL) framework, can improve the out-of-distribution (OOD) robustness of learned inventory policies and reduce temporal difference (TD)-target variance during training."
+   },
+   "problem": {
+    "text": "Multi-echelon inventory optimization under demand distribution shift remains a significant challenge, where classical rule-based policies cannot utilize historical data structures and direct offline RL approaches face training variance.",
+    "quote": "Multi-echelon inventory optimization (MEIO) under demand distribution shift remains an open challenge in supply chain management."
+   },
+   "methodology": [
+    {
+     "text": "Proposed Koopman-enhanced Multi-Echelon Inventory Optimization (K-MEIO), a two-stage framework that combines a Deep Koopman World Model with Implicit Q-Learning.",
+     "quote": "We propose Koopman-enhanced Multi-Echelon Inventory Optimization (K-MEIO), a two-stage framework combining a Deep Koopman World Model (DKWM) with Implicit Q-Learning (IQL)."
+    },
+    {
+     "text": "Trained policy on simulated offline transitions calibrated from real retail demand statistics and conducted ablation experiments across five expectile values, three training seeds, and three out-of-distribution stress scenarios.",
+     "quote": "The Koopman-enhanced Implicit Q-Learning policy is trained entirely on simulated offline transitions calibrated from University of California, Irvine Online Retail and Rossmann Store Sales demand statistics. Ablation experiments across five expectile values, three training seeds, and three OOD stress scenarios are reported, together with full cost breakdowns."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "University of California, Irvine Online Retail demand statistics",
+     "quote": "University of California, Irvine Online Retail"
+    },
+    {
+     "text": "Rossmann Store Sales demand statistics",
+     "quote": "Rossmann Store Sales"
+    }
+   ],
+   "results": [
+    {
+     "text": "Under standard evaluation, K-MEIO achieves a 0.995 service level with zero capacity violations.",
+     "quote": "Under standard evaluation, K-MEIO achieves service level 0.995 with zero capacity violations."
+    },
+    {
+     "text": "K-MEIO achieves an out-of-distribution robustness ratio of 0.861 ± 0.039 under a 3x promotional demand spike and 0.882 ± 0.058 under a permanent demand mean shift, outperforming vanilla IQL.",
+     "quote": "Across three training seeds, K-MEIO achieves OOD robustness ratio 0.861 ± 0.039 under a 3× promotional demand spike and 0.882 ± 0.058 under a permanent demand mean shift, compared to 0.762 ± 0.153 and 0.842 ± 0.093 for vanilla IQL."
+    },
+    {
+     "text": "A historically calibrated base-stock policy outperforms all offline RL methods in standard and stress evaluations.",
+     "quote": "A historically calibrated base-stock policy (Hist-BSP) outperforms all offline methods in both standard and stress evaluations."
+    },
+    {
+     "text": "The Deep Koopman World Model yields temporal difference targets with 12.4% lower variance compared to direct next-state encoding.",
+     "quote": "enabling analytically tractable TD targets with 12.4% lower variance than direct next-state encoding."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The dataset comprises simulated transitions rather than real historical inventory records.",
+     "quote": "The offline dataset consists of simulated transitions calibrated using real retail demand statistics, not actual historical inventory records."
+    },
+    {
+     "text": "The Koopman spectral radius constraint serves as a regularization device rather than a formal guarantee of system stability.",
+     "quote": "The Koopman spectral radius constraint is a regularization device and does not constitute a formal stability guarantee for the true inventory system."
+    },
+    {
+     "text": "Variance reduction yields only modest robustness improvements across seeds.",
+     "quote": "The 12.4% variance reduction produces modest but consistent OOD robustness gains across seeds."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Deep Koopman World Model (DKWM)",
+     "quote": "Deep Koopman World Model (DKWM)"
+    },
+    {
+     "text": "Implicit Q-Learning (IQL)",
+     "quote": "Implicit Q-Learning (IQL)"
+    },
+    {
+     "text": "Koopman-enhanced Multi-Echelon Inventory Optimization (K-MEIO)",
+     "quote": "Koopman-enhanced Multi-Echelon Inventory Optimization (K-MEIO)"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:23:21Z",
+   "prompt_version": "1",
+   "input_tokens": 749,
+   "output_tokens": 2388
+  }
+ },
+ "7472fc5b8961": {
+  "data": {
+   "objective": {
+    "text": "This study investigates whether relational information can complement semantic text representations for the thematic analysis of citizen complaints.",
+    "quote": "This study investigates whether relational information can complement semantic text representations for the thematic analysis of citizen complaints."
+   },
+   "problem": {
+    "text": "Citizen complaint platforms generate large volumes of multilingual textual data, but conventional text representations analyze complaints independently without capturing surrounding urban context.",
+    "quote": "Citizen complaint platforms generate large volumes of multilingual textual data that can support urban service management, yet conventional text-based representations typically analyze each complaint independently and do not explicitly capture relationships with the surrounding urban context."
+   },
+   "methodology": [
+    {
+     "text": "Constructed a multi-view heterogeneous graph integrating complaint texts with annotated urban entities, spatial and contextual entity relations, and semantic complaint-complaint relations.",
+     "quote": "A multi-view heterogeneous graph was constructed from municipal requests collected through the iKOMEK109 service in Astana, Kazakhstan, integrating complaint texts with annotated urban entities, spatial and contextual entity relations, and semantic complaint–complaint relations."
+    },
+    {
+     "text": "Evaluated Entity, Spatial, and Semantic graph views using R-GCN, HGT, and an attention-based multi-view R-GCN configuration, comparing against a BGE-M3 text-only baseline.",
+     "quote": "Entity, Spatial, and Semantic graph views were evaluated using R-GCN, HGT, and an attention-based multi-view R-GCN configuration, with BGE-M3 embeddings and Logistic Regression serving as the text-only baseline."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Municipal request records collected from the iKOMEK109 service in Astana, Kazakhstan.",
+     "quote": "municipal requests collected through the iKOMEK109 service in Astana, Kazakhstan"
+    }
+   ],
+   "results": [
+    {
+     "text": "The bidirectional Multi-View R-GCN achieved a mean Macro F1-score of 0.7615 ± 0.0221 across three seeds.",
+     "quote": "The bidirectional Multi-View R-GCN achieved a mean Macro F1-score of 0.7615 ± 0.0221 across three model-initialization seeds on the reference partition."
+    },
+    {
+     "text": "A non-graph baseline combining complaint-text and directly linked entity embeddings reached a Macro F1-score of 0.7810, outperforming the text-only baseline (0.7220) and R-GCN (0.7381).",
+     "quote": "However, a non-graph baseline combining complaint-text and directly linked entity embeddings achieved a Macro F1-score of 0.7810 on the same partition, compared with 0.7220 for the text-only baseline and 0.7381 for the R-GCN in the fixed-seed comparison, indicating that part of the observed benefit arises from additional entity information rather than graph propagation alone."
+    },
+    {
+     "text": "For retrieval, the corrected two-hop Hybrid representation obtained MRR@10 = 0.7596 compared with 0.7628 for BGE-M3, showing no statistically significant advantage.",
+     "quote": "The corrected two-hop Hybrid representation obtained MRR@10 = 0.7596 compared with 0.7628 for BGE-M3, while producing small numerical improvements in Precision and NDCG."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Relative performance differences among models were sensitive to how data was partitioned.",
+     "quote": "Repeated-split analysis across five stratified data partitions further showed that the relative performance differences were sensitive to data partitioning."
+    },
+    {
+     "text": "The graph-derived signal provided no statistically reliable retrieval advantage over pure text representations.",
+     "quote": "Query-level paired bootstrap confidence intervals included zero for all evaluated metrics, and paired permutation tests found no statistically significant differences, indicating that the graph-derived signal did not provide a statistically reliable retrieval advantage over the text representation."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Multi-view heterogeneous graphs, R-GCN, HGT, attention-based multi-view R-GCN, BGE-M3 embeddings, and Logistic Regression.",
+     "quote": "Entity, Spatial, and Semantic graph views were evaluated using R-GCN, HGT, and an attention-based multi-view R-GCN configuration, with BGE-M3 embeddings and Logistic Regression serving as the text-only baseline."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:23:40Z",
+   "prompt_version": "1",
+   "input_tokens": 575,
+   "output_tokens": 3759
+  }
+ },
+ "60ac05e13207": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to synthesize literature regarding digital zakat adoption, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context.",
+    "quote": "The aim of this narrative review is to provide synthesis of the literature on the adoption of digital zakat, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context."
+   },
+   "problem": {
+    "text": "Limited digital literacy and technophobia present significant barriers to adopting digital zakat platforms, requiring users to navigate technological, financial, and religious tasks.",
+    "quote": "Limited digital literacy is an empirically confirmed barrier for adopting digital zakat, whereas technophobia constitutes a probable psychological barrier that has not been sufficiently investigated in relation to digital zakat."
+   },
+   "methodology": [
+    {
+     "text": "The authors conducted a narrative literature review to synthesize findings across digital zakat, usability, accessibility, and user literacy.",
+     "quote": "The aim of this narrative review is to provide synthesis of the literature on the adoption of digital zakat, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The review identified existing connections between digital zakat adoption and digital literacy, facilitating conditions, trust, system quality, and information quality.",
+     "quote": "The literature review shows that there are existing connections between digital zakat adoption and digital literacy, facilitating conditions, trust, system quality, and information quality."
+    },
+    {
+     "text": "Key barriers identified include complex navigation, lack of procedural guidance, error recovery difficulties, security concerns, and institutional mistrust.",
+     "quote": "As a result of the synthesis, the following potential barriers have been identified: navigation complexity, lack of guidance on how to perform procedures, problems with error recovery, security concerns, and mistrust toward institutions."
+    },
+    {
+     "text": "Key design strategies identified include simplified navigation, contextual guidance, accessibility design, user education, security information, and error recovery.",
+     "quote": "The following design implications have been identified: simplified navigation, contextual guidance, design for accessibility, education of users, security information, and error recovery."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "There is a lack of empirical research testing the direct relationship between specific website design interventions and website-level usability or technophobia reduction.",
+     "quote": "However, the connection between the above-mentioned design interventions and website-level usability and technophobia has not been sufficiently researched empirically."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Future research should experimentally test design interventions at the website level using diverse participant samples, including non-users and individuals with low digital literacy.",
+     "quote": "Therefore, future research needs to experimentally validate interventions at the website level using diverse samples of users with limited digital literacy and non-users."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Digital zakat websites",
+     "quote": "These factors are especially important for digital zakat websites since users need to combine their technological, financial, and religious skills."
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:23:57Z",
+   "prompt_version": "1",
+   "input_tokens": 421,
+   "output_tokens": 2524
+  }
+ },
+ "0f7a8e7f899a": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to evaluate and compare the performance of YOLOv8n, YOLOv11n, and YOLOv12n for detecting road potholes in smart road-monitoring systems.",
+    "quote": "This study seeks to evaluate the performance of YOLOv8n, YOLOv11n, and YOLOv12n in the context of smart road pothole detection."
+   },
+   "problem": {
+    "text": "Potholes threaten traffic safety and require automated detection, but there is a lack of uniform comparative evaluations for recent lightweight YOLO architectures.",
+    "quote": "Road potholes present a considerable threat to traffic safety, highlighting the need for precise and efficient automatic detection in road-monitoring systems. Although recent research has utilized various YOLO-based models for detecting potholes, there is a scarcity of comparative evaluations of the newest lightweight YOLO architectures under uniform experimental conditions."
+   },
+   "methodology": [
+    {
+     "text": "A quantitative experiment was conducted where YOLOv8n, YOLOv11n, and YOLOv12n were trained under identical preprocessing, configurations, and evaluation protocols.",
+     "quote": "A quantitative experimental approach was applied using the road pole dataset. Each model underwent training using identical preprocessing, training configurations, and evaluation protocols."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Road pole dataset",
+     "quote": "road pole dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "YOLOv11n achieved the best overall metrics with 90.02% precision, 90.25% mAP50, 48.35% mAP50–95, an inference time of 3.13 ms, and the highest end-to-end processing speed.",
+     "quote": "YOLOv11n delivered the best overall results, achieving 90.02% precision, 90.25% mAP50, and 48.35% mAP50–95, along with the quickest inference time of 3.13 ms and the highest end-to-end processing speed."
+    },
+    {
+     "text": "YOLOv12n achieved the highest recall at 86.11%, but performed worse overall in detection accuracy and computational efficiency compared to YOLOv11n.",
+     "quote": "Although YOLOv12n recorded the highest recall at 86.11%, its overall detection performance and computational efficiency were inferior to those of YOLOv11n."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "YOLOv8n",
+     "quote": "YOLOv8n"
+    },
+    {
+     "text": "YOLOv11n",
+     "quote": "YOLOv11n"
+    },
+    {
+     "text": "YOLOv12n",
+     "quote": "YOLOv12n"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:24:15Z",
+   "prompt_version": "1",
+   "input_tokens": 428,
+   "output_tokens": 2443
+  }
+ },
+ "70e6539ba952": {
+  "data": {
+   "objective": {
+    "text": "The objective of this work is to present the Bridgestone Dataset (BS Dataset), a tailor-made urban road pothole dataset designed for real-time detection, safety monitoring, and maintenance planning.",
+    "quote": "This work presents a tailor-made dataset for road pothole detection in urban environments, referred to as the Bridgestone Dataset (BS Dataset)."
+   },
+   "problem": {
+    "text": "Potholes and road surface hazards pose risks to vehicle safety and operational continuity, causing mechanical damage, passenger discomfort, increased maintenance costs, and reduced traffic efficiency.",
+    "quote": "Among these hazards, potholes are particularly significant because they can cause tire damage, suspension wear, wheel misalignment, and sudden vehicle instability."
+   },
+   "methodology": [
+    {
+     "text": "The authors developed a custom smartphone application using internal sensors to acquire vehicle-mounted imagery and telemetry data under realistic driving conditions.",
+     "quote": "To collect the dataset, the authors developed a smartphone application, which supports the acquisition of both images and vehicle telemetry by leveraging the device’s internal sensors."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The Bridgestone Dataset (BS Dataset) contains pothole bounding-box annotations alongside accelerometer and GPS telemetry signals.",
+     "quote": "This work presents a tailor-made dataset for road pothole detection in urban environments, referred to as the Bridgestone Dataset (BS Dataset)."
+    }
+   ],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Smartphone application using internal sensors for data collection.",
+     "quote": "To collect the dataset, the authors developed a smartphone application, which supports the acquisition of both images and vehicle telemetry by leveraging the device’s internal sensors."
+    },
+    {
+     "text": "Accelerometer and GPS sensors to capture vehicle dynamics.",
+     "quote": "In addition to pothole bounding-box annotations, it provides accelerometer and GPS signals to characterize the vehicle dynamics during operation which might help identifying hazard severity and the potential risk to the vehicle."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:24:29Z",
+   "prompt_version": "1",
+   "input_tokens": 394,
+   "output_tokens": 1903
+  }
+ },
+ "78ef05a6ce3e": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Real-World Multi-Route Validation of Bus Arrival Models",
+     "not_addressed": "Many bus arrival frameworks and algorithms are either purely conceptual without experimental verification or evaluated only on a single bus route.",
+     "why_it_matters": "Validation across diverse, multi-route networks and deployment settings is necessary to prove model robustness and generalizability under sparse real-world tracking conditions.",
+     "evidence": [
+      {
+       "paper_id": "PAP-acaa3f83860f",
+       "quote": "Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system"
+      },
+      {
+       "paper_id": "PAP-4b96ad070670",
+       "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Evaluations are frequently restricted to single routes or lack original empirical testing, limiting claims regarding broad applicability.",
+     "evidence": [
+      {
+       "paper_id": "PAP-acaa3f83860f",
+       "quote": "No original experimental results or measured prediction improvements are claimed in this study."
+      },
+      {
+       "paper_id": "PAP-4b96ad070670",
+       "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Studies disagree on the impact and necessity of integrating weather data for short-term bus arrival time prediction.",
+     "evidence": [
+      {
+       "paper_id": "PAP-24390c4e0086",
+       "quote": "Variable importance analysis highlighted instantaneous speed and recent travel history as dominant predictors, while weather showed minimal short-term impact."
+      },
+      {
+       "paper_id": "PAP-e04789c0c6fd",
+       "quote": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:24:47Z",
+   "prompt_version": "1",
+   "input_tokens": 2377,
+   "output_tokens": 3004
+  }
+ },
+ "dc33106f705e": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Integrating Vehicle Dynamics with Visual Detection for Risk Assessment",
+     "not_addressed": "Combining image-based pothole detection with accelerometer and GPS telemetry to evaluate hazard severity and impact on vehicle dynamics.",
+     "why_it_matters": "Utilizing smartphone internal telemetry alongside visual annotations allows systems to assess the actual physical risk and severity of potholes on vehicles.",
+     "evidence": [
+      {
+       "paper_id": "PAP-b8a94edeb8d9",
+       "quote": "In addition to pothole bounding-box annotations, it provides accelerometer and GPS signals to characterize the vehicle dynamics during operation which might help identifying hazard severity and the potential risk to the vehicle."
+      }
+     ]
+    },
+    {
+     "title": "Measuring False-Alarm Rates in Unconstrained Road Environments",
+     "not_addressed": "Evaluating pothole detection accuracy and false-alarm performance across standard, undamaged road surfaces.",
+     "why_it_matters": "Without testing on normal road conditions, false-alarm performance remains unmeasured, limiting real-world deployment viability.",
+     "evidence": [
+      {
+       "paper_id": "PAP-0409862c30d1",
+       "quote": "Because no normal-road cases were recorded, false-alarm performance remains unmeasured."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:25:04Z",
+   "prompt_version": "1",
+   "input_tokens": 876,
+   "output_tokens": 2641
+  }
+ },
+ "c54b0fcb8169": {
+  "data": {
+   "unsupported_claims": [
+    "PAP-1395cf44a08e indicates that effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation.",
+    "PAP-0ce019026ce2 identifies future work including asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
+   ],
+   "missing_evidence": [
+    "The evidence does not mention PAP-1395cf44a08e.",
+    "The evidence does not mention PAP-0ce019026ce2."
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T23:25:22Z",
+   "prompt_version": "1",
+   "input_tokens": 405,
+   "output_tokens": 2304
+  }
  }
 }

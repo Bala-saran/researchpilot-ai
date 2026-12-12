@@ -1,5 +1,278 @@
 [
  {
+  "id": "PRJ-5ca67c882c3b",
+  "topic_id": "road-damage",
+  "aspect_id": "explain",
+  "gap_id": "GAP-5ca67c882c3b",
+  "first_seen": "2026-12-13",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Privacy-preserving road damage survey with severity ranking (focus: explanations and uncertainty shown to users)",
+  "objectives": [
+   "Reproduce a baseline for road damage mapping from phones",
+   "Address explanations and uncertainty shown to users",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Computer Vision",
+  "priority_area": "Transportation",
+  "problem": "Damaged roads cause accidents, and surveys are infrequent.",
+  "target_users": [
+   "Road users",
+   "Municipal maintenance teams"
+  ],
+  "existing_approaches": [
+   "Manual surveys",
+   "Object detectors trained on road-damage datasets",
+   "Complaint portals"
+  ],
+  "research_gap": "Hypothesis. 0 of 16 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A phone survey tool that detects damage, blurs faces and plates on device and merges repeat sightings into a ranked map.",
+  "key_innovation": "Every output carries a calibrated confidence and a reason, with an explicit 'not sure' path. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Phone capture",
+   "On-device detection and blurring",
+   "Location de-duplication",
+   "Severity ranking",
+   "Map view"
+  ],
+  "technology_stack": [
+   "Python",
+   "PyTorch",
+   "ONNX",
+   "Leaflet with OpenStreetMap"
+  ],
+  "dataset_requirements": [
+   "Public road-damage datasets including Indian images (check licence)",
+   "Local survey images"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Urban Community Issues Object Detection Dataset",
+    "url": "https://zenodo.org/records/18871460"
+   },
+   {
+    "name": "NYC Pothole Claims — Roadway-Defect Claims Filed by Year, Borough and Month, and FY2023 Payouts (FY2016–FY2023)",
+    "url": "https://zenodo.org/records/23275540"
+   },
+   {
+    "name": "CAMBER Dataset – Road Survey Video #75",
+    "url": "https://zenodo.org/records/23667464"
+   },
+   {
+    "name": "CAMBER Dataset – Road Survey Video #34",
+    "url": "https://zenodo.org/records/23478555"
+   },
+   {
+    "name": "CAMBER Dataset – Road Survey Video #32",
+    "url": "https://zenodo.org/records/23421884"
+   }
+  ],
+  "data_collection": "Collect from a moving two-wheeler or on foot only with a safe, mounted phone.",
+  "hardware": "Android phones and a mount; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Data and annotation"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Detection model"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Capture app and map"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Field accuracy, privacy checks and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "mAP on local images",
+   "Duplicate merge accuracy",
+   "Expected calibration error and user agreement with explanations"
+  ],
+  "expected_outcome": "A working prototype for road damage mapping from phones with a measured evaluation of explanations and uncertainty shown to users.",
+  "risks": [
+   "Night and rain performance",
+   "Rider safety during collection",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 2,000–6,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-0409862c30d1",
+   "PAP-74c89434ec4e",
+   "PAP-170f9f9dd1cd",
+   "PAP-b2930e1eff24",
+   "PAP-741d984b9fbb",
+   "PAP-b8a94edeb8d9"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "title": "Long-Term Field and Commercial Validation of Predictive Monitoring in Cold Chains",
+  "problem": "Perishable goods spoil when temperature problems go unnoticed in transit.",
+  "proposed_solution": "A six-month engineering project to perform full-scale commercial cold chain deployment and long-term field validation of predictive monitoring systems, incorporating asynchronous sensor fusion, alternative model architectures, and causal analysis to monitor and prevent perishable goods spoilage.",
+  "key_innovation": "Integration of asynchronous sensor fusion, alternative model architectures, and causal analysis within a commercial cold chain deployment framework.",
+  "data_collection": "Long-term field validation collecting sensor data during commercial cold chain deployment to track temperature problems, product loss, energy consumption, operating costs, and emissions.",
+  "hardware": "Sensors for asynchronous sensor fusion and monitoring systems in transit.",
+  "expected_outcome": "Validation of the long-term effects of predictive monitoring systems on product loss, energy consumption, operating costs, and emissions in commercial cold chain deployments.",
+  "objectives": [
+   "Deploy predictive monitoring systems in commercial cold chain operations.",
+   "Conduct long-term field validation on product loss, energy consumption, operating costs, and associated emissions.",
+   "Implement asynchronous sensor fusion, alternative model architectures, and causal analysis."
+  ],
+  "methodology": [
+   "Asynchronous sensor fusion",
+   "Alternative model architectures",
+   "Causal analysis",
+   "Commercial cold chain deployment"
+  ],
+  "architecture": [
+   "Asynchronous sensor fusion pipeline",
+   "Alternative predictive model architectures"
+  ],
+  "technology_stack": [
+   "Predictive monitoring systems",
+   "Asynchronous sensor fusion tools",
+   "Alternative model architectures",
+   "Causal analysis framework"
+  ],
+  "evaluation_metrics": [
+   "Product loss",
+   "Energy consumption",
+   "Operating costs",
+   "Emissions"
+  ],
+  "target_users": [
+   "Commercial cold chain operators",
+   "Perishable goods logistics managers"
+  ],
+  "id": "PRJ-728fabc30abd",
+  "origin": "ai",
+  "topic_id": "cold-chain",
+  "aspect_id": "ai",
+  "gap_id": "GAP-a6a5feebc490",
+  "first_seen": "2026-12-13",
+  "domain": "Edge AI/IoT",
+  "priority_area": "Personal productivity",
+  "generation_method": "Drafted by gemini-3.5-flash from quoted evidence. Check every claim.",
+  "existing_approaches": [
+   "PAP-1395cf44a08e indicates that effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation. PAP-0ce019026ce2 identifies future work including asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
+  ],
+  "research_gap": "Long-Term Field and Commercial Validation of Predictive Monitoring. The long-term effects of monitoring systems on energy consumption, operational costs, product loss, and emissions, as well as full-scale commercial cold chain deployments, remain unvalidated.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "dataset_requirements": [
+   "Commercial cold chain deployment field dataset measuring temperature, product loss, energy consumption, operating costs, and emissions"
+  ],
+  "dataset_search_results": [],
+  "risks": [
+   "The long-term effects of monitoring systems on energy consumption, operational costs, product loss, and emissions, as well as full-scale commercial cold chain deployments, remain unvalidated prior to field testing.",
+   "Datasets named by the model must be confirmed to exist."
+  ],
+  "estimated_cost": "Not specified (Estimate proposed by an AI model; not a quotation)",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Member 1: Commercial Cold Chain Deployment Lead"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Member 2: Asynchronous Sensor Fusion Engineer"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Member 3: Alternative Model Architectures Specialist"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Member 4: Causal Analysis & Field Validation Analyst"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Month 1: Plan full-scale commercial cold chain deployment and define predictive monitoring parameters."
+   },
+   {
+    "month": 2,
+    "milestone": "Month 2: Implement asynchronous sensor fusion for tracking temperature problems in transit."
+   },
+   {
+    "month": 3,
+    "milestone": "Month 3: Construct and evaluate alternative model architectures for predictive monitoring."
+   },
+   {
+    "month": 4,
+    "milestone": "Month 4: Apply causal analysis to evaluate variables influencing perishable goods spoilage."
+   },
+   {
+    "month": 5,
+    "milestone": "Month 5: Conduct long-term field validation across active commercial cold chain routes."
+   },
+   {
+    "month": 6,
+    "milestone": "Month 6: Analyze systemic impacts on product loss, energy consumption, operating costs, and emissions."
+   }
+  ],
+  "feasibility": "Medium",
+  "references": [
+   "PAP-0ce019026ce2",
+   "PAP-1395cf44a08e"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "No candidate dataset found automatically; confirm data availability",
+    "Unsupported claim: PAP-1395cf44a08e indicates that effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation.",
+    "Unsupported claim: PAP-0ce019026ce2 identifies future work including asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis.",
+    "Missing evidence: The evidence does not mention PAP-1395cf44a08e.",
+    "Missing evidence: The evidence does not mention PAP-0ce019026ce2.",
+    "AI-drafted: manual review required"
+   ]
+  }
+ },
+ {
   "id": "PRJ-0511b48dbdbf",
   "topic_id": "transit",
   "aspect_id": "explain",
