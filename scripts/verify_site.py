@@ -71,8 +71,8 @@ def problems(site):
         want = {k if k.startswith("IDEA-") else "IDEA-" + k for k in base["ids"]}
         if not want <= have:
             out.append(f"curated projects missing from site: {sorted(want - have)[:3]}")
-        if any(i.get("origin") == "on-demand" for i in ideas):
-            out.append("generated ideas found in the public catalogue")
+        if any(i.get("origin") in ("on-demand", "community") for i in ideas):
+            out.append("generated ideas found in the static catalogue (community projects live in the Worker store, not in the built site)")
     elif "data/ideas/ideas.json" in data:
         out.append("ideas.json is not a list")
     for p in site.rglob("*"):

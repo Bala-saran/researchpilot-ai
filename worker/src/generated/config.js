@@ -380,6 +380,17 @@ export default {
   "content": 0.5,
   "warn": 0.3
  },
+ "publishing": {
+  "min_score": 70,
+  "min_references": 2,
+  "min_papers": 1,
+  "min_reachable": 1,
+  "reachability_timeout_ms": 3000,
+  "max_reachability_checks": 4,
+  "max_per_day": 25,
+  "max_total": 500,
+  "cache_ttl_seconds": 600
+ },
  "allowedOrigins": [
   "https://bala-saran.github.io"
  ],

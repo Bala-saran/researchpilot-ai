@@ -14,7 +14,7 @@ from .. import finder, storage
 from ..ai import config as ai_config
 from ..ai.service import AIInvalid, AIPaused, AIService
 from ..common import CODE_ROOT, log, norm_title, now_utc, read_json, repo_root, short_hash, today_ist
-from . import collectors, generate, store, validate
+from . import collectors, community, generate, store, validate
 
 
 def config():
@@ -126,7 +126,7 @@ def run(http, day=None, ai=None, force=False, dry_run=False, only=None):
         return {"id": None, "date": day, "status": "skipped", "message": "Already completed today"}
     run_id = f"DISC-{day}-{short_hash(now_utc() + str(os.getpid()))[:6]}"
     rec = {"id": run_id, "date": day, "started_at": now_utc(), "status": "running", "collectors": {}, "evidence_total": 0, "new_evidence": 0,
-           "candidates": 0, "published": 0, "rejected": 0, "converted_to_updates": 0, "updates": 0, "ai": "not used", "errors": [], "dry_run": dry_run}
+           "candidates": 0, "published": 0, "rejected": 0, "converted_to_updates": 0, "community_check": "not run", "community_duplicates": 0, "updates": 0, "ai": "not used", "errors": [], "dry_run": dry_run}
     if not dry_run:
         store.commit({"status": {**status, "last_attempt": rec["started_at"], "last_attempt_date": day}})
     try:
@@ -158,7 +158,9 @@ def run(http, day=None, ai=None, force=False, dry_run=False, only=None):
         generated, updates, rejected = list(st["generated"]), list(st["updates"]), list(st["rejected"])
         known_updates = {u["id"] for u in updates}
         rejected_ids = {r["id"] for r in rejected}
-        titles = [i["title"] for i in ideas]
+        comm = community.load(http, cfg)   # published community projects: a daily proposal must not duplicate one
+        rec["community_check"], rec["community_projects"] = comm["status"], len(comm["items"])
+        titles = [i["title"] for i in ideas] + [i["title"] for i in comm["items"]]
 
         # 1. rule-based updates for existing projects (no AI)
         for idea, e in match_updates(ideas, [x for x in evidence], day, cfg, known_updates):
@@ -171,6 +173,8 @@ def run(http, day=None, ai=None, force=False, dry_run=False, only=None):
         proposals = []
         if len(generated) >= cfg["limits"]["max_generated_total"]:
             rec["ai"] = "catalogue limit reached"
+        elif comm["status"] == "unavailable":  # cannot prove uniqueness against community projects: publish nothing today, try again on the next run
+            rec["ai"] = "skipped: community duplicate check unavailable"
         elif not service.available:
             rec["ai"] = f"paused: {service.stopped}"
         elif by_id:
@@ -184,10 +188,18 @@ def run(http, day=None, ai=None, force=False, dry_run=False, only=None):
                 rec["ai"] = "invalid response"
                 rec["errors"].append(str(exc)[:200])
         rec["candidates"] = len(proposals)
-        pool = list(ideas)
+        pool = list(ideas) + comm["items"]
         for p in proposals:
             pid = "REJ-" + short_hash(norm_title(p["title"]) + day)
             twin = validate.find_similar(p, pool, cfg)
+            if twin and twin.get("community"):  # community projects are not part of this catalogue: record the rejection, publish nothing
+                if pid not in rejected_ids:
+                    rejected.append({"id": pid, "run_id": run_id, "date": day, "title": p["title"], "status": "rejected", "created_at": now_utc(),
+                                     "reasons": [f"unique: too similar to community project {twin['id']}"], "gates": {"unique": False},
+                                     "scores": {}, "total": 0, "proposal": p})
+                rec["rejected"] += 1
+                rec["community_duplicates"] += 1
+                continue
             if twin:  # an existing idea can be updated: do not create a duplicate project
                 items = [by_id[i] for i in p["evidence_ids"] if i in by_id]
                 if items and len(updates) < 10 ** 5:
@@ -239,7 +251,7 @@ def run(http, day=None, ai=None, force=False, dry_run=False, only=None):
                         known_updates.add(u["id"])
                         rec["updates"] += 1
 
-        if rec["ai"].startswith("paused") or rec["ai"] == "invalid response" or any(not h["ok"] for h in health.values()):
+        if rec["ai"].startswith(("paused", "skipped")) or rec["ai"] == "invalid response" or any(not h["ok"] for h in health.values()):
             rec["status"] = "partial"
         else:
             rec["status"] = "success"

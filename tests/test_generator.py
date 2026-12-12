@@ -45,10 +45,10 @@ def test_worker_summary_parser_handles_every_node_output_format():
 
 @node
 def test_worker_test_suite_passes():
-    out = subprocess.run(["node", "--test", "worker/test/worker.test.mjs"], capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=ROOT)
+    out = subprocess.run(["node", "--test", "worker/test/worker.test.mjs", "worker/test/publish.test.mjs"], capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=ROOT)
     assert out.returncode == 0, out.stdout[-1500:]            # the process exit code is the primary verdict
     counts = worker_summary(out.stdout)
-    assert counts["fail"] == 0 and counts["pass"] == counts["tests"] >= 28, counts
+    assert counts["fail"] == 0 and counts["pass"] == counts["tests"] >= 50, counts
 
 
 def test_worker_config_is_in_sync_with_repository_config():

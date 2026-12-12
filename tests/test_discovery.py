@@ -65,6 +65,7 @@ def cfg_patch(monkeypatch, **over):
     cfg = engine.config()
     cfg["evidence"]["topics_per_run"] = 1
     cfg["feeds"] = [{"name": "Test Feed", "url": "https://feed.example/rss"}]
+    cfg["community_check"] = {"enabled": False}   # community duplicate checks have their own tests (tests/test_daily_e2e.py)
     for k, v in over.items():
         cfg[k] = v
     monkeypatch.setattr(engine, "config", lambda: cfg)

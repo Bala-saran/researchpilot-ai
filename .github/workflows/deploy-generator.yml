@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "22"
       - name: Worker tests (mocked, no network)
-        run: node --test worker/test/worker.test.mjs
+        run: node --test worker/test/worker.test.mjs worker/test/publish.test.mjs
       - name: Refuse to deploy with an unconfigured KV namespace
         run: |
           if grep -q "REPLACE_WITH_KV_NAMESPACE_ID" worker/wrangler.toml; then echo "worker/wrangler.toml still has the KV placeholder; see docs/SECURE_BACKEND_SETUP.md step 3"; exit 1; fi

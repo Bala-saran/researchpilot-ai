@@ -5,6 +5,10 @@ import { similar } from "./similarity.js";
 import { gather } from "./evidence.js";
 import { callGemini, GenError } from "./gemini.js";
 import { SYSTEM, userPrompt } from "./prompts.js";
+import { assess, toRecord } from "./publish.js";
+import { screenRecord } from "./safety.js";
+import { CACHE_KEY } from "./registry.js";
+export { ProjectRegistry } from "./registry.js";
 
 const SESSION = /^[A-Za-z0-9_-]{16,64}$/;
 const CONTROL = /[\u0000-\u001f\u007f]/;
@@ -45,7 +49,7 @@ function parseBody(text) {
   const avoid = body.avoid === undefined ? [] : body.avoid;
   if (!Array.isArray(avoid) || avoid.length > CFG.limits.max_avoid_titles || avoid.some(a => typeof a !== "string" || a.length > 160 || CONTROL.test(a))) return { error: "Invalid request." };
   if (typeof body.session !== "string" || !SESSION.test(body.session)) return { error: "Invalid request." };
-  return { query, variant, avoid: avoid.map(a => a.trim()).filter(Boolean), session: body.session };
+  return { query, variant, avoid: avoid.map(a => a.trim()).filter(Boolean), session: body.session, publish: body.publish === true };
 }
 
 async function loadCatalogue(env) {
@@ -84,6 +88,69 @@ async function recordUsage(kv, day, patch) {
   await writeKV(kv, key, cur, 90000);
 }
 
+const registryStub = env => env.REGISTRY.get(env.REGISTRY.idFromName("community-v1"));
+async function registryCall(env, path, body) {
+  let timer;
+  const limit = new Promise((_, no) => { timer = setTimeout(() => no(new Error("registry timeout")), 8000); });
+  try {
+    const res = await Promise.race([registryStub(env).fetch(`https://registry${path}`, body === undefined ? { method: "GET" } : { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json" } }), limit]);
+    return await res.json();
+  } finally { clearTimeout(timer); }
+}
+
+/**
+ * Publishing switch, read on every request (nothing is cached in the isolate). It is OFF unless KV key "ctl:publish" is exactly "on".
+ * The environment variable PUBLISH_ENABLED="false" is a hard override that forces it off. Any error reading KV means off.
+ */
+export async function publishingMode(env) {
+  if (env.PUBLISH_ENABLED === "false" || !env.GEN_KV) return "off";
+  try { return (await env.GEN_KV.get("ctl:publish")) === "on" ? "on" : "off"; } catch { return "off"; }
+}
+
+/** Decides and performs publication. Never throws; the idea itself was already generated. */
+async function publication({ input, idea, evidence, duplicates, catalogueItems, env }) {
+  if (!input.publish) return { status: "generated", reasons: ["publishing_not_requested"] };
+  if (!env.REGISTRY) return { status: "generated", reasons: ["publishing_unavailable"] };
+  if (catalogueItems === null) return { status: "generated", reasons: ["uniqueness_unchecked"], retryable: true };
+  const a = await assess({ idea, evidence: evidence.map(e => ({ ...e })), query: input.query, catalogue: catalogueItems, duplicates, cfg: CFG });
+  const summary = { score: a.score, components: a.components };
+  if (a.status === "duplicate") return { status: "duplicate", reasons: a.reasons, matches: a.matches.map(m => ({ id: m.id, title: m.title, similarity: m.similarity })), ...summary };
+  if (!a.eligible) return { status: "generated", reasons: a.reasons, ...summary };
+  if (await publishingMode(env) !== "on") return { status: "validated", reasons: ["publishing_paused"], ...summary };
+  try {
+    const record = await toRecord({ idea, references: a.references, score: a.score, components: a.components, now: new Date().toISOString() });
+    const found = screenRecord(record);   // last look at the exact record that would become public
+    if (found.length) return { status: "generated", reasons: [`contains possible personal data or secrets (${found.join(", ")})`], ...summary };
+    const r = await registryCall(env, "/publish", { record });
+    if (r.status === "published") return { status: "published", project_id: r.record.id, existing: r.existing === true, community_count: r.count, project: r.record, ...summary };
+    if (r.status === "duplicate") return { status: "duplicate", reasons: ["too similar to an existing community project"], matches: (r.matches || []).map(m => ({ id: m.id, title: m.title, similarity: m.similarity })), ...summary };
+    return { status: "failed_to_publish", reasons: [String(r.reason || "storage_error")], retryable: r.reason !== "repository_full", ...summary };
+  } catch {
+    return { status: "failed_to_publish", reasons: ["storage_unavailable"], retryable: true, ...summary };
+  }
+}
+
+async function projectsResponse(env, origin) {
+  if (!env.REGISTRY) return json({ ok: true, count: 0, projects: [], available: false, publishing: "off" }, 200, origin, { "cache-control": "public, max-age=30" });
+  let snap = null;
+  try { snap = env.GEN_KV ? await readKV(env.GEN_KV, CACHE_KEY) : null; } catch { snap = null; }   // a cache read failure falls back to the store
+  if (!snap) { try { snap = await registryCall(env, "/list"); } catch { return fail("unavailable", 503, "Community projects are temporarily unavailable.", origin); } }
+  return json({ ok: true, available: true, publishing: await publishingMode(env), rev: snap.rev, count: snap.count, updated: snap.updated, projects: snap.projects }, 200, origin, { "cache-control": "public, max-age=30" });
+}
+
+const same = (a, b) => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; };
+async function adminImport(request, env, origin) {
+  const token = env.ADMIN_TOKEN;
+  if (!token) return fail("not_found", 404, "Not found.", origin);
+  const given = (request.headers.get("authorization") || "").replace(/^Bearer /, "");
+  if (!same(given, token)) return fail("forbidden", 403, "Forbidden.", origin);
+  if (!env.REGISTRY) return fail("not_configured", 503, "Storage is not configured.", origin);
+  const raw = await request.text();
+  if (raw.length > 4_000_000) return fail("too_large", 413, "Backup too large.", origin);
+  let body; try { body = JSON.parse(raw); } catch { return fail("bad_request", 400, "Send JSON.", origin); }
+  try { return json(await registryCall(env, "/import", { records: body.projects || body.records }), 200, origin); } catch { return fail("unavailable", 503, "Storage unavailable.", origin); }
+}
+
 export async function handle(request, env) {
   const url = new URL(request.url);
   const origin = allowedOrigin(request, env);
@@ -94,6 +161,8 @@ export async function handle(request, env) {
       "access-control-allow-headers": "content-type", "access-control-max-age": "86400", vary: "Origin" } });
   }
   if (url.pathname === "/health" && request.method === "GET") return json({ ok: true, enabled: env.GENERATOR_ENABLED !== "false" }, 200, origin);
+  if (url.pathname === "/projects" && request.method === "GET") return projectsResponse(env, origin);
+  if (url.pathname === "/admin/import" && request.method === "POST") return adminImport(request, env, origin);
   if (url.pathname !== "/generate") return fail("not_found", 404, "Not found.", origin);
   if (request.method !== "POST") return fail("method_not_allowed", 405, "Use POST.", origin);
   if (hasOrigin && !origin) return fail("forbidden", 403, "This site is not allowed to use the generator.", "");
@@ -109,11 +178,12 @@ export async function handle(request, env) {
 
   const lim = limitsOf(env), kv = env.GEN_KV, day = new Date().toISOString().slice(0, 10);
   const norm = input.query.toLowerCase();
-  const cacheKey = `cache:${await sha(`${norm}|${input.variant}|${input.avoid.join("|").toLowerCase()}`)}`;
+  const cacheKey = `cache:${await sha(`${norm}|${input.variant}|${input.avoid.join("|").toLowerCase()}|${input.publish}`)}`;
   const cached = await readKV(kv, cacheKey);
   if (cached) {  // identical request: no model call and no allowance used
     await recordUsage(kv, day, { cache_hits: 1 }).catch(() => {});
-    return json({ ...cached, cached: true }, 200, origin);
+    const again = cached.publication?.status === "published" ? { ...cached.publication, existing: true } : cached.publication;  // nothing new is added on a replay
+    return json({ ...cached, cached: true, ...(again ? { publication: again } : {}) }, 200, origin);
   }
   const ip = await sha(`${env.IP_SALT || "rp"}|${request.headers.get("cf-connecting-ip") || "unknown"}`);
   const blocked = await admit(kv, day, ip.slice(0, 32), await sha(input.session).then(s => s.slice(0, 32)), lim, origin);
@@ -142,11 +212,15 @@ export async function handle(request, env) {
     return fail("invalid_output", 502, "The generated idea did not pass the quality checks. Please try again or refine your topic.", origin);
   }
   idea.evidence_ids = [...new Set(idea.evidence_ids.filter(id => byId.has(id)))];  // ids that were not searched are dropped
-  const duplicates = similar(idea, [...(await loadCatalogue(env) || []), ...input.avoid.map(title => ({ id: "", title }))], CFG.duplicate);
+  const catalogueItems = await loadCatalogue(env);
+  const duplicates = similar(idea, [...(catalogueItems || []), ...input.avoid.map(title => ({ id: "", title }))], CFG.duplicate);
+  const kept = idea.evidence_ids.map(id => byId.get(id)).filter(Boolean);
+  const pub = await publication({ input, idea, evidence: kept, duplicates, catalogueItems, env });
   const body = { ok: true, id: `GEN-${(await sha(idea.title)).slice(0, 10)}`, idea,
     evidence: idea.evidence_ids.map(id => { const { text, ...rest } = byId.get(id); return rest; }), searched,
-    duplicates, catalogue_checked: catalogue.items !== null, generated_at: new Date().toISOString(), cached: false };
-  await Promise.all([recordUsage(kv, day, { ...used, generated: 1 }), writeKV(kv, cacheKey, body, CFG.limits.cache_ttl_seconds)]).catch(() => {});
+    duplicates, catalogue_checked: catalogueItems !== null, generated_at: new Date().toISOString(), cached: false, publication: pub };
+  const cacheable = pub.status !== "failed_to_publish" && !pub.retryable;  // a failed save or an unchecked idea must be retried, not replayed from cache
+  await Promise.all([recordUsage(kv, day, { ...used, generated: 1 }), cacheable ? writeKV(kv, cacheKey, body, CFG.limits.cache_ttl_seconds) : null]).catch(() => {});
   return json(body, 200, origin);
 }
 

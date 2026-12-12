@@ -23,7 +23,7 @@ Which run wins: the first one that **starts inside a new IST day and completes**
 |---|---|
 | `scripts/validate_data.py` (schemas on all data) | **Blocking**, before commit |
 | Trial `build_site.py` into a temp folder | **Blocking**, before commit |
-| `scripts/verify_site.py` on the built site: required files and parsable JSON, 30 curated projects present and fingerprints equal to `curated_baseline.json`, no generated ideas in the public catalogue, no private paths, no secret-looking text, valid `freshness.json` | **Blocking**, before commit **and** again in `pages.yml` before upload |
+| `scripts/verify_site.py` on the built site: required files and parsable JSON, 30 curated projects present and fingerprints equal to `curated_baseline.json`, no generated or community ideas in the built static catalogue (community projects are served live by the Worker), no private paths, no secret-looking text, valid `freshness.json` | **Blocking**, before commit **and** again in `pages.yml` before upload |
 | Pages build, `deploy-pages`, live confirmation | A failed build/deploy never replaces the live site |
 | Full `pytest` suite | **Non-blocking** (`continue-on-error`) so a code or test problem cannot silently stop research updates; **but** the last step of the job fails the run (red, `::error`, step summary) whenever the suite failed, so it can never look like a green test run |
 The test suite checks the code, using synthetic data; the blocking gates check the real data and the real built output, which is what production safety depends on. Corrupt or unsafe data therefore cannot be published just because pytest is non-blocking. A code change that breaks the verification gate stops publishing loudly (a failed run), not silently.
@@ -67,3 +67,14 @@ Repository history shows the bot's daily commit at 09:13 UTC on 12-06 for a 01:1
 
 ## Relationship to the generator
 The daily workflow is unaffected by the generator: it is deployed separately and manually (`deploy-generator.yml`) and never runs on a schedule.
+
+
+## Daily projects, community projects and duplicates
+
+Every new daily proposal goes through these steps in one run (`agents/discovery/engine.py`), and nothing is published unless all pass:
+
+1. **Validation:** eight gates (sources exist, minimum evidence, grounded quotes, text quality, supported claims, feasibility, technology relevance, live source URLs) plus a five-dimension score with a minimum total. The result is stored with the project.
+2. **Duplicate check against all three sources:** curated and earlier daily projects (a duplicate becomes an *update* to the existing project), and the **published community projects**, read from the Worker's public `GET /projects` (read-only, no secret). A duplicate of a community project is recorded privately as rejected (`unique` gate) and nothing is published or attached to it. The model is also shown the community titles so it avoids them.
+3. **Fail-safe:** if the community list cannot be fetched (network error, HTTP 5xx, unusable answer, count mismatch), the run publishes **no new project** and spends no AI quota. Evidence collection and rule-based updates still happen, the run is `partial` (not `success`), and the next scheduled run the same day tries again. The public run history says the duplicate check was unavailable. A Worker without `/projects` (404, not yet redeployed) or without a store means "no community projects exist" and the run proceeds. The check can be turned off with `community_check.enabled = false` in `config/discovery.json`.
+4. **Storage and display:** accepted projects are appended to `data/discovery/generated.json`, the site build writes them into `data/ideas/ideas.json` with origin `ai-generated`, and the Project Explorer shows them to every visitor (filter "AI-discovered", dashboard "Daily research"). Tests: `tests/test_daily_e2e.py` and `tests/e2e/daily_visibility.mjs` (mocked services, real browser).
+5. The other direction: the Worker's community publishing compares a visitor's idea with the published catalogue (curated and daily), refreshed hourly, so a daily project published in the last hour might not be seen by that check.

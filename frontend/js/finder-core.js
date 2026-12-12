@@ -8,10 +8,11 @@ const Finder = (() => {
     difficulty: ["Beginner", "Intermediate", "Advanced"],
     duration: ["1–3 months", "3–4 months", "4–6 months"],
     budget: ["Free / Open Source", "Low Budget", "Moderate Budget"],
-    origin: ["Curated", "AI-discovered"],
+    origin: ["Curated", "AI-discovered", "Community"],
     category: ["Application Development", "Research-Based Project", "AI/ML Model", "Full-Stack Application", "Data Analytics", "Social Impact Project"],
     skill: ["Python", "Java", "SQL", "React", "Machine Learning", "Deep Learning", "NLP", "Computer Vision", "APIs", "Cloud"],
   };
+  const ORIGIN_OF = { Curated: "curated", "AI-discovered": "ai-generated", Community: "community" };
   const technologies = ideas => [...new Set(ideas.flatMap(i => i.technologies))].sort();
   const countBy = (ideas, values) => Object.entries(ideas.reduce((a, i) => { for (const v of values(i)) a[v] = (a[v] || 0) + 1; return a; }, {}))
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
@@ -41,7 +42,7 @@ const Finder = (() => {
     && (!f.difficulty || i.difficulty === f.difficulty) && (!f.duration || duration(i) === f.duration)
     && (!f.budget || i.budget === f.budget) && (!f.category || i.categories.includes(f.category)) && (!f.skill || i.skills.includes(f.skill))
     && (!f.technology || i.technologies.includes(f.technology))
-    && (!f.origin || (f.origin === "AI-discovered") === (i.origin === "ai-generated")));
+    && (!f.origin || ORIGIN_OF[f.origin] === i.origin));
 
   /* Domain, difficulty ceiling, time, budget ceiling, team size and project type are strict. Skills rank. */
   const RULES = {
@@ -190,7 +191,44 @@ const Finder = (() => {
       evidence: (Array.isArray(r.evidence) ? r.evidence : []).slice(0, 8).filter(e => url(e.url)).map(e => ({ id: str(e.id, 12), kind: ["paper", "repository", "dataset"].includes(e.kind) ? e.kind : "paper",
         title: str(e.title, 200), url: url(e.url), source: str(e.source, 40), year: Number.isInteger(e.year) ? e.year : null })),
       searched: r.searched && typeof r.searched === "object" ? r.searched : {},
+      publication: normalizePublication(r.publication),
       duplicates: (Array.isArray(r.duplicates) ? r.duplicates : []).slice(0, 5).map(d => ({ id: str(d.id, 60), title: str(d.title, 160), similarity: Number(d.similarity) || 0, duplicate: d.duplicate === true })) };
+  }
+
+  /** A published community record (from the Worker) in the same shape as a catalogue project, so it appears in every list, filter and detail page. */
+  function communityToIdea(rec) {
+    const i = rec && rec.idea;
+    if (!rec || !/^COM-[0-9a-f]{12}$/.test(rec.id || "") || !i || typeof i.title !== "string" || !Array.isArray(i.modules) || !Array.isArray(i.roadmap)) return null;
+    const url = u => { try { const x = new URL(u); return x.protocol === "https:" ? x.href : ""; } catch (e) { return ""; } };
+    const list = (a, n, m) => (Array.isArray(a) ? a : []).map(x => str(x, n)).filter(Boolean).slice(0, m);
+    const date = d => (/^\d{4}-\d{2}-\d{2}$/.test(d || "") ? d : "1970-01-01");
+    const refs = (Array.isArray(rec.references) ? rec.references : []).filter(r => url(r.url)).slice(0, 12);
+    const papers = refs.filter(r => r.kind === "paper");
+    const lo = Math.max(1, Number(i.months_min) || 3), hi = Math.max(lo, Number(i.months_max) || lo);
+    const budget = OPTIONS.budget.includes(i.budget) ? i.budget : "Free / Open Source";
+    const modules = i.modules.slice(0, 7).map(m => `${str(m && m.name, 80)}: ${str(m && m.description, 300)}`);
+    const added = date(rec.created_date);
+    return { id: rec.id, origin: "community", title: str(i.title, 120), summary: str(i.short_description, 300), domains: [str(i.domain, 60)], subdomain: str(i.subdomain, 80) || "General",
+      problem: str(i.problem, 900), why: str(i.why_it_matters, 700), solution: str(i.proposed_solution, 1200), different: "A proposed direction from an AI-generated idea; it has not been compared with the literature by a person.",
+      users: list(i.target_users, 120, 5), difficulty: OPTIONS.difficulty.includes(i.difficulty) ? i.difficulty : "Intermediate", months: [lo, hi], budget, cost_estimate: str(i.budget_note, 200) || "Estimate only",
+      categories: ["Application Development"], skills: list(i.skills, 40, 8), individual_ok: false, featured: false, applications: list(i.applications, 240, 6), future: list(i.future_scope, 240, 6),
+      technologies: list(i.technologies, 60, 10), docs: [], complexity: modules.length >= 5 || hi > 4 ? "High" : "Medium", outcomes: list(i.expected_outcomes, 240, 6), repositories: refs.filter(r => r.kind === "repository").map(r => ({ name: str(r.title, 120), url: url(r.url) })),
+      stack: list(i.technologies, 60, 10), existing_approaches: ["See the references below"], modules, team_roles: list(i.roadmap.map(r => r && r.phase), 80, 8), database: [], datasets: refs.filter(r => r.kind === "dataset").map(r => str(r.title, 200)),
+      dataset_links: refs.filter(r => r.kind === "dataset").map(r => ({ name: str(r.title, 200), url: url(r.url) })), data_collection: "Plan data collection from the referenced sources and check each licence.", hardware: "Not specified",
+      metrics: list(i.expected_outcomes, 240, 4), risks: ["AI-generated content: verify every claim and source before relying on it."],
+      novelty: { label: "Not assessed", validation: "Automated checks only", method: "Keyword comparison with existing projects", reason: "No human has reviewed whether this is new." },
+      evidence: { papers: papers.length, quotes: 0, level: "Automated search results" }, similar_research: [], limitations: [], ai_insights: [], gap_ids: [], project_ids: [],
+      references: refs.map(r => ({ id: str(r.id, 12), title: str(r.title, 200), url: url(r.url), authors: [str(r.source, 40)], publication_date: r.year ? `${r.year}-01-01` : "", status: r.reachable ? "Link opened by automated check" : "Link not opened", kind: r.kind })),
+      added, updated: added, last_update: "", updates: [], roadmap: i.roadmap.slice(0, 8).map(m => ({ phase: str(m && m.phase, 80), weeks: Number.isInteger(m && m.weeks) ? m.weeks : 0, tasks: list(m && m.tasks, 200, 5) })),
+      community: { score: Number(rec.quality && rec.quality.score) || 0, verification: str(rec.verification, 120), last_verified: date(rec.last_verified), created: str(rec.created, 40) } };
+  }
+  const PUBLICATION_STATUS = ["generated", "validated", "published", "duplicate", "failed_to_publish"];
+  function normalizePublication(p) {
+    if (!p || !PUBLICATION_STATUS.includes(p.status)) return { status: "generated", reasons: [], matches: [] };
+    return { status: p.status, reasons: (Array.isArray(p.reasons) ? p.reasons : []).slice(0, 8).map(x => str(x, 200)), score: Number(p.score) || 0, retryable: p.retryable === true, existing: p.existing === true,
+      project_id: /^COM-[0-9a-f]{12}$/.test(p.project_id || "") ? p.project_id : "", community_count: Number.isInteger(p.community_count) ? p.community_count : null,
+      matches: (Array.isArray(p.matches) ? p.matches : []).slice(0, 3).map(m => ({ id: str(m.id, 60), title: str(m.title, 160), similarity: Number(m.similarity) || 0 })),
+      project: p.status === "published" ? communityToIdea(p.project) : null };
   }
 
   const bullets = a => a.map(x => `- ${x}`).join("\n");
@@ -213,6 +251,6 @@ const Finder = (() => {
     return out.join("\n");
   }
 
-  return { OPTIONS, relevantIdeas, similarTo, normalizeGenerated, generatedToMarkdown, technologies, countBy, sortIdeas, related, duration, searchIdeas, filterIdeas, recommend, planSections, toMarkdown };
+  return { OPTIONS, communityToIdea, normalizePublication, relevantIdeas, similarTo, normalizeGenerated, generatedToMarkdown, technologies, countBy, sortIdeas, related, duration, searchIdeas, filterIdeas, recommend, planSections, toMarkdown };
 })();
 if (typeof module !== "undefined") module.exports = Finder;

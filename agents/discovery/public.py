@@ -4,7 +4,7 @@ from __future__ import annotations
 from . import store
 
 AI_STATE = {"ok": "Active", "cached answer": "Active", "paused": "Paused for today", "invalid response": "Temporarily unavailable",
-            "catalogue limit reached": "Not needed", "not used": "Not run yet"}
+            "catalogue limit reached": "Not needed", "skipped": "Waiting for the duplicate check", "not used": "Not run yet"}
 SOURCES = {"papers": "Research papers", "limitations": "Reported limitations", "repositories": "Open-source repositories",
            "datasets": "Public datasets", "announcements": "Technical announcements"}
 
@@ -18,6 +18,8 @@ def build(day):
             notes.append("Some sources could not be reached")
         if r.get("ai", "").startswith("paused") or r.get("ai") == "invalid response":
             notes.append("AI analysis did not complete")
+        if r.get("community_check") == "unavailable":
+            notes.append("The duplicate check against community projects was unavailable; no new project was published")
         if r["status"] == "failed":
             notes.append("The run did not complete; the catalogue was left unchanged")
         runs.append({"date": r["date"], "status": r["status"], "sources_collected": r.get("evidence_total", 0),

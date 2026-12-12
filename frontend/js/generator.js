@@ -1,5 +1,6 @@
 /* AI Project Idea Generator. The catalogue is searched on this device first; the secure backend is called only when the user presses Generate.
-   Generated ideas are private to this browser and are never mixed into the public catalogue or its statistics. */
+   A generated idea that passes every automated check (schema, quality, references, personal-data screen, duplicates) is published by the Worker to the shared
+   community repository and counted only after that save succeeds. "Idea generated" and "published" are separate statuses. */
 const IDEAS_KEY = "rp-generated-ideas", SESSION_KEY = "rp-session";
 const genState = { query: "", forQuery: "", status: "idle", result: null, error: null, variant: 0, avoid: [], started: 0, timer: null, paint: null };
 
@@ -47,7 +48,7 @@ async function requestIdea(query, variant, avoid) {
   const timer = setTimeout(() => ctl.abort(), 60000);
   try {
     const response = await fetch(cfg.endpoint, { method: "POST", headers: { "content-type": "application/json" }, credentials: "omit", signal: ctl.signal,
-      body: JSON.stringify({ query, variant, avoid, session: sessionId() }) });
+      body: JSON.stringify({ query, variant, avoid, session: sessionId(), publish: true }) });
     let body = null;
     try { body = await response.json(); } catch (e) { /* not JSON */ }
     if (!response.ok || !body || body.ok !== true) {
@@ -75,6 +76,26 @@ async function copyText(text, button) {
   }
   button.textContent = done ? "Copied ✓" : "Copy failed";
   setTimeout(() => { button.textContent = original; }, 1800);
+}
+
+const REASON_TEXT = { publishing_not_requested: "Publishing was not requested.", publishing_unavailable: "Public publishing is not available right now.",
+  uniqueness_unchecked: "The existing projects could not be checked just now, so the idea was not published. Try again in a moment.", publishing_paused: "Publishing is paused. The idea passed the checks but was not added." };
+const reasonText = r => REASON_TEXT[r] || r;
+
+/** The separate "Successfully published" status. Only `published` means the idea is public and counted. */
+function publicationBanner(g, retry) {
+  const p = g.publication || { status: "generated", reasons: [] };
+  const link = (id, title) => (db.ideas.some(x => x.id === id) ? h("a", { href: `#/idea/${id}` }, title) : h("span", {}, title));
+  if (p.status === "published") return h("div", { class: "notice good", role: "status" }, h("strong", {}, p.existing ? "Already in the public repository" : "Successfully published"),
+    h("p", {}, p.existing ? "An identical project was already published, so nothing new was added. " : "Your idea passed every check and was added to the public community repository. Everyone can now see it. ",
+      p.project_id ? link(p.project_id, "Open it in the repository") : null), p.community_count !== null ? h("p", { class: "muted" }, `Community projects published: ${p.community_count}.`) : null);
+  if (p.status === "duplicate") return h("div", { class: "notice warn", role: "status" }, h("strong", {}, "Not published: a similar project already exists"),
+    p.matches && p.matches.length ? list(p.matches.map(m => h("span", {}, link(m.id, m.title), ` (${Math.round(m.similarity * 100)}% similar)`))) : null);
+  if (p.status === "failed_to_publish") return h("div", { class: "notice warn", role: "alert" }, h("strong", {}, "Idea generated, but NOT yet published"),
+    h("p", {}, "Your idea passed the checks, but it could not be saved to the public repository. It is not public and was not counted."), p.retryable ? retry : null);
+  if (p.status === "validated") return h("div", { class: "notice", role: "status" }, h("strong", {}, "Idea generated and validated, not published"), h("p", {}, (p.reasons || []).map(reasonText).join(" ")));
+  const why = (p.reasons || []).map(reasonText);
+  return h("div", { class: "notice", role: "status" }, h("strong", {}, "Idea generated, not published"), why.length ? list(why) : null);
 }
 
 const TAGS = { ai: ["AI-generated suggestion", "accent"], est: ["Estimated", "warn"], ver: ["Verified external evidence", "good"], unver: ["Not yet verified", ""] };
@@ -154,6 +175,7 @@ function generatorPage() {
       strong.length ? "Generate a different idea with AI" : "Generate a New Project Idea with AI");
     button.onclick = () => generate(0);
     return h("div", { class: "card cta-card" }, h("div", {}, h("h2", {}, "AI Project Idea Generator"),
+      cfg && valid() ? h("p", { class: "notice" }, h("strong", {}, "Public by design. "), (db.community && db.community.publishing === "on" ? "" : "Publishing is currently paused, so ideas are generated but not published. ") + "If your idea passes the automated checks and is new, it may be published automatically in the public community repository where every visitor can read it. Only the idea and its sources are published, never your topic text, name or device details. Please do not put personal information in your topic. Automated screening is best-effort and cannot guarantee that all confidential information is detected.") : null,
       h("p", { class: "muted" }, !cfg ? "AI generation is not available right now. You can still search and browse the existing projects."
         : !valid() ? "Enter a topic above to enable generation."
         : strong.length ? "Prefer something new? Ask for a different idea. It is created only when you press the button."
@@ -188,8 +210,9 @@ function generatorPage() {
         btn("Clear search", () => { input.value = genState.query = ""; genState.status = "idle"; genState.result = null; genState.variant = 0; genState.avoid = []; paint(); }),
         btn("Back to search results", back),
       ];
-      return h("div", {}, h("div", { class: "notice good", role: "status" }, h("strong", {}, "Idea ready"), ` for “${g.query.slice(0, 80)}”.${g.cached ? " (Shown from an earlier identical request.)" : ""}`),
-        ...generatedView(g, controls));
+      const retryBtn = btn("Try publishing again", () => generate(genState.variant, true), "primary");
+      return h("div", {}, h("div", { class: "notice good", role: "status" }, h("strong", {}, "Idea generated"), ` for “${g.query.slice(0, 80)}”.${g.cached ? " (Shown from an earlier identical request.)" : ""}`),
+        publicationBanner(g, retryBtn), ...generatedView(g, controls));
     }
     return ctaBlock();
   }
@@ -208,6 +231,8 @@ function generatorPage() {
     if (res.ok) {
       genState.result = { ...res.data, query: q, cached: false };
       genState.status = "done";
+      const pub = res.data.publication;   // a published project joins the explorer and every count immediately, without a reload
+      if (pub && pub.status === "published" && pub.project && !db.ideas.some(x => x.id === pub.project.id)) { db.ideas.push(pub.project); if (db.community) db.community.count++; }
       genState.avoid = [...genState.avoid, res.data.idea.title].slice(-5);
     } else { genState.status = "error"; genState.error = res; }
     if (location.hash === "#/finder/generator") paint();
@@ -225,13 +250,13 @@ function generatorPage() {
   const form = h("form", { class: "finder-bar card gen-form" }, h("label", {}, "Topic, problem or technology", input), h("button", { type: "submit", class: "primary" }, "Search"), clear);
   form.onsubmit = e => { e.preventDefault(); genState.query = input.value; paint(); };
   input.oninput = () => { genState.query = input.value; if (genState.status !== "loading" && genState.status !== "done") { genState.status = "idle"; genState.error = null; } paintMatches(); if (genState.status === "idle") action.replaceChildren(statusBlock()); };
-  return [head("AI Project Idea Generator", "Search the existing projects first. If nothing fits, ask AI for a new idea. Generated ideas stay in your browser and are not part of the public catalogue."),
+  return [head("AI Project Idea Generator", "Search the existing projects first. If nothing fits, ask AI for a new idea. Ideas that pass every check and are new are published automatically to the public community repository. Others stay in your browser."),
     tabs("generator"), form, matches, action];
 }
 
 function savedIdeasPage() {
   const rows = Ideas.all();
-  return [head("Saved ideas", "AI-generated ideas you saved. They are stored in this browser only and are not part of the public catalogue or its statistics."), tabs("ideas"),
+  return [head("Saved ideas", "AI-generated ideas you saved. They are stored in this browser. Only ideas that were published appear in the public repository."), tabs("ideas"),
     rows.length ? h("div", { class: "grid" }, rows.map(r => {
       const remove = h("button", { type: "button" }, "Remove");
       remove.onclick = () => { Ideas.remove(r.localId); render(); };

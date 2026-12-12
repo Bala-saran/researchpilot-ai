@@ -1,4 +1,5 @@
 {
+  "community_check": {"enabled": true, "max_records": 600},
  "target_per_day": 5,
  "max_candidates": 8,
  "schedule": {"time_ist": "07:00", "cron_utc": "30 1 * * *"},

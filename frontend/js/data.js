@@ -7,6 +7,19 @@ const Data = (() => {
     if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
     return res;
   }
+  /* Published community projects live in the Worker's store. A failure never hides the catalogue: it is reported as "unavailable", not as zero. */
+  async function loadCommunity(generator, known) {
+    if (!generator || !generator.enabled || !/^https:\/\//.test(generator.endpoint || "")) return { status: "off", rows: [] };
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 6000);
+    try {
+      const res = await fetch(generator.endpoint.replace(/\/generate$/, "/projects"), { credentials: "omit", signal: ctl.signal });
+      const body = res.ok ? await res.json() : null;
+      if (!body || body.ok !== true || !Array.isArray(body.projects)) return { status: "unavailable", rows: [] };
+      const seen = new Set(known), rows = [];
+      for (const rec of body.projects.slice(0, 600)) { const row = Finder.communityToIdea(rec); if (row && !seen.has(row.id)) { seen.add(row.id); rows.push(row); } }
+      return { status: body.available === false ? "off" : "ok", publishing: body.publishing === "on" ? "on" : "off", rows };
+    } catch (e) { return { status: "unavailable", rows: [] }; } finally { clearTimeout(timer); }
+  }
   async function load() {
     const errors = [];
     const get = async (path, fallback) => {
@@ -24,11 +37,13 @@ const Data = (() => {
       optional("data/analyses/insights.json", []),
       optional("data/validation_notes.json", {}), optional("data/domains.json", null)]);
     for (const i of ideas) { i.updates ||= []; i.origin ||= "curated"; i.last_update ||= ""; }  // older published files lack these
+    const community = await loadCommunity(generator, ideas.map(i => i.id));
+    ideas.push(...community.rows);
     const analyses = new Map();
     for (const shard of await Promise.all((meta.analysis_shards || []).map(path => get(path, [])))) {
       for (const a of shard) analyses.set(a.paper_id, a);
     }
-    return { meta, papers, projects, gaps, topics, runs, errors, ideas, freshness, discovery, generator, insights, notes, domains, analyses,
+    return { meta, papers, projects, gaps, topics, runs, errors, ideas, community: { status: community.status, publishing: community.publishing || "off", count: community.rows.length }, freshness, discovery, generator, insights, notes, domains, analyses,
       complete: papers.length >= (meta.totals?.papers || 0) };
   }
   /* Older monthly shards are fetched only when search, filters or a detail view need them. */

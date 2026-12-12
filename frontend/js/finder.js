@@ -36,7 +36,7 @@ function ideaCard(i) {
     h("p", { class: "clamp" }, i.problem),
     h("p", { class: "why clamp" }, h("strong", {}, "Why it matters "), i.why),
     h("p", {}, badge(i.difficulty, LEVEL_TONE[i.difficulty]), badge(Finder.duration(i)), badge(i.budget),
-      i.origin === "ai-generated" && badge("AI-discovered", "accent"), i.updates.length > 0 && badge(`Updated ${i.last_update}`, "good")),
+      i.origin === "ai-generated" && badge("AI-discovered", "accent"), i.origin === "community" && badge("Community generated", "accent"), i.updates.length > 0 && badge(`Updated ${i.last_update}`, "good")),
     chips(i.technologies.slice(0, 4), "tech"),
     h("p", { class: "pcard-foot" }, badge(i.novelty.label, i.novelty.label === "Potential research opportunity" ? "good" : "warn"),
       h("span", {}, `${i.evidence.papers} related paper${i.evidence.papers === 1 ? "" : "s"} · ${i.novelty.validation}`)));
@@ -133,9 +133,12 @@ function dashboard() {
   const collection = level => [h("div", { class: "row-head" }, h("h2", {}, `${level} projects`), (() => { const b = h("button", { type: "button", class: "linklike" }, "See all"); b.onclick = () => browseWith({ difficulty: level }); return b; })()),
     ideaGrid(Finder.sortIdeas(all.filter(i => i.difficulty === level)).slice(0, 3))];
   return [head("Project Finder", "Find a final-year project: what to build, why it matters, what already exists and what still needs investigating.", form), tabs(""),
-    h("div", { class: "stats" }, stat(all.length, "Projects available", {}), Finder.OPTIONS.difficulty.map(d => stat(all.filter(i => i.difficulty === d).length, d, { difficulty: d })),
-      stat(domains.length, "Domains covered", {}), stat(all.filter(i => i.origin === "ai-generated").length, "AI-discovered", { origin: "AI-discovered" }),
-      stat(all.filter(i => i.updates.length).length, "Recently updated", "#/finder/discoveries")),
+    db.community && db.community.status === "unavailable" ? h("div", { class: "notice warn", role: "status" }, h("strong", {}, "Community projects could not be loaded right now."), h("p", {}, "The counts below include only the curated and daily-research projects. Try again later.")) : null,
+    h("div", { class: "stats" }, stat(all.length, "Total accepted projects", {}), stat(all.filter(i => i.origin === "curated").length, "Curated", { origin: "Curated" }),
+      stat(all.filter(i => i.origin === "ai-generated").length, "Daily research", { origin: "AI-discovered" }), stat(all.filter(i => i.origin === "community").length, "Community generated", { origin: "Community" }),
+      stat(all.filter(i => i.added === istDay()).length, "Added today", "#/finder/browse"), stat(all.filter(i => i.added >= istDay(6)).length, "Added this week", "#/finder/browse"),
+      Finder.OPTIONS.difficulty.map(d => stat(all.filter(i => i.difficulty === d).length, d, { difficulty: d })),
+      stat(domains.length, "Domains covered", {}), stat(all.filter(i => i.updates.length).length, "Recently updated", "#/finder/discoveries")),
     h("div", { class: "two" }, chart("Projects by domain", domains, d => browseWith({ domain: d })),
       h("div", { class: "stack" }, chart("Technology distribution", Finder.countBy(all, i => i.technologies).slice(0, 10), t => browseWith({ technology: t })),
         section("Research activity by project", h("p", { class: "muted" }, "Related papers collected so far. This is not a measure of popularity."),
@@ -145,7 +148,9 @@ function dashboard() {
     h("div", { class: "row-head" }, h("h2", {}, "Daily discoveries"), h("a", { href: "#/finder/discoveries" }, "All discovery sections")),
     ideaGrid(Finder.sortIdeas(all.filter(i => i.origin === "ai-generated"), "recent").slice(0, 3),
       "No AI-discovered projects have been published yet. They appear here after a daily run finds evidence that passes every check."),
-    h("h2", {}, "Recently added"), ideaGrid(Finder.sortIdeas(all, "recent").slice(0, 3)),
+    h("div", { class: "row-head" }, h("h2", {}, "Community contributions"), h("a", { href: "#/finder/generator" }, "Generate an idea")),
+    ideaGrid(Finder.sortIdeas(all.filter(i => i.origin === "community"), "recent").slice(0, 3), "No community projects yet. A generated idea that passes every check is published here automatically."),
+    h("h2", {}, "Latest additions"), ideaGrid(Finder.sortIdeas(all, "recent").slice(0, 3)),
     h("h2", {}, "Potential research opportunities"), ideaGrid(Finder.sortIdeas(all.filter(i => i.novelty.label === "Potential research opportunity")).slice(0, 3), "Not enough evidence yet to highlight one."),
     Finder.OPTIONS.difficulty.map(collection)];
 }
@@ -221,7 +226,8 @@ function finderPage(mode) {
 function ideaPage(id) {
   const i = db.ideas.find(x => x.id === id);
   if (!i) return [empty("Project not found."), h("p", {}, h("a", { href: "#/finder/browse" }, "Browse all projects"))];
-  const ref = pid => { const r = i.references.find(x => x.id === pid); return h("a", { href: `#/item/${pid}` }, r ? r.title : "source paper"); };
+  const community = i.origin === "community", src = community ? "AI-generated, automated checks only" : "Curated";
+  const ref = pid => { const r = i.references.find(x => x.id === pid); return community && r ? ext(r.url, r.title) : h("a", { href: `#/item/${pid}` }, r ? r.title : "source paper"); };
   const block = (title, source, ...body) => h("section", { class: "block card" }, h("div", { class: "row-head" }, h("h2", {}, title), source && h("span", { class: "source" }, source)), body);
   const tocOf = nodes => nodes.map(node => {
     const b = h("button", { type: "button", class: "chip" }, node.querySelector("h2").textContent);
@@ -233,15 +239,15 @@ function ideaPage(id) {
   const flow = steps => h("ol", { class: "flow" }, steps.map(s => h("li", {}, s)));
   const milestones = Finder.planSections(i).find(s => s[0] === "Development milestones")[1].split("\n").map(s => s.replace(/^- Month \d+: /, ""));
   const blocks = [
-    block("Project overview", "Curated", h("p", { class: "lead" }, i.summary),
+    block("Project overview", src, h("p", { class: "lead" }, i.summary),
       table(["Domain", "Subdomain", "Difficulty", "Complexity", "Duration", "Budget"], [[i.domains.join(", "), i.subdomain, i.difficulty, i.complexity, Finder.duration(i), `${i.budget} (${i.cost_estimate})`]]),
       h("h3", {}, "Real-world applications"), list(i.applications), h("h3", {}, "For"), chips(i.users),
       more("How complexity is estimated", h("p", {}, "Points for difficulty level, more than four months, five or more modules, and special hardware."))),
-    block("Problem statement", "Curated", h("p", { class: "lead" }, i.problem)),
-    block("Why this project matters", "Curated", h("p", {}, i.why)),
-    block("Proposed solution", "Curated suggestion", h("p", {}, i.solution), h("p", { class: "why" }, h("strong", {}, "What's different "), i.different, " (a direction to verify, not a proven difference)"),
+    block("Problem statement", src, h("p", { class: "lead" }, i.problem)),
+    block("Why this project matters", src, h("p", {}, i.why)),
+    block("Proposed solution", community ? "AI-generated suggestion" : "Curated suggestion", h("p", {}, i.solution), h("p", { class: "why" }, h("strong", {}, "What's different "), i.different, " (a direction to verify, not a proven difference)"),
       h("h3", {}, "Suggested modules"), list(i.modules)),
-    block("Technology stack", "Curated", table(["Area", "Details"], [["Stack", i.stack.join(", ")], ["Skills required", i.skills.join(", ")], ["Hardware", i.hardware]]),
+    block("Technology stack", src, table(["Area", "Details"], [["Stack", i.stack.join(", ")], ["Skills required", i.skills.join(", ")], ["Hardware", i.hardware]]),
       chips(i.technologies, "tech"), i.docs.length ? [h("h3", {}, "Official documentation"), h("p", { class: "chips" }, i.docs.map(d => h("span", { class: "chip" }, ext(d.url, d.name))))] : null),
     block("System architecture", "Suggested", flow(i.modules)),
     block("Implementation roadmap", "Template", h("ol", { class: "timeline" }, milestones.map((m, n) => h("li", {}, h("strong", {}, `Month ${n + 1}`), h("span", {}, m)))),
@@ -258,7 +264,7 @@ function ideaPage(id) {
       i.project_ids.length ? more("Related project proposals", list(i.project_ids.map(p => h("a", { href: `#/item/${p}` }, db.projects.find(x => x.id === p)?.title || p)))) : null),
     block("Possible limitations", null, h("h3", {}, "Risks and ethics for your project"), list(i.risks),
       h("h3", {}, "Limitations reported in related papers"), i.limitations.length ? i.limitations.map(l => h("blockquote", {}, `“${l.quote}” — `, ref(l.paper_id), " ", badge(l.source))) : h("p", {}, "None quoted yet. That does not mean the problem is solved or unsolved.")),
-    block("Future scope", "Curated suggestion", list(i.future)),
+    block("Future scope", community ? "AI-generated suggestion" : "Curated suggestion", list(i.future)),
   ];
   if (i.origin === "ai-generated") {
     const d = i.discovery;
@@ -267,6 +273,13 @@ function ideaPage(id) {
       h("p", {}, evidenceBadge(i), badge(`Confidence ${Math.round(d.confidence * 100)}%`), badge(`Total ${d.total}/${d.max_total}`)),
       h("p", { class: "why" }, "The opportunity is an estimate from collected evidence, not a verified claim of originality."),
       h("h3", {}, "Evidence used"), table(["Type", "Source", "Collected"], d.sources.map(s => [s.kind, h("a", { href: s.url, target: "_blank", rel: "noopener noreferrer" }, s.title), s.collected]))));
+  }
+  if (community) {
+    const c = i.community;
+    blocks.splice(1, 0, block("Publication record", "Community generated · published automatically", table(["Field", "Value"], [["Source type", "Community Generated"], ["Created", i.added], ["Last verified", c.last_verified],
+      ["Quality score", `${c.score}/100 (explainable, automated)`], ["Verification", c.verification || "Automated checks passed; not human reviewed"]]),
+      h("p", { class: "why" }, "Generated by AI from a visitor's topic and published after automated duplicate, reference and quality checks. No person has reviewed it. Verify every claim and source before relying on it. No personal details are stored with it.")));
+    blocks.splice(blocks.length - 2, 0, block("Proposed roadmap (AI-generated)", "Estimated", h("ol", { class: "timeline" }, i.roadmap.map(r => h("li", {}, h("strong", {}, `${r.phase} · about ${r.weeks} week${r.weeks === 1 ? "" : "s"}`), h("span", {}, r.tasks.join("; ")))))));
   }
   if (i.updates.length) {
     blocks.splice(blocks.length - 1, 0, block("Updates since publication", "Added separately; original text unchanged",

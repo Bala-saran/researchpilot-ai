@@ -21,3 +21,7 @@ Validate input (length, size, JSON) → origin check → rate limits → cache l
 Generated ideas are suggestions, not research results. Budget appears only when it can be estimated. Nothing here has been run against live Gemini yet (see FINAL_PRODUCTION_AUDIT_REPORT.md).
 
 Saved ideas are re-validated when loaded: corrupted storage, tampered or outdated rows are dropped rather than rendered, and text is always inserted as text, never HTML.
+
+## Automatic publishing (community repository)
+
+Ideas that pass every automated check and are new are published automatically to the shared community repository and shown to all visitors. The response keeps "idea generated" and "published" separate (`publication.status`: generated, validated, published, duplicate, failed_to_publish). Architecture, storage trade-offs, limits and the deploy checklist: `docs/COMMUNITY_PUBLISHING.md`.

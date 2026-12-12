@@ -18,4 +18,14 @@ GENERATOR_ENABLED = "true"
 binding = "GEN_KV"
 id = "b30108d53fa747ac9380f8cd38faf35f"
 
+# Authoritative store for published community projects (one Durable Object instance, SQLite-backed).
+# See docs/COMMUNITY_PUBLISHING.md. Deploying applies migration v1 once.
+[[durable_objects.bindings]]
+name = "REGISTRY"
+class_name = "ProjectRegistry"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ProjectRegistry"]
+
 # The key is NOT stored here. It is added as a secret: see docs/SECURE_BACKEND_SETUP.md.
