@@ -1,5 +1,154 @@
 [
  {
+  "id": "PRJ-0511b48dbdbf",
+  "topic_id": "transit",
+  "aspect_id": "explain",
+  "gap_id": "GAP-0511b48dbdbf",
+  "first_seen": "2026-12-12",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Crowd-assisted bus arrival estimates with honest uncertainty (focus: explanations and uncertainty shown to users)",
+  "objectives": [
+   "Reproduce a baseline for bus arrival information where tracking is sparse",
+   "Address explanations and uncertainty shown to users",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Interdisciplinary",
+  "priority_area": "Transportation",
+  "problem": "Passengers in many towns wait without reliable arrival information because vehicle tracking is missing or patchy.",
+  "target_users": [
+   "Daily commuters",
+   "Transport operators"
+  ],
+  "existing_approaches": [
+   "Timetables",
+   "GPS-based tracking where fitted",
+   "Commercial map applications"
+  ],
+  "research_gap": "Partly supported by statements in abstracts. 3 of 17 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Potentially differentiated",
+  "proposed_solution": "A service that combines timetables with voluntary rider location reports and shows an arrival range instead of one number.",
+  "key_innovation": "Every output carries a calibrated confidence and a reason, with an explicit 'not sure' path. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Consent-based rider reports",
+   "Map matching",
+   "Arrival-range model",
+   "Static feed publisher",
+   "Rider web app"
+  ],
+  "technology_stack": [
+   "Python",
+   "pandas",
+   "LightGBM",
+   "OpenStreetMap data",
+   "Progressive web app"
+  ],
+  "dataset_requirements": [
+   "Local timetables",
+   "Trip traces recorded by the team"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Data on Bus Headway, Boarding Time, Dwell Time and Number of On-board Passengers at Terminal 3, Oshodi Transport Interchange, Lagos State, Nigeria",
+    "url": "https://zenodo.org/records/15013206"
+   },
+   {
+    "name": "Sample data for rt2gtfs package",
+    "url": "https://zenodo.org/records/19889312"
+   },
+   {
+    "name": "A Benchmark Dataset for Bus Travel and Dwell Time Prediction",
+    "url": "https://zenodo.org/records/24366847"
+   },
+   {
+    "name": "Correspondances du soir entre trains et bus, tram ou métro dans 47 grandes gares françaises, 3, 7 et 8 novembre 2026 (données de l'étude « Le dernier bus attend-il le dernier train ? »)",
+    "url": "https://zenodo.org/records/23648692"
+   },
+   {
+    "name": "Data from: Unveiling the paths of COVID-19 in a large city based on public transportation data",
+    "url": "https://zenodo.org/records/7655082"
+   }
+  ],
+  "data_collection": "Record traces on two or three routes over several weeks.",
+  "hardware": "Existing laptops and Android phones of the team; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Data collection and map matching"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Prediction and intervals"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Web app"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Field evaluation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Mean absolute arrival error",
+   "Prediction-interval coverage",
+   "Expected calibration error and user agreement with explanations"
+  ],
+  "expected_outcome": "A working prototype for bus arrival information where tracking is sparse with a measured evaluation of explanations and uncertainty shown to users.",
+  "risks": [
+   "Too few contributors",
+   "Route changes",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 3,000–8,000 (travel, data) (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-acaa3f83860f",
+   "PAP-bd391d756370",
+   "PAP-d023db2938d4",
+   "PAP-4b96ad070670",
+   "PAP-36aa9fb4090b",
+   "PAP-e04789c0c6fd"
+  ],
+  "quality": {
+   "verdict": "approved",
+   "issues": []
+  }
+ },
+ {
   "id": "PRJ-53b416e5ac68",
   "topic_id": "cold-chain",
   "aspect_id": "offline",

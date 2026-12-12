@@ -1,5 +1,639 @@
 [
  {
+  "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+  "authors": [
+   "Seyed Mohammad Sanjari",
+   "Mir Mehedi A. Pritom",
+   "Maanak Gupta"
+  ],
+  "publication_date": "2026-12-10",
+  "abstract": "Small language models (SLMs) are promising for on-device smishing (SMS phishing) detection, yet their robustness to realistic text perturbations remains understudied. We evaluate six open-weight, instruction-tuned SLMs (3-10B parameters) on a near-balanced corpus of 2,107 SMS messages, examining prediction robustness, prompt-configuration sensitivity, and explanation reliability. Our black-box framework applies character-, word-, sentence-, and multi-level perturbations, retaining only variants that satisfy a semantic-similarity threshold. We evaluate each model under four prompt configurations varying role framing and output mode. Our results reveal attack-specific failure modes. Among retained variants, sentence-level paraphrasing yields the highest observed evasion rate, whereas character-level perturbations primarily cause legitimate messages to be misclassified as smishing, which is a failure mode not captured by attack success rate alone. Predictions are generally stable across prompt configurations, but requesting explanations or adding expert framing can alter labels, with model-dependent and sometimes opposing effects. For one model, rationale generation itself depends on prompt framing. When both clean and perturbed predictions are correct, rationales for true clean-perturbed pairs are more similar than rationales for unrelated clean messages with the same predicted label, indicating that explanations retain message-specific information. Overall, the robustness of SLM-based smishing detection depends on both perturbation type and prompt configuration, with substantial variation across models. We release our perturbation pipeline, prompt templates, and evaluation code to support reproducibility.",
+  "doi": "10.1109/tps-isa71711.2026.00025",
+  "url": "https://arxiv.org/abs/2612.15995",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.15995",
+  "id": "PAP-fcf1b7bbc793",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:29Z"
+  }
+ },
+ {
+  "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+  "authors": [
+   "S. D. Shelke, N. G. Khule, R. V. Kadhikhaye, Y. S. Bankar"
+  ],
+  "publication_date": "2026-12-09",
+  "abstract": "Public bus transportation is an essential part of urban mobility. However, passengers frequently face uncertainty regarding bus arrival times, unexpected service delays, and access to updated route information. Traditional timetable-based systems provide scheduled information but may not reflect actual transportation conditions. Artificial Intelligence (AI), Machine Learning (ML), and real-time transit information can support more intelligent passenger information and transportation management systems. This paper presents SmartTransit AI, a proposed full-stack intelligent public bus transportation platform designed to integrate passenger services, transport operator management, administrative functions, and predictive analytics. The platform consists of three major applications: a passenger mobile application, a transport operator web portal, and an administrative dashboard. These applications communicate through a centralized backend developed using Python FastAPI and a PostgreSQL database. The proposed system incorporates AI-based bus arrival-time estimation and delay prediction using available historical and operational transportation data. It also considers the General Transit Feed Specification (GTFS) and GTFS-Realtime standards for accessing scheduled transportation information and available vehicle-position updates. The paper describes the system architecture, functional modules, data requirements, prediction methodology, API design, and proposed evaluation protocol, with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data. The proposed framework provides a software-oriented foundation for integrating passenger information, transportation management, and predictive services within a single platform. No original experimental results or measured prediction improvements are claimed in this study. Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system",
+  "doi": "10.48175/ijarsct-41655",
+  "url": "https://doi.org/10.48175/ijarsct-41655",
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-acaa3f83860f",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents SmartTransit AI, a proposed full-stack intelligent public bus transportation platform designed to integrate passenger services, transport operator management, administrative functions, and predictive analytics.",
+  "methodology": [],
+  "limitations": [
+   "The paper describes the system architecture, functional modules, data requirements, prediction methodology, API design, and proposed evaluation protocol, with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:37Z"
+  }
+ },
+ {
+  "title": "Access, not ability: gender disparities in access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda",
+  "authors": [
+   "Jean Paul Ndayizeye",
+   "B. Omondi",
+   "N. Kawarazuka",
+   "Vincent de Paul Bigirimana",
+   "S. Gaidashova"
+  ],
+  "publication_date": "2026-11-09",
+  "abstract": "Artificial intelligence (AI)-powered decision support tools can strengthen crop disease management, but their benefits reach farmers only when access is equitable. This study investigated how gender shapes access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda, using Tumaini, an AI-powered banana disease detection app, as a case. Using a mixed-method design, we combined a survey of 357 smallholder farmers across three districts, 12 focus groups, interviews with 61 farmers, and 12-month WhatsApp monitoring of 40 smartphone owners. Men had significantly greater smartphone ownership than women, and gender remained a significant predictor after controlling for education, income, and electricity access. However, among smartphone users, no significant gender differences were observed in digital literacy. Decision-making power was significantly lower among married women than married men. Despite high willingness to adopt, post-training use remained limited, with women significantly less likely to use the app than men. Men interacted with the app on significantly more days than women, though engagement per active day was comparable. Gender disparities in AI-tool use are associated with unequal access to devices and enabling conditions rather than with differences in technical capability. Addressing them requires gender-responsive interventions prioritizing equitable access, localized design (local-language and voice-guided interfaces), and structured group-based support. Such gender-responsive efforts are essential for women farmers to benefit equally from improved banana disease management and sustainable banana production, and for inclusive digital transformation in agriculture.",
+  "doi": "10.3389/fsufs.2026.1990189",
+  "url": "https://www.semanticscholar.org/paper/33d6af9550d13116aaa961dfa3c91e2cd3052ebf",
+  "venue": "Frontiers in Sustainable Food Systems",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f63345f71d22",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigated how gender shapes access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda, using Tumaini, an AI-powered banana disease detection app, as a case.",
+  "methodology": [
+   "survey",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:28Z"
+  }
+ },
+ {
+  "title": "A Multi-Scale Traffic-State Gated Attention Network for Bus Arrival Time Prediction",
+  "authors": [
+   "Ruping Liu",
+   "Xiaoqi Yin",
+   "Jing Zhou",
+   "Chenxi Ma",
+   "Chen Li"
+  ],
+  "publication_date": "2026-09-29",
+  "abstract": "Accurate bus arrival time prediction supports passenger information services and transit dispatching, but irregular sampling and time-varying traffic conditions make the task strongly nonlinear. This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network. Seven trajectory features are constructed from Global Positioning System (GPS) records, including acceleration, congestion index, and speed volatility. Scale-preserving Spatial Feature Attention (SFA) first reweights the feature dimensions, and three Traffic-State Gated Long Short-Term Memory (TG-LSTM) branches subsequently encode the latest 5, 10, and 15 time steps. Their outputs are concatenated and mapped to the remaining travel time. Experiments are conducted on 8,834 GPS records from 293 trips on a single bus route (Route 86). Under a controlled setting in which all recurrent models use a hidden size of 16, one recurrent layer, and at most 50 training epochs, SA-MS-TG-LSTM achieves the best aggregate performance, with a root mean square error (RMSE) of 1.056 min, mean absolute error (MAE) of 0.762 min, mean absolute percentage error (MAPE) of 12.06%, and coefficient of determination ($R^2$) of 0.9631. Compared with the Convolutional Neural Network--Gated Recurrent Unit (CNN-GRU), it reduces RMSE, MAE, and MAPE by 6.30%, 5.57%, and 11.26%, respectively. Trip-level analysis further confirms statistically significant MAE improvements over a standard Long Short-Term Memory (LSTM) model and TG-LSTM. These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work.",
+  "doi": "10.62762/tis.2026.906270",
+  "url": "https://doi.org/10.62762/tis.2026.906270",
+  "venue": "ICCK Transactions on Intelligent Systematics",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4b96ad070670",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network.",
+  "methodology": [
+   "convolutional neural network",
+   "LSTM"
+  ],
+  "limitations": [
+   "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:35Z"
+  }
+ },
+ {
+  "title": "A Data-Driven Framework for Short-Term Bus Arrival Time Prediction Integrating AVL, AFC, and Weather Data",
+  "authors": [
+   "Farid Sadeghi Ghazijahani",
+   "Behnam Vafaeimehr",
+   "Abdolreza Sheikholeslami",
+   "Amirhossein Baghestani",
+   "Shahin Hassani"
+  ],
+  "publication_date": "2026-09-07",
+  "abstract": "Accurate prediction of bus arrival times is vital for improving the reliability, efficiency, and user satisfaction of urban public transportation systems. However, unpredictable service can discourage ridership, undermine system equity, and hinder progress toward sustainable urban mobility. This study presents a comprehensive and data-driven framework for predicting short-term bus arrival times by integrating Automatic Vehicle Location (AVL), Automatic Fare Collection (AFC), and weather data. Focusing on Line 144 in Tabriz, Iran, a high-demand urban corridor with 22 stations and over 11,000 daily passengers, the study utilizes more than 2.7 million operational records collected over one month. The methodology follows the CRISP-DM framework and includes data preprocessing, temporal synchronization, missing data imputation, and feature engineering based on inter-vehicle intervals and environmental context. Three predictive models were developed and compared: Artificial Neural Network (ANN), Autoregressive Integrated Moving Average (ARIMA), and a Chi-squared Automatic Interaction Detection (CHAID)-based Decision Tree. Model training used a 70/30 data split, and performance was evaluated using Mean Absolute Error (MAE), Mean Absolute Percentage Error (MAPE), and Relative Absolute Error (RAE). The Decision Tree model yielded the best performance, achieving an average MAE of 4.1 s and RAE of 5.53%. Variable importance analysis highlighted instantaneous speed and recent travel history as dominant predictors, while weather showed minimal short-term impact. This study presents a novel large-scale validation of a unified AVL–AFC–weather framework and provides practical insights for developing efficient transit prediction systems in emerging urban environments.",
+  "doi": "10.55121/tdr.v4i2.101575",
+  "url": "https://doi.org/10.55121/tdr.v4i2.101575",
+  "venue": "Transportation Development Research",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-24390c4e0086",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents a comprehensive and data-driven framework for predicting short-term bus arrival times by integrating Automatic Vehicle Location (AVL), Automatic Fare Collection (AFC), and weather data.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:33Z"
+  }
+ },
+ {
+  "title": "A Graph Convolutional Network with Attention Mechanism for Bus Arrival Time Prediction",
+  "authors": [
+   "Yuanyuan Zhi",
+   "Xufei Zhuang",
+   "Ziheng Li",
+   "Jie Lv",
+   "Ren Qing-Dao-Er-Ji",
+   "Yatu Ji",
+   "Zhiqiang Ma"
+  ],
+  "publication_date": "2026-09-03",
+  "abstract": "Accurate prediction of bus arrival time is critical to improving transit service reliability and scheduling efficiency. The estimated time of arrival (ETA) is jointly determined by two processes, namely inter-station travel and station dwell, which are dominated by different traffic mechanisms and thus follow essentially different operating patterns. Most existing methods model the entire route in a unified way, making it difficult to account for both processes simultaneously. This paper therefore proposes a feature-separation prediction method. For inter-station travel time, which is driven by the continuous evolution of traffic flow, we design a Dual-Branch Spatio-Temporal Graph Convolutional Network (DSTGCN); its spectral graph convolution and spatial self-attention branches work together to capture road-network topology and the spatial propagation of traffic flow. For station dwell time, which follows a long-tailed distribution, we design a Spatio-Temporal Graph Convolutional Network with Transformer (STGCN-Trans) and introduce a robust loss function to suppress the effect of extreme outliers. Comparative and ablation experiments show that both models achieve the lowest RMSE, reducing it by 21.7% and 6.7% over the second-best baselines, respectively. They also remain stable under disturbances such as peak hours and extreme weather.",
+  "doi": "10.3390/app16178764",
+  "url": "https://doi.org/10.3390/app16178764",
+  "venue": "Applied Sciences",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5f396967a9d2",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper therefore proposes a feature-separation prediction method.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:33Z"
+  }
+ },
+ {
+  "title": "GreenAid: a confidence-weighted ensemble deep learning system for real-time plant disease detection and management",
+  "authors": [
+   "Fatma M. Talaat",
+   "Mohammed Tawfik",
+   "W. Shaban"
+  ],
+  "publication_date": "2026-06-21",
+  "abstract": "Plant diseases cause 20–40% annual crop losses worldwide, yet conventional detection methods remain slow, subjective, and inaccessible to smallholder farmers. This work presents GreenAid, an end-to-end plant disease detection and management system that bridges the gap between laboratory-level deep learning performance and practical agricultural deployment. The system integrates a confidence-weighted ensemble of three CNN architectures (VGG16, ResNet50, InceptionV3), fused through per-class F1-score reliability weights, with a cross-platform mobile application supporting offline inference via TensorFlow Lite, a web-based analytics dashboard, and an NLP-powered chatbot. On the PlantVillage benchmark (87,000 images, 38 classes, 14 species), the ensemble achieves 98.74% accuracy and 98.48% F1-score. Systematic comparison of six fusion strategies confirms that per-class F1 weighting outperforms alternatives including majority voting, simple averaging, and stacking. The INT8-quantised deployment model (78 MB, 127 ms on a mid-range smartphone) retains 98.43% accuracy with per-class analysis confirming disproportionate impact on the five most challenging categories. All pairwise model comparisons are validated by McNemar’s test (\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$p < 0.05$$\\end{document}). The primary contribution is the complete, reproducible integration of competitive classification, edge deployment, and an end-to-end agricultural delivery pipeline (mobile application, web dashboard, and NLP chatbot) rather than the ensemble mechanism itself.",
+  "doi": "10.1038/s41598-026-57979-0",
+  "url": "https://www.semanticscholar.org/paper/b5ab40ba90ed856b522b31eb7c55011654d286b6",
+  "venue": "Scientific Reports",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e7aea5551327",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This work presents GreenAid, an end-to-end plant disease detection and management system that bridges the gap between laboratory-level deep learning performance and practical agricultural deployment.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:29Z"
+  }
+ },
+ {
+  "title": "Adaptive physics-informed machine learning for bus travel time prediction: Solving the peak prediction problem",
+  "authors": [
+   "Atmadip Goswami",
+   "Chayan Banerjee",
+   "Dhivya Bharathi",
+   "Lelitha Vanajakshi"
+  ],
+  "publication_date": "2026-05-12",
+  "abstract": "Accurate bus travel time prediction (BTTP) is critical for reliable transit operations, yet remains challenging due to complex, heterogeneous traffic dynamics. Conventional approaches are limited: statistical methods struggle with non-linear patterns, while purely data-driven deep learning models often lack interpretability and physical consistency, hindering their deployment. This study addresses these limitations by first evaluating a hybrid Physics-Informed Machine Learning (PIML) framework, integrating Aw-Rascle traffic flow theory with deep learning architectures. We compare Physics-Informed Neural Networks (PINNs) and Physics-Informed Long Short-Term Memory (Phy-LSTM) networks against traditional Artificial Neural Networks (ANN), LSTMs, and a numerical Godunov scheme using real-world bus GPS data. Results confirm that PIML models, particularly Phy-LSTM, significantly outperform pure data-driven and pure physics-based models in general predictive accuracy, demonstrating the benefit of embedding physical constraints. However, this analysis also reveals a critical, shared failure: all baseline models, including Phy-LSTM, consistently underfit rare, high-magnitude peak travel times due to their sparse representation ( 1.8%) in the training data. To solve this, we introduce a novel, two-stage adaptive “Generalist-Specialist” framework. This framework leverages the Phy-LSTM as a high-performing “generalist” but, based on a data-driven insight into peak persistence, adaptively invokes a specialized XGBoost “specialist” model when an observed peak in the preceding trip is detected. Rigorous evaluation demonstrates that this adaptive framework not only maintains the high accuracy of PIML for general traffic conditions but is also the first to successfully and accurately capture the travel times that all standalone models miss. This provides a more robust and complete solution for BTTP in challenging urban environments.",
+  "doi": "10.1016/j.asoc.2026.115435",
+  "url": "https://doi.org/10.1016/j.asoc.2026.115435",
+  "venue": "Applied Soft Computing",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c568ba5870c7",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This study addresses these limitations by first evaluating a hybrid Physics-Informed Machine Learning (PIML) framework, integrating Aw-Rascle traffic flow theory with deep learning architectures.",
+  "methodology": [
+   "XGBoost",
+   "LSTM"
+  ],
+  "limitations": [
+   "This study addresses these limitations by first evaluating a hybrid Physics-Informed Machine Learning (PIML) framework, integrating Aw-Rascle traffic flow theory with deep learning architectures."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:30Z"
+  }
+ },
+ {
+  "title": "A Large-Scale Analysis on the Use of Arrival Time Prediction for Automated Shuttle Services in the Real World",
+  "authors": [
+   "Carolin Schmidt",
+   "Mathias Niemann Tygesen",
+   "Filipe Rodrigues"
+  ],
+  "publication_date": "2026-01-05",
+  "abstract": "Urban mobility is on the cusp of transformation with the emergence of shared, connected, and cooperative automated vehicles. Yet, for them to be accepted by customers, trust in their punctuality is vital. Many pilot initiatives operate without a fixed schedule, enhancing the importance of reliable arrival time (AT) predictions. This study presents an AT prediction system for automated shuttles, utilizing separate models for dwell and running time predictions, validated on real-world data from six cities. Alongside established methods such as XGBoost, we explore the benefits of leveraging spatial correlations using graph neural networks (GNN). To accurately handle the case of a shuttle bypassing a stop, we propose a hierarchical model combining a random forest classifier and a GNN. The results for the final AT prediction are promising, showing low errors even when predicting several stops ahead. Yet, no single model emerges as universally superior, and we provide insights into the characteristics of pilot sites that influence the model selection process and prediction performance. Finally, we identify dwell time prediction as the key determinant in overall AT prediction accuracy when automated shuttles are deployed in low-traffic areas or under regulatory speed limits. Our meta-analysis across six pilot sites in different cities provides insights into the current state of autonomous public transport prediction models and paves the way for more data-informed decision-making as the field advances.",
+  "doi": "10.1109/tits.2025.3643319",
+  "url": "https://doi.org/10.1109/tits.2025.3643319",
+  "venue": "IEEE Transactions on Intelligent Transportation Systems",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-845034a50a8e",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an AT prediction system for automated shuttles, utilizing separate models for dwell and running time predictions, validated on real-world data from six cities.",
+  "methodology": [
+   "random forest",
+   "XGBoost",
+   "graph neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:31Z"
+  }
+ },
+ {
+  "title": "AI for Crop Disease Detection",
+  "authors": [
+   "Shree Rupnar"
+  ],
+  "publication_date": "2025-11-30",
+  "abstract": "Turmeric and ginger are economically vital spice crops cultivated for their underground rhizomes, which are largely susceptible to conditions similar as soft spoilage, rhizome spoilage, and bacterial wilt. Traditional discovery styles calculate on visual examination orpost- harvest opinion, frequently performing in delayed treatment and significant yield loss. This exploration proposes an AI- driven frame for early rhizome complaint discovery using a multimodal approach that integrates deep literacy, hyperspectral imaging, and IoT- grounded environmental seeing. Convolutional Neural Networks (CNNs), enhanced through transfer literacy, are employed to classify rhizome health from subterranean image data, while detector emulsion ways relate soil humidity, temperature, and pH with complaint onset. The system also incorporates time- series soothsaying and natural language interfaces to deliver real- time cautions and treatment recommendations to growers. By fastening on rhizome- position analysis — an area largely overlooked in being literature — this study aims to ameliorate individual delicacy, reduce crop losses, and promote sustainable spice husbandry through intelligent, accessible technology.",
+  "doi": "10.22214/ijraset.2025.75657",
+  "url": "https://doi.org/10.22214/ijraset.2025.75657",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-affd2205c7b9",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "By fastening on rhizome- position analysis — an area largely overlooked in being literature — this study aims to ameliorate individual delicacy, reduce crop losses, and promote sustainable spice husbandry through intelligent, accessible technology.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:26Z"
+  }
+ },
+ {
+  "title": "CashewTTS-Net: CNN-Powered Mobile App for Leaf Disease Detection with Voice Alerts",
+  "authors": [
+   "Hafsa Sundoos",
+   "Jyothsna Ushanolla",
+   "Mohammad Amaan",
+   "Yugandhar Manchala"
+  ],
+  "publication_date": "2025-11-22",
+  "abstract": "Early foliar disease detection is essential for cashew cultivation in order to reduce yield losses and maintain crop health. In order to help farmers in real time, this paper presents CashewTTS-Net, a lightweight convolutional neural network (CNN) architecture designed for mobile device deployment in conjunction with a text-to-speech (TTS) voice alert system. Using a smartphone, users can take pictures of cashew leaves. CashewTTS-Net analyzes the photos on-device (or through a low-latency edge service), categorizes them into healthy and multiple disease categories, and then instantly sends out spoken alerts via TTS to inform the user of the disease's detection, severity, and suggested course of action. We selected a representative dataset of cashew leaf photos—both healthy and diseased—under various lighting and background conditions in order to train and validate the model. To cut down on size and latency without sacrificing classification accuracy, we used data augmentation, quantization, and model pruning. On average mid-range Android smartphones, CashewTTS-Net achieves a classification accuracy of approximately XX% in experiments with an inference latency of YY ms. In local languages, the voice alert module offers timely and understandable instructions. All things considered, this solution unites cutting-edge deep learning with field usability.",
+  "doi": "10.1109/gcwcn66157.2025.11447482",
+  "url": "https://www.semanticscholar.org/paper/ee9bb56f288844b869bbeedea6d8e89789ac2e6a",
+  "venue": "2025 IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4db01c945bac",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "In order to help farmers in real time, this paper presents CashewTTS-Net, a lightweight convolutional neural network (CNN) architecture designed for mobile device deployment in conjunction with a text-to-speech (TTS) voice alert system.",
+  "methodology": [
+   "convolutional neural network",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:27Z"
+  }
+ },
+ {
+  "title": "A Mobile-Based Deep Learning Approach for Mango Leaf Disease Detection Using TensorFlow Lite and Flutter Framework.",
+  "authors": [
+   "M. Bhat",
+   "S. S."
+  ],
+  "publication_date": "2025-08-29",
+  "abstract": "ABSTRACT Mango cultivation faces significant challenges from leaf diseases such as Gall Midge and Sooty Mould, which can reduce crop yield by up to 40% if not detected early. Traditional disease identification methods rely heavily on expert knowledge and laboratory analysis, which are time- consuming, expensive, and inaccessible to small-scale farmers. This study presents a comprehensive mobile-based solution for automated mango leaf disease detection using deep learning techniques deployed on mobile devices. The system employs a Convolutional Neural Network (CNN) optimized through quantization-aware training and deployed via TensorFlow Lite within a Flutter-based cross-platform mobile application. The dataset comprises 4,962 high-resolution images across three classes: Healthy, Gall Midge, and Sooty Mould, collected from agricultural research stations and field conditions.. The Flutter application enables farmers to capture leaf images through their smartphone cameras and receive immediate disease classification results with confidence scores, detailed disease information, and treatment recommendations. The system operates entirely offline, making it accessible in remote agricultural areas with limited internet connectivity. Results demonstrate that mobile-based deep learning can provide accurate, fast, and accessible plant disease detection, contributing to early intervention, reduced crop losses, and improved agricultural productivity for mango farmers globally. Keywords: Mango Leaf Disease Detection, TensorFlow Lite, Flutter Framework, Mobile Deep Learning, CNN Quantization, Agricultural Technology, Plant Disease Classification, On- Device Inference",
+  "doi": "10.55041/ijsrem52255",
+  "url": "https://www.semanticscholar.org/paper/bbc6236c646489ac78a2894df46adb7ad44941d1",
+  "venue": "INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0a19dcce1661",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents a comprehensive mobile-based solution for automated mango leaf disease detection using deep learning techniques deployed on mobile devices.",
+  "methodology": [
+   "convolutional neural network",
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:27Z"
+  }
+ },
+ {
+  "title": "Plant Disease Detection",
+  "authors": [
+   "R. R",
+   "Abdul Fahadh M",
+   "A. K.",
+   "D. Ranjith",
+   "Muhammed Shahad K. S",
+   "Sangeeta Rajeev K"
+  ],
+  "publication_date": "2025-07-30",
+  "abstract": "Plant diseases significantly impact agricultural productivity and food security, making early and accurate disease detection crucial for effective crop management. Traditional disease identification methods rely on manual inspection, which is time-consuming, labor-intensive, and prone to errors. Recent advancements in artificial intelligence (AI) and computer vision have enabled automated plant disease detection using deep learning techniques. This paper explores various machine learning approaches, including convolutional neural networks (CNNs), to classify and detect plant diseases from leaf images. The PlantVillage dataset of diseased and healthy plant images is used to train and evaluate the model. The proposed system achieves high accuracy in distinguishing different plant diseases, demonstrating its potential for real-time application in precision agriculture. By integrating AI-driven plant disease detection with smartphone applications or IoT-based monitoring systems, farmers can receive instant alerts and take timely corrective actions, ultimately reducing crop losses and improving yield quality. Key Words: artificial intelligence, convolutional neural networks, computer vision, internet of things(IoT), deep learning, machine learning",
+  "doi": "10.55041/ijsrem51634",
+  "url": "https://www.semanticscholar.org/paper/f1897aca52f7db4ea8bc67317fa5fb56e8c443bc",
+  "venue": "INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5426c53eb1a1",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper explores various machine learning approaches, including convolutional neural networks (CNNs), to classify and detect plant diseases from leaf images.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:26Z"
+  }
+ },
+ {
+  "title": "Geo-Statistics and Deep Learning-Based Algorithm Design for Real-Time Bus Geo-Location and Arrival Time Estimation Features with Load Resiliency Capacity",
+  "authors": [
+   "Smail Tigani"
+  ],
+  "publication_date": "2025-07-01",
+  "abstract": "This paper introduces a groundbreaking decentralized approach for real-time bus monitoring and geo-location, leveraging advanced geo-statistical and multivariate statistical methods. The proposed long short-term memory (LSTM) model predicts bus arrival times with confidence intervals and reconstructs missing positioning data, offering cities an accurate, resource-efficient tracking solution within typical infrastructure limits. By employing decentralized data processing, our system significantly reduces network traffic and computational load, enabling data sharing and sophisticated analysis. Utilizing the Haversine formula, the system estimates pessimistic and optimistic arrival times, providing real-time updates and enhancing the accuracy of bus tracking. Our innovative approach optimizes real-time bus tracking and arrival time estimation, ensuring robust performance under varying traffic conditions. This research demonstrates the potential of integrating advanced statistical techniques with decentralized computing to revolutionize public transit systems.",
+  "doi": "10.3390/ai6070142",
+  "url": "https://doi.org/10.3390/ai6070142",
+  "venue": "AI",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-60cf4de862ce",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces a groundbreaking decentralized approach for real-time bus monitoring and geo-location, leveraging advanced geo-statistical and multivariate statistical methods.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:31Z"
+  }
+ },
+ {
+  "title": "POSTER: A Multi-Signal Model for Detecting Evasive Smishing",
+  "authors": [
+   "Shaghayegh Hosseinpour",
+   "Sanchari Das"
+  ],
+  "publication_date": "2025-06-30",
+  "abstract": "Smishing, or SMS-based phishing, poses an increasing threat to mobile users by mimicking legitimate communications through culturally adapted, concise, and deceptive messages, which can result in the loss of sensitive data or financial resources. In such, we present a multi-channel smishing detection model that combines country-specific semantic tagging, structural pattern tagging, character-level stylistic cues, and contextual phrase embeddings. We curated and relabeled over 84,000 messages across five datasets, including 24,086 smishing samples. Our unified architecture achieves 97.89% accuracy, an F1 score of 0.963, and an AUC of 99.73%, outperforming single-stream models by capturing diverse linguistic and structural cues. This work demonstrates the effectiveness of multi-signal learning in robust and region-aware phishing.",
+  "doi": "10.1145/3734477.3736147",
+  "url": "https://doi.org/10.1145/3734477.3736147",
+  "venue": "ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec)",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d60ce3904063",
+  "first_seen": "2026-12-12",
+  "analysis_basis": "abstract-only",
+  "objective": "In such, we present a multi-channel smishing detection model that combines country-specific semantic tagging, structural pattern tagging, character-level stylistic cues, and contextual phrase embeddings.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-12T00:45:29Z"
+  }
+ },
+ {
   "title": "A Scenario-Driven IoT–AI Approach for Predictive Cold Chain Monitoring and Decision Support in Smart Warehousing Systems",
   "authors": [
    "Saleh Y. Alghamdi",
@@ -373,7 +1007,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:32:56Z"
+   "checked_at": "2026-12-12T00:46:09Z"
   }
  },
  {
@@ -1303,7 +1937,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-11T00:32:49Z"
+   "checked_at": "2026-12-12T00:46:05Z"
   }
  },
  {
@@ -1345,7 +1979,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:32:52Z"
+   "checked_at": "2026-12-12T00:46:07Z"
   }
  },
  {
@@ -4344,7 +4978,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:54Z"
+   "checked_at": "2026-12-12T00:45:40Z"
   }
  },
  {
@@ -4502,7 +5136,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:03Z"
+   "checked_at": "2026-12-12T00:45:50Z"
   }
  },
  {
@@ -4792,7 +5426,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:57Z"
+   "checked_at": "2026-12-12T00:45:44Z"
   }
  },
  {
@@ -4874,7 +5508,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:52Z"
+   "checked_at": "2026-12-12T00:45:39Z"
   }
  },
  {
@@ -5159,7 +5793,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:59Z"
+   "checked_at": "2026-12-12T00:45:46Z"
   }
  },
  {
@@ -5248,7 +5882,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:55Z"
+   "checked_at": "2026-12-12T00:45:42Z"
   }
  },
  {
@@ -5327,7 +5961,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:43:57Z"
+   "checked_at": "2026-12-12T00:45:44Z"
   }
  },
  {
@@ -5366,7 +6000,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:01Z"
+   "checked_at": "2026-12-12T00:45:48Z"
   }
  },
  {
@@ -5873,7 +6507,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-09T22:44:00Z"
+   "checked_at": "2026-12-12T00:45:47Z"
   }
  },
  {
@@ -5994,7 +6628,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:06Z"
+   "checked_at": "2026-12-12T00:45:53Z"
   }
  },
  {
@@ -6080,7 +6714,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:04Z"
+   "checked_at": "2026-12-12T00:45:51Z"
   }
  },
  {
@@ -7025,7 +7659,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:09Z"
+   "checked_at": "2026-12-12T00:45:55Z"
   }
  },
  {
@@ -7238,7 +7872,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:08Z"
+   "checked_at": "2026-12-12T00:45:54Z"
   }
  },
  {
@@ -8195,7 +8829,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:11Z"
+   "checked_at": "2026-12-12T00:45:59Z"
   }
  },
  {
@@ -8949,7 +9583,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:10Z"
+   "checked_at": "2026-12-12T00:45:57Z"
   }
  },
  {
@@ -12436,7 +13070,8 @@
    "crop-advisory"
   ],
   "sources": [
-   "OpenAlex"
+   "OpenAlex",
+   "Semantic Scholar"
   ],
   "arxiv_id": "",
   "id": "PAP-7b078996c929",
@@ -13650,7 +14285,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:15Z"
+   "checked_at": "2026-12-12T00:46:02Z"
   }
  },
  {
@@ -14273,7 +14908,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-09T22:44:13Z"
+   "checked_at": "2026-12-12T00:46:01Z"
   }
  },
  {

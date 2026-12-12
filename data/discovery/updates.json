@@ -1018,5 +1018,245 @@
   "date": "2026-12-11",
   "run_id": "DISC-2026-12-11-5f1c78",
   "status": "published"
+ },
+ {
+  "id": "UPD-124db4ae6779",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: AI for Crop Disease Detection",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-affd2205c7b9",
+   "title": "AI for Crop Disease Detection",
+   "url": "https://doi.org/10.22214/ijraset.2025.75657",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-a5d2303903df",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: CashewTTS-Net: CNN-Powered Mobile App for Leaf Disease Detection with Voice Alerts",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-4db01c945bac",
+   "title": "CashewTTS-Net: CNN-Powered Mobile App for Leaf Disease Detection with Voice Alerts",
+   "url": "https://www.semanticscholar.org/paper/ee9bb56f288844b869bbeedea6d8e89789ac2e6a",
+   "kind": "paper",
+   "origin": "Semantic Scholar"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-4554249827a7",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: A Mobile-Based Deep Learning Approach for Mango Leaf Disease Detection Using TensorFlow Lite and Flutter Framework.",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0a19dcce1661",
+   "title": "A Mobile-Based Deep Learning Approach for Mango Leaf Disease Detection Using TensorFlow Lite and Flutter Framework.",
+   "url": "https://www.semanticscholar.org/paper/bbc6236c646489ac78a2894df46adb7ad44941d1",
+   "kind": "paper",
+   "origin": "Semantic Scholar"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-1ab0978f167f",
+  "idea_id": "IDEA-sign-access",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): BharatSign: A Real-Time, On-Device ISL Translator for Classrooms",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "EV-2f65132cc137",
+   "title": "BharatSign: A Real-Time, On-Device ISL Translator for Classrooms",
+   "url": "https://zenodo.org/records/24676493",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-0e5788dad85b",
+  "idea_id": "IDEA-sign-access",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "EV-dc1fb1445cbc",
+   "title": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+   "url": "https://zenodo.org/records/23004815",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-eb3c30bbf72d",
+  "idea_id": "IDEA-sign-access",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Sign Speak : Empowering Deaf And Dumb Through Gesture Recognition",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "EV-c43b929acfe2",
+   "title": "Sign Speak : Empowering Deaf And Dumb Through Gesture Recognition",
+   "url": "https://zenodo.org/records/15510424",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-78b4fade121c",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-fcf1b7bbc793",
+   "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+   "url": "https://arxiv.org/abs/2612.15995",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-f655fc44ede6",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: POSTER: A Multi-Signal Model for Detecting Evasive Smishing",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-d60ce3904063",
+   "title": "POSTER: A Multi-Signal Model for Detecting Evasive Smishing",
+   "url": "https://doi.org/10.1145/3734477.3736147",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-0a367efa3d0a",
+  "idea_id": "IDEA-phishing",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "EV-06e461f11880",
+   "title": "BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+   "url": "https://zenodo.org/records/17590809",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-b86ec31f7a41",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: A Graph Convolutional Network with Attention Mechanism for Bus Arrival Time Prediction",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-5f396967a9d2",
+   "title": "A Graph Convolutional Network with Attention Mechanism for Bus Arrival Time Prediction",
+   "url": "https://doi.org/10.3390/app16178764",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-97e88d5b8304",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: Adaptive physics-informed machine learning for bus travel time prediction: Solving the peak prediction problem",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-c568ba5870c7",
+   "title": "Adaptive physics-informed machine learning for bus travel time prediction: Solving the peak prediction problem",
+   "url": "https://doi.org/10.1016/j.asoc.2026.115435",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
+ },
+ {
+  "id": "UPD-21beef9a8b0b",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: A Large-Scale Analysis on the Use of Arrival Time Prediction for Automated Shuttle Services in the Real World",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-845034a50a8e",
+   "title": "A Large-Scale Analysis on the Use of Arrival Time Prediction for Automated Shuttle Services in the Real World",
+   "url": "https://doi.org/10.1109/tits.2025.3643319",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-12T00:58:01Z",
+  "date": "2026-12-12",
+  "run_id": "DISC-2026-12-12-c12a7f",
+  "status": "published"
  }
 ]

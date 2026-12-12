@@ -1,5 +1,171 @@
 [
  {
+  "id": "GAP-0511b48dbdbf",
+  "topic_id": "transit",
+  "aspect_id": "explain",
+  "domain": "Interdisciplinary",
+  "title": "Bus arrival information where tracking is sparse: limited attention to explanations and uncertainty shown to users",
+  "classification": "Potentially differentiated",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Partly supported by statements in abstracts",
+  "existing_research": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+    "statement": "This paper presents SmartTransit AI, a proposed full-stack intelligent public bus transportation platform designed to integrate passenger services, transport operator management, administrative functions, and predictive analytics."
+   },
+   {
+    "paper_id": "PAP-bd391d756370",
+    "title": "Artificial Intelligent Public Bus Arrivals for Smart Cities: A Survey",
+    "statement": "This article aims at exploring the applications of smart bus systems and gives an overview of the main terms related to public transportation systems in smart cities and introduces several relevant technologies."
+   },
+   {
+    "paper_id": "PAP-d023db2938d4",
+    "title": "CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection",
+    "statement": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection."
+   },
+   {
+    "paper_id": "PAP-4b96ad070670",
+    "title": "A Multi-Scale Traffic-State Gated Attention Network for Bus Arrival Time Prediction",
+    "statement": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network."
+   },
+   {
+    "paper_id": "PAP-36aa9fb4090b",
+    "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
+    "statement": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
+   },
+   {
+    "paper_id": "PAP-e04789c0c6fd",
+    "title": "Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction",
+    "statement": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "quote": "The paper describes the system architecture, functional modules, data requirements, prediction methodology, API design, and proposed evaluation protocol, with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "3 of 17 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'bus arrival time explainable'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 17,
+   "papers_mentioning": 3,
+   "search_phrase": "bus arrival time explainable",
+   "openalex_matches": 101,
+   "repositories": {
+    "count": 1,
+    "query": "bus arrival time explainable",
+    "examples": [
+     {
+      "name": "kavindu-w/Explainable-Bus-Arrival-Time-Prediction-Model-with-Improved-Features-Related-to-Topography-and-POIs",
+      "url": "https://github.com/kavindu-w/Explainable-Bus-Arrival-Time-Prediction-Model-with-Improved-Features-Related-to-Topography-and-POIs",
+      "stars": 2
+     }
+    ]
+   },
+   "datasets": {
+    "count": 12,
+    "query": "bus AND arrival AND time",
+    "examples": [
+     {
+      "name": "Data on Bus Headway, Boarding Time, Dwell Time and Number of On-board Passengers at Terminal 3, Oshodi Transport Interchange, Lagos State, Nigeria",
+      "url": "https://zenodo.org/records/15013206"
+     },
+     {
+      "name": "Sample data for rt2gtfs package",
+      "url": "https://zenodo.org/records/19889312"
+     },
+     {
+      "name": "A Benchmark Dataset for Bus Travel and Dwell Time Prediction",
+      "url": "https://zenodo.org/records/24366847"
+     },
+     {
+      "name": "Correspondances du soir entre trains et bus, tram ou métro dans 47 grandes gares françaises, 3, 7 et 8 novembre 2026 (données de l'étude « Le dernier bus attend-il le dernier train ? »)",
+      "url": "https://zenodo.org/records/23648692"
+     },
+     {
+      "name": "Data from: Unveiling the paths of COVID-19 in a large city based on public transportation data",
+      "url": "https://zenodo.org/records/7655082"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:47:06Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-acaa3f83860f",
+   "PAP-bd391d756370",
+   "PAP-d023db2938d4",
+   "PAP-4b96ad070670",
+   "PAP-36aa9fb4090b",
+   "PAP-e04789c0c6fd"
+  ],
+  "first_seen": "2026-12-12",
+  "last_assessed": "2026-12-12"
+ },
+ {
+  "id": "GAP-9db538518b7f",
+  "origin": "ai",
+  "topic_id": "crop-advisory",
+  "aspect_id": "ai",
+  "domain": "AI/ML",
+  "title": "Field-Robust and Robustly Explainable Models for Non-IID Conditions",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "AI interpretation of quotes from 2 papers",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "existing_research": [
+   {
+    "paper_id": "PAP-a58182ad4291",
+    "title": "FedXCrop: Privacy-Preserving Crop Disease Detection via Federated Learning with Post-Aggregation Explainability under Non-IID Farm Distributions",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-bab5290cfa36",
+    "title": "Detection of Potato Plant Leaf Diseases using Convolutional Neural Networks",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-a58182ad4291",
+    "quote": "Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters."
+   },
+   {
+    "paper_id": "PAP-bab5290cfa36",
+    "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "Existing explainability methods and models struggle to maintain localization reliability and high accuracy when deployed on independent field data or decentralized non-IID farm distributions.",
+  "why_it_matters": "High benchmark accuracy on curated datasets does not guarantee reliable performance or trustworthy visual explanations under real-world smallholder farm conditions.",
+  "further_research": [
+   "Read the full text of the cited papers.",
+   "Search for work that already addresses this."
+  ],
+  "evidence": {
+   "papers_screened": 6,
+   "papers_mentioning": 2,
+   "model": "gemini-3.5-flash",
+   "checked_at": "2026-12-12T00:56:31Z"
+  },
+  "references": [
+   "PAP-a58182ad4291",
+   "PAP-bab5290cfa36"
+  ],
+  "first_seen": "2026-12-12",
+  "last_assessed": "2026-12-12"
+ },
+ {
   "id": "GAP-54998128236b",
   "topic_id": "cold-chain",
   "aspect_id": "indic",
@@ -4529,10 +4695,37 @@
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:07:29Z"
+   "datasets": {
+    "count": 9,
+    "query": "Indian AND sign AND language",
+    "examples": [
+     {
+      "name": "NITJ-ISLC-CB sign language character dataset",
+      "url": "https://zenodo.org/records/21713512"
+     },
+     {
+      "name": "OpenHands v1 : Raw SLR pose datasets",
+      "url": "https://zenodo.org/records/5558897"
+     },
+     {
+      "name": "CODE-SWITCHING AND CODE-MIXING IN INDIAN ENGLISH: LINGUISTIC PATTERNS, SOCIAL FUNCTIONS, AND ATTITUDES",
+      "url": "https://zenodo.org/records/24517454"
+     },
+     {
+      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "url": "https://zenodo.org/records/4010759"
+     },
+     {
+      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+      "url": "https://zenodo.org/records/23004815"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:39Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-de56a5a513fc"
+  ],
   "references": [
    "PAP-09de491f9a96",
    "PAP-6545b34ff8db",
@@ -4542,7 +4735,7 @@
    "PAP-9e9423b31bd5"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-0c8fe90e629a",
@@ -4649,6 +4842,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-acaa3f83860f",
+    "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+    "statement": "This paper presents SmartTransit AI, a proposed full-stack intelligent public bus transportation platform designed to integrate passenger services, transport operator management, administrative functions, and predictive analytics."
+   },
+   {
     "paper_id": "PAP-bd391d756370",
     "title": "Artificial Intelligent Public Bus Arrivals for Smart Cities: A Survey",
     "statement": "This article aims at exploring the applications of smart bus systems and gives an overview of the main terms related to public transportation systems in smart cities and introduces several relevant technologies."
@@ -4659,6 +4857,11 @@
     "statement": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection."
    },
    {
+    "paper_id": "PAP-4b96ad070670",
+    "title": "A Multi-Scale Traffic-State Gated Attention Network for Bus Arrival Time Prediction",
+    "statement": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network."
+   },
+   {
     "paper_id": "PAP-36aa9fb4090b",
     "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
     "statement": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
@@ -4667,30 +4870,24 @@
     "paper_id": "PAP-e04789c0c6fd",
     "title": "Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction",
     "statement": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
-   },
-   {
-    "paper_id": "PAP-22932ebd5509",
-    "title": "Computing Headway Bounds under Worst-Case Bunching in Fixed-Line Transit Systems",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-2fcabf4d0756",
-    "title": "rt2gtfs: A scalable framework for correcting public transport timetables using real-time data for accessibility analysis",
-    "statement": "In this paper, we present rt2gtfs, an open-source Python package for reconstructing empirical public transport timetables from high-frequency vehicle location data."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "quote": "The paper describes the system architecture, functional modules, data requirements, prediction methodology, API design, and proposed evaluation protocol, with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+   },
    {
     "paper_id": "PAP-bd391d756370",
     "quote": "It is expected that this review will serve as a useful reference for future research in the fields of smart buses and smart cities."
    },
    {
-    "paper_id": "PAP-36aa9fb4090b",
-    "quote": "Although transit agencies increasingly use real-time passenger information (RTPI) systems, existing predictive approaches often face limitations caused by sparse historical GPS data, particularly when data are collected at long polling intervals such as 10 minutes."
+    "paper_id": "PAP-4b96ad070670",
+    "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 17 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4698,10 +4895,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 17,
    "papers_mentioning": 0,
    "search_phrase": "bus arrival time india",
-   "openalex_matches": 84,
+   "openalex_matches": 86,
    "repositories": {
     "count": 6,
     "query": "bus arrival time india",
@@ -4733,20 +4930,45 @@
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:10:02Z"
+   "datasets": {
+    "count": 12,
+    "query": "bus AND arrival AND time",
+    "examples": [
+     {
+      "name": "Data on Bus Headway, Boarding Time, Dwell Time and Number of On-board Passengers at Terminal 3, Oshodi Transport Interchange, Lagos State, Nigeria",
+      "url": "https://zenodo.org/records/15013206"
+     },
+     {
+      "name": "Sample data for rt2gtfs package",
+      "url": "https://zenodo.org/records/19889312"
+     },
+     {
+      "name": "A Benchmark Dataset for Bus Travel and Dwell Time Prediction",
+      "url": "https://zenodo.org/records/24366847"
+     },
+     {
+      "name": "Correspondances du soir entre trains et bus, tram ou métro dans 47 grandes gares françaises, 3, 7 et 8 novembre 2026 (données de l'étude « Le dernier bus attend-il le dernier train ? »)",
+      "url": "https://zenodo.org/records/23648692"
+     },
+     {
+      "name": "Data from: Unveiling the paths of COVID-19 in a large city based on public transportation data",
+      "url": "https://zenodo.org/records/7655082"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:47:13Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-acaa3f83860f",
    "PAP-bd391d756370",
    "PAP-d023db2938d4",
+   "PAP-4b96ad070670",
    "PAP-36aa9fb4090b",
-   "PAP-e04789c0c6fd",
-   "PAP-22932ebd5509",
-   "PAP-2fcabf4d0756"
+   "PAP-e04789c0c6fd"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-561a202f2734",
@@ -6477,7 +6699,7 @@
    "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support explainable",
-   "openalex_matches": 1160,
+   "openalex_matches": 1173,
    "repositories": {
     "count": 1,
     "query": "reading comprehension support explainable",
@@ -6489,8 +6711,33 @@
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:06:16Z"
+   "datasets": {
+    "count": 46,
+    "query": "reading AND comprehension AND support",
+    "examples": [
+     {
+      "name": "FORMULATING PRIMARY LITERACY AND READING CULTURE IN PRIMARY SCHOOL STUDENTS: MODERN PEDAGOGICAL APPROACHES",
+      "url": "https://zenodo.org/records/22166121"
+     },
+     {
+      "name": "A METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' READING LITERACY BASED ON THE PIRLS INTERNATIONAL ASSESSMENT FRAMEWORK",
+      "url": "https://zenodo.org/records/24722473"
+     },
+     {
+      "name": "READING FLUENCY AMONG ENGLISH LANGUAGE LEARNERS: COMPONENTS, ASSESSMENT, AND INSTRUCTIONAL IMPLICATIONS",
+      "url": "https://zenodo.org/records/24503832"
+     },
+     {
+      "name": "IDENTIFYING AND ELIMINATING PROBLEMS IN STUDENTS' READING LITERACY BASED ON THE EGRA PROGRAM",
+      "url": "https://zenodo.org/records/19366356"
+     },
+     {
+      "name": "ENHANCING READING LITERACY AMONG PRIMARY SCHOOL CHILDREN: AN INTEGRATED PEDAGOGICAL MODEL",
+      "url": "https://zenodo.org/records/21870803"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:25Z"
   },
   "similar_projects": [],
   "references": [
@@ -6502,7 +6749,7 @@
    "PAP-1a1673eb50c7"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-84c2b2632daf",
@@ -6573,14 +6820,39 @@
    "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support field study",
-   "openalex_matches": 1060,
+   "openalex_matches": 1066,
    "repositories": {
     "count": 0,
     "query": "reading comprehension support field study",
     "examples": []
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:06:22Z"
+   "datasets": {
+    "count": 46,
+    "query": "reading AND comprehension AND support",
+    "examples": [
+     {
+      "name": "FORMULATING PRIMARY LITERACY AND READING CULTURE IN PRIMARY SCHOOL STUDENTS: MODERN PEDAGOGICAL APPROACHES",
+      "url": "https://zenodo.org/records/22166121"
+     },
+     {
+      "name": "A METHODOLOGY FOR DEVELOPING PRIMARY SCHOOL STUDENTS' READING LITERACY BASED ON THE PIRLS INTERNATIONAL ASSESSMENT FRAMEWORK",
+      "url": "https://zenodo.org/records/24722473"
+     },
+     {
+      "name": "READING FLUENCY AMONG ENGLISH LANGUAGE LEARNERS: COMPONENTS, ASSESSMENT, AND INSTRUCTIONAL IMPLICATIONS",
+      "url": "https://zenodo.org/records/24503832"
+     },
+     {
+      "name": "IDENTIFYING AND ELIMINATING PROBLEMS IN STUDENTS' READING LITERACY BASED ON THE EGRA PROGRAM",
+      "url": "https://zenodo.org/records/19366356"
+     },
+     {
+      "name": "ENHANCING READING LITERACY AMONG PRIMARY SCHOOL CHILDREN: AN INTEGRATED PEDAGOGICAL MODEL",
+      "url": "https://zenodo.org/records/21870803"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:32Z"
   },
   "similar_projects": [],
   "references": [
@@ -6592,7 +6864,7 @@
    "PAP-1a1673eb50c7"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-ba6388f67839",
@@ -6663,15 +6935,20 @@
    "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "Indian sign language explainable",
-   "openalex_matches": 282,
+   "openalex_matches": 292,
    "repositories": {
-    "count": 6,
+    "count": 8,
     "query": "Indian sign language explainable",
     "examples": [
      {
       "name": "Abhishekkx/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
       "url": "https://github.com/Abhishekkx/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
       "stars": 3
+     },
+     {
+      "name": "maheshpolamreddy/Indian-Sign-Language-Recognition",
+      "url": "https://github.com/maheshpolamreddy/Indian-Sign-Language-Recognition",
+      "stars": 0
      },
      {
       "name": "Ankita7033/Indian-sign-language-",
@@ -6687,18 +6964,40 @@
       "name": "Magenta91/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
       "url": "https://github.com/Magenta91/INDIAN-SIGN-LANGUAGE-GENERATOR-FLUTTER-APP",
       "stars": 1
-     },
-     {
-      "name": "Nupur0504/LegalEase-AI-Generative-AI-for-Demystifying-Legal-Documents",
-      "url": "https://github.com/Nupur0504/LegalEase-AI-Generative-AI-for-Demystifying-Legal-Documents",
-      "stars": 0
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:07:36Z"
+   "datasets": {
+    "count": 9,
+    "query": "Indian AND sign AND language",
+    "examples": [
+     {
+      "name": "NITJ-ISLC-CB sign language character dataset",
+      "url": "https://zenodo.org/records/21713512"
+     },
+     {
+      "name": "OpenHands v1 : Raw SLR pose datasets",
+      "url": "https://zenodo.org/records/5558897"
+     },
+     {
+      "name": "CODE-SWITCHING AND CODE-MIXING IN INDIAN ENGLISH: LINGUISTIC PATTERNS, SOCIAL FUNCTIONS, AND ATTITUDES",
+      "url": "https://zenodo.org/records/24517454"
+     },
+     {
+      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "url": "https://zenodo.org/records/4010759"
+     },
+     {
+      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+      "url": "https://zenodo.org/records/23004815"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:46Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-de56a5a513fc"
+  ],
   "references": [
    "PAP-09de491f9a96",
    "PAP-6545b34ff8db",
@@ -6708,7 +7007,7 @@
    "PAP-9e9423b31bd5"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-3aa597b0dcbe",
@@ -6838,6 +7137,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-fcf1b7bbc793",
+    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-39e8e4d87f5a",
     "title": "A Comprehensive Evaluation of Text Classification Methods for Phishing and Smishing Detection Using TF–IDF and Semantic Sentence Embeddings",
     "statement": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations."
@@ -6861,11 +7165,6 @@
     "paper_id": "PAP-a4cc2b53939e",
     "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-5aca46581090",
-    "title": "A Synthetic Conversational Smishing Dataset for Social Engineering Detection",
-    "statement": "To address this gap, this paper presents a synthetically generated dataset of 3,201 labeled multi-round conversations designed to emulate realistic conversational smishing attacks."
    }
   ],
   "documented_limitations": [
@@ -6875,7 +7174,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 17 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6883,7 +7182,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 17,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection field study",
    "openalex_matches": 1,
@@ -6892,20 +7191,39 @@
     "query": "phishing smishing detection field study",
     "examples": []
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:08:42Z"
+   "datasets": {
+    "count": 3,
+    "query": "phishing AND smishing AND detection",
+    "examples": [
+     {
+      "name": "Roman Urdu Phishing SMS Dataset for Smishing Detection Research",
+      "url": "https://zenodo.org/records/21810885"
+     },
+     {
+      "name": "Data set for: Small language models on a commodity smartphone: an empirical study of on-device detection of hybrid cyber threats under tight resource constraints",
+      "url": "https://zenodo.org/records/24716224"
+     },
+     {
+      "name": "BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+      "url": "https://zenodo.org/records/17590809"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:53Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-a301f6d52db6"
+  ],
   "references": [
+   "PAP-fcf1b7bbc793",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
    "PAP-2661196f46de",
    "PAP-2125ac3497e1",
-   "PAP-a4cc2b53939e",
-   "PAP-5aca46581090"
+   "PAP-a4cc2b53939e"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-5df735137e6b",
@@ -6920,6 +7238,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-fcf1b7bbc793",
+    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-39e8e4d87f5a",
     "title": "A Comprehensive Evaluation of Text Classification Methods for Phishing and Smishing Detection Using TF–IDF and Semantic Sentence Embeddings",
     "statement": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations."
@@ -6943,11 +7266,6 @@
     "paper_id": "PAP-a4cc2b53939e",
     "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-5aca46581090",
-    "title": "A Synthetic Conversational Smishing Dataset for Social Engineering Detection",
-    "statement": "To address this gap, this paper presents a synthetically generated dataset of 3,201 labeled multi-round conversations designed to emulate realistic conversational smishing attacks."
    }
   ],
   "documented_limitations": [
@@ -6957,7 +7275,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 17 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6965,7 +7283,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 17,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection low-cost",
    "openalex_matches": 2,
@@ -6974,20 +7292,39 @@
     "query": "phishing smishing detection low-cost",
     "examples": []
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:08:49Z"
+   "datasets": {
+    "count": 3,
+    "query": "phishing AND smishing AND detection",
+    "examples": [
+     {
+      "name": "Roman Urdu Phishing SMS Dataset for Smishing Detection Research",
+      "url": "https://zenodo.org/records/21810885"
+     },
+     {
+      "name": "Data set for: Small language models on a commodity smartphone: an empirical study of on-device detection of hybrid cyber threats under tight resource constraints",
+      "url": "https://zenodo.org/records/24716224"
+     },
+     {
+      "name": "BANGALABARTA A BENCHMARK DATASET FOR SPAM AND SMISHING SMS DETECTION IN MOBILE COMMUNICATION",
+      "url": "https://zenodo.org/records/17590809"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:59Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-a301f6d52db6"
+  ],
   "references": [
+   "PAP-fcf1b7bbc793",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
    "PAP-2661196f46de",
    "PAP-2125ac3497e1",
-   "PAP-a4cc2b53939e",
-   "PAP-5aca46581090"
+   "PAP-a4cc2b53939e"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-5efaa2cfda21",
@@ -7005,6 +7342,11 @@
     "paper_id": "PAP-3b7f69eeddbe",
     "title": "An AI-Based Framework for Crop Disease Detection and Smart Treatment Recommendation System",
     "statement": "This paper presents an AI based framework that couples deep-learning disease detection from leaf images with a smart treatment recommendation system."
+   },
+   {
+    "paper_id": "PAP-f63345f71d22",
+    "title": "Access, not ability: gender disparities in access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda",
+    "statement": "This study investigated how gender shapes access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda, using Tumaini, an AI-powered banana disease detection app, as a case."
    },
    {
     "paper_id": "PAP-a58182ad4291",
@@ -7025,16 +7367,11 @@
     "paper_id": "PAP-4dbc7f100576",
     "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
     "statement": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa."
-   },
-   {
-    "paper_id": "PAP-007a88e9a2ae",
-    "title": "Boundary-Refined DeepLabV3+ for Crop Disease Detection in Greenhouse Vegetable Images",
-    "statement": "This paper introduces a boundary-refined DeepLabV3+ model that keeps the encoder-decoder efficiency of the original framework and adds a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate."
    }
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 21 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 27 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7042,10 +7379,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 27,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection india",
-   "openalex_matches": 1896,
+   "openalex_matches": 1891,
    "repositories": {
     "count": 64,
     "query": "crop disease detection india",
@@ -7077,20 +7414,47 @@
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:05:02Z"
+   "datasets": {
+    "count": 51,
+    "query": "crop AND disease AND detection",
+    "examples": [
+     {
+      "name": "Crop Health Monitoring Dataset: Disease Classification in Maize, Tea, Tomatoes, Apples, and Beans",
+      "url": "https://zenodo.org/records/10628735"
+     },
+     {
+      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+      "url": "https://zenodo.org/records/23941775"
+     },
+     {
+      "name": "Bacterial Grain Rot Dataset",
+      "url": "https://zenodo.org/records/10805462"
+     },
+     {
+      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
+      "url": "https://zenodo.org/records/24455348"
+     },
+     {
+      "name": "SegPPD-101",
+      "url": "https://zenodo.org/records/15114160"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:11Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-16f598be668c"
+  ],
   "references": [
    "PAP-3b7f69eeddbe",
+   "PAP-f63345f71d22",
    "PAP-a58182ad4291",
    "PAP-bab5290cfa36",
    "PAP-471f1c8a5f39",
-   "PAP-4dbc7f100576",
-   "PAP-007a88e9a2ae"
+   "PAP-4dbc7f100576"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-f88c09479d71",
@@ -7108,6 +7472,11 @@
     "paper_id": "PAP-3b7f69eeddbe",
     "title": "An AI-Based Framework for Crop Disease Detection and Smart Treatment Recommendation System",
     "statement": "This paper presents an AI based framework that couples deep-learning disease detection from leaf images with a smart treatment recommendation system."
+   },
+   {
+    "paper_id": "PAP-f63345f71d22",
+    "title": "Access, not ability: gender disparities in access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda",
+    "statement": "This study investigated how gender shapes access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda, using Tumaini, an AI-powered banana disease detection app, as a case."
    },
    {
     "paper_id": "PAP-a58182ad4291",
@@ -7128,16 +7497,11 @@
     "paper_id": "PAP-4dbc7f100576",
     "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
     "statement": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa."
-   },
-   {
-    "paper_id": "PAP-007a88e9a2ae",
-    "title": "Boundary-Refined DeepLabV3+ for Crop Disease Detection in Greenhouse Vegetable Images",
-    "statement": "This paper introduces a boundary-refined DeepLabV3+ model that keeps the encoder-decoder efficiency of the original framework and adds a boundary supervision branch, uncertainty-aware cross-scale fusion, and an adaptive refinement gate."
    }
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 21 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 27 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7145,18 +7509,23 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 27,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection privacy",
-   "openalex_matches": 306,
+   "openalex_matches": 307,
    "repositories": {
-    "count": 8,
+    "count": 11,
     "query": "crop disease detection privacy",
     "examples": [
      {
       "name": "trulydeeprogrmr29/crop-disease-detection-federated-learning",
       "url": "https://github.com/trulydeeprogrmr29/crop-disease-detection-federated-learning",
       "stars": 2
+     },
+     {
+      "name": "sujithkanagarajan/CROP-DISEASE-DETECTION",
+      "url": "https://github.com/sujithkanagarajan/CROP-DISEASE-DETECTION",
+      "stars": 0
      },
      {
       "name": "Kennesaw-IntelliTrust-Lab/Privacy-Enhanced-Scalable-Crop-Disease-Detection-System",
@@ -7172,28 +7541,50 @@
       "name": "kartikey1232/FedAgri-Privacy-Preserving-Crop-Disease-Detection-using-Federated-Learning-and-TinyML",
       "url": "https://github.com/kartikey1232/FedAgri-Privacy-Preserving-Crop-Disease-Detection-using-Federated-Learning-and-TinyML",
       "stars": 0
-     },
-     {
-      "name": "CodeBySushant/MinorProject",
-      "url": "https://github.com/CodeBySushant/MinorProject",
-      "stars": 0
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-06T09:05:09Z"
+   "datasets": {
+    "count": 51,
+    "query": "crop AND disease AND detection",
+    "examples": [
+     {
+      "name": "Crop Health Monitoring Dataset: Disease Classification in Maize, Tea, Tomatoes, Apples, and Beans",
+      "url": "https://zenodo.org/records/10628735"
+     },
+     {
+      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+      "url": "https://zenodo.org/records/23941775"
+     },
+     {
+      "name": "Bacterial Grain Rot Dataset",
+      "url": "https://zenodo.org/records/10805462"
+     },
+     {
+      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
+      "url": "https://zenodo.org/records/24455348"
+     },
+     {
+      "name": "SegPPD-101",
+      "url": "https://zenodo.org/records/15114160"
+     }
+    ]
+   },
+   "checked_at": "2026-12-12T00:46:18Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-16f598be668c"
+  ],
   "references": [
    "PAP-3b7f69eeddbe",
+   "PAP-f63345f71d22",
    "PAP-a58182ad4291",
    "PAP-bab5290cfa36",
    "PAP-471f1c8a5f39",
-   "PAP-4dbc7f100576",
-   "PAP-007a88e9a2ae"
+   "PAP-4dbc7f100576"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-06"
+  "last_assessed": "2026-12-12"
  },
  {
   "id": "GAP-73adf4cd0ab1",

@@ -4047,5 +4047,733 @@
    "input_tokens": 246,
    "output_tokens": 4315
   }
+ },
+ "19e78266ab23": {
+  "data": {
+   "objective": {
+    "text": "The study aims to evaluate the prediction robustness, prompt-configuration sensitivity, and explanation reliability of six open-weight small language models for on-device smishing detection under adversarial text perturbations.",
+    "quote": "We evaluate six open-weight, instruction-tuned SLMs (3-10B parameters) on a near-balanced corpus of 2,107 SMS messages, examining prediction robustness, prompt-configuration sensitivity, and explanation reliability."
+   },
+   "problem": {
+    "text": "Although small language models show potential for on-device smishing detection, their robustness against realistic text perturbations is understudied.",
+    "quote": "Small language models (SLMs) are promising for on-device smishing (SMS phishing) detection, yet their robustness to realistic text perturbations remains understudied."
+   },
+   "methodology": [
+    {
+     "text": "Tested six instruction-tuned SLMs ranging from 3B to 10B parameters under four distinct prompt configurations varying role framing and output mode.",
+     "quote": "We evaluate each model under four prompt configurations varying role framing and output mode."
+    },
+    {
+     "text": "Implemented a black-box framework applying character-, word-, sentence-, and multi-level perturbations, retaining variants based on a semantic-similarity threshold.",
+     "quote": "Our black-box framework applies character-, word-, sentence-, and multi-level perturbations, retaining only variants that satisfy a semantic-similarity threshold."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset consisting of 2,107 SMS messages in a near-balanced distribution.",
+     "quote": "near-balanced corpus of 2,107 SMS messages"
+    }
+   ],
+   "results": [
+    {
+     "text": "Sentence-level paraphrasing produced the highest evasion rate among retained variants.",
+     "quote": "Among retained variants, sentence-level paraphrasing yields the highest observed evasion rate"
+    },
+    {
+     "text": "Character-level perturbations primarily resulted in legitimate messages being wrongly classified as smishing.",
+     "quote": "character-level perturbations primarily cause legitimate messages to be misclassified as smishing, which is a failure mode not captured by attack success rate alone."
+    },
+    {
+     "text": "Requesting explanations or incorporating expert framing led to altered classification labels with model-dependent effects, despite general prediction stability across prompt configurations.",
+     "quote": "Predictions are generally stable across prompt configurations, but requesting explanations or adding expert framing can alter labels, with model-dependent and sometimes opposing effects."
+    },
+    {
+     "text": "Explanations for true clean-perturbed pairs showed higher similarity than rationales for unrelated clean messages with matching labels, demonstrating message-specific explanation retention.",
+     "quote": "When both clean and perturbed predictions are correct, rationales for true clean-perturbed pairs are more similar than rationales for unrelated clean messages with the same predicted label, indicating that explanations retain message-specific information."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Small Language Models (SLMs)",
+     "quote": "Small language models (SLMs)"
+    },
+    {
+     "text": "Instruction-tuned SLMs (3-10B parameters)",
+     "quote": "instruction-tuned SLMs (3-10B parameters)"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:47:55Z",
+   "prompt_version": "1",
+   "input_tokens": 439,
+   "output_tokens": 2196
+  }
+ },
+ "a7524f8aa66d": {
+  "data": {
+   "objective": {
+    "text": "Design a full-stack intelligent public bus transportation platform named SmartTransit AI that integrates passenger services, transport operator management, administrative functions, and predictive analytics.",
+    "quote": "This paper presents SmartTransit AI, a proposed full-stack intelligent public bus transportation platform designed to integrate passenger services, transport operator management, administrative functions, and predictive analytics."
+   },
+   "problem": {
+    "text": "Passengers face uncertainty regarding bus arrival times, service delays, and route info because traditional timetables do not reflect real conditions.",
+    "quote": "However, passengers frequently face uncertainty regarding bus arrival times, unexpected service delays, and access to updated route information. Traditional timetable-based systems provide scheduled information but may not reflect actual transportation conditions."
+   },
+   "methodology": [
+    {
+     "text": "Propose a platform architecture featuring a passenger mobile app, operator portal, and admin dashboard, connected to a Python FastAPI backend and PostgreSQL database.",
+     "quote": "The platform consists of three major applications: a passenger mobile application, a transport operator web portal, and an administrative dashboard. These applications communicate through a centralized backend developed using Python FastAPI and a PostgreSQL database."
+    },
+    {
+     "text": "Integrate AI-based arrival-time estimation and delay prediction models using historical, operational, GTFS, and GTFS-Realtime data.",
+     "quote": "The proposed system incorporates AI-based bus arrival-time estimation and delay prediction using available historical and operational transportation data. It also considers the General Transit Feed Specification (GTFS) and GTFS-Realtime standards for accessing scheduled transportation information and available vehicle-position updates."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Historical and operational transportation data",
+     "quote": "available historical and operational transportation data"
+    },
+    {
+     "text": "GTFS and GTFS-Realtime transit feeds for schedules and vehicle positions",
+     "quote": "General Transit Feed Specification (GTFS) and GTFS-Realtime standards for accessing scheduled transportation information and available vehicle-position updates"
+    }
+   ],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The system framework faces issues regarding data quality, prediction uncertainty, missing vehicle information, and real-world data limitations.",
+     "quote": "with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+    },
+    {
+     "text": "The study does not present original experimental results or measured performance improvements.",
+     "quote": "No original experimental results or measured prediction improvements are claimed in this study."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Implementation and real-world evaluation of the platform to assess effectiveness.",
+     "quote": "Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system"
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Python FastAPI",
+     "quote": "Python FastAPI"
+    },
+    {
+     "text": "PostgreSQL database",
+     "quote": "PostgreSQL database"
+    },
+    {
+     "text": "General Transit Feed Specification (GTFS)",
+     "quote": "General Transit Feed Specification (GTFS)"
+    },
+    {
+     "text": "GTFS-Realtime",
+     "quote": "GTFS-Realtime"
+    },
+    {
+     "text": "Artificial Intelligence (AI) and Machine Learning (ML)",
+     "quote": "Artificial Intelligence (AI), Machine Learning (ML)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:48:54Z",
+   "prompt_version": "1",
+   "input_tokens": 437,
+   "output_tokens": 2821
+  }
+ },
+ "77fc243582a3": {
+  "data": {
+   "objective": {
+    "text": "Investigate how gender shapes access to and usage of smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda.",
+    "quote": "This study investigated how gender shapes access to smartphone-based AI advisory tools for banana disease management among smallholder farmers in Rwanda, using Tumaini, an AI-powered banana disease detection app, as a case."
+   },
+   "problem": {
+    "text": "AI-powered crop disease management decision tools can improve outcomes, but their benefits are limited unless access to the tools is equitable across gender groups.",
+    "quote": "Artificial intelligence (AI)-powered decision support tools can strengthen crop disease management, but their benefits reach farmers only when access is equitable."
+   },
+   "methodology": [
+    {
+     "text": "A mixed-method research study combining a survey of 357 farmers across three districts, 12 focus group discussions, 61 individual interviews, and 12-month WhatsApp activity monitoring of 40 smartphone owners.",
+     "quote": "Using a mixed-method design, we combined a survey of 357 smallholder farmers across three districts, 12 focus groups, interviews with 61 farmers, and 12-month WhatsApp monitoring of 40 smartphone owners."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Data collected from 357 surveyed smallholder farmers, 12 focus groups, 61 interviews, and 12-month WhatsApp monitoring of 40 smartphone owners across three Rwandan districts.",
+     "quote": "a survey of 357 smallholder farmers across three districts, 12 focus groups, interviews with 61 farmers, and 12-month WhatsApp monitoring of 40 smartphone owners"
+    }
+   ],
+   "results": [
+    {
+     "text": "Men had significantly higher smartphone ownership rates than women, with gender remaining a significant factor even after controlling for income, education, and electricity access.",
+     "quote": "Men had significantly greater smartphone ownership than women, and gender remained a significant predictor after controlling for education, income, and electricity access."
+    },
+    {
+     "text": "Among farmers who owned smartphones, digital literacy rates showed no significant difference between men and women.",
+     "quote": "However, among smartphone users, no significant gender differences were observed in digital literacy."
+    },
+    {
+     "text": "Married women had significantly less decision-making power compared to married men.",
+     "quote": "Decision-making power was significantly lower among married women than married men."
+    },
+    {
+     "text": "Women were significantly less likely to use the app post-training and interacted with it on fewer days than men, though engagement per active day was similar.",
+     "quote": "Despite high willingness to adopt, post-training use remained limited, with women significantly less likely to use the app than men. Men interacted with the app on significantly more days than women, though engagement per active day was comparable."
+    },
+    {
+     "text": "Disparities in app usage stem from unequal device access and enabling conditions rather than differences in technical capacity.",
+     "quote": "Gender disparities in AI-tool use are associated with unequal access to devices and enabling conditions rather than with differences in technical capability."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Implement gender-responsive interventions prioritizing equitable access, localized design features like voice-guided and local language interfaces, and structured group support.",
+     "quote": "Addressing them requires gender-responsive interventions prioritizing equitable access, localized design (local-language and voice-guided interfaces), and structured group-based support."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Tumaini, an AI-powered mobile application for detecting banana diseases.",
+     "quote": "Tumaini, an AI-powered banana disease detection app"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:49:54Z",
+   "prompt_version": "1",
+   "input_tokens": 442,
+   "output_tokens": 3180
+  }
+ },
+ "c1010dbe90e7": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to introduce a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network for accurate bus arrival time prediction.",
+    "quote": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network."
+   },
+   "problem": {
+    "text": "Predicting bus arrival times is highly nonlinear due to irregular data sampling and variable traffic conditions.",
+    "quote": "irregular sampling and time-varying traffic conditions make the task strongly nonlinear."
+   },
+   "methodology": [
+    {
+     "text": "Extracted seven trajectory features from GPS data, such as acceleration, congestion index, and speed volatility.",
+     "quote": "Seven trajectory features are constructed from Global Positioning System (GPS) records, including acceleration, congestion index, and speed volatility."
+    },
+    {
+     "text": "Used Scale-preserving Spatial Feature Attention (SFA) to reweight feature dimensions and combined three TG-LSTM branches encoding 5, 10, and 15 time steps to predict travel time.",
+     "quote": "Scale-preserving Spatial Feature Attention (SFA) first reweights the feature dimensions, and three Traffic-State Gated Long Short-Term Memory (TG-LSTM) branches subsequently encode the latest 5, 10, and 15 time steps."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Dataset consisting of 8,834 GPS records from 293 trips on Route 86.",
+     "quote": "8,834 GPS records from 293 trips on a single bus route (Route 86)."
+    }
+   ],
+   "results": [
+    {
+     "text": "SA-MS-TG-LSTM achieved an RMSE of 1.056 min, MAE of 0.762 min, MAPE of 12.06%, and R^2 of 0.9631 under controlled settings.",
+     "quote": "Under a controlled setting in which all recurrent models use a hidden size of 16, one recurrent layer, and at most 50 training epochs, SA-MS-TG-LSTM achieves the best aggregate performance, with a root mean square error (RMSE) of 1.056 min, mean absolute error (MAE) of 0.762 min, mean absolute percentage error (MAPE) of 12.06%, and coefficient of determination ($R^2$) of 0.9631."
+    },
+    {
+     "text": "Outperformed CNN-GRU by reducing RMSE, MAE, and MAPE by 6.30%, 5.57%, and 11.26% respectively.",
+     "quote": "Compared with the Convolutional Neural Network--Gated Recurrent Unit (CNN-GRU), it reduces RMSE, MAE, and MAPE by 6.30%, 5.57%, and 11.26%, respectively."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The evaluation is limited to a single evaluated bus route.",
+     "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Validation across multiple bus routes.",
+     "quote": "broader multi-route validation remains an important direction for future work."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM)",
+     "quote": "Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM)"
+    },
+    {
+     "text": "Scale-preserving Spatial Feature Attention (SFA)",
+     "quote": "Scale-preserving Spatial Feature Attention (SFA)"
+    },
+    {
+     "text": "Traffic-State Gated Long Short-Term Memory (TG-LSTM)",
+     "quote": "Traffic-State Gated Long Short-Term Memory (TG-LSTM)"
+    },
+    {
+     "text": "Global Positioning System (GPS)",
+     "quote": "Global Positioning System (GPS)"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:50:46Z",
+   "prompt_version": "1",
+   "input_tokens": 521,
+   "output_tokens": 4054
+  }
+ },
+ "cbd0637e6dd6": {
+  "data": {
+   "objective": {
+    "text": "The study aims to develop a data-driven framework for short-term bus arrival time prediction by integrating AVL, AFC, and weather data.",
+    "quote": "This study presents a comprehensive and data-driven framework for predicting short-term bus arrival times by integrating Automatic Vehicle Location (AVL), Automatic Fare Collection (AFC), and weather data."
+   },
+   "problem": {
+    "text": "Unpredictable public transit service discourages ridership, undermines equity, and hinders sustainable urban mobility.",
+    "quote": "However, unpredictable service can discourage ridership, undermine system equity, and hinder progress toward sustainable urban mobility."
+   },
+   "methodology": [
+    {
+     "text": "The authors applied the CRISP-DM framework, incorporating data preprocessing, temporal synchronization, missing data imputation, and feature engineering derived from inter-vehicle intervals and environmental context.",
+     "quote": "The methodology follows the CRISP-DM framework and includes data preprocessing, temporal synchronization, missing data imputation, and feature engineering based on inter-vehicle intervals and environmental context."
+    },
+    {
+     "text": "Three prediction models (ANN, ARIMA, and CHAID-based Decision Tree) were trained using a 70/30 data split and evaluated with MAE, MAPE, and RAE.",
+     "quote": "Three predictive models were developed and compared: Artificial Neural Network (ANN), Autoregressive Integrated Moving Average (ARIMA), and a Chi-squared Automatic Interaction Detection (CHAID)-based Decision Tree."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Over 2.7 million operational records collected over one month from Line 144 in Tabriz, Iran.",
+     "quote": "Focusing on Line 144 in Tabriz, Iran, a high-demand urban corridor with 22 stations and over 11,000 daily passengers, the study utilizes more than 2.7 million operational records collected over one month."
+    }
+   ],
+   "results": [
+    {
+     "text": "The Decision Tree model performed best, attaining an average MAE of 4.1 s and RAE of 5.53%.",
+     "quote": "The Decision Tree model yielded the best performance, achieving an average MAE of 4.1 s and RAE of 5.53%."
+    },
+    {
+     "text": "Instantaneous speed and recent travel history were the primary predictors, whereas weather had minimal short-term impact.",
+     "quote": "Variable importance analysis highlighted instantaneous speed and recent travel history as dominant predictors, while weather showed minimal short-term impact."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Automatic Vehicle Location (AVL)",
+     "quote": "integrating Automatic Vehicle Location (AVL)"
+    },
+    {
+     "text": "Automatic Fare Collection (AFC)",
+     "quote": "Automatic Fare Collection (AFC)"
+    },
+    {
+     "text": "Artificial Neural Network (ANN)",
+     "quote": "Artificial Neural Network (ANN)"
+    },
+    {
+     "text": "Autoregressive Integrated Moving Average (ARIMA)",
+     "quote": "Autoregressive Integrated Moving Average (ARIMA)"
+    },
+    {
+     "text": "Chi-squared Automatic Interaction Detection (CHAID)-based Decision Tree",
+     "quote": "Chi-squared Automatic Interaction Detection (CHAID)-based Decision Tree"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:51:34Z",
+   "prompt_version": "1",
+   "input_tokens": 466,
+   "output_tokens": 1985
+  }
+ },
+ "040c1e2e27f6": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to develop a feature-separation prediction method for accurate bus arrival time estimation by separately modeling inter-station travel and station dwell processes.",
+    "quote": "This paper therefore proposes a feature-separation prediction method."
+   },
+   "problem": {
+    "text": "Existing bus arrival time prediction methods model the whole route uniformly, which fails to account for the distinct traffic mechanisms governing inter-station travel time and station dwell time simultaneously.",
+    "quote": "Most existing methods model the entire route in a unified way, making it difficult to account for both processes simultaneously."
+   },
+   "methodology": [
+    {
+     "text": "A Dual-Branch Spatio-Temporal Graph Convolutional Network (DSTGCN) using spectral graph convolution and spatial self-attention branches is designed to model inter-station travel time.",
+     "quote": "we design a Dual-Branch Spatio-Temporal Graph Convolutional Network (DSTGCN); its spectral graph convolution and spatial self-attention branches work together to capture road-network topology and the spatial propagation of traffic flow."
+    },
+    {
+     "text": "A Spatio-Temporal Graph Convolutional Network with Transformer (STGCN-Trans) combined with a robust loss function is designed to handle station dwell time and mitigate extreme outliers.",
+     "quote": "we design a Spatio-Temporal Graph Convolutional Network with Transformer (STGCN-Trans) and introduce a robust loss function to suppress the effect of extreme outliers."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The proposed models achieved the lowest RMSE, improving over the second-best baselines by 21.7% and 6.7% respectively.",
+     "quote": "Comparative and ablation experiments show that both models achieve the lowest RMSE, reducing it by 21.7% and 6.7% over the second-best baselines, respectively."
+    },
+    {
+     "text": "The models showed stability during disruptions like extreme weather and peak hours.",
+     "quote": "They also remain stable under disturbances such as peak hours and extreme weather."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Dual-Branch Spatio-Temporal Graph Convolutional Network (DSTGCN)",
+     "quote": "Dual-Branch Spatio-Temporal Graph Convolutional Network (DSTGCN)"
+    },
+    {
+     "text": "Spatio-Temporal Graph Convolutional Network with Transformer (STGCN-Trans)",
+     "quote": "Spatio-Temporal Graph Convolutional Network with Transformer (STGCN-Trans)"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:52:15Z",
+   "prompt_version": "1",
+   "input_tokens": 376,
+   "output_tokens": 2558
+  }
+ },
+ "327aa11d3a4b": {
+  "data": {
+   "objective": {
+    "text": "The objective of this work is to present GreenAid, an end-to-end plant disease detection and management system that combines deep learning performance with practical agricultural deployment.",
+    "quote": "This work presents GreenAid, an end-to-end plant disease detection and management system that bridges the gap between laboratory-level deep learning performance and practical agricultural deployment."
+   },
+   "problem": {
+    "text": "Conventional crop disease detection methods are slow, subjective, and inaccessible to smallholder farmers, contributing to major global crop losses.",
+    "quote": "Plant diseases cause 20–40% annual crop losses worldwide, yet conventional detection methods remain slow, subjective, and inaccessible to smallholder farmers."
+   },
+   "methodology": [
+    {
+     "text": "The system combines a confidence-weighted ensemble of three CNN architectures (VGG16, ResNet50, InceptionV3) fused using per-class F1-score reliability weights.",
+     "quote": "The system integrates a confidence-weighted ensemble of three CNN architectures (VGG16, ResNet50, InceptionV3), fused through per-class F1-score reliability weights"
+    },
+    {
+     "text": "The model is deployed via an INT8-quantised TensorFlow Lite mobile application for offline inference alongside a web dashboard and NLP chatbot.",
+     "quote": "with a cross-platform mobile application supporting offline inference via TensorFlow Lite, a web-based analytics dashboard, and an NLP-powered chatbot."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The PlantVillage benchmark dataset containing 87,000 images across 38 classes and 14 species.",
+     "quote": "PlantVillage benchmark (87,000 images, 38 classes, 14 species)"
+    }
+   ],
+   "results": [
+    {
+     "text": "The proposed ensemble achieves 98.74% accuracy and a 98.48% F1-score on the benchmark dataset.",
+     "quote": "On the PlantVillage benchmark (87,000 images, 38 classes, 14 species), the ensemble achieves 98.74% accuracy and 98.48% F1-score."
+    },
+    {
+     "text": "Per-class F1 weighting was shown to outperform alternative fusion techniques such as majority voting, simple averaging, and stacking.",
+     "quote": "Systematic comparison of six fusion strategies confirms that per-class F1 weighting outperforms alternatives including majority voting, simple averaging, and stacking."
+    },
+    {
+     "text": "The quantized deployment model achieves 98.43% accuracy with an inference time of 127 ms on a mid-range smartphone.",
+     "quote": "The INT8-quantised deployment model (78 MB, 127 ms on a mid-range smartphone) retains 98.43% accuracy"
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "VGG16",
+     "quote": "VGG16"
+    },
+    {
+     "text": "ResNet50",
+     "quote": "ResNet50"
+    },
+    {
+     "text": "InceptionV3",
+     "quote": "InceptionV3"
+    },
+    {
+     "text": "TensorFlow Lite",
+     "quote": "TensorFlow Lite"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:52:56Z",
+   "prompt_version": "1",
+   "input_tokens": 519,
+   "output_tokens": 2128
+  }
+ },
+ "f76d00fe7129": {
+  "data": {
+   "objective": {
+    "text": "To evaluate a hybrid Physics-Informed Machine Learning framework and introduce an adaptive Generalist-Specialist framework for accurate bus travel time prediction, specifically addressing peak travel time prediction.",
+    "quote": "This study addresses these limitations by first evaluating a hybrid Physics-Informed Machine Learning (PIML) framework, integrating Aw-Rascle traffic flow theory with deep learning architectures."
+   },
+   "problem": {
+    "text": "Conventional bus travel time prediction methods lack interpretability or fail to capture non-linear traffic patterns, and baseline models consistently underfit rare, high-magnitude peak travel times.",
+    "quote": "Conventional approaches are limited: statistical methods struggle with non-linear patterns, while purely data-driven deep learning models often lack interpretability and physical consistency, hindering their deployment."
+   },
+   "methodology": [
+    {
+     "text": "Integrating Aw-Rascle traffic flow theory with deep learning architectures to compare PINNs and Phy-LSTM against traditional ANNs, LSTMs, and a numerical Godunov scheme.",
+     "quote": "integrating Aw-Rascle traffic flow theory with deep learning architectures. We compare Physics-Informed Neural Networks (PINNs) and Physics-Informed Long Short-Term Memory (Phy-LSTM) networks against traditional Artificial Neural Networks (ANN), LSTMs, and a numerical Godunov scheme"
+    },
+    {
+     "text": "Developing a two-stage adaptive Generalist-Specialist framework combining a Phy-LSTM generalist model with a specialized XGBoost model that is invoked when a peak in the preceding trip is detected.",
+     "quote": "we introduce a novel, two-stage adaptive “Generalist-Specialist” framework. This framework leverages the Phy-LSTM as a high-performing “generalist” but, based on a data-driven insight into peak persistence, adaptively invokes a specialized XGBoost “specialist” model when an observed peak in the preceding trip is detected."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Real-world bus GPS data.",
+     "quote": "using real-world bus GPS data."
+    }
+   ],
+   "results": [
+    {
+     "text": "PIML models, particularly Phy-LSTM, outperform pure data-driven and pure physics-based models in overall predictive accuracy.",
+     "quote": "Results confirm that PIML models, particularly Phy-LSTM, significantly outperform pure data-driven and pure physics-based models in general predictive accuracy, demonstrating the benefit of embedding physical constraints."
+    },
+    {
+     "text": "The adaptive framework maintains high predictive accuracy for general traffic while successfully capturing rare peak travel times missed by standalone models.",
+     "quote": "Rigorous evaluation demonstrates that this adaptive framework not only maintains the high accuracy of PIML for general traffic conditions but is also the first to successfully and accurately capture the travel times that all standalone models miss."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "All baseline models, including Phy-LSTM, consistently underfit rare, high-magnitude peak travel times due to their sparse representation in training data.",
+     "quote": "all baseline models, including Phy-LSTM, consistently underfit rare, high-magnitude peak travel times due to their sparse representation ( 1.8%) in the training data."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Physics-Informed Neural Networks (PINNs)",
+     "quote": "Physics-Informed Neural Networks (PINNs)"
+    },
+    {
+     "text": "Physics-Informed Long Short-Term Memory (Phy-LSTM)",
+     "quote": "Physics-Informed Long Short-Term Memory (Phy-LSTM)"
+    },
+    {
+     "text": "Aw-Rascle traffic flow theory",
+     "quote": "Aw-Rascle traffic flow theory"
+    },
+    {
+     "text": "Godunov scheme",
+     "quote": "numerical Godunov scheme"
+    },
+    {
+     "text": "Artificial Neural Networks (ANN)",
+     "quote": "Artificial Neural Networks (ANN)"
+    },
+    {
+     "text": "Long Short-Term Memory (LSTM)",
+     "quote": "LSTMs"
+    },
+    {
+     "text": "XGBoost",
+     "quote": "XGBoost"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:55:41Z",
+   "prompt_version": "1",
+   "input_tokens": 498,
+   "output_tokens": 2882
+  }
+ },
+ "3f3ac5730164": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Inclusive Advisory Tools with Localized and Voice-Guided Interfaces",
+     "not_addressed": "Most pest and disease triage frameworks focus on text- and image-based mobile interfaces without integrating localized languages or voice-guided guidance for low-literacy users.",
+     "why_it_matters": "Addressing language and literacy barriers ensures equitable access and adoption of AI advisory tools among smallholder farmers, particularly women who face greater access constraints.",
+     "evidence": [
+      {
+       "paper_id": "PAP-f63345f71d22",
+       "quote": "Addressing them requires gender-responsive interventions prioritizing equitable access, localized design (local-language and voice-guided interfaces), and structured group-based support."
+      }
+     ]
+    },
+    {
+     "title": "Field-Robust and Robustly Explainable Models for Non-IID Conditions",
+     "not_addressed": "Existing explainability methods and models struggle to maintain localization reliability and high accuracy when deployed on independent field data or decentralized non-IID farm distributions.",
+     "why_it_matters": "High benchmark accuracy on curated datasets does not guarantee reliable performance or trustworthy visual explanations under real-world smallholder farm conditions.",
+     "evidence": [
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters."
+      },
+      {
+       "paper_id": "PAP-bab5290cfa36",
+       "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Models demonstrate significant accuracy degradation when transitioning from standard benchmark datasets to heterogeneous non-IID client distributions or real-world field datasets.",
+     "evidence": [
+      {
+       "paper_id": "PAP-bab5290cfa36",
+       "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+      },
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training."
+      }
+     ]
+    },
+    {
+     "summary": "Model explanation and visual attribution techniques degrade under data heterogeneity and may rely heavily on image structure rather than actual learned parameters.",
+     "evidence": [
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Despite equal technical capability and digital literacy among smartphone users regardless of gender, women exhibit significantly lower actual adoption and post-training usage of advisory tools.",
+     "evidence": [
+      {
+       "paper_id": "PAP-f63345f71d22",
+       "quote": "However, among smartphone users, no significant gender differences were observed in digital literacy."
+      },
+      {
+       "paper_id": "PAP-f63345f71d22",
+       "quote": "Despite high willingness to adopt, post-training use remained limited, with women significantly less likely to use the app than men."
+      }
+     ]
+    },
+    {
+     "summary": "FedProx, which is theoretically designed to handle data heterogeneity better than FedAvg, showed no statistically significant difference in performance compared to FedAvg under label skew.",
+     "evidence": [
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "FedProx was not significantly different from FedAvg at any heterogeneity level (McNemar p > 0.3)."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:56:31Z",
+   "prompt_version": "1",
+   "input_tokens": 1983,
+   "output_tokens": 4754
+  }
+ },
+ "d5b9397b58b5": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Real-World Smartphone Deployment and Testing for Vulnerable Users",
+     "not_addressed": "Existing studies focus on offline benchmark datasets without evaluating how detection models and warning explanations perform on actual smartphones or for first-time digital users.",
+     "why_it_matters": "Evaluation on static corpora neglects real-time deployment constraints, probability calibration, and user interaction on physical mobile devices, which are essential for protecting new digital users effectively.",
+     "evidence": [
+      {
+       "paper_id": "PAP-2661196f46de",
+       "quote": "for operational effectiveness and the usefulness of explanations, external validation, probability calibration, and SMS testing with smartphones are still required."
+      }
+     ]
+    },
+    {
+     "title": "Adversarial Robustness in Real-Time Smishing Detection",
+     "not_addressed": "Current classifiers and decision support models do not incorporate defenses against sentence-level paraphrasing or character-level adversarial text perturbations.",
+     "why_it_matters": "Evasion tactics such as paraphrasing allow smishing attacks to bypass filters, while character perturbations trigger false positives on legitimate messages, disrupting communication for users.",
+     "evidence": [
+      {
+       "paper_id": "PAP-fcf1b7bbc793",
+       "quote": "Among retained variants, sentence-level paraphrasing yields the highest observed evasion rate"
+      },
+      {
+       "paper_id": "PAP-fcf1b7bbc793",
+       "quote": "character-level perturbations primarily cause legitimate messages to be misclassified as smishing, which is a failure mode not captured by attack success rate alone."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Decision tree classifiers exhibit lower performance and reduced stability compared to other text classification models, particularly when using sentence embedding representations.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Studies reporting on 27,000-message datasets present conflicting accuracy figures for identical model architectures such as Decision Trees and K-Nearest Neighbors under TF-IDF and sentence embeddings.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "The K-Nearest Neighbors classifier followed closely at 90.27%"
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-12T00:57:16Z",
+   "prompt_version": "1",
+   "input_tokens": 1632,
+   "output_tokens": 4058
+  }
  }
 }
