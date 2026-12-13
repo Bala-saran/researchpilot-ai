@@ -1458,5 +1458,45 @@
   "date": "2026-12-13",
   "run_id": "DISC-2026-12-13-1a2637",
   "status": "published"
+ },
+ {
+  "id": "UPD-179640590d34",
+  "idea_id": "IDEA-cloud-cost",
+  "kind": "reference",
+  "text": "New related paper: A Critical Survey of Serverless Computing Architectures and Optimization Tradeoffs",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cloud-cost).",
+  "quote": "",
+  "source": {
+   "id": "PAP-1ad2ef2416d1",
+   "title": "A Critical Survey of Serverless Computing Architectures and Optimization Tradeoffs",
+   "url": "https://doi.org/10.55524/ijircst.2026.14.6.6",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-13T23:12:24Z",
+  "date": "2026-12-14",
+  "run_id": "DISC-2026-12-14-6297e0",
+  "status": "published"
+ },
+ {
+  "id": "UPD-db9e27d92007",
+  "idea_id": "IDEA-cloud-cost",
+  "kind": "reference",
+  "text": "New related paper: Serverless Workflow Optimization Using Predictive Autoscaling and Cold-Start Mitigation Models",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (cloud-cost).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0a45898821fa",
+   "title": "Serverless Workflow Optimization Using Predictive Autoscaling and Cold-Start Mitigation Models",
+   "url": "https://doi.org/10.36676/jmk.v5.i2.96",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-13T23:12:24Z",
+  "date": "2026-12-14",
+  "run_id": "DISC-2026-12-14-6297e0",
+  "status": "published"
  }
 ]

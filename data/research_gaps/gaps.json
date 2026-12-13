@@ -3836,9 +3836,9 @@
    "papers_screened": 10,
    "papers_mentioning": 1,
    "search_phrase": "community health worker explainable",
-   "openalex_matches": 4402,
+   "openalex_matches": 4384,
    "repositories": {
-    "count": 8,
+    "count": 9,
     "query": "community health worker explainable",
     "examples": [
      {
@@ -3869,7 +3869,7 @@
     ]
    },
    "datasets": {
-    "count": 25,
+    "count": 26,
     "query": "community AND health AND worker",
     "examples": [
      {
@@ -3894,7 +3894,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:52Z"
+   "checked_at": "2026-12-13T23:07:09Z"
   },
   "similar_projects": [],
   "references": [
@@ -3906,7 +3906,7 @@
    "PAP-7b2909a22a99"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-f6cb5be9a21c",
@@ -3973,7 +3973,7 @@
    "papers_screened": 10,
    "papers_mentioning": 1,
    "search_phrase": "community health worker field study",
-   "openalex_matches": 6323,
+   "openalex_matches": 6313,
    "repositories": {
     "count": 1,
     "query": "community health worker field study",
@@ -3981,12 +3981,12 @@
      {
       "name": "danderfer/Comp_Sci_Sem_2",
       "url": "https://github.com/danderfer/Comp_Sci_Sem_2",
-      "stars": 235
+      "stars": 236
      }
     ]
    },
    "datasets": {
-    "count": 25,
+    "count": 26,
     "query": "community AND health AND worker",
     "examples": [
      {
@@ -4011,7 +4011,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:59Z"
+   "checked_at": "2026-12-13T23:07:16Z"
   },
   "similar_projects": [],
   "references": [
@@ -4023,7 +4023,7 @@
    "PAP-7b2909a22a99"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-c29018223fc1",
@@ -5654,14 +5654,14 @@
    "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "model compression quantization explainable",
-   "openalex_matches": 200,
+   "openalex_matches": 203,
    "repositories": {
     "count": 0,
     "query": "model compression quantization explainable",
     "examples": []
    },
    "datasets": {
-    "count": 29,
+    "count": 30,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -5669,12 +5669,12 @@
       "url": "https://zenodo.org/records/24269294"
      },
      {
-      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
-      "url": "https://zenodo.org/records/23361332"
-     },
-     {
       "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
       "url": "https://zenodo.org/records/13790575"
+     },
+     {
+      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+      "url": "https://zenodo.org/records/23361332"
      },
      {
       "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
@@ -5686,7 +5686,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:58:57Z"
+   "checked_at": "2026-12-13T23:06:15Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
@@ -5700,7 +5700,7 @@
    "PAP-458d4413e371"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-af937a41edda",
@@ -5774,7 +5774,7 @@
     "examples": []
    },
    "datasets": {
-    "count": 29,
+    "count": 30,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -5782,12 +5782,12 @@
       "url": "https://zenodo.org/records/24269294"
      },
      {
-      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
-      "url": "https://zenodo.org/records/23361332"
-     },
-     {
       "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
       "url": "https://zenodo.org/records/13790575"
+     },
+     {
+      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+      "url": "https://zenodo.org/records/23361332"
      },
      {
       "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
@@ -5799,7 +5799,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:04Z"
+   "checked_at": "2026-12-13T23:06:21Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
@@ -5813,7 +5813,7 @@
    "PAP-458d4413e371"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-04093876a896",
@@ -5827,6 +5827,16 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Partly supported by statements in abstracts",
   "existing_research": [
+   {
+    "paper_id": "PAP-fa72770d9794",
+    "title": "Multi-Sensor Fusion and Machine Learning for Hidden Leak Detection and Localization in Urban Water Distribution Networks: A Systematic Review and Meta-Analysis",
+    "statement": "Consequently, a systematic evaluation of existing evidence is required to understand the effectiveness, limitations and practical applicability of integrated multi-sensor and machine learning approaches. ### Purpose of the Research The purpose of this research is to systematically review and critically evaluate existing studies investigating the application of multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks."
+   },
+   {
+    "paper_id": "PAP-a105c84349f6",
+    "title": "Reliable leak detection in water distribution networks using a lightweight physics-aware artificial neural network",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-fb7aeaef3f85",
     "title": "Sensor-Efficient Machine Learning for Leak Detection, Localization, and Loss Estimation in an Experimental Water Distribution Network",
@@ -5846,16 +5856,6 @@
     "paper_id": "PAP-0d522639f287",
     "title": "Standardization and Benchmarking of Datasets and Evaluation Protocols for Machine Learning-Based Water Leak Detection: A Systematic Review",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-3b5c7734315e",
-    "title": "Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
-    "statement": "The results indicate that structured sensor data configurations like that used in this study result in better generalization properties for ensemble tree-methods than for deep-learning architectures."
-   },
-   {
-    "paper_id": "PAP-30aa1b287afc",
-    "title": "Aging water distribution networks: a hybrid spatial decision support and machine learning framework for leak detection",
-    "statement": "This study proposes a hybrid spatial predictive framework that integrates pressure-driven hydraulic simulation, GIS-based Fuzzy Analytic Hierarchy Process (FAHP), and supervised machine learning to identify leakage-prone nodes in large-scale WDNs."
    }
   ],
   "documented_limitations": [
@@ -5865,7 +5865,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "2 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5873,10 +5873,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 2,
    "search_phrase": "water leak detection field study",
-   "openalex_matches": 485,
+   "openalex_matches": 487,
    "repositories": {
     "count": 0,
     "query": "water leak detection field study",
@@ -5903,26 +5903,26 @@
       "url": "https://zenodo.org/records/17369487"
      },
      {
-      "name": "Coding workbook, verbatim evidence and verification log for 28 studies of leak-detection evaluation protocols",
-      "url": "https://zenodo.org/records/24805551"
+      "name": "Supporting data for the submission to the WRR journal",
+      "url": "https://zenodo.org/records/6413965"
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:10Z"
+   "checked_at": "2026-12-13T23:06:28Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
   ],
   "references": [
+   "PAP-fa72770d9794",
+   "PAP-a105c84349f6",
    "PAP-fb7aeaef3f85",
    "PAP-b34db780ab25",
    "PAP-03c6f578a6eb",
-   "PAP-0d522639f287",
-   "PAP-3b5c7734315e",
-   "PAP-30aa1b287afc"
+   "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-a5201fb1c14e",
@@ -5936,6 +5936,16 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-fa72770d9794",
+    "title": "Multi-Sensor Fusion and Machine Learning for Hidden Leak Detection and Localization in Urban Water Distribution Networks: A Systematic Review and Meta-Analysis",
+    "statement": "Consequently, a systematic evaluation of existing evidence is required to understand the effectiveness, limitations and practical applicability of integrated multi-sensor and machine learning approaches. ### Purpose of the Research The purpose of this research is to systematically review and critically evaluate existing studies investigating the application of multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks."
+   },
+   {
+    "paper_id": "PAP-a105c84349f6",
+    "title": "Reliable leak detection in water distribution networks using a lightweight physics-aware artificial neural network",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-fb7aeaef3f85",
     "title": "Sensor-Efficient Machine Learning for Leak Detection, Localization, and Loss Estimation in an Experimental Water Distribution Network",
@@ -5955,19 +5965,13 @@
     "paper_id": "PAP-0d522639f287",
     "title": "Standardization and Benchmarking of Datasets and Evaluation Protocols for Machine Learning-Based Water Leak Detection: A Systematic Review",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-3b5c7734315e",
-    "title": "Machine Learning based Leak Detection in Water Distribution Networks that Uses LeakDB Benchmark Dataset",
-    "statement": "The results indicate that structured sensor data configurations like that used in this study result in better generalization properties for ensemble tree-methods than for deep-learning architectures."
-   },
-   {
-    "paper_id": "PAP-30aa1b287afc",
-    "title": "Aging water distribution networks: a hybrid spatial decision support and machine learning framework for leak detection",
-    "statement": "This study proposes a hybrid spatial predictive framework that integrates pressure-driven hydraulic simulation, GIS-based Fuzzy Analytic Hierarchy Process (FAHP), and supervised machine learning to identify leakage-prone nodes in large-scale WDNs."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-fa72770d9794",
+    "quote": "Traditional leak detection approaches, including manual inspections, acoustic surveys and pressure monitoring, often face limitations relating to detection accuracy, response time, operational costs and the ability to identify the precise location of leakage."
+   },
    {
     "paper_id": "PAP-5299780b75bf",
     "quote": "Traditional leak detection techniques often exhibit limitations such as high operational costs, inefficient detection processes, and susceptibility to false alarms, particularly when sensors are deployed randomly across the network."
@@ -5975,14 +5979,10 @@
    {
     "paper_id": "PAP-1ba9c1bb34c7",
     "quote": "Future work will focus on expanding the dataset and evaluating system performance in live environments."
-   },
-   {
-    "paper_id": "PAP-c373efe9200c",
-    "quote": "We analyse their main characteristics, discussing differences, advantages and limitations, and compare them theoretically in terms of accuracy and complexity."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5990,7 +5990,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "water leak detection india",
    "openalex_matches": 50,
@@ -6041,26 +6041,26 @@
       "url": "https://zenodo.org/records/17369487"
      },
      {
-      "name": "Coding workbook, verbatim evidence and verification log for 28 studies of leak-detection evaluation protocols",
-      "url": "https://zenodo.org/records/24805551"
+      "name": "Supporting data for the submission to the WRR journal",
+      "url": "https://zenodo.org/records/6413965"
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:17Z"
+   "checked_at": "2026-12-13T23:06:35Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
   ],
   "references": [
+   "PAP-fa72770d9794",
+   "PAP-a105c84349f6",
    "PAP-fb7aeaef3f85",
    "PAP-b34db780ab25",
    "PAP-03c6f578a6eb",
-   "PAP-0d522639f287",
-   "PAP-3b5c7734315e",
-   "PAP-30aa1b287afc"
+   "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-64ed7635b80f",
@@ -6074,6 +6074,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-35fa4302f635",
+    "title": "Smartphone Distraction in Reading Activities: An Analysis of 10 Types and 12 Contributing Factors among EFL Students",
+    "statement": "This research aims to identify and analyze the types and factors of smartphone distractions among university students during reading activities."
+   },
    {
     "paper_id": "PAP-a63d7c5964f8",
     "title": "The chain mediation effect of self-regulation and pre-sleep smartphone use on the relationship between smartphone dependence and bedtime procrastination among college students",
@@ -6098,11 +6103,6 @@
     "paper_id": "PAP-22daa55a3334",
     "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
     "statement": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice."
-   },
-   {
-    "paper_id": "PAP-d3d76296f64e",
-    "title": "Using tablets and smartphones as experimental tools in the physics classroom: effects on learning and motivation",
-    "statement": "We present a study of a mechanics course in such a new setting, addressing the tight curricular, material, and practical constraints inherent to it."
    }
   ],
   "documented_limitations": [
@@ -6112,7 +6112,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 13 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 14 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6120,10 +6120,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 13,
+   "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students explainable",
-   "openalex_matches": 45,
+   "openalex_matches": 46,
    "repositories": {
     "count": 0,
     "query": "smartphone distraction students explainable",
@@ -6143,19 +6143,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:24Z"
+   "checked_at": "2026-12-13T23:06:42Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-64ed7635b80f"
+  ],
   "references": [
+   "PAP-35fa4302f635",
    "PAP-a63d7c5964f8",
    "PAP-ea69ae505580",
    "PAP-a483911b2f59",
    "PAP-e4c9fe0777b1",
-   "PAP-22daa55a3334",
-   "PAP-d3d76296f64e"
+   "PAP-22daa55a3334"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-cd8d192eb263",
@@ -6169,6 +6171,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-35fa4302f635",
+    "title": "Smartphone Distraction in Reading Activities: An Analysis of 10 Types and 12 Contributing Factors among EFL Students",
+    "statement": "This research aims to identify and analyze the types and factors of smartphone distractions among university students during reading activities."
+   },
    {
     "paper_id": "PAP-a63d7c5964f8",
     "title": "The chain mediation effect of self-regulation and pre-sleep smartphone use on the relationship between smartphone dependence and bedtime procrastination among college students",
@@ -6193,11 +6200,6 @@
     "paper_id": "PAP-22daa55a3334",
     "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
     "statement": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice."
-   },
-   {
-    "paper_id": "PAP-d3d76296f64e",
-    "title": "Using tablets and smartphones as experimental tools in the physics classroom: effects on learning and motivation",
-    "statement": "We present a study of a mechanics course in such a new setting, addressing the tight curricular, material, and practical constraints inherent to it."
    }
   ],
   "documented_limitations": [
@@ -6207,7 +6209,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 13 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6215,7 +6217,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 13,
+   "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students field study",
    "openalex_matches": 47,
@@ -6238,19 +6240,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:31Z"
+   "checked_at": "2026-12-13T23:06:49Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-64ed7635b80f"
+  ],
   "references": [
+   "PAP-35fa4302f635",
    "PAP-a63d7c5964f8",
    "PAP-ea69ae505580",
    "PAP-a483911b2f59",
    "PAP-e4c9fe0777b1",
-   "PAP-22daa55a3334",
-   "PAP-d3d76296f64e"
+   "PAP-22daa55a3334"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-623c8d29e61b",
@@ -6268,6 +6272,11 @@
     "paper_id": "PAP-7846fd444acf",
     "title": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
     "statement": "We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs."
+   },
+   {
+    "paper_id": "PAP-1ad2ef2416d1",
+    "title": "A Critical Survey of Serverless Computing Architectures and Optimization Tradeoffs",
+    "statement": ""
    },
    {
     "paper_id": "PAP-c50ccb6c425b",
@@ -6288,14 +6297,13 @@
     "paper_id": "PAP-48640797f377",
     "title": "Pushing CPU Speech Synthesis to the Wall: Extreme Inference Tuning under Serverless Architecture and Billing",
     "statement": "We present billing-aware neural text-to-speech (TTS) serving on serverless CPUs, optimizing CPU-seconds and GB-seconds rather than throughput or latency alone."
-   },
-   {
-    "paper_id": "PAP-aff5ef25ddad",
-    "title": "Serverless Architectures in Cloud Computing: Performance and Cost Trade-Offs in Enterprise Applications",
-    "statement": "This research explores how serverless architectures impact performance and cost in enterprise-level applications, where scalability, reliability, and predictable expenses are critical."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-1ad2ef2416d1",
+    "quote": "The platform, workload, baseline, measurement boundary, reported result and limitations are provided for each comparison in each study."
+   },
    {
     "paper_id": "PAP-7dd578feb73c",
     "quote": "Description: Serverless Computing – Architecture, Applications, Challenges and Future Research Directions This research paper presents a comparative study of serverless computing based on three survey papers."
@@ -6303,14 +6311,10 @@
    {
     "paper_id": "PAP-d820cf37bbc2",
     "quote": "Recommendation: Future research should focus on reinforcement learning for dynamic warehouse policy adaptation and real-time anomaly detection at sub-minute telemetry granularity."
-   },
-   {
-    "paper_id": "PAP-fb27299adc13",
-    "quote": "Serverless computing offers automatic scaling and fine-grained billing, but existing serverless graph systems suffer from performance limitations due to inefficient state management and high communication overhead through external storage."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6318,7 +6322,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "serverless cost optimization india",
    "openalex_matches": 2,
@@ -6341,19 +6345,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:38Z"
+   "checked_at": "2026-12-13T23:06:55Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-623c8d29e61b"
+  ],
   "references": [
    "PAP-7846fd444acf",
+   "PAP-1ad2ef2416d1",
    "PAP-c50ccb6c425b",
    "PAP-7dd578feb73c",
    "PAP-905ae84012b6",
-   "PAP-48640797f377",
-   "PAP-aff5ef25ddad"
+   "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-c8ce6c65857f",
@@ -6371,6 +6377,11 @@
     "paper_id": "PAP-7846fd444acf",
     "title": "(Near-)Pareto-Optimal Synthesized OS-Level Scheduling for Serverless Systems",
     "statement": "We present a class of synthesized schedulers that expose configurable latency-runtime trade-offs."
+   },
+   {
+    "paper_id": "PAP-1ad2ef2416d1",
+    "title": "A Critical Survey of Serverless Computing Architectures and Optimization Tradeoffs",
+    "statement": ""
    },
    {
     "paper_id": "PAP-c50ccb6c425b",
@@ -6391,14 +6402,13 @@
     "paper_id": "PAP-48640797f377",
     "title": "Pushing CPU Speech Synthesis to the Wall: Extreme Inference Tuning under Serverless Architecture and Billing",
     "statement": "We present billing-aware neural text-to-speech (TTS) serving on serverless CPUs, optimizing CPU-seconds and GB-seconds rather than throughput or latency alone."
-   },
-   {
-    "paper_id": "PAP-aff5ef25ddad",
-    "title": "Serverless Architectures in Cloud Computing: Performance and Cost Trade-Offs in Enterprise Applications",
-    "statement": "This research explores how serverless architectures impact performance and cost in enterprise-level applications, where scalability, reliability, and predictable expenses are critical."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-1ad2ef2416d1",
+    "quote": "The platform, workload, baseline, measurement boundary, reported result and limitations are provided for each comparison in each study."
+   },
    {
     "paper_id": "PAP-7dd578feb73c",
     "quote": "Description: Serverless Computing – Architecture, Applications, Challenges and Future Research Directions This research paper presents a comparative study of serverless computing based on three survey papers."
@@ -6406,14 +6416,10 @@
    {
     "paper_id": "PAP-d820cf37bbc2",
     "quote": "Recommendation: Future research should focus on reinforcement learning for dynamic warehouse policy adaptation and real-time anomaly detection at sub-minute telemetry granularity."
-   },
-   {
-    "paper_id": "PAP-fb27299adc13",
-    "quote": "Serverless computing offers automatic scaling and fine-grained billing, but existing serverless graph systems suffer from performance limitations due to inefficient state management and high communication overhead through external storage."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6421,10 +6427,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "serverless cost optimization offline",
-   "openalex_matches": 7,
+   "openalex_matches": 8,
    "repositories": {
     "count": 2,
     "query": "serverless cost optimization offline",
@@ -6455,19 +6461,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-07T20:59:45Z"
+   "checked_at": "2026-12-13T23:07:02Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-623c8d29e61b"
+  ],
   "references": [
    "PAP-7846fd444acf",
+   "PAP-1ad2ef2416d1",
    "PAP-c50ccb6c425b",
    "PAP-7dd578feb73c",
    "PAP-905ae84012b6",
-   "PAP-48640797f377",
-   "PAP-aff5ef25ddad"
+   "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-08"
+  "last_assessed": "2026-12-14"
  },
  {
   "id": "GAP-e674d8c7db32",

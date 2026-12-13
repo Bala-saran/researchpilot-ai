@@ -5415,5 +5415,671 @@
    "input_tokens": 405,
    "output_tokens": 2304
   }
+ },
+ "eb8e28d8c6cc": {
+  "data": {
+   "objective": {
+    "text": "Systematically review and critically evaluate existing studies on multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks.",
+    "quote": "The purpose of this research is to systematically review and critically evaluate existing studies investigating the application of multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks."
+   },
+   "problem": {
+    "text": "Water leakage in urban water distribution networks is a major global issue causing water resource wastage, financial losses, infrastructure deterioration, and operational inefficiencies.",
+    "quote": "Water leakage in urban water distribution networks is a significant global challenge that contributes to water resource wastage, financial losses, infrastructure deterioration and operational inefficiencies."
+   },
+   "methodology": [
+    {
+     "text": "A systematic review and meta-analysis comparing sensor technologies, data fusion strategies, and machine learning models for leak detection and localization.",
+     "quote": "Where sufficient comparable quantitative evidence is available, a meta-analysis will be conducted to estimate the overall performance of selected approaches."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [
+    {
+     "text": "Detection and localization performance can be affected by differences in network characteristics, sensor placement, background noise, data quality, and the availability of labeled datasets.",
+     "quote": "Differences in network characteristics, sensor placement, data quality, background noise and the availability of labelled leakage datasets may also influence detection and localisation performance."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Acoustic sensors, pressure sensors, flow meters, vibration sensors, and smart water meters.",
+     "quote": "acoustic sensors, pressure sensors, flow meters, vibration sensors and smart water meters"
+    },
+    {
+     "text": "Supervised learning, unsupervised learning, deep learning, and hybrid machine learning models.",
+     "quote": "supervised learning, unsupervised learning, deep learning and hybrid models"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:07:25Z",
+   "prompt_version": "1",
+   "input_tokens": 579,
+   "output_tokens": 1984
+  }
+ },
+ "23ba5818c37d": {
+  "data": {
+   "objective": {
+    "text": "The study aims to propose a lightweight physics-aware artificial neural network (PA-ANN) that incorporates hydraulic conservation laws into the loss function and training objective for reliable leak detection in water distribution networks.",
+    "quote": "Our study proposes a lightweight model, the physics-Aware artificial neural network (PA-ANN), that embeds hydraulic conservation laws directly into the loss function and training objective."
+   },
+   "problem": {
+    "text": "Water distribution networks suffer significant economic losses due to undetected leaks, while existing deep learning models like transformers act as black boxes lacking physical consistency and demanding high computational resources.",
+    "quote": "Water distribution networks (WDNs) face water loss from undetected leaks, resulting in major economic losses. While deep learning architectures like transformers achieve high benchmarks, they often operate as black boxes that lack physical consistency and require high computational resources."
+   },
+   "methodology": [
+    {
+     "text": "Developed PA-ANN by embedding hydraulic conservation laws (mass and energy conservation) directly into the loss function and training objective.",
+     "quote": "Our study proposes a lightweight model, the physics-Aware artificial neural network (PA-ANN), that embeds hydraulic conservation laws directly into the loss function and training objective. By enforcing these equations, the model encourages leak detection to remain consistent with mass and energy conservation, a critical requirement for engineering trust."
+    },
+    {
+     "text": "Implemented a rule-based localization system alongside the neural network to identify leak nodes.",
+     "quote": "In parallel, a rule-based localization system achieves 79.17% transient node-or-neighbor accuracy in finding the leak node, while reducing average fault isolation time by 63.6% relative to base ANN."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "LeakDB Hanoi dataset",
+     "quote": "Validated on the LeakDB Hanoi dataset, the proposed model scores 96.59% precision, 77.47% recall and F1 score of 85.98%."
+    }
+   ],
+   "results": [
+    {
+     "text": "The PA-ANN model achieved 96.59% precision, 77.47% recall, and an F1 score of 85.98% using 773k parameters.",
+     "quote": "Validated on the LeakDB Hanoi dataset, the proposed model scores 96.59% precision, 77.47% recall and F1 score of 85.98%. Although Transformer models have reported higher metrics in the literature under different protocols, our model uses 773k parameters compared to millions used by transformers."
+    },
+    {
+     "text": "The model reduced false-positive alarms by 62.98% compared to the base ANN.",
+     "quote": "The model also achieves 62.98% reduction in false-positive alarms over the base ANN."
+    },
+    {
+     "text": "The rule-based localization system achieved 79.17% transient node-or-neighbor accuracy and decreased average fault isolation time by 63.6% relative to the base ANN.",
+     "quote": "In parallel, a rule-based localization system achieves 79.17% transient node-or-neighbor accuracy in finding the leak node, while reducing average fault isolation time by 63.6% relative to base ANN."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The approach was evaluated under simulated benchmark conditions, and its suitability for real-time deployment needs further validation.",
+     "quote": "These results indicate that the proposed approach is a promising solution for lightweight leak monitoring under simulated benchmark conditions, though its suitability for real-time deployment requires further validation."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Physics-Aware Artificial Neural Network (PA-ANN)",
+     "quote": "physics-Aware artificial neural network (PA-ANN)"
+    },
+    {
+     "text": "Rule-based localization system",
+     "quote": "rule-based localization system"
+    },
+    {
+     "text": "Base Artificial Neural Network (base ANN)",
+     "quote": "base ANN"
+    },
+    {
+     "text": "Transformer models",
+     "quote": "Transformer models"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:07:49Z",
+   "prompt_version": "1",
+   "input_tokens": 409,
+   "output_tokens": 2567
+  }
+ },
+ "d44650c07459": {
+  "data": {
+   "objective": {
+    "text": "Provide an evidence-based comparison of serverless computing optimization goals, experimental settings, and shifted costs.",
+    "quote": "The survey provides an evidence-based comparison linking optimization goals to their experimental settings and shifted costs, rather than ordering non-comparable speedup numbers."
+   },
+   "problem": {
+    "text": "The benefits of serverless computing depend heavily on workload characteristics, platform controls, and deployment choices, making optimization gains conditional upon trade-offs.",
+    "quote": "The real advantages of serverless computing are dependent on the workload characteristics, platform controls and deployment choices."
+   },
+   "methodology": [
+    {
+     "text": "Conducted a focused narrative review reviewing 18 research publications, one cloud-computing standard, and six technical or specification sources.",
+     "quote": "This review is a focused narrative review, based on a bibliography-led starting set and chosen later studies, and is not a comprehensive systematic review."
+    },
+    {
+     "text": "Compared eleven empirical studies covering warm-instance retention, snapshot restoration, workflow preparation, autoscaling, container placement, production runtimes, and LLM serving.",
+     "quote": "We compare eleven empirical studies on warm-instance retention, snapshot restoration, workflow preparation and fusion, autoscaling, container placement, production runtimes, and large-language-model serving."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Synthesis revealed that optimization benefits involve trade-offs, such as warm capacity consuming reserved resources to reduce startup delays and workflow fusion sacrificing parallelism to cut coordination.",
+     "quote": "The synthesis shows that reported gains are conditional: warm capacity may reduce startup delay at the cost of consuming reserved resources; snapshot methods depend on storage behavior and safe state reuse; workflow fusion may reduce coordination at the cost of parallelism; and learned scaling policies may not transfer to workloads unlike those used in training."
+    },
+    {
+     "text": "Identified that control-path coordination, contention, and model loading remain key sources of latency in production runtimes and accelerator serving.",
+     "quote": "Production-runtime and accelerator-serving studies indicate that control-path coordination, contention, and model loading can still be major sources of delay."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The study is a focused narrative review rather than a comprehensive systematic review.",
+     "quote": "This review is a focused narrative review, based on a bibliography-led starting set and chosen later studies, and is not a comprehensive systematic review."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Serverless computing",
+     "quote": "In serverless computing the provisioning and managing of servers and runtimes is handled by a cloud platform."
+    },
+    {
+     "text": "Large language model serving",
+     "quote": "large-language-model serving"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:08:08Z",
+   "prompt_version": "1",
+   "input_tokens": 439,
+   "output_tokens": 2633
+  }
+ },
+ "303f063d81e5": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to identify and analyze the types and contributing factors of smartphone distractions among university EFL students during reading activities.",
+    "quote": "This research aims to identify and analyze the types and factors of smartphone distractions among university students during reading activities."
+   },
+   "problem": {
+    "text": "Smartphones cause focus loss and cognitive disruption among students during digital reading activities.",
+    "quote": "using smartphones for learning requires good self-control to reduce focus loss and improve reading comprehension."
+   },
+   "methodology": [
+    {
+     "text": "The study used an explanatory sequential mixed-method design comprising a 66-item questionnaire, semi-structured interviews, and correlation analysis via Spearman's rho.",
+     "quote": "This research uses a mixed-method approach, specifically using an explanatory sequential design. Data were collected using a 66-item questionnaire distributed to first-year English Study Program students to measure the frequency of smartphone distraction types and levels of agreement on contributing factors. The questionnaire findings were elaborated by conducting semi-structured interviews with several students to strengthen them. A correlation was also conducted using Spearman's rho."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Responses to a 66-item questionnaire gathered from first-year English Study Program students.",
+     "quote": "Data were collected using a 66-item questionnaire distributed to first-year English Study Program students to measure the frequency of smartphone distraction types and levels of agreement on contributing factors."
+    }
+   ],
+   "results": [
+    {
+     "text": "The research identified 10 distraction types and 12 contributing factors, finding smartphone sounds to be the most frequent distraction and emotion regulation the primary factor.",
+     "quote": "The results successfully identified 10 types of smartphone distractions and 12 contributing factors that occur during reading activities. The data show that smartphone sounds are the most common distraction, and Emotion regulation is the dominant factor among students."
+    },
+    {
+     "text": "Spearman's Rho analysis indicated strong correlations between smartphone distraction and internal factors (Attention Impulsiveness, FoMO) and external factors (Ease of internet access, Design of smartphone), but no significant correlation with emotional regulation or learning motivation.",
+     "quote": "The Spearman’s Rho test showed that smartphone distraction is related to most internal factors (especially Attention Impulsiveness and FoMO) as well as external factors (especially Ease of internet access and Design of smartphone). Emotional regulation and learning motivation did not show a significant correlation."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Educators should implement strategies such as dividing digital texts into smaller parts and establishing notification-free periods.",
+     "quote": "Lecturers can divide digital texts into smaller sections to reduce cognitive load and allocate a specific “notification-free” period at the start of the session."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Smartphones and digital reading media.",
+     "quote": "Keywords: smartphone distractions, reading, EFL students, digital media, academic performance."
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:08:22Z",
+   "prompt_version": "1",
+   "input_tokens": 498,
+   "output_tokens": 1895
+  }
+ },
+ "ce0be487ac2f": {
+  "data": {
+   "objective": {
+    "text": "The paper proposes an optimization framework that combines predictive autoscaling with a probabilistic cold-start mitigation model.",
+    "quote": "This paper proposes an optimization framework that blends predictive autoscaling with a probabilistic cold-start mitigation model."
+   },
+   "problem": {
+    "text": "Serverless platforms present challenges with unpredictable autoscaling and latency spikes due to cold starts.",
+    "quote": "Serverless platforms simplify application deployment but introduce challenges related to unpredictable autoscaling and latency spikes caused by cold starts."
+   },
+   "methodology": [
+    {
+     "text": "Workload bursts are forecasted at 5-second granularity using ARIMA, LSTM, and seasonal decomposition.",
+     "quote": "Using a mix of ARIMA, LSTM, and seasonal decomposition, the system forecasts workload bursts at fine granularity (5-second windows)."
+    },
+    {
+     "text": "A policy engine pre-warms function instances to strike a balance between cost and responsiveness.",
+     "quote": "A policy engine then pre-warms a minimal set of function instances to balance cost and responsiveness."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Workloads derived from e-commerce traffic, IoT telemetry, and batch analytics.",
+     "quote": "workloads derived from e-commerce traffic, IoT telemetry, and batch analytics"
+    }
+   ],
+   "results": [
+    {
+     "text": "Cold-start latency was reduced by 35–55% with a minor compute cost increase of 6–11%.",
+     "quote": "Results show 35–55% reduction in cold-start latency with only a modest increase in compute cost (6–11%)."
+    },
+    {
+     "text": "Tail latency (p99) improved by 28% across workflows with chained serverless functions.",
+     "quote": "The system also improves tail latency (p99) by 28% across workflows involving chained serverless functions."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Performance can degrade under specific conditions where forecasting errors occur.",
+     "quote": "conditions where forecasting errors degrade performance"
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "ARIMA",
+     "quote": "ARIMA"
+    },
+    {
+     "text": "LSTM",
+     "quote": "LSTM"
+    },
+    {
+     "text": "AWS Lambda",
+     "quote": "AWS Lambda"
+    },
+    {
+     "text": "Azure Functions",
+     "quote": "Azure Functions"
+    },
+    {
+     "text": "Google Cloud Run",
+     "quote": "Google Cloud Run"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:08:44Z",
+   "prompt_version": "1",
+   "input_tokens": 323,
+   "output_tokens": 2096
+  }
+ },
+ "2df5ebc3c886": {
+  "data": {
+   "objective": {
+    "text": "The study aims to explore the role of the Grievance Redress Officer in implementing the Grievance Redress System (GRS) in Bangladesh and evaluate its effects on implementation.",
+    "quote": "the main objectives of the study were to explore Grievance Redress Officer’s role in implementing GRS in Bangladesh; and find out effect of Grievance Redress Officer’s role in implementing of GRS"
+   },
+   "problem": {
+    "text": "There is a lack of research examining whether the role of the Grievance Redress Officer is effective and sufficient in addressing grievances and reducing citizen dissatisfaction.",
+    "quote": "there is no study on whether the role of Grievance Redress Officer sufficient and proper to reduce the dissatisfaction and anger of citizens and readdress the grievances faced by service seekers for enhancing government services is yet to explore."
+   },
+   "methodology": [
+    {
+     "text": "Primary data collection using an applied qualitative approach consisting of semi-structured in-depth interviews, focus group discussions, key informant interviews, and critical analysis of selected cases.",
+     "quote": "applied qualitative approach and for collecting primary data Semi-structured Interview (In-depth) and Focus group discussion, Key Informant Interview and Analyzed some selected cases critically."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The study found that the GRS empowers citizens and holds government officials accountable, which is essential for good governance and transparency.",
+     "quote": "Findings of the study reveals that the GRS valued and empower the citizens and held accountable of the government officials which is mandatory for the establishing good governance and transparency."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The system's full benefits are hindered by a lack of citizen and official awareness, failure to follow guidelines when appointing officers, insufficient training and motivation, and harassment by ill-motive individuals.",
+     "quote": "due to lack of awareness of citizens and concern officials and not following guideline properly during appointment of Grievance Redress Officer and Appellate Authority, lack of training, motivation for the officials and harassing tendency of some ill-motive people, the country cannot in cash the full benefit of the system."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "A scientific database of GRS operating as an institutional repository.",
+     "quote": "maintaining a scientific database of GRS (institutional repository)"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:09:10Z",
+   "prompt_version": "1",
+   "input_tokens": 508,
+   "output_tokens": 3285
+  }
+ },
+ "76aacde453b7": {
+  "data": {
+   "objective": {
+    "text": "The study aims to evaluate and compare YOLOv8s, YOLOv10s, YOLOv11s, and an optimized YOLOv11s configuration for detecting and classifying longitudinal cracks, transverse cracks, alligator cracks, and potholes using the RDD2022 dataset.",
+    "quote": "This study aims to comparatively evaluate YOLOv8s, YOLOv10s, YOLOv11s, and an optimized YOLOv11s configuration for detecting and classifying longitudinal cracks, transverse cracks, alligator cracks, and potholes using the RDD2022 dataset."
+   },
+   "problem": {
+    "text": "Conventional visual assessment for inspecting road infrastructure is time-consuming and can yield inconsistent results across diverse pavement distress patterns.",
+    "quote": "conventional visual assessment is time-consuming and may produce inconsistent results when dealing with diverse pavement distress patterns."
+   },
+   "methodology": [
+    {
+     "text": "A quantitative experimental approach was conducted using 55,007 annotated damage instances to train models under consistent conditions and evaluate them using metrics such as precision, recall, F1-score, mAP@50, mAP@50–95, and inference time.",
+     "quote": "A quantitative experimental approach was employed using 55,007 annotated damage instances, with all models trained under consistent experimental conditions and evaluated using precision, recall, F1-score, mAP@50, mAP@50–95, and inference time."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The RDD2022 dataset, which includes 55,007 annotated damage instances.",
+     "quote": "RDD2022 dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "The optimized YOLOv11s achieved the highest overall performance with 83.4% precision, 80.9% recall, 82.1% F1-score, 88.4% mAP@50, 59.6% mAP@50–95, and an inference time of 8.7 ms.",
+     "quote": "optimized YOLOv11s achieving the highest performance at 83.4% precision, 80.9% recall, 82.1% F1-score, 88.4% mAP@50, and 59.6% mAP@50–95, with an inference time of 8.7 ms."
+    },
+    {
+     "text": "Longitudinal cracks had the highest F1-score at 85.5%, whereas alligator cracks had the lowest F1-score at 79.7%, with significant classification confusion between potholes and alligator cracks.",
+     "quote": "Class-specific analysis showed that longitudinal cracks achieved the highest F1-score of 85.5%, whereas alligator cracks recorded the lowest at 79.7%, with the largest classification confusion occurring between potholes and alligator cracks."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "YOLOv8s",
+     "quote": "YOLOv8s"
+    },
+    {
+     "text": "YOLOv10s",
+     "quote": "YOLOv10s"
+    },
+    {
+     "text": "YOLOv11s",
+     "quote": "YOLOv11s"
+    },
+    {
+     "text": "Computer Vision",
+     "quote": "Computer Vision"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:09:35Z",
+   "prompt_version": "1",
+   "input_tokens": 492,
+   "output_tokens": 2947
+  }
+ },
+ "d846619d0419": {
+  "data": {
+   "objective": {
+    "text": "The objective is to implement an AI-based citizen grievance redressal system that simplifies and improves the effectiveness of filing complaints with government agencies.",
+    "quote": "This system is designed to make the process of filing complaints with government agencies simpler and more effective"
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "Citizens can lodge grievances through three channels: written statements, voice input, and interactive chatbots.",
+     "quote": "A citizen can file a complaint with the government agencies in three ways: by writing a statement, by speaking, and by interacting with a chatbot."
+    },
+    {
+     "text": "NLP techniques are used to analyze complaints and categorize them by type and priority level.",
+     "quote": "This system utilizes Natural Language Processing techniques for analyzing the complaint. This system categorizes the complaints based on the types of complaints and also based on the priority levels."
+    },
+    {
+     "text": "Machine learning algorithms process historical grievance data to improve decision-making and automate complaint routing to relevant government agencies.",
+     "quote": "This system utilizes Machine Learning technologies for automatically routing the complaints to the concerned government agencies."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Historical grievance records used to enhance classification and routing mechanisms.",
+     "quote": "historical grievance data"
+    }
+   ],
+   "results": [
+    {
+     "text": "The system enhances routing mechanisms and automates the overall complaint management process.",
+     "quote": "This ultimately improves the routing mechanisms. Thus, the platform helps automate the complaint management process."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Natural Language Processing",
+     "quote": "Natural Language Processing"
+    },
+    {
+     "text": "Sentiment Analysis",
+     "quote": "Sentiment Analysis"
+    },
+    {
+     "text": "Machine Learning",
+     "quote": "Machine Learning"
+    },
+    {
+     "text": "AI-driven Chatbots",
+     "quote": "AI-driven Chatbots"
+    },
+    {
+     "text": "Voice-to-Text",
+     "quote": "Voice-to-Text"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:09:56Z",
+   "prompt_version": "1",
+   "input_tokens": 389,
+   "output_tokens": 2301
+  }
+ },
+ "7bda4b50f14b": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Combining Smartphone Sensor Telemetry with Visual Pothole Detection to Assess Hazard Severity",
+     "not_addressed": "Integrating multi-modal sensor streams such as vehicle telemetry (accelerometer and GPS data) with visual bounding-box detections to evaluate real-time hazard severity.",
+     "why_it_matters": "Visual damage detection alone does not capture the dynamic physical impact on vehicles, whereas leveraging smartphone telemetry can help quantify the actual severity and potential safety risks.",
+     "evidence": [
+      {
+       "paper_id": "PAP-b8a94edeb8d9",
+       "quote": "In addition to pothole bounding-box annotations, it provides accelerometer and GPS signals to characterize the vehicle dynamics during operation which might help identifying hazard severity and the potential risk to the vehicle."
+      }
+     ]
+    },
+    {
+     "title": "Evaluating False-Alarm Performance Under Normal Road Conditions",
+     "not_addressed": "Evaluating damage detection hardware and algorithms on normal, undamaged road surfaces to quantify false-positive rates.",
+     "why_it_matters": "Without recording normal road baseline data, false-alarm performance cannot be measured, leaving real-world reliability in unconstrained environments unverified.",
+     "evidence": [
+      {
+       "paper_id": "PAP-0409862c30d1",
+       "quote": "Because no normal-road cases were recorded, false-alarm performance remains unmeasured."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:10:18Z",
+   "prompt_version": "1",
+   "input_tokens": 1163,
+   "output_tokens": 3453
+  }
+ },
+ "bf57b727fb21": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Exploration of Underexplored Sensing Modalities",
+     "not_addressed": "Current research relies heavily on pressure measurements, while alternative modalities such as flow, transient, and smart-meter data remain largely underexplored.",
+     "why_it_matters": "Integrating alternative sensing modalities could improve the precision, reliability, and coverage of leak detection systems across complex urban networks.",
+     "evidence": [
+      {
+       "paper_id": "PAP-0d522639f287",
+       "quote": "Pressure measurements were the dominant sensing modality, whereas flow, transient, and smart-meter data remained comparatively underexplored."
+      }
+     ]
+    },
+    {
+     "title": "Standardization of Evaluation Protocols and Community Benchmarks",
+     "not_addressed": "Inconsistency across dataset documentation, metric selection, validation strategies, and leak definitions prevents meaningful performance comparisons.",
+     "why_it_matters": "Standardized benchmarking and consistent evaluation procedures are necessary to ensure model comparability, transparency, and operational readiness for deployment.",
+     "evidence": [
+      {
+       "paper_id": "PAP-0d522639f287",
+       "quote": "Considerable inconsistency was also observed in performance metrics, validation procedures, and leak-scenario definitions, preventing fair comparison of detection and localization performance."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Models evaluated on simulated benchmarks or offline laboratory experiments lack validation for real-time field-scale deployment.",
+     "evidence": [
+      {
+       "paper_id": "PAP-a105c84349f6",
+       "quote": "These results indicate that the proposed approach is a promising solution for lightweight leak monitoring under simulated benchmark conditions, though its suitability for real-time deployment requires further validation."
+      },
+      {
+       "paper_id": "PAP-b34db780ab25",
+       "quote": "The study provides an offline experimental proof-of-concept requiring independent-run and field-scale validation."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Studies report conflicting performance levels for leak localization using machine learning models on experimental water network datasets.",
+     "evidence": [
+      {
+       "paper_id": "PAP-fb7aeaef3f85",
+       "quote": "Random Forest achieved a leak-state localization accuracy of 0.974, while Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L min⁻¹."
+      },
+      {
+       "paper_id": "PAP-b34db780ab25",
+       "quote": "Localization was substantially more challenging, with a maximum accuracy of 40.0% and macro-F1 of 38.89%."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:10:41Z",
+   "prompt_version": "1",
+   "input_tokens": 2047,
+   "output_tokens": 4036
+  }
+ },
+ "f1171b0e89d5": {
+  "data": {
+   "title": "Real-World Multi-Route Validation of Bus Arrival Models",
+   "problem": "Passengers in many towns wait without reliable arrival information because vehicle tracking is missing or patchy.",
+   "existing_research": "PAP-acaa3f83860f states: \"Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system\" PAP-4b96ad070670 states: \"These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work.\"",
+   "opportunity": "Real-World Multi-Route Validation of Bus Arrival Models. Many bus arrival frameworks and algorithms are either purely conceptual without experimental verification or evaluated only on a single bus route.",
+   "proposed_solution": "Implement and evaluate bus arrival frameworks and algorithms in the real world across multiple bus routes.",
+   "key_innovation": "No novelty claimed; the project focuses on multi-route implementation and experimental validation of existing frameworks.",
+   "data_collection": "Real-world vehicle tracking and bus arrival data collection across multiple routes.",
+   "hardware": "Vehicle tracking hardware devices.",
+   "expected_outcome": "Real-world evaluation establishing the effectiveness of the bus arrival system across multiple routes.",
+   "estimated_cost": "Not specified in the source text.",
+   "target_users": [
+    "Passengers in many towns"
+   ],
+   "objectives": [
+    "Implement bus arrival frameworks and vehicle tracking.",
+    "Conduct real-world experimental verification across multiple bus routes."
+   ],
+   "methodology": [
+    "Implementation of bus arrival tracking system.",
+    "Multi-route experimental evaluation and performance measurement."
+   ],
+   "architecture": [
+    "Vehicle tracking layer",
+    "Bus arrival prediction algorithm module",
+    "Multi-route evaluation framework"
+   ],
+   "datasets": [
+    "Vehicle tracking data from multiple bus routes"
+   ],
+   "technology_stack": [
+    "Vehicle tracking framework",
+    "Bus arrival prediction algorithms"
+   ],
+   "evaluation_metrics": [
+    "Arrival prediction effectiveness across multiple routes"
+   ],
+   "limitations": [
+    "Prior evaluations are limited to single bus routes or conceptual models without real-world experimental verification."
+   ],
+   "team": [
+    "Project Manager & Integration Lead",
+    "Vehicle Tracking Hardware & Software Engineer",
+    "Bus Arrival Modeling Engineer",
+    "Multi-Route Field Validation & Testing Specialist"
+   ],
+   "roadmap": [
+    "Month 1: System requirements analysis and planning for multi-route vehicle tracking",
+    "Month 2: Implementation of core vehicle tracking framework",
+    "Month 3: Integration of bus arrival prediction algorithms",
+    "Month 4: Initial single-route deployment and preliminary validation",
+    "Month 5: Multi-route field deployment and experimental data collection",
+    "Month 6: Comprehensive multi-route evaluation and effectiveness reporting"
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:11:13Z",
+   "prompt_version": "1",
+   "input_tokens": 241,
+   "output_tokens": 4267
+  }
+ },
+ "fec844f6490a": {
+  "data": {
+   "unsupported_claims": [
+    "Many bus arrival frameworks and algorithms are either purely conceptual without experimental verification or evaluated only on a single bus route."
+   ],
+   "missing_evidence": [
+    "Evidence that many bus arrival frameworks and algorithms are either purely conceptual without experimental verification or evaluated only on a single bus route."
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-13T23:11:37Z",
+   "prompt_version": "1",
+   "input_tokens": 364,
+   "output_tokens": 1904
+  }
  }
 }

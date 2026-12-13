@@ -560,5 +560,57 @@
    "status": "ok",
    "pending": 358
   }
+ },
+ {
+  "id": "RUN-2026-12-13T23:01:35Z-9173b4",
+  "date": "2026-12-14",
+  "started_at": "2026-12-13T23:01:35Z",
+  "status": "partial",
+  "errors": [],
+  "topics": [
+   "deep-compress",
+   "water-leak",
+   "focus-privacy",
+   "cloud-cost",
+   "rural-triage"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 4,
+    "failed": 1,
+    "last_error": "arXiv: unreachable or rate limited"
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-13T23:07:16Z",
+  "new_papers": 5,
+  "duplicates_skipped": 79,
+  "new_gaps": 0,
+  "new_projects": 0,
+  "report": "reports/daily/2026-12-14.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "ok",
+   "pending": 355
+  }
  }
 ]

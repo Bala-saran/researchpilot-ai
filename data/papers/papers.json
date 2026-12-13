@@ -1,5 +1,218 @@
 [
  {
+  "title": "Multi-Sensor Fusion and Machine Learning for Hidden Leak Detection and Localization in Urban Water Distribution Networks: A Systematic Review and Meta-Analysis",
+  "authors": [
+   "Shreya Dhara",
+   "Chinmoy Pal",
+   "Ananya Pramanick"
+  ],
+  "publication_date": "2026-12-11",
+  "abstract": "## Research Description ### Background and Rationale Water leakage in urban water distribution networks is a significant global challenge that contributes to water resource wastage, financial losses, infrastructure deterioration and operational inefficiencies. A considerable proportion of water loss occurs through hidden or underground pipe leaks that remain undetected until visible damage or substantial pressure changes become apparent. Traditional leak detection approaches, including manual inspections, acoustic surveys and pressure monitoring, often face limitations relating to detection accuracy, response time, operational costs and the ability to identify the precise location of leakage. Recent developments in sensor technologies, Internet of Things (IoT), data analytics and machine learning offer opportunities to improve the monitoring and management of urban water distribution systems. Multi-sensor fusion combines information from different monitoring technologies, including acoustic sensors, pressure sensors, flow meters, vibration sensors and smart water meters, to provide more comprehensive information about network conditions. Machine learning techniques can subsequently analyse these combined data to identify abnormal patterns, distinguish leakage events from normal operational variations and estimate the location of hidden leaks. However, existing research presents variations in sensor configurations, data collection approaches, machine learning algorithms, experimental environments and performance evaluation methods. Differences in network characteristics, sensor placement, data quality, background noise and the availability of labelled leakage datasets may also influence detection and localisation performance. Consequently, a systematic evaluation of existing evidence is required to understand the effectiveness, limitations and practical applicability of integrated multi-sensor and machine learning approaches. ### Purpose of the Research The purpose of this research is to systematically review and critically evaluate existing studies investigating the application of multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks. The research will examine how different sensor technologies and data fusion strategies contribute to leak detection accuracy, localisation precision, reliability and operational efficiency. The study will also compare machine learning approaches, including supervised learning, unsupervised learning, deep learning and hybrid models, to identify their relative strengths and limitations. Where sufficient comparable quantitative evidence is available, a meta-analysis will be conducted to estimate the overall performance of selected approaches. ### Research Objectives 1. To identify and classify the sensor technologies used for hidden leak detection in urban water distribution networks. 2. To examine multi-sensor fusion techniques and their cont",
+  "doi": "10.17605/osf.io/zy8fc",
+  "url": "https://doi.org/10.17605/osf.io/zy8fc",
+  "venue": "Open Science Framework",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-fa72770d9794",
+  "first_seen": "2026-12-14",
+  "analysis_basis": "abstract-only",
+  "objective": "Consequently, a systematic evaluation of existing evidence is required to understand the effectiveness, limitations and practical applicability of integrated multi-sensor and machine learning approaches. ### Purpose of the Research The purpose of this research is to systematically review and critically evaluate existing studies investigating the application of multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "Traditional leak detection approaches, including manual inspections, acoustic surveys and pressure monitoring, often face limitations relating to detection accuracy, response time, operational costs and the ability to identify the precise location of leakage.",
+   "Consequently, a systematic evaluation of existing evidence is required to understand the effectiveness, limitations and practical applicability of integrated multi-sensor and machine learning approaches. ### Purpose of the Research The purpose of this research is to systematically review and critically evaluate existing studies investigating the application of multi-sensor fusion and machine learning techniques for detecting and localising hidden leaks in urban water distribution networks.",
+   "The study will also compare machine learning approaches, including supervised learning, unsupervised learning, deep learning and hybrid models, to identify their relative strengths and limitations."
+  ],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-13T23:04:25Z"
+  }
+ },
+ {
+  "title": "Reliable leak detection in water distribution networks using a lightweight physics-aware artificial neural network",
+  "authors": [
+   "Jash Shah",
+   "David Daniels",
+   "Heet Shah",
+   "Abhijeet Salunke"
+  ],
+  "publication_date": "2026-12-09",
+  "abstract": "ABSTRACT Water distribution networks (WDNs) face water loss from undetected leaks, resulting in major economic losses. While deep learning architectures like transformers achieve high benchmarks, they often operate as black boxes that lack physical consistency and require high computational resources. Our study proposes a lightweight model, the physics-Aware artificial neural network (PA-ANN), that embeds hydraulic conservation laws directly into the loss function and training objective. By enforcing these equations, the model encourages leak detection to remain consistent with mass and energy conservation, a critical requirement for engineering trust. Validated on the LeakDB Hanoi dataset, the proposed model scores 96.59% precision, 77.47% recall and F1 score of 85.98%. Although Transformer models have reported higher metrics in the literature under different protocols, our model uses 773k parameters compared to millions used by transformers. The model also achieves 62.98% reduction in false-positive alarms over the base ANN. In parallel, a rule-based localization system achieves 79.17% transient node-or-neighbor accuracy in finding the leak node, while reducing average fault isolation time by 63.6% relative to base ANN. These results indicate that the proposed approach is a promising solution for lightweight leak monitoring under simulated benchmark conditions, though its suitability for real-time deployment requires further validation.",
+  "doi": "10.2166/wpt.2026.565",
+  "url": "https://doi.org/10.2166/wpt.2026.565",
+  "venue": "Water Practice & Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a105c84349f6",
+  "first_seen": "2026-12-14",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-13T23:04:25Z"
+  }
+ },
+ {
+  "title": "A Critical Survey of Serverless Computing Architectures and Optimization Tradeoffs",
+  "authors": [
+   "Rahul Srivastava",
+   "Ranjeet Kumar Dubey"
+  ],
+  "publication_date": "2026-11-23",
+  "abstract": "In serverless computing the provisioning and managing of servers and runtimes is handled by a cloud platform. The real advantages of serverless computing are dependent on the workload characteristics, platform controls and deployment choices. In this survey, we review 18 research publications published from 2017 to 2026, one cloud-computing standard, and six technical or specification sources. This review is a focused narrative review, based on a bibliography-led starting set and chosen later studies, and is not a comprehensive systematic review. We compare eleven empirical studies on warm-instance retention, snapshot restoration, workflow preparation and fusion, autoscaling, container placement, production runtimes, and large-language-model serving. The platform, workload, baseline, measurement boundary, reported result and limitations are provided for each comparison in each study. The synthesis shows that reported gains are conditional: warm capacity may reduce startup delay at the cost of consuming reserved resources; snapshot methods depend on storage behavior and safe state reuse; workflow fusion may reduce coordination at the cost of parallelism; and learned scaling policies may not transfer to workloads unlike those used in training. Production-runtime and accelerator-serving studies indicate that control-path coordination, contention, and model loading can still be major sources of delay. The survey provides an evidence-based comparison linking optimization goals to their experimental settings and shifted costs, rather than ordering non-comparable speedup numbers. It defines evaluation priorities such as end-to-end latency, resource consumption, total cost, correctness, portability, security, and energy.",
+  "doi": "10.55524/ijircst.2026.14.6.6",
+  "url": "https://doi.org/10.55524/ijircst.2026.14.6.6",
+  "venue": "International Journal of Innovative Research in Computer Science & Technology",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1ad2ef2416d1",
+  "first_seen": "2026-12-14",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "survey",
+   "systematic review"
+  ],
+  "limitations": [
+   "The platform, workload, baseline, measurement boundary, reported result and limitations are provided for each comparison in each study."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-13T23:04:28Z"
+  }
+ },
+ {
+  "title": "Smartphone Distraction in Reading Activities: An Analysis of 10 Types and 12 Contributing Factors among EFL Students",
+  "authors": [
+   "Sri Nurussima Awani",
+   "Fadly Azhar",
+   "Hadriana Hadriana"
+  ],
+  "publication_date": "2026-08-26",
+  "abstract": "This research aims to identify and analyze the types and factors of smartphone distractions among university students during reading activities. It focuses on how these distractions affect EFL students' reading activities. This research uses a mixed-method approach, specifically using an explanatory sequential design. Data were collected using a 66-item questionnaire distributed to first-year English Study Program students to measure the frequency of smartphone distraction types and levels of agreement on contributing factors. The questionnaire findings were elaborated by conducting semi-structured interviews with several students to strengthen them. A correlation was also conducted using Spearman's rho. These methods help to provide a clear explanation of student behaviors. The results successfully identified 10 types of smartphone distractions and 12 contributing factors that occur during reading activities. The data show that smartphone sounds are the most common distraction, and Emotion regulation is the dominant factor among students. The Spearman’s Rho test showed that smartphone distraction is related to most internal factors (especially Attention Impulsiveness and FoMO) as well as external factors (especially Ease of internet access and Design of smartphone). Emotional regulation and learning motivation did not show a significant correlation. Furthermore, these findings indicate that using smartphones for learning requires good self-control to reduce focus loss and improve reading comprehension. This research makes a useful contribution by developing an instrument to assess smartphone distractions in digital learning. It underscores the need for educators to develop strategies to help students control their reading or study habits. This is important so that students can use smartphones as an effective academic tool rather than a source of cognitive disruption. Lecturers can divide digital texts into smaller sections to reduce cognitive load and allocate a specific “notification-free” period at the start of the session. These strategies will help students achieve better academic outcomes. Keywords: smartphone distractions, reading, EFL students, digital media, academic performance.",
+  "doi": "10.23960/jpp.v16i3.pp1641-1662",
+  "url": "https://doi.org/10.23960/jpp.v16i3.pp1641-1662",
+  "venue": "Jurnal Pendidikan Progresif",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-35fa4302f635",
+  "first_seen": "2026-12-14",
+  "analysis_basis": "abstract-only",
+  "objective": "This research aims to identify and analyze the types and factors of smartphone distractions among university students during reading activities.",
+  "methodology": [
+   "questionnaire",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-13T23:04:27Z"
+  }
+ },
+ {
+  "title": "Serverless Workflow Optimization Using Predictive Autoscaling and Cold-Start Mitigation Models",
+  "authors": [
+   "Dragan Milosevic"
+  ],
+  "publication_date": "2025-12-09",
+  "abstract": "Serverless platforms simplify application deployment but introduce challenges related to unpredictable autoscaling and latency spikes caused by cold starts. This paper proposes an optimization framework that blends predictive autoscaling with a probabilistic cold-start mitigation model. Using a mix of ARIMA, LSTM, and seasonal decomposition, the system forecasts workload bursts at fine granularity (5-second windows). A policy engine then pre-warms a minimal set of function instances to balance cost and responsiveness. We evaluate the framework using workloads derived from e-commerce traffic, IoT telemetry, and batch analytics. Results show 35–55% reduction in cold-start latency with only a modest increase in compute cost (6–11%). The system also improves tail latency (p99) by 28% across workflows involving chained serverless functions. A sensitivity analysis highlights conditions where forecasting errors degrade performance and proposes guardrails for production deployment. The paper outlines reference configurations for AWS Lambda, Azure Functions, and Google Cloud Run.",
+  "doi": "10.36676/jmk.v5.i2.96",
+  "url": "https://doi.org/10.36676/jmk.v5.i2.96",
+  "venue": "Journal of Multidisciplinary Knowledge",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "cloud-cost"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0a45898821fa",
+  "first_seen": "2026-12-14",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes an optimization framework that blends predictive autoscaling with a probabilistic cold-start mitigation model.",
+  "methodology": [
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-13T23:04:29Z"
+  }
+ },
+ {
   "title": "Smart Road Pothole Detection: A Low-Cost Ultrasonic Robot for Early Pothole Warning",
   "authors": [
    "Monisha M",
@@ -4517,7 +4730,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:45Z"
+   "checked_at": "2026-12-13T23:04:33Z"
   }
  },
  {
@@ -4683,7 +4896,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:46Z"
+   "checked_at": "2026-12-13T23:04:34Z"
   }
  },
  {
@@ -4932,7 +5145,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:49Z"
+   "checked_at": "2026-12-13T23:04:37Z"
   }
  },
  {
@@ -5097,7 +5310,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:47Z"
+   "checked_at": "2026-12-13T23:04:36Z"
   }
  },
  {
@@ -5137,7 +5350,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:43Z"
+   "checked_at": "2026-12-13T23:04:31Z"
   }
  },
  {
@@ -6347,7 +6560,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:40Z"
+   "checked_at": "2026-12-13T23:04:53Z"
   }
  },
  {
@@ -6505,7 +6718,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:50Z"
+   "checked_at": "2026-12-13T23:06:07Z"
   }
  },
  {
@@ -6795,7 +7008,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:44Z"
+   "checked_at": "2026-12-13T23:04:56Z"
   }
  },
  {
@@ -6877,7 +7090,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:39Z"
+   "checked_at": "2026-12-13T23:04:51Z"
   }
  },
  {
@@ -7162,7 +7375,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:46Z"
+   "checked_at": "2026-12-13T23:04:58Z"
   }
  },
  {
@@ -7251,7 +7464,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:42Z"
+   "checked_at": "2026-12-13T23:04:54Z"
   }
  },
  {
@@ -7330,7 +7543,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:44Z"
+   "checked_at": "2026-12-13T23:04:56Z"
   }
  },
  {
@@ -7369,7 +7582,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:48Z"
+   "checked_at": "2026-12-13T23:06:06Z"
   }
  },
  {
@@ -7868,15 +8081,16 @@
    "status": "Requires manual verification",
    "confidence": "Low",
    "flags": [
-    "Missing authors"
+    "Missing authors",
+    "Source URL could not be checked automatically"
    ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-12T00:45:47Z"
+   "checked_at": "2026-12-13T23:06:04Z"
   }
  },
  {
@@ -7997,7 +8211,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:53Z"
+   "checked_at": "2026-12-13T23:06:10Z"
   }
  },
  {
@@ -8083,7 +8297,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:51Z"
+   "checked_at": "2026-12-13T23:06:09Z"
   }
  },
  {
@@ -9241,7 +9455,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:54Z"
+   "checked_at": "2026-12-13T23:06:12Z"
   }
  },
  {
@@ -16112,7 +16326,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:51Z"
+   "checked_at": "2026-12-13T23:04:50Z"
   }
  },
  {
@@ -17031,7 +17245,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:49Z"
+   "checked_at": "2026-12-13T23:04:47Z"
   }
  },
  {
@@ -17158,7 +17372,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-11T00:34:50Z"
+   "checked_at": "2026-12-13T23:04:49Z"
   }
  },
  {

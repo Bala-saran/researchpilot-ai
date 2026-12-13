@@ -50,7 +50,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:24:29Z"
+  "analysed_at": "2026-12-13T23:09:56Z"
  },
  {
   "id": "phishing",
@@ -114,7 +114,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:24:29Z"
+  "analysed_at": "2026-12-13T23:09:56Z"
  },
  {
   "id": "open-data-quality",
@@ -136,7 +136,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:05Z"
+  "analysed_at": "2026-12-13T23:10:41Z"
  },
  {
   "id": "transit",
@@ -201,12 +201,14 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:24:47Z"
+  "analysed_at": "2026-12-13T23:09:56Z"
  },
  {
   "id": "water-leak",
   "name": "Water supply interruption and leak reporting",
   "papers_compared": [
+   "PAP-fa72770d9794",
+   "PAP-a105c84349f6",
    "PAP-fb7aeaef3f85",
    "PAP-b34db780ab25",
    "PAP-0d522639f287",
@@ -214,26 +216,26 @@
   ],
   "recurring_limitations": [
    {
-    "summary": "Studies suffer from a reliance on offline experimental or simulated setups without field-scale validation, alongside inconsistent validation procedures and leak definitions that prevent standardized comparisons.",
+    "summary": "Models evaluated on simulated benchmarks or offline laboratory experiments lack validation for real-time field-scale deployment.",
     "evidence": [
+     {
+      "paper_id": "PAP-a105c84349f6",
+      "quote": "These results indicate that the proposed approach is a promising solution for lightweight leak monitoring under simulated benchmark conditions, though its suitability for real-time deployment requires further validation."
+     },
      {
       "paper_id": "PAP-b34db780ab25",
       "quote": "The study provides an offline experimental proof-of-concept requiring independent-run and field-scale validation."
-     },
-     {
-      "paper_id": "PAP-0d522639f287",
-      "quote": "Considerable inconsistency was also observed in performance metrics, validation procedures, and leak-scenario definitions, preventing fair comparison of detection and localization performance."
      }
     ]
    }
   ],
   "possible_conflicts": [
    {
-    "summary": "There are conflicting findings regarding the achievable accuracy of machine learning models for leak localization in water network data.",
+    "summary": "Studies report conflicting performance levels for leak localization using machine learning models on experimental water network datasets.",
     "evidence": [
      {
       "paper_id": "PAP-fb7aeaef3f85",
-      "quote": "Random Forest achieved a leak-state localization accuracy of 0.974"
+      "quote": "Random Forest achieved a leak-state localization accuracy of 0.974, while Extra Trees estimated total leakage with R² = 0.974, MAE = 0.159 L min⁻¹, and RMSE = 0.287 L min⁻¹."
      },
      {
       "paper_id": "PAP-b34db780ab25",
@@ -243,6 +245,9 @@
    }
   ],
   "dataset_coverage": {
+   "LeakDB Hanoi dataset": [
+    "PAP-a105c84349f6"
+   ],
    "A laboratory dataset of 2,447 steady-state observations across no-leak, single leak, and simultaneous leak scenarios.": [
     "PAP-fb7aeaef3f85"
    ],
@@ -257,7 +262,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:04Z"
+  "analysed_at": "2026-12-13T23:10:41Z"
  },
  {
   "id": "cloud-cost",
@@ -275,7 +280,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:05Z"
+  "analysed_at": "2026-12-13T23:10:41Z"
  },
  {
   "id": "scholarship-finder",
@@ -289,7 +294,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:05Z"
+  "analysed_at": "2026-12-13T23:10:41Z"
  },
  {
   "id": "api-security",
@@ -318,7 +323,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:05Z"
+  "analysed_at": "2026-12-13T23:10:41Z"
  },
  {
   "id": "cold-chain",
@@ -341,7 +346,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:05Z"
+  "analysed_at": "2026-12-13T23:10:41Z"
  },
  {
   "id": "road-damage",
@@ -349,7 +354,8 @@
   "papers_compared": [
    "PAP-0409862c30d1",
    "PAP-741d984b9fbb",
-   "PAP-b8a94edeb8d9"
+   "PAP-b8a94edeb8d9",
+   "PAP-a58002d4cf18"
   ],
   "recurring_limitations": [],
   "possible_conflicts": [],
@@ -359,9 +365,12 @@
    ],
    "The Bridgestone Dataset (BS Dataset) contains pothole bounding-box annotations alongside accelerometer and GPS telemetry signals.": [
     "PAP-b8a94edeb8d9"
+   ],
+   "The RDD2022 dataset, which includes 55,007 annotated damage instances.": [
+    "PAP-a58002d4cf18"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-12T23:25:04Z"
+  "analysed_at": "2026-12-13T23:10:18Z"
  }
 ]
