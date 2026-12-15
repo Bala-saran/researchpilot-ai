@@ -1498,5 +1498,225 @@
   "date": "2026-12-14",
   "run_id": "DISC-2026-12-14-6297e0",
   "status": "published"
+ },
+ {
+  "id": "UPD-144918255c79",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Data and code for a reproducible municipal climate vulnerability assessment: sub-indicator distributions across the 110 Italian provincial capitals",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-6c0b469d92e4",
+   "title": "Data and code for a reproducible municipal climate vulnerability assessment: sub-indicator distributions across the 110 Italian provincial capitals",
+   "url": "https://zenodo.org/records/25188529",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-e8c58cc072eb",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Open Aviation Data in the European context",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-ad3a0134bb21",
+   "title": "Open Aviation Data in the European context",
+   "url": "https://zenodo.org/records/25046179",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-3147e2167b32",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Data for \"Development of a Quality Assurance Protocol for Open Land Cover Data: The Case of IMAP Common Indicator 25 Land Cover Change\"",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-14c6bffceed9",
+   "title": "Data for \"Development of a Quality Assurance Protocol for Open Land Cover Data: The Case of IMAP Common Indicator 25 Land Cover Change\"",
+   "url": "https://zenodo.org/records/25023209",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-2c38975a3488",
+  "idea_id": "IDEA-txn-anomaly",
+  "kind": "reference",
+  "text": "New related paper: Multi-class Financial Payment Fraud Detection via a CNN-CfC Hybrid Architecture with Explainable Feature Engineering",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (txn-anomaly).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0167bc771fa5",
+   "title": "Multi-class Financial Payment Fraud Detection via a CNN-CfC Hybrid Architecture with Explainable Feature Engineering",
+   "url": "https://doi.org/10.5815/ijieeb.2026.05.03",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-966c7623b89e",
+  "idea_id": "IDEA-txn-anomaly",
+  "kind": "reference",
+  "text": "New related paper: Explainable Graph Neural Fraud Detection for Real-Time Digital Payment Networks Using Temporal Neighborhood Inference",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (txn-anomaly).",
+  "quote": "",
+  "source": {
+   "id": "PAP-60c79e2bdb83",
+   "title": "Explainable Graph Neural Fraud Detection for Real-Time Digital Payment Networks Using Temporal Neighborhood Inference",
+   "url": "https://doi.org/10.63913/ftij.v2i3.33",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-749f717d47e3",
+  "idea_id": "IDEA-txn-anomaly",
+  "kind": "reference",
+  "text": "New related paper: Explainable fraud detection under fixed false positive rate",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (txn-anomaly).",
+  "quote": "",
+  "source": {
+   "id": "PAP-c413ab2afd4a",
+   "title": "Explainable fraud detection under fixed false positive rate",
+   "url": "https://doi.org/10.7717/peerj-cs.4007",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7be0e68d0bb6",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "reference",
+  "text": "New related paper: Summary of the 2nd International Flaky Test Workshop (FTW 2025)",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "PAP-c0a5340fffb2",
+   "title": "Summary of the 2nd International Flaky Test Workshop (FTW 2025)",
+   "url": "https://doi.org/10.1145/3772008.3772016",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-d690697d0a0c",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "reference",
+  "text": "New related paper: Understanding and Improving Flaky Test Classification",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "PAP-ef108aac0844",
+   "title": "Understanding and Improving Flaky Test Classification",
+   "url": "https://doi.org/10.1145/3763098",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-f0cfb5f098a2",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "reference",
+  "text": "New related paper: Flaky Test Automation and Mitigating Test Crashes in Agile Releases",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "PAP-84be9ced6496",
+   "title": "Flaky Test Automation and Mitigating Test Crashes in Agile Releases",
+   "url": "https://doi.org/10.22399/ijcesen.3644",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-b2bb931c153d",
+  "idea_id": "IDEA-pwa-campus",
+  "kind": "reference",
+  "text": "New related paper: An Offline-First Progressive Web Application for Community Disaster Preparedness and Emergency Information in Local Governance Wards",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (pwa-campus).",
+  "quote": "",
+  "source": {
+   "id": "PAP-7c79bb0a781a",
+   "title": "An Offline-First Progressive Web Application for Community Disaster Preparedness and Emergency Information in Local Governance Wards",
+   "url": "https://doi.org/10.26562/irjcs.2026.v1312.28",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-383c2fd2e13b",
+  "idea_id": "IDEA-pwa-campus",
+  "kind": "reference",
+  "text": "New related paper: Progressive Web Application for Forest Inventory Management and Tree Volume Assessment",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (pwa-campus).",
+  "quote": "",
+  "source": {
+   "id": "PAP-01aad99384c2",
+   "title": "Progressive Web Application for Forest Inventory Management and Tree Volume Assessment",
+   "url": "https://doi.org/10.11648/j.scidev.20260701.14",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T04:08:12Z",
+  "date": "2026-12-15",
+  "run_id": "DISC-2026-12-15-5d0caf",
+  "status": "published"
  }
 ]

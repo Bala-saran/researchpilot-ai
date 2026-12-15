@@ -1,5 +1,141 @@
 [
  {
+  "id": "PRJ-cd3f46b42c1f",
+  "topic_id": "scholarship-finder",
+  "aspect_id": "field",
+  "gap_id": "GAP-cd3f46b42c1f",
+  "first_seen": "2026-12-15",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Rule-based scholarship eligibility finder (focus: real-world field evaluation)",
+  "objectives": [
+   "Reproduce a baseline for eligibility discovery for student schemes",
+   "Address real-world field evaluation",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Interdisciplinary",
+  "priority_area": "Personal productivity",
+  "problem": "Students miss scholarships because eligibility rules are scattered and hard to read.",
+  "target_users": [
+   "Students",
+   "College offices"
+  ],
+  "existing_approaches": [
+   "Government portals",
+   "Word of mouth",
+   "Notice boards"
+  ],
+  "research_gap": "Hypothesis. 0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A web app that matches a student's details against dated, sourced eligibility rules and shows why each scheme matches.",
+  "key_innovation": "A staged field pilot with consenting users is part of the design, with failures logged and published. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Profile form",
+   "Rule store with source and date",
+   "Matching engine",
+   "Explanation view",
+   "Admin review"
+  ],
+  "technology_stack": [
+   "React",
+   "Node.js",
+   "PostgreSQL"
+  ],
+  "dataset_requirements": [
+   "Published scheme rules entered by the team"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "Nobel Eligibility Forensic Analysis v2.0: The April 2026 Evidentiary Landscape",
+    "url": "https://zenodo.org/records/19519291"
+   },
+   {
+    "name": "Prophetic AI and moral formation: A tawhidic framework for AI-mediated religious and moral education",
+    "url": "https://zenodo.org/records/23188488"
+   }
+  ],
+  "data_collection": "Record each rule with its official source and the date checked.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Rule collection"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Matching engine"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Web interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "User testing and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Precision of eligibility matches against manual review",
+   "Time for a student to find a scheme",
+   "Task completion rate, error types and System Usability Scale score from a pilot"
+  ],
+  "expected_outcome": "A working prototype for eligibility discovery for student schemes with a measured evaluation of real-world field evaluation.",
+  "risks": [
+   "Rules change often",
+   "Wrong results could cause a missed deadline",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-01c89e26240f",
+   "PAP-869d0df2dde1",
+   "PAP-b01f17429cc6",
+   "PAP-2eb50acfa561",
+   "PAP-79e34dccf84c",
+   "PAP-55240e8e8766"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-5ca67c882c3b",
   "topic_id": "road-damage",
   "aspect_id": "explain",

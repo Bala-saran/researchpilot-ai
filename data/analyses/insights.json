@@ -50,7 +50,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:09:56Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
  },
  {
   "id": "phishing",
@@ -114,7 +114,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:09:56Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
  },
  {
   "id": "open-data-quality",
@@ -136,7 +136,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:41Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
  },
  {
   "id": "transit",
@@ -201,7 +201,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:09:56Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
  },
  {
   "id": "water-leak",
@@ -262,7 +262,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:41Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
  },
  {
   "id": "cloud-cost",
@@ -280,12 +280,13 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:41Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
  },
  {
   "id": "scholarship-finder",
   "name": "Eligibility discovery for student schemes",
   "papers_compared": [
+   "PAP-01c89e26240f",
    "PAP-869d0df2dde1",
    "PAP-b01f17429cc6",
    "PAP-2eb50acfa561"
@@ -294,7 +295,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:41Z"
+  "analysed_at": "2026-12-15T04:04:50Z"
  },
  {
   "id": "api-security",
@@ -323,7 +324,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:41Z"
+  "analysed_at": "2026-12-15T04:05:13Z"
  },
  {
   "id": "cold-chain",
@@ -346,7 +347,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:41Z"
+  "analysed_at": "2026-12-15T04:05:13Z"
  },
  {
   "id": "road-damage",
@@ -371,6 +372,55 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-13T23:10:18Z"
+  "analysed_at": "2026-12-15T04:03:48Z"
+ },
+ {
+  "id": "txn-anomaly",
+  "name": "Understandable fraud alerts for digital payments",
+  "papers_compared": [
+   "PAP-23e8f248d198",
+   "PAP-f7fbc85d9499",
+   "PAP-60c79e2bdb83"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "A synthetic dataset of 150,000 mobile payment transactions from a Central Asian emerging market with a 3.47 percent fraud rate.": [
+    "PAP-23e8f248d198"
+   ],
+   "Production payment system dataset characterized by severe class imbalance with a fraud prevalence under 1%.": [
+    "PAP-60c79e2bdb83"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T04:04:12Z"
+ },
+ {
+  "id": "pwa-campus",
+  "name": "Offline-capable campus services",
+  "papers_compared": [
+   "PAP-c1e9342fbf28",
+   "PAP-43a7ecac3657",
+   "PAP-9332447e139c"
+  ],
+  "recurring_limitations": [
+   {
+    "summary": "PWA deployments face technical challenges regarding browser compatibility, performance constraints, and incomplete API support across different platforms.",
+    "evidence": [
+     {
+      "paper_id": "PAP-43a7ecac3657",
+      "quote": "browser compatibility and security concerns"
+     },
+     {
+      "paper_id": "PAP-9332447e139c",
+      "quote": "limitations, including incomplete API support and certain performance constraints."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [],
+  "dataset_coverage": {},
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T04:05:13Z"
  }
 ]

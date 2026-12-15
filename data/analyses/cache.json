@@ -6081,5 +6081,704 @@
    "input_tokens": 364,
    "output_tokens": 1904
   }
+ },
+ "64e9e66914ed": {
+  "data": {
+   "objective": {
+    "text": "This research aims to design and build a Point of Sale (POS) system based on a Progressive Web Application (PWA) using an offline-first approach that utilizes Service Workers.",
+    "quote": "Penelitian ini bertujuan merancang dan membangun sistem Point of Sale (POS) berbasis Progressive Web Application (PWA) dengan pendekatan offline-first yang memanfaatkan Service Worker."
+   },
+   "problem": {
+    "text": "Manual order recording and transactions at Warung Makan Hana Chicks are prone to calculation errors, slow down service, and complicate operational reporting, while conventional web systems depend on internet connectivity, halting transactions when the network is interrupted.",
+    "quote": "Pencatatan pesanan dan transaksi secara manual di Warung Makan Hana Chicks rawan salah hitung, memperlambat pelayanan, dan menyulitkan penyusunan laporan operasional. Sistem berbasis web konvensional juga bergantung pada koneksi internet sehingga transaksi terhenti saat jaringan terganggu."
+   },
+   "methodology": [
+    {
+     "text": "System requirements were gathered through observation and interviews with the business owner.",
+     "quote": "Kebutuhan sistem dikumpulkan melalui observasi dan wawancara dengan pemilik usaha."
+    },
+    {
+     "text": "Cash transactions performed without an internet connection are saved temporarily in IndexedDB and automatically synchronized to the server once the network is restored.",
+     "quote": "Transaksi tunai yang dilakukan tanpa koneksi internet disimpan sementara pada IndexedDB, lalu disinkronkan otomatis ke server saat jaringan kembali tersedia."
+    },
+    {
+     "text": "System evaluation was conducted using black box testing and User Acceptance Testing (UAT) with 15 respondents.",
+     "quote": "Pengujian black box menunjukkan seluruh fungsi utama berjalan sesuai harapan, sedangkan User Acceptance Testing (UAT) terhadap 15 responden menghasilkan tingkat kelayakan 89,00% dengan kategori sangat layak."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Black box testing demonstrated that all main functions worked as expected, while UAT with 15 respondents yielded an 89.00% feasibility score in the very feasible category.",
+     "quote": "Pengujian black box menunjukkan seluruh fungsi utama berjalan sesuai harapan, sedangkan User Acceptance Testing (UAT) terhadap 15 responden menghasilkan tingkat kelayakan 89,00% dengan kategori sangat layak."
+    },
+    {
+     "text": "The system supports integrated menu management, transactions, payments, and sales reports while maintaining service continuity on unstable networks.",
+     "quote": "Dengan demikian, sistem mendukung pengelolaan menu, transaksi, pembayaran, dan laporan penjualan secara terintegrasi serta menjaga kesinambungan pelayanan pada jaringan yang tidak stabil."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "React.js",
+     "quote": "Sistem diimplementasikan menggunakan React.js untuk aplikasi kasir"
+    },
+    {
+     "text": "Flutter",
+     "quote": "Flutter untuk aplikasi pelanggan"
+    },
+    {
+     "text": "Laravel and MySQL",
+     "quote": "Laravel dan MySQL pada sisi server"
+    },
+    {
+     "text": "IndexedDB",
+     "quote": "IndexedDB sebagai penyimpanan lokal"
+    },
+    {
+     "text": "Midtrans Payment Gateway",
+     "quote": "Midtrans Payment Gateway untuk pembayaran non-tunai."
+    },
+    {
+     "text": "Progressive Web Application (PWA) and Service Worker",
+     "quote": "Progressive Web Application (PWA) dengan pendekatan offline-first yang memanfaatkan Service Worker."
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:01:42Z",
+   "prompt_version": "1",
+   "input_tokens": 383,
+   "output_tokens": 2410
+  }
+ },
+ "6db15a5a96ce": {
+  "data": {
+   "objective": {
+    "text": "Design a web-based Scholarship and Government Scheme Eligibility Checker to help students discover matching schemes through a single guided process.",
+    "quote": "This paper presents the design of a Scholarship and Government Scheme Eligibility Checker, a proposed web-based system intended to help students discover potentially relevant schemes through a single guided process."
+   },
+   "problem": {
+    "text": "Students struggle to identify relevant scholarships and government schemes because information is scattered across various portals and eligibility criteria are complex.",
+    "quote": "Students often find it difficult to identify scholarships and government welfare schemes that match their educational and personal circumstances. Information is distributed across multiple portals and departmental websites, while eligibility conditions may depend on factors such as domicile, course, category, family income, academic performance and other scheme-specific requirements."
+   },
+   "methodology": [
+    {
+     "text": "A user inputs profile details which a rule-based module compares against structured scheme criteria stored in a database to present matching schemes, explain criteria, provide checklists, and link to application portals.",
+     "quote": "The user enters a limited set of profile details, and a rule-based eligibility module compares those details with structured scheme criteria stored in a database. The system is designed to display matching schemes, explain the criteria used, provide a document checklist and direct users to the relevant official application source."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The system acts solely as an information tool and cannot perform official verification or guarantee scholarship approval.",
+     "quote": "The system is intended as an information-support tool and does not replace official verification or guarantee scholarship approval."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Complete the prototype, evaluate it, and include implementation and user-testing results.",
+     "quote": "Implementation and user-testing results must be added after the prototype has been completed and evaluated."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "HTML, CSS, and JavaScript for user interface",
+     "quote": "HTML, CSS and JavaScript for the user interface"
+    },
+    {
+     "text": "Python with Flask for server-side processing",
+     "quote": "Python with Flask for server-side processing"
+    },
+    {
+     "text": "SQLite database",
+     "quote": "SQLite as the initial database"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:01:57Z",
+   "prompt_version": "1",
+   "input_tokens": 331,
+   "output_tokens": 1762
+  }
+ },
+ "37ad2a4d205d": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to introduce the design of an offline-first Progressive Web Application (PWA) for Community Disaster Preparedness and Emergency Information tailored for wards and Gram Panchayats in Anekal, Karnataka, India.",
+    "quote": "This paper introduces the design of a Community Disaster Preparedness and Emergency Information System, which is an offline-first Progressive Web Application (PWA) for wards and Gram Panchayats for the reference community Anekal in Karnataka, India."
+   },
+   "problem": {
+    "text": "Residents under local governance bodies lack structured preparedness material and reliable information during disasters when mobile networks are weak.",
+    "quote": "the residents under their jurisdiction do not have any structured preparedness material or reliable information during the times of disaster when mobile networks are weak."
+   },
+   "methodology": [
+    {
+     "text": "Defined system requirements, evaluated PWA versus native mobile applications, and presented a layered architecture featuring a React front-end, FastAPI with PostgreSQL/PostGIS back-end, an alert service, and an administration app.",
+     "quote": "We outline the requirements of this system, discuss the pros and cons of a PWA vs a native mobile app, and present a layered design with a React-based front-end app with a service worker and IndexedDB store, a FastAPI and PostgreSQL/PostGIS back-end app, a verified alert service, and a ward administration app."
+    },
+    {
+     "text": "Designed offline incident reporting with background synchronization, alert pushes via FCM Web Push and real-time Socket channels, SMS fallbacks, and a software-only QR-based peer synchronization mechanism for offline alert dissemination.",
+     "quote": "Incident report are collected offline and synced in background and alerts are pushed via Firebase Cloud Messaging (FCM) Web Push and real-time Socket.This is done via iO channels and SMS fallbacks. Recent research on infrastructure-independent and decentralised early warning has inspired us to introduce a software-only QR-based peer synchronisation for spreading alerts between smartphones in the absence of cellular and internet connectivity."
+    },
+    {
+     "text": "Formulated an evaluation methodology assessing offline-availability, synchronization-latency, alert delivery, and usability.",
+     "quote": "In addition we introduce an evaluation methodology which covers offline-availability, synchronisation-latency, alert delivery and usability."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The system is currently in the design and early implementation phase, and no field results are available yet.",
+     "quote": "System is in design and early implementation phase and field results are not claimed."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Progressive Web Application (PWA)",
+     "quote": "offline-first Progressive Web Application (PWA)"
+    },
+    {
+     "text": "React",
+     "quote": "React-based front-end app"
+    },
+    {
+     "text": "Service Worker and IndexedDB",
+     "quote": "service worker and IndexedDB store"
+    },
+    {
+     "text": "FastAPI",
+     "quote": "FastAPI"
+    },
+    {
+     "text": "PostgreSQL and PostGIS",
+     "quote": "PostgreSQL/PostGIS back-end app"
+    },
+    {
+     "text": "Firebase Cloud Messaging (FCM) Web Push",
+     "quote": "Firebase Cloud Messaging (FCM) Web Push"
+    },
+    {
+     "text": "SMS Fallbacks",
+     "quote": "SMS fallbacks"
+    },
+    {
+     "text": "QR-based Peer Synchronisation",
+     "quote": "software-only QR-based peer synchronisation"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:02:17Z",
+   "prompt_version": "1",
+   "input_tokens": 426,
+   "output_tokens": 2879
+  }
+ },
+ "6bdab9e3dafe": {
+  "data": {
+   "objective": {
+    "text": "To propose a hybrid deep learning framework for multi-class financial payment fraud detection that categorizes fraud into specific types such as Phishing, Account Takeover, Card Skimming, and No Fraud.",
+    "quote": "This paper suggests a hybrid deep learning framework for multi-class financial fraud detectionthat combines Convolutional Neural Network (CNN) and Closed-form Continuous-time (CfC) models in order tohandle these problems."
+   },
+   "problem": {
+    "text": "Most financial fraud detection research relies on binary classification and faces challenges such as class imbalance, poor feature selection, suboptimal accuracy, and inadequate hyperparameter tuning.",
+    "quote": "The majority ofprevious research has been on using binary classification to identify fraudulent transactions. Previous efforts were oftenhindered by class imbalance, inadequate feature selection, suboptimal prediction accuracy, and insufficienthyperparameter tuning."
+   },
+   "methodology": [
+    {
+     "text": "Combining Convolutional Neural Network (CNN) and Closed-form Continuous-time (CfC) deep learning architectures.",
+     "quote": "combines Convolutional Neural Network (CNN) and Closed-form Continuous-time (CfC) models"
+    },
+    {
+     "text": "Applying label encoding to preprocess contextual and categorical features.",
+     "quote": "Label encodingwas used as a preprocessing method for the contextual and category information."
+    },
+    {
+     "text": "Using Chi-Square feature selection and random search for hyperparameter tuning.",
+     "quote": "The dataset was refined for bestperformance by feature selection using Chi-Square and the random search method for hyper parameter tweaking."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "IBM financial fraud dataset comprising 5 million transactions augmented with contextual characteristics.",
+     "quote": "This work uses the IBM financial fraud dataset and considers 5 milliontransactions."
+    }
+   ],
+   "results": [
+    {
+     "text": "The proposed CfC-CNN model achieved at least a 0.03% accuracy improvement and a 0.49% F1 score gain compared to previous works.",
+     "quote": "Theproposed CfC-CNN model achieved at least .03 percent accuracy gain and .49 percent F1 score gain over the comparedprevious works."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Convolutional Neural Network (CNN)",
+     "quote": "Convolutional Neural Network (CNN)"
+    },
+    {
+     "text": "Closed-form Continuous-time (CfC) models",
+     "quote": "Closed-form Continuous-time (CfC)"
+    },
+    {
+     "text": "Label encoding",
+     "quote": "Label encodingwas used as a preprocessing method"
+    },
+    {
+     "text": "Chi-Square feature selection",
+     "quote": "feature selection using Chi-Square"
+    },
+    {
+     "text": "Random search",
+     "quote": "random search method for hyper parameter tweaking"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:02:36Z",
+   "prompt_version": "1",
+   "input_tokens": 425,
+   "output_tokens": 2377
+  }
+ },
+ "ffdc97abc622": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to propose a Trusted GenAI-Enhanced Explainable Fraud Detection Framework for commercial payment systems that combines rule-based intelligence, behavioral analytics, machine learning, XAI, RAG, and governance auditing.",
+    "quote": "This paper proposes a Trusted GenAI-Enhanced Explainable Fraud Detection Framework for commercial payment systems that integrates rule-based intelligence, behavioral analytics, machine learning, explainable artificial intelligence (XAI), Retrieval-Augmented Generation (RAG), and governance-aware auditing into a unified architecture."
+   },
+   "problem": {
+    "text": "Rule-based fraud detection systems struggle to adapt to new fraud patterns, whereas advanced machine learning models provide high predictive performance but lack explainability.",
+    "quote": "Traditional rule-based systems provide interpretable and auditable controls but often struggle to adapt to evolving fraud patterns, while advanced machine learning models improve predictive performance at the cost of reduced explainability."
+   },
+   "methodology": [
+    {
+     "text": "Integrating rule-based, behavioral, machine learning, XAI, RAG, and governance auditing approaches into a single architecture.",
+     "quote": "integrates rule-based intelligence, behavioral analytics, machine learning, explainable artificial intelligence (XAI), Retrieval-Augmented Generation (RAG), and governance-aware auditing into a unified architecture."
+    },
+    {
+     "text": "Combining SHAP values and LIME feature importances inside a constrained LLM to generate explanations and policy justifications for transactions.",
+     "quote": "We use SHAP values and LIME feature importances within a constrained Large Language Model (LLM) to generate explanations of transactions for human consumption as well as justifications of transactions for a given policy."
+    },
+    {
+     "text": "Employing a hybrid risk-scoring model that integrates rule-based, behavioral, and predictive intelligence to categorize transactions into risk levels.",
+     "quote": "A hybrid risk-scoring model of transactions that combines rule-based, behavioral and predictive intelligence to score transactions into various risk categories."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The system successfully detects diverse fraud types, reduces false positives, and boosts analyst productivity in real-time fraud prevention.",
+     "quote": "Experimental evaluation results demonstrate the ability of the system to detect various types of fraud, while at the same time it decreases the number of false positives and significantly increases the productivity of analysts, in real-time fraud prevention and governance by using trustworthy AI in commercial payment systems."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Rule-based intelligence",
+     "quote": "rule-based intelligence"
+    },
+    {
+     "text": "Behavioral analytics",
+     "quote": "behavioral analytics"
+    },
+    {
+     "text": "Machine learning",
+     "quote": "machine learning"
+    },
+    {
+     "text": "Explainable artificial intelligence (XAI)",
+     "quote": "explainable artificial intelligence (XAI)"
+    },
+    {
+     "text": "Retrieval-Augmented Generation (RAG)",
+     "quote": "Retrieval-Augmented Generation (RAG)"
+    },
+    {
+     "text": "SHAP values",
+     "quote": "SHAP values"
+    },
+    {
+     "text": "LIME feature importances",
+     "quote": "LIME feature importances"
+    },
+    {
+     "text": "Large Language Model (LLM)",
+     "quote": "Large Language Model (LLM)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:02:54Z",
+   "prompt_version": "1",
+   "input_tokens": 377,
+   "output_tokens": 2492
+  }
+ },
+ "7ddf19d5bc74": {
+  "data": {
+   "objective": {
+    "text": "The authors argue that LLM agent evaluation should import the established software engineering literature and methodology surrounding flaky tests.",
+    "quote": "This paper argues that agent evaluation should import that body of work."
+   },
+   "problem": {
+    "text": "LLM agents exhibit nondeterminism where running the same task twice under identical conditions produces different outcomes, but agent-evaluation literature treats this flakiness as a novel issue rather than drawing on existing flaky-test research.",
+    "quote": "Large language model (LLM) agents are nondeterministic: the same task, run twice under identical conditions, may succeed once and fail once. The agent-evaluation literature has begun to measure this- most directly through the pass^k metric introduced with τ-bench- but treats it as a novel phenomenon."
+   },
+   "methodology": [
+    {
+     "text": "Created a structural mapping establishing mechanistic correspondences between flaky-test root causes in software engineering and sources of agentic nondeterminism.",
+     "quote": "We give a structural mapping from established flaky-test root causes to sources of agentic nondeterminism, showing the correspondence is mechanistic rather than metaphorical"
+    },
+    {
+     "text": "Used latent-success representations from Markov-chain reliability work to prove theoretical convergence properties of pass^k and defined the Flake Gap Φ.",
+     "quote": "Building on the latent-success representation of recent Markov-chain reliability work, we prove that pass^k converges as k → ∞ to the agent's deterministic pass rate D, and is flat in k if and only if no task is flaky."
+    },
+    {
+     "text": "Fitted a zero-and-one-inflated Beta latent model to reported τ-bench evaluation results.",
+     "quote": "fitting a zero-and-one- inflated Beta latent model to reported τ-bench results constrains D only to [0.00, 0.42] on τ-retail, leaving the deployable pass rate uncertain by 61% of the headline score."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "τ-bench (specifically τ-retail)",
+     "quote": "fitting a zero-and-one- inflated Beta latent model to reported τ-bench results constrains D only to [0.00, 0.42] on τ-retail"
+    }
+   ],
+   "results": [
+    {
+     "text": "Proved that pass^k converges to the deterministic pass rate D as k approaches infinity and is flat if and only if no task is flaky, defining the Flake Gap Φ as the unreproducible portion of a benchmark score.",
+     "quote": "we prove that pass^k converges as k → ∞ to the agent's deterministic pass rate D, and is flat in k if and only if no task is flaky. This yields the Flake Gap Φ = pass^1? D: the portion of a benchmark score an agent cannot reproduce on demand."
+    },
+    {
+     "text": "Showed that current aggregate reporting leaves deployable pass rates highly uncertain, with D constrained only to [0.00, 0.42] on τ-retail.",
+     "quote": "fitting a zero-and-one- inflated Beta latent model to reported τ-bench results constrains D only to [0.00, 0.42] on τ-retail, leaving the deployable pass rate uncertain by 61% of the headline score."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The Flake Gap Φ cannot be identified using currently published aggregate benchmark numbers.",
+     "quote": "Finally we show Φ is not identifiable from currently published numbers"
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Benchmarks should publish per-task trial counts instead of aggregate pass^k metrics.",
+     "quote": "Benchmarks should therefore publish per-task trial counts rather than aggregate pass^k"
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Zero-and-one-inflated Beta latent model",
+     "quote": "zero-and-one- inflated Beta latent model"
+    },
+    {
+     "text": "Batch-noninvariant GPU kernels",
+     "quote": "batch-noninvariant GPU kernels"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:03:15Z",
+   "prompt_version": "1",
+   "input_tokens": 469,
+   "output_tokens": 3099
+  }
+ },
+ "531c918997ca": {
+  "data": {
+   "objective": {
+    "text": "To create an automated framework that uses statistical and machine learning techniques combined with dynamic taint analysis to diagnose and tag root causes of nondeterministic test failures.",
+    "quote": "We present a framework that integrates statistical and machine learning techniques with dynamic taint analysis to automatically identify and tag candidate root causes of nondeterministic test failures."
+   },
+   "problem": {
+    "text": "Current flaky-test detection methods only identify whether flakiness exists, failing to provide actionable diagnostic details on why a test fails nondeterministically.",
+    "quote": "Existing flaky-test detection approaches primarily focus on identifying whether a test is flaky but do not provide diagnostic information about why flakiness occurs."
+   },
+   "methodology": [
+    {
+     "text": "Integrating machine learning, statistical techniques, and dynamic taint analysis to track data flow through bytecode modifications.",
+     "quote": "By tracking data flow using bytecode modifications, this approach facilitates automated debugging by providing evidence for candidate sources of nondeterminism."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The hybrid approach efficiently detects flaky tests and pinpoints potential sources of nondeterminism in JVM-based systems.",
+     "quote": "The results indicate that the hybrid approach can effectively identify flaky tests and localize potential sources of nondeterminism in JVM-based software systems."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Machine Learning",
+     "quote": "This paper explores the application of machine learning to address the pervasive issue of flaky tests in software development within Java Virtual Machines (JVMs)."
+    },
+    {
+     "text": "Java Virtual Machines (JVMs)",
+     "quote": "This paper explores the application of machine learning to address the pervasive issue of flaky tests in software development within Java Virtual Machines (JVMs)."
+    },
+    {
+     "text": "Dynamic Taint Analysis",
+     "quote": "We present a framework that integrates statistical and machine learning techniques with dynamic taint analysis to automatically identify and tag candidate root causes of nondeterministic test failures."
+    },
+    {
+     "text": "Bytecode Modifications",
+     "quote": "By tracking data flow using bytecode modifications, this approach facilitates automated debugging by providing evidence for candidate sources of nondeterminism."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:03:31Z",
+   "prompt_version": "1",
+   "input_tokens": 274,
+   "output_tokens": 2155
+  }
+ },
+ "ede507d91068": {
+  "data": {
+   "objective": {
+    "text": "Propose an explainable graph-based framework for real-time transaction-level fraud detection in payment networks using bounded K-hop neighborhoods in a sliding time window.",
+    "quote": "This study proposes an explainable graph-based framework that models payment activity as a temporal, attributed interaction network and performs transaction-level (edge) risk scoring using bounded K-hop neighborhoods within a sliding time window."
+   },
+   "problem": {
+    "text": "Real-time fraud detection systems in digital payment networks struggle to balance high detection accuracy, real-time latency limits, and audit-ready explanations.",
+    "quote": "Real-time fraud detection in digital payments must balance high detection accuracy, strict latency constraints, and audit-ready explanations."
+   },
+   "methodology": [
+    {
+     "text": "Modeled payment transactions as a temporal, attributed interaction network and performed risk scoring on transaction edges using bounded K-hop neighborhoods in a sliding time window.",
+     "quote": "models payment activity as a temporal, attributed interaction network and performs transaction-level (edge) risk scoring using bounded K-hop neighborhoods within a sliding time window."
+    },
+    {
+     "text": "Evaluated the model using a time-ordered evaluation protocol to prevent label leakage and capture delayed fraud confirmation.",
+     "quote": "Evaluation was conducted under a time-ordered protocol to prevent label leakage and to reflect delayed fraud confirmation."
+    },
+    {
+     "text": "Maintained real-time latency using incremental updates and localized subgraph inference.",
+     "quote": "Real-time feasibility was maintained through incremental updates and localized subgraph inference"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Production payment system dataset characterized by severe class imbalance with a fraud prevalence under 1%.",
+     "quote": "The dataset exhibits extreme class imbalance typical of production payment systems (fraud prevalence <1%)"
+    }
+   ],
+   "results": [
+    {
+     "text": "Achieved superior detection accuracy with an AUROC of 0.985 and AUPRC of 0.532, outperforming XGBoost and logistic regression.",
+     "quote": "Compared with feature-only models, the proposed explainable graph neural approach achieved the strongest discrimination and alert quality, reaching AUROC = 0.985 and AUPRC = 0.532, outperforming XGBoost (AUROC = 0.972, AUPRC = 0.418) and logistic regression (AUROC = 0.948, AUPRC = 0.312)."
+    },
+    {
+     "text": "Outperformed GAT and GraphSAGE under a fixed investigation capacity, reaching Precision@200 of 0.66 and Recall@200 of 0.31.",
+     "quote": "Under fixed investigation capacity, the proposed method attained Precision@200 = 0.66 and Recall@200 = 0.31, exceeding attention-based GAT (Precision@200 = 0.62, Recall@200 = 0.29) and GraphSAGE (Precision@200 = 0.58, Recall@200 = 0.27)."
+    },
+    {
+     "text": "Improved probability calibration with an ECE of 0.038 compared to baseline models.",
+     "quote": "Probability reliability also improved, yielding ECE = 0.038 versus 0.049 (XGBoost) and 0.062 (logistic regression)"
+    },
+    {
+     "text": "Maintained real-time suitability with a p95 inference latency of 24 ms.",
+     "quote": "the proposed system recorded p95 inference latency = 24 ms, remaining within practical authorization-time constraints"
+    },
+    {
+     "text": "Generated subgraph rationales and feature rankings that enabled analysts to trace alerts to counterparty patterns, burst transfers, and session inconsistencies.",
+     "quote": "Explainability outputs (subgraph rationales and ranked feature drivers) enabled analysts to trace alerts to recent high-salience counterparties, burst-transfer patterns, and device/session inconsistencies, improving triage readiness and audit defensibility."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Explainable Graph Neural Networks (GNN)",
+     "quote": "explainable graph neural approach"
+    },
+    {
+     "text": "Graph Attention Networks (GAT)",
+     "quote": "attention-based GAT"
+    },
+    {
+     "text": "GraphSAGE",
+     "quote": "GraphSAGE"
+    },
+    {
+     "text": "XGBoost",
+     "quote": "XGBoost"
+    },
+    {
+     "text": "Logistic Regression",
+     "quote": "logistic regression"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:03:48Z",
+   "prompt_version": "1",
+   "input_tokens": 595,
+   "output_tokens": 2569
+  }
+ },
+ "60a2d6baaa03": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Consumer-Facing Explanations for Fraud Alerts",
+     "not_addressed": "Existing approaches focus primarily on producing explanations and graph rationales for internal fraud analysts and compliance auditing rather than generating end-user understandable alerts for mobile payment customers.",
+     "why_it_matters": "Fraud alerts presented directly to consumers need to be intuitive and understandable to non-experts to allow timely verification without causing confusion.",
+     "evidence": [
+      {
+       "paper_id": "PAP-f7fbc85d9499",
+       "quote": "We use SHAP values and LIME feature importances within a constrained Large Language Model (LLM) to generate explanations of transactions for human consumption as well as justifications of transactions for a given policy."
+      },
+      {
+       "paper_id": "PAP-60c79e2bdb83",
+       "quote": "Explainability outputs (subgraph rationales and ranked feature drivers) enabled analysts to trace alerts to recent high-salience counterparties, burst-transfer patterns, and device/session inconsistencies, improving triage readiness and audit defensibility."
+      }
+     ]
+    },
+    {
+     "title": "Benchmarking Real-Time Fraud Detection on Public Datasets",
+     "not_addressed": "Studies rely on realistic synthetic data or unshared internal datasets, missing benchmark evaluations across standardized real-world payment networks.",
+     "why_it_matters": "Evaluating explainable models on synthetic or private datasets restricts reproducibility and comparability across model architectures.",
+     "evidence": [
+      {
+       "paper_id": "PAP-23e8f248d198",
+       "quote": "realistic synthetic mobile payment dataset from a Central Asian emerging market. The dataset has 150,000 transactions and a fraud rate of 3.47 percent."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:04:12Z",
+   "prompt_version": "1",
+   "input_tokens": 1348,
+   "output_tokens": 4026
+  }
+ },
+ "e7ef26ded069": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Empirical evaluation and user testing of eligibility systems",
+     "not_addressed": "Collection and reporting of real-world implementation and user-testing results.",
+     "why_it_matters": "Empirical testing is necessary to confirm the practical effectiveness and user acceptance of prototype discovery systems.",
+     "evidence": [
+      {
+       "paper_id": "PAP-01c89e26240f",
+       "quote": "Implementation and user-testing results must be added after the prototype has been completed and evaluated."
+      }
+     ]
+    },
+    {
+     "title": "Official verification and automated approval integration",
+     "not_addressed": "Integration of official verification mechanisms that guarantee scholarship approval.",
+     "why_it_matters": "Existing tools only act as informational guidance, leaving the burden of verification and approval on external official processes.",
+     "evidence": [
+      {
+       "paper_id": "PAP-01c89e26240f",
+       "quote": "The system is intended as an information-support tool and does not replace official verification or guarantee scholarship approval."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:04:50Z",
+   "prompt_version": "1",
+   "input_tokens": 744,
+   "output_tokens": 2850
+  }
+ },
+ "1217b074ddab": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Deployment and Evaluation of Offline-Capable PWAs for Campus Services",
+     "not_addressed": "Existing research examines PWAs in commercial POS systems and social media contexts, but does not evaluate offline-first PWA architectures specifically tailored for campus administrative or academic services.",
+     "why_it_matters": "Campus environments often suffer from intermittent connectivity, where offline data storage and automated background synchronization are crucial to maintain uninterrupted service delivery for students and faculty.",
+     "evidence": [
+      {
+       "paper_id": "PAP-c1e9342fbf28",
+       "quote": "Transaksi tunai yang dilakukan tanpa koneksi internet disimpan sementara pada IndexedDB, lalu disinkronkan otomatis ke server saat jaringan kembali tersedia."
+      },
+      {
+       "paper_id": "PAP-9332447e139c",
+       "quote": "By comparing PWA-based implementations with native applications, the review identified both strengths—such as reduced data consumption, faster load times, and wider accessibility—and limitations, including incomplete API support and certain performance constraints."
+      }
+     ]
+    },
+    {
+     "title": "Comprehensive Security and Privacy Frameworks for Offline Local Storage",
+     "not_addressed": "While security concerns and background synchronization are highlighted, robust frameworks to secure local offline data storage before synchronization back to servers are not fully detailed.",
+     "why_it_matters": "Campus applications often handle sensitive user identity and transactional data, requiring guaranteed encryption and security integrity when stored client-side during offline periods.",
+     "evidence": [
+      {
+       "paper_id": "PAP-43a7ecac3657",
+       "quote": "browser compatibility and security concerns"
+      },
+      {
+       "paper_id": "PAP-9332447e139c",
+       "quote": "the review discussed emerging trends, security considerations, and future research directions to guide developers, researchers, and platform designers in effectively leveraging PWAs for social media environments."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "PWA deployments face technical challenges regarding browser compatibility, performance constraints, and incomplete API support across different platforms.",
+     "evidence": [
+      {
+       "paper_id": "PAP-43a7ecac3657",
+       "quote": "browser compatibility and security concerns"
+      },
+      {
+       "paper_id": "PAP-9332447e139c",
+       "quote": "limitations, including incomplete API support and certain performance constraints."
+      }
+     ]
+    }
+   ],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-15T04:05:13Z",
+   "prompt_version": "1",
+   "input_tokens": 778,
+   "output_tokens": 3887
+  }
  }
 }

@@ -1,5 +1,1123 @@
 [
  {
+  "title": "PROGRESSIVE WEB APPLICATION OFFLINE-FIRST MENGGUNAKAN SERVICE WORKER PADA POS WARUNG MAKAN HANA CHICKS",
+  "authors": [
+   "Bagas Setyawan",
+   "Ikrimach"
+  ],
+  "publication_date": "2026-12-13",
+  "abstract": "Pencatatan pesanan dan transaksi secara manual di Warung Makan Hana Chicks rawan salah hitung, memperlambat pelayanan, dan menyulitkan penyusunan laporan operasional. Sistem berbasis web konvensional juga bergantung pada koneksi internet sehingga transaksi terhenti saat jaringan terganggu. Penelitian ini bertujuan merancang dan membangun sistem Point of Sale (POS) berbasis Progressive Web Application (PWA) dengan pendekatan offline-first yang memanfaatkan Service Worker. Kebutuhan sistem dikumpulkan melalui observasi dan wawancara dengan pemilik usaha. Sistem diimplementasikan menggunakan React.js untuk aplikasi kasir, Flutter untuk aplikasi pelanggan, Laravel dan MySQL pada sisi server, IndexedDB sebagai penyimpanan lokal, serta Midtrans Payment Gateway untuk pembayaran non-tunai. Transaksi tunai yang dilakukan tanpa koneksi internet disimpan sementara pada IndexedDB, lalu disinkronkan otomatis ke server saat jaringan kembali tersedia. Pengujian black box menunjukkan seluruh fungsi utama berjalan sesuai harapan, sedangkan User Acceptance Testing (UAT) terhadap 15 responden menghasilkan tingkat kelayakan 89,00% dengan kategori sangat layak. Dengan demikian, sistem mendukung pengelolaan menu, transaksi, pembayaran, dan laporan penjualan secara terintegrasi serta menjaga kesinambungan pelayanan pada jaringan yang tidak stabil.",
+  "doi": "10.51401/fdcgtx83",
+  "url": "https://doi.org/10.51401/fdcgtx83",
+  "venue": "Jurnal Informatika Teknologi dan Sains (Jinteks)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c1e9342fbf28",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:49Z"
+  }
+ },
+ {
+  "title": "Scholarship and Government Scheme Eligibility Checker",
+  "authors": [
+   "Dr.Sumathi P."
+  ],
+  "publication_date": "2026-12-08",
+  "abstract": "Students often find it difficult to identify scholarships and government welfare schemes that match their educational and personal circumstances. Information is distributed across multiple portals and departmental websites, while eligibility conditions may depend on factors such as domicile, course, category, family income, academic performance and other scheme-specific requirements. This paper presents the design of a Scholarship and Government Scheme Eligibility Checker, a proposed web-based system intended to help students discover potentially relevant schemes through a single guided process. The user enters a limited set of profile details, and a rule-based eligibility module compares those details with structured scheme criteria stored in a database. The system is designed to display matching schemes, explain the criteria used, provide a document checklist and direct users to the relevant official application source. The proposed implementation uses HTML, CSS and JavaScript for the user interface, Python with Flask for server-side processing, and SQLite as the initial database. The system is intended as an information-support tool and does not replace official verification or guarantee scholarship approval. Implementation and user-testing results must be added after the prototype has been completed and evaluated.",
+  "doi": "10.26562/irjcs.2026.v1312.09",
+  "url": "https://doi.org/10.26562/irjcs.2026.v1312.09",
+  "venue": "International Research Journal of Computer Science",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-01c89e26240f",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents the design of a Scholarship and Government Scheme Eligibility Checker, a proposed web-based system intended to help students discover potentially relevant schemes through a single guided process.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:43Z"
+  }
+ },
+ {
+  "title": "An Offline-First Progressive Web Application for Community Disaster Preparedness and Emergency Information in Local Governance Wards",
+  "authors": [
+   "Dr.Mahesh A"
+  ],
+  "publication_date": "2026-12-08",
+  "abstract": "The first responders to floods, fires and lightning events are the local governance bodies like wards and Gram Panchayats, however, the residents under their jurisdiction do not have any structured preparedness material or reliable information during the times of disaster when mobile networks are weak. This paper introduces the design of a Community Disaster Preparedness and Emergency Information System, which is an offline-first Progressive Web Application (PWA) for wards and Gram Panchayats for the reference community Anekal in Karnataka, India. We outline the requirements of this system, discuss the pros and cons of a PWA vs a native mobile app, and present a layered design with a React-based front-end app with a service worker and IndexedDB store, a FastAPI and PostgreSQL/PostGIS back-end app, a verified alert service, and a ward administration app. Incident report are collected offline and synced in background and alerts are pushed via Firebase Cloud Messaging (FCM) Web Push and real-time Socket.This is done via iO channels and SMS fallbacks. Recent research on infrastructure-independent and decentralised early warning has inspired us to introduce a software-only QR-based peer synchronisation for spreading alerts between smartphones in the absence of cellular and internet connectivity. The system is aligned with SDG 11 and SDG 13. In addition we introduce an evaluation methodology which covers offline-availability, synchronisation-latency, alert delivery and usability. System is in design and early implementation phase and field results are not claimed.",
+  "doi": "10.26562/irjcs.2026.v1312.28",
+  "url": "https://doi.org/10.26562/irjcs.2026.v1312.28",
+  "venue": "International Research Journal of Computer Science",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7c79bb0a781a",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces the design of a Community Disaster Preparedness and Emergency Information System, which is an offline-first Progressive Web Application (PWA) for wards and Gram Panchayats for the reference community Anekal in Karnataka, India.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:52Z"
+  }
+ },
+ {
+  "title": "Multi-class Financial Payment Fraud Detection via a CNN-CfC Hybrid Architecture with Explainable Feature Engineering",
+  "authors": [
+   "Maeidah Rahman Jafrin",
+   "Mahfuzul Hoq Chowdhury"
+  ],
+  "publication_date": "2026-10-08",
+  "abstract": "With the growing digitization of financial services, fraudulent activities in online transactions are becomingincreasingly sophisticated and widespread. An automated and intelligent financial transaction fraud detection system isnecessary to properly detect and categorize fraudulent incidents in order to address this challenge. The majority ofprevious research has been on using binary classification to identify fraudulent transactions. Previous efforts were oftenhindered by class imbalance, inadequate feature selection, suboptimal prediction accuracy, and insufficienthyperparameter tuning. This paper suggests a hybrid deep learning framework for multi-class financial fraud detectionthat combines Convolutional Neural Network (CNN) and Closed-form Continuous-time (CfC) models in order tohandle these problems. By analyzing transactional and behavioral characteristics, the model is intended to categorizefraud situations into distinct groups, including Phishing, Account Takeover (ATO), Card Skimming, and No Fraud. Theproposed CfC-CNN model was not only trained but also tested on a large transaction augmented dataset that wasenhanced with contextual characteristics. This work uses the IBM financial fraud dataset and considers 5 milliontransactions. This work investigated four classes such as phishing, ATO, card skimming, and no fraud. Label encodingwas used as a preprocessing method for the contextual and category information. The dataset was refined for bestperformance by feature selection using Chi-Square and the random search method for hyper parameter tweaking. Theproposed CfC-CNN model achieved at least .03 percent accuracy gain and .49 percent F1 score gain over the comparedprevious works.",
+  "doi": "10.5815/ijieeb.2026.05.03",
+  "url": "https://doi.org/10.5815/ijieeb.2026.05.03",
+  "venue": "International Journal of Information Engineering and Electronic Business",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0167bc771fa5",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper suggests a hybrid deep learning framework for multi-class financial fraud detectionthat combines Convolutional Neural Network (CNN) and Closed-form Continuous-time (CfC) models in order tohandle these problems.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:28Z"
+  }
+ },
+ {
+  "title": "Trusted GenAI-Enhanced Explainable Fraud Detection Framework for Commercial Payment Systems",
+  "authors": [
+   "Chandrashekhar Kharche"
+  ],
+  "publication_date": "2026-10-01",
+  "abstract": "Traditional rule-based systems provide interpretable and auditable controls but often struggle to adapt to evolving fraud patterns, while advanced machine learning models improve predictive performance at the cost of reduced explainability. This paper proposes a Trusted GenAI-Enhanced Explainable Fraud Detection Framework for commercial payment systems that integrates rule-based intelligence, behavioral analytics, machine learning, explainable artificial intelligence (XAI), Retrieval-Augmented Generation (RAG), and governance-aware auditing into a unified architecture. In this paper, we introduce a novel framework for generating transaction explanations. We use SHAP values and LIME feature importances within a constrained Large Language Model (LLM) to generate explanations of transactions for human consumption as well as justifications of transactions for a given policy. Our generative AI for fraud detection within a payment system is intended to be used as a decision support system for human decision makers. A hybrid risk-scoring model of transactions that combines rule-based, behavioral and predictive intelligence to score transactions into various risk categories. Experimental evaluation results demonstrate the ability of the system to detect various types of fraud, while at the same time it decreases the number of false positives and significantly increases the productivity of analysts, in real-time fraud prevention and governance by using trustworthy AI in commercial payment systems.",
+  "doi": "10.1109/gaiss66401.2026.11779662",
+  "url": "https://doi.org/10.1109/gaiss66401.2026.11779662",
+  "venue": "",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f7fbc85d9499",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a Trusted GenAI-Enhanced Explainable Fraud Detection Framework for commercial payment systems that integrates rule-based intelligence, behavioral analytics, machine learning, explainable artificial intelligence (XAI), Retrieval-Augmented Generation (RAG), and governance-aware auditing into a unified architecture.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:19Z"
+  }
+ },
+ {
+  "title": "Agentic Flakiness: Reframing LLM Agent Reliability Through the Lens of Flaky-Test Research",
+  "authors": [
+   "Omkar Manohar Ghag"
+  ],
+  "publication_date": "2026-09-16",
+  "abstract": "Large language model (LLM) agents are nondeterministic: the same task, run twice under identical conditions, may succeed once and fail once. The agent-evaluation literature has begun to measure this- most directly through the pass^k metric introduced with τ-bench- but treats it as a novel phenomenon. It is not. Software engineering has studied the same phenomenon under the name flaky tests since at least 2014, and has produced a root-cause taxonomy, detection algorithms, cost models, and CI-level management policy. This paper argues that agent evaluation should import that body of work. We give a structural mapping from established flaky-test root causes to sources of agentic nondeterminism, showing the correspondence is mechanistic rather than metaphorical: batch-noninvariant GPU kernels are the agentic form of floating-point reduction-order flakiness. Building on the latent-success representation of recent Markov-chain reliability work, we prove that pass^k converges as k → ∞ to the agent's deterministic pass rate D, and is flat in k if and only if no task is flaky. This yields the Flake Gap Φ = pass^1? D: the portion of a benchmark score an agent cannot reproduce on demand. Finally we show Φ is not identifiable from currently published numbers-fitting a zero-and-one- inflated Beta latent model to reported τ-bench results constrains D only to [0.00, 0.42] on τ-retail, leaving the deployable pass rate uncertain by 61% of the headline score. Benchmarks should therefore publish per-task trial counts rather than aggregate pass^k",
+  "doi": "10.21275/sr26911014649",
+  "url": "https://doi.org/10.21275/sr26911014649",
+  "venue": "International Journal of Science and Research (IJSR)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6501ed5e8be4",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper argues that agent evaluation should import that body of work.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:33Z"
+  }
+ },
+ {
+  "title": "Machine Learning for Automated Flaky Test Diagnosis in JVMs",
+  "authors": [
+   "Rishabh Singh"
+  ],
+  "publication_date": "2026-08-22",
+  "abstract": "This paper explores the application of machine learning to address the pervasive issue of flaky tests in software development within Java Virtual Machines (JVMs). Existing flaky-test detection approaches primarily focus on identifying whether a test is flaky but do not provide diagnostic information about why flakiness occurs. We present a framework that integrates statistical and machine learning techniques with dynamic taint analysis to automatically identify and tag candidate root causes of nondeterministic test failures. By tracking data flow using bytecode modifications, this approach facilitates automated debugging by providing evidence for candidate sources of nondeterminism. The framework is evaluated in terms of classification performance, diagnostic localization, and runtime overhead. The results indicate that the hybrid approach can effectively identify flaky tests and localize potential sources of nondeterminism in JVM-based software systems.",
+  "doi": "10.67231/m4bcqc44",
+  "url": "https://doi.org/10.67231/m4bcqc44",
+  "venue": "International Journal of Intelligent Systems and Data Science",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0f4c907bd336",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper explores the application of machine learning to address the pervasive issue of flaky tests in software development within Java Virtual Machines (JVMs).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:32Z"
+  }
+ },
+ {
+  "title": "Explainable Graph Neural Fraud Detection for Real-Time Digital Payment Networks Using Temporal Neighborhood Inference",
+  "authors": [
+   "Raylen Mintarya"
+  ],
+  "publication_date": "2026-08-12",
+  "abstract": "Real-time fraud detection in digital payments must balance high detection accuracy, strict latency constraints, and audit-ready explanations. This study proposes an explainable graph-based framework that models payment activity as a temporal, attributed interaction network and performs transaction-level (edge) risk scoring using bounded K-hop neighborhoods within a sliding time window. Evaluation was conducted under a time-ordered protocol to prevent label leakage and to reflect delayed fraud confirmation. The dataset exhibits extreme class imbalance typical of production payment systems (fraud prevalence <1%), and performance is reported using ranking, capacity-aligned, and calibration metrics. Across baselines and graph models, results show that relational learning consistently improves decision-relevant performance. Compared with feature-only models, the proposed explainable graph neural approach achieved the strongest discrimination and alert quality, reaching AUROC = 0.985 and AUPRC = 0.532, outperforming XGBoost (AUROC = 0.972, AUPRC = 0.418) and logistic regression (AUROC = 0.948, AUPRC = 0.312). Under fixed investigation capacity, the proposed method attained Precision@200 = 0.66 and Recall@200 = 0.31, exceeding attention-based GAT (Precision@200 = 0.62, Recall@200 = 0.29) and GraphSAGE (Precision@200 = 0.58, Recall@200 = 0.27). Probability reliability also improved, yielding ECE = 0.038 versus 0.049 (XGBoost) and 0.062 (logistic regression), supporting safer threshold selection for operational actioning. Real-time feasibility was maintained through incremental updates and localized subgraph inference: the proposed system recorded p95 inference latency = 24 ms, remaining within practical authorization-time constraints while delivering the best AUPRC–latency tradeoff among compared methods. Explainability outputs (subgraph rationales and ranked feature drivers) enabled analysts to trace alerts to recent high-salience counterparties, burst-transfer patterns, and device/session inconsistencies, improving triage readiness and audit defensibility.",
+  "doi": "10.63913/ftij.v2i3.33",
+  "url": "https://doi.org/10.63913/ftij.v2i3.33",
+  "venue": "Fintech Innovation Journal",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-60c79e2bdb83",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposes an explainable graph-based framework that models payment activity as a temporal, attributed interaction network and performs transaction-level (edge) risk scoring using bounded K-hop neighborhoods within a sliding time window.",
+  "methodology": [
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:25Z"
+  }
+ },
+ {
+  "title": "Artifacts of Evaluating Shaker for Flaky Test Detection in Python Projects",
+  "authors": [
+   "Gabriela Leal",
+   "Denini Silva",
+   "Leopoldo Teixeira"
+  ],
+  "publication_date": "2026-08-10",
+  "abstract": "Replication package for the paper \"Evaluating Shaker for Flaky Test Detection in Python Projects\", published at SAST 2026, the 11th Brazilian Symposium on Systematic and Automated Software Testing. The paper evaluates Shaker, a flaky-test detector that injects CPU and memory stress to amplify non-determinism, on Python for the first time. It compares Shaker against a budget-matched plain re-execution baseline (\"ReRun\") on 137 ground-truth flaky tests taken from the dataset of Gruber et al., and reports a null result: at an equal budget of 100 executions per test, stress injection detects no more flaky tests than simply rerunning them (37.2% against 35.8%, McNemar exact p = 0.84). Fewer than half of the ground-truth tests reproduced on independent hardware at all (45.3%), and those that did are dominated by randomness and network flakiness rather than the concurrency Shaker targets. CONTENTS analysis/ Scripts that rebuild every table and figure in the paper from the shipped result CSVs.experiment/ Docker orchestration runner and results parser used to execute the study.docker/ Two images: one for the analysis, one for test execution under stress.shaker_py/ The Shaker tool, modified for this study. See shaker_py/NOTICE for the exact changes.dataset/ Study inputs: ground truth, manual flakiness labels, project list, runner inputs.results/ The two parsed result CSVs behind the paper's numbers.raw_results/ A partial snapshot of the raw per-test output trees.paper.pdf The accepted paper. REPRODUCING THE PAPER With Docker installed, running ./run_analysis.sh from the root of the artifact rebuilds every table and figure of the paper into ./output/. It takes about a minute, needs no Python on the host, executes no tests, and requires no network access at run time. A plain Python virtualenv route producing byte-identical output is documented as well. The expected headline numbers are Shaker 51/137 (37.2%), ReRun 49/137 (35.8%), McNemar exact p = 0.839, which are the values reported in the paper's abstract and in Table 1. The README also documents the optional path that re-runs the experiments themselves, in isolated Docker containers under Shaker's stress and under the ReRun baseline. That path takes days of compute and saturates the host machine by design. REQUIREMENTS For the analysis, either Docker alone, or Python 3.10 or newer with scipy, pandas, and matplotlib. Roughly 50 MB of disk for the artifact and 550 MB for the analysis image. Re-running the experiments additionally needs a Docker daemon, network access, and several GB of disk. DATA AND ETHICS The artifact contains no personal, human-subject, or otherwise sensitive data. All data are execution metadata (pass/fail verdicts, run counts, and repository size metrics) for the automated test suites of publicly available open-source Python packages published on PyPI. The subject projects are not redistributed: the experiment clones each one from its own public repository at the commit recorded in dat",
+  "doi": "10.5281/zenodo.21878259",
+  "url": "https://doi.org/10.5281/zenodo.21878259",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-10e7dbceb1fc",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "CONTENTS analysis/ Scripts that rebuild every table and figure in the paper from the shipped result CSVs.experiment/ Docker orchestration runner and results parser used to execute the study.docker/ Two images: one for the analysis, one for test execution under stress.shaker_py/ The Shaker tool, modified for this study.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-15T03:59:30Z"
+  }
+ },
+ {
+  "title": "Implementation of an Offline-First Progressive Web App Architecture for Transactional System Resilience",
+  "authors": [
+   "Nugraha Nugraha",
+   "Somantri Somantri",
+   "Ahmad Rofiqi"
+  ],
+  "publication_date": "2026-08-10",
+  "abstract": "Transactional Point of Sale (POS) systems require continuous transaction capture, responsive user interaction, and low tolerance for queue loss under unstable connectivity. The Mangkasir web dashboard, developed using Next.js, previously followed an online-only workflow in which failed HTTP requests during network disruption could interrupt cashier operations and leave transaction payloads unsaved. This study aims to evaluate the architectural feasibility of an Offline-First Progressive Web App (PWA) strategy for preserving write-heavy POS transaction queues during controlled network failure scenarios. Using a prototyping development model, the architecture integrates Service Worker-based request interception, IndexedDB-based local queue persistence, and Background Sync-based asynchronous transmission after reconnection. The implementation was evaluated through Black Box Testing, load synchronization testing, and controlled multi-device concurrency testing. The results show that the proposed architecture successfully intercepted failed transaction requests, maintained interface responsiveness, and preserved 100% of locally queued transactions under the tested conditions. After connectivity was restored, the Background Sync mechanism synchronized queued payloads asynchronously, processing 100 transactions in 42.60 seconds without observed transaction loss in the evaluated scenarios. Multi-device testing further indicated that simultaneous offline queues from three devices were synchronized without detected duplication or race-condition errors. These findings support the feasibility of Offline-First PWA architecture for improving transactional resilience, but they should not be interpreted as evidence of complete operational readiness. Further validation is required for payment reconciliation, inventory consistency, server failure recovery, browser compatibility, interrupted synchronization, transaction cancellation, and the security of locally stored financial payloads.",
+  "doi": "10.32877/bt.v9i1.4044",
+  "url": "https://doi.org/10.32877/bt.v9i1.4044",
+  "venue": "bit-Tech",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5bfb6d23d179",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to evaluate the architectural feasibility of an Offline-First Progressive Web App (PWA) strategy for preserving write-heavy POS transaction queues during controlled network failure scenarios.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:54Z"
+  }
+ },
+ {
+  "title": "Explainable Cloud-Native Payment Fraud Detection Using SHAP-Guided Feature Adaptation",
+  "authors": [
+   "Sanne de Vries",
+   "Felipe Rocha"
+  ],
+  "publication_date": "2026-07-20",
+  "abstract": "Real-time payment fraud detection in cloud-native environments must reconcile three competing pressures: predictive accuracy, strict tail-latency budgets, and growing regulatory demands for explainability. Prior work has mapped the accuracy-latency-footprint frontier for CPU-friendly classifiers but has not treated explainability, nor the runtime cost of the feature pipeline itself, as first-class design concerns. We introduce SHAP-Guided Feature Adaptation (SGFA), a teacher-student method that (1) trains a random-forest teacher on all features, (2) computes exact TreeSHAP attributions on a validation window to obtain a faithful global feature ranking, (3) selects a compact feature subset through a transparent rule—the smallest number of features reaching ninety percent of the teacher’s best validation PR-AUC—and (4) retrains a lightweight student on that subset. On the public ULB credit-card dataset (284,807 transactions, 0.173% fraud) under a chronological split and a precision-floor operating point, SGFA shrinks the feature set from thirty to eight (a 73% reduction) while a logistic-regression student retains 96.5% of the full-feature PR-AUC at a p99 latency of 321 microseconds and a 1.3 KB memory footprint; fifteen features fully recover full-feature accuracy. We further show that the SHAP ranking is competitive with the strongest filter baseline while additionally yielding faithful local and global explanations at no extra modeling cost, that it passes an AOPC faithfulness test (a 2.4x improvement over random ablation), and that the stability of attributions across time windows provides a practical concept-drift signal. SGFA thus demonstrates that explainability, far from being a tax on accuracy or latency, can actively improve a cloud-native fraud-scoring pipeline.",
+  "doi": "10.54097/12v3ax90",
+  "url": "https://doi.org/10.54097/12v3ax90",
+  "venue": "Jisuanji shenghuojia",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-983ff4ebddeb",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "We introduce SHAP-Guided Feature Adaptation (SGFA), a teacher-student method that (1) trains a random-forest teacher on all features, (2) computes exact TreeSHAP attributions on a validation window to obtain a faithful global feature ranking, (3) selects a compact feature subset through a transparent rule—the smallest number of features reaching ninety percent of the teacher’s best validation PR-AUC—and (4) retrains a lightweight student on that subset.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:19Z"
+  }
+ },
+ {
+  "title": "Sistem Manajemen Pemeliharaan Aset Berbasis Progressive Web Application Untuk Optimalisasi Penanganan Kerusakan Sarana Prasarana",
+  "authors": [
+   "A'isatul Iza",
+   "Mohammad Humam",
+   "Bayu Aji Santoso"
+  ],
+  "publication_date": "2026-07-20",
+  "abstract": "Pemeliharaan aset sarana prasarana di Universitas Harkat Negeri sering kali terkendala oleh proses pelaporan kerusakan yang masih dilakukan secara manual melalui aplikasi pesan singkat WhatsApp, sehingga penanganan menjadi lebih lambat dan sulit dipantau secara terpusat. Penelitian ini bertujuan untuk mengembangkan Sistem Manajemen Pemeliharaan Aset (SIMPLE) berbasis PWA untuk optimalisasi penanganan kerusakan sarana dan prasarana di Universitas Harkat Negeri, yang mengintegrasikan proses pelaporan kerusakan oleh pelapor, penanganan oleh teknisi melalui mekanisme self assignment, dan monitoring oleh admin secara terpusat. Sistem ini di kembangkan menggunakan waterfall. Fitur PWA yang diimplementasikan meliputi fitur instal, akses offline, dan fitur push notification. Hasil pengujian Black Box Testing menunjukkan seluruh skenario sesuai harapan, dan hasil UAT dengan TAM terhadap 24 responden menunjukkan tingkat penerimaan variabel PU sebesar 89% dan variabel PEOU sebesar 87%, yang masuk ke kategori sangat layak, membuktikan bahwa sistem berfungsi dengan baik dan dapat diterima oleh pengguna.",
+  "doi": "10.33795/jtim.v18i1.10287",
+  "url": "https://doi.org/10.33795/jtim.v18i1.10287",
+  "venue": "Jurnal Informatika dan Multimedia",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8548e58f3cc3",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:56Z"
+  }
+ },
+ {
+  "title": "Flaky Tests as a Diagnostic Tool: A Conceptual Model for Early Detection of Systemic Problems in Infrastructure and Test Quality",
+  "authors": [
+   "Svetlana Ivanova"
+  ],
+  "publication_date": "2026-07-11",
+  "abstract": "Background: Automated tests with unstable behavior are usually treated as a defect of test automation because they cause false positives, slow down releases, and reduce trust in the CI/CD pipeline. However, in complex distributed systems, flaky tests may also indicate hidden problems in the application, infrastructure, test data, or engineering process. Methods: This article proposes a conceptual and applied model based on published research, CI/CD practices, and engineering experience in investigating flaky tests. The model treats flaky tests not only as operational noise, but also as diagnostic signals that can reveal systemic risks at an early stage. Results: The proposed model distinguishes four diagnostic levels: test code, application, environment, and process. For each level, the article defines typical symptoms, probable sources of instability, relevant metrics, and initial analysis actions. It also introduces a prioritization matrix, a set of early detection indicators, and a flaky-signal handling cycle focused on identifying root causes rather than simply rerunning failed tests. Conclusion: Flaky tests should not always be viewed only as automation defects. When analyzed systematically, they can become a practical tool for improving software reliability, increasing the diagnostic value of CI/CD data, and detecting risks before they lead to release delays, regression failures, or user-facing incidents.",
+  "doi": "10.66308/air.e2026059",
+  "url": "https://doi.org/10.66308/air.e2026059",
+  "venue": "American Impact Review",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0e12de2d7bf6",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "Methods: This article proposes a conceptual and applied model based on published research, CI/CD practices, and engineering experience in investigating flaky tests.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:35Z"
+  }
+ },
+ {
+  "title": "Machine Learning for Digital Payment Fraud Detection in Financial Institutions: A Review of Methods, Explainability, and Performance",
+  "authors": [
+   "Moshood Sorinola",
+   "Kehinde Hamed"
+  ],
+  "publication_date": "2026-07-03",
+  "abstract": "Digital payment fraud has grown alongside real-time and account-to-account payment rails, where fraud types pose distinct detection problems. This narrative review examined peer-reviewed studies on machine learning for digital payment fraud detection in financial institutions, drawing on government and regulator publications only to establish fraud scale and policy context. It assessed detection methods, fraud typologies, reported performance, class-imbalance handling, explainability, and regulatory relevance across 47 sources. Most measurable performance evidence came from credit card studies, where supervised and ensemble models reported strong results that proved sensitive to the dataset, the metric emphasized, and the way validation was performed. For authorized push payment fraud, a high-loss authorized-transfer category that now carries direct reimbursement liability for payment service providers, no peer-reviewed detection-performance study was found; its only quantified figure came from a non-peer-reviewed industry pilot. Account takeover and synthetic identity fraud were similarly underserved. Recurring weaknesses ran deeper than any single method: class imbalance, data-leakage risk, absent temporal validation, concept drift, and accuracy-heavy metrics that need not reflect deployment cost. Explainability was weaker still. Many studies treated predictive accuracy as proof that an explanation was sound, while the resampling used to manage rare fraud can itself distort post hoc tools such as Local Interpretable Model-agnostic Explanations and SHapley Additive exPlanations. Machine learning fraud detection is mature for credit card fraud but not yet validated for authorized-transfer and scam-based fraud. Detection research must be built on institution-held authorized-transfer data, leakage-free protocols, cost-sensitive metrics, and direct tests of explanation fidelity.",
+  "doi": "10.7759/s44389-026-00149-0",
+  "url": "https://doi.org/10.7759/s44389-026-00149-0",
+  "venue": "Cureus Journal of Computer Science",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-290ef8b3284b",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:20Z"
+  }
+ },
+ {
+  "title": "Explainable fraud detection under fixed false positive rate",
+  "authors": [
+   "Arun Morampudi"
+  ],
+  "publication_date": "2026-06-30",
+  "abstract": "Objective Fraud detection systems operate under extreme class imbalance and strict operational alert budgets, where false positives create substantial review cost and customer friction. This study aims to develop and evaluate an explainability-aware fraud detection pipeline that is explicitly assessed at an operationally constrained decision threshold (fixed false positive rate (FPR)) and to quantify how explanation patterns behave for true and false alerts in the high-precision regime. Methods We trained and compared four classifiers spanning interpretable baselines to high-performance ensembles: logistic regression, random forest, histogram-based gradient boosting, and Extreme Gradient Boosting (XGBoost), using the Credit Card Fraud Detection dataset (284,807 transactions; 492 frauds; 0.172% prevalence). To mirror real-world deployment, the decision threshold was tuned on a validation split to enforce FPR ≤ 1% and then applied unchanged to a held-out test set. Performance was reported using precision–recall area under the curve (PR-AUC), receiver operating characteristic area under the curve (ROC-AUC), recall at a fixed FPR, precision, and precision at K (precision@K). Statistical reliability was quantified via 100 stratified bootstrap resamples to obtain 95% confidence intervals. For interpretability, SHapley Additive exPlanations (SHAP) was used to compute global and local explanations, and we analyzed attribution concentration (fraction of total absolute SHAP mass captured by the top three features) for true positives (TPs) vs . false positives (FPs). Results At an FPR ≤ 1%, all models achieved strong fraud capture (recall ≈ 0.79–0.83). Random forest obtained the highest recall (0.827), whereas XGBoost achieved the highest PR-AUC (0.768). Logistic regression remained competitive and achieved the highest precision at the operating point (0.190). The precision at K (precision@100) was ~0.39–0.40 across all models, indicating comparable identification of the highest-confidence fraud cases. The explanation structure analysis showed substantial overlap between TPs and FPs, with mean attribution concentrations of ~54% and ~55%, respectively. Conclusion Strong detection performance can be achieved under operationally fixed alert budgets while providing decision-level explanations; however, SHAP attribution patterns for FPs can closely resemble those for true fraud in high-precision regimes. Explanations are valuable for transparency and investigator context but should be treated as decision support rather than reliable discriminators for triage.",
+  "doi": "10.7717/peerj-cs.4007",
+  "url": "https://doi.org/10.7717/peerj-cs.4007",
+  "venue": "PeerJ Computer Science",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c413ab2afd4a",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to develop and evaluate an explainability-aware fraud detection pipeline that is explicitly assessed at an operationally constrained decision threshold (fixed false positive rate (FPR)) and to quantify how explanation patterns behave for true and false alerts in the high-precision regime.",
+  "methodology": [
+   "random forest",
+   "gradient boosting",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:29Z"
+  }
+ },
+ {
+  "title": "KIP-K Scholarship Eligibility for Economically Established Students: Perspectives of Muhammadiyah and Nahdlatul Ulama Figures",
+  "authors": [
+   "Nurul Qomariyah",
+   "Eka Desiana Putri",
+   "Muhammad Irfan Aziz",
+   "Suqiyah Musafa'ah"
+  ],
+  "publication_date": "2026-06-30",
+  "abstract": "The Indonesia Smart College Card Scholarship (KIP-K) is an assistance program organized by the government with the aim of easing the burden of education costs for students from underprivileged families. However, in practice, many underprivileged students receive KIP-K scholarships. This study examines in depth the comparative analysis of the views of NU and Muhammadiyah figures regarding the provision of KIP scholarships to underprivileged students. This type of research is a normative-empirical law with a descriptive-comparative approach. Data was obtained through literature studies and in-depth interviews with figures from Muhammadiyah and Nahdlatul Ulama. The data were analyzed comparatively. The results of the study show a difference in approach between Muhammadiyah and Nahdlatul Ulama (NU) figures regarding the ethics of the utilization of scholarship, especially the KIP-K program. Muhammadiyah leaders tend to emphasize a normative, procedural approach grounded in maqāṣid al-syarī'ah, particularly the principles of ḥifẓ al-'aql (safeguarding reason) and ḥifẓ al-māl (safeguarding property). Meanwhile, NU figures highlight aspects of social ethics and pesantren values, such as honesty, trust, and social responsibility. The similarity between the two lies in the understanding that scholarship is a mandate that must be used honestly and on target, and that any deviation is a violation of Islamic law. Both Muhammadiyah and NU leaders view the act of receiving scholarships illegally as a form of deprivation of rights that are not justified by morality and Islamic law.",
+  "doi": "10.15642/komparatif.v6i1.3171",
+  "url": "https://doi.org/10.15642/komparatif.v6i1.3171",
+  "venue": "Komparatif: Jurnal Perbandingan Hukum dan Pemikiran Islam",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-afb5a97df687",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "The Indonesia Smart College Card Scholarship (KIP-K) is an assistance program organized by the government with the aim of easing the burden of education costs for students from underprivileged families.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:45Z"
+  }
+ },
+ {
+  "title": "Scholarship Award Recommendation System Using Predictive Modeling and Ensemble Learning",
+  "authors": [
+   "Bunmi Janet Bambi",
+   "Olusegun Lala",
+   "Akintoye Onamade",
+   "Oludayo Oduwole",
+   "Anozie Onyezewe"
+  ],
+  "publication_date": "2026-06-08",
+  "abstract": "Education is crucial for personal and economic growth, but financial challenges in developing countries hinder equitable academic success. NGOs administer scholarship programs to empower underprivileged individuals, a crucial step towards the attainment of Sustainable Development Goal 4, which aims to provide inclusive and equitable quality education for all. This study proposes a novel Scholarship Award Recommendation System that leverages predictive modelling and ensemble learning to identify deserving students for scholarship awards. The system utilizes a robust ensemble model that combines the strengths of Quadratic Discriminant Analysis (QDA), Random Forest (RF), and Extra Trees (ET) to predict students' academic performance. Additionally, we incorporate answers from the General Mental Health Questionnaire (GHQ-12). The GHQ-12 responses are pre-processed using a binary scoring approach (0-0-1-1) and integrated as predictive variables alongside academic and demographic features. We apply this framework to a case study of Nigerian university students in partnership with Springtime Development Foundation. The results indicate that incorporating GHQ-12 features significantly enhances prediction accuracy, with QDA, RF, and ET achieving accuracy scores of 0.90, 0.86, and 0.89, respectively. Statistical analysis using a t-test confirms the relevance of GHQ-12 features, with a p-value of 0.0013 establishing a significant correlation between student performance and mental health status. The study showed the effectiveness of the ensemble model to accurately predict students’ academic performance. It highlights the significance of incorporating variables from the (GHQ-12) into the predictive model, indicating mental health as a crucial factor for predicting academic performance which in turn enhances the performances of the Classification Models considered.",
+  "doi": "10.5815/ijitcs.2026.03.04",
+  "url": "https://doi.org/10.5815/ijitcs.2026.03.04",
+  "venue": "International Journal of Information Technology and Computer Science",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-19e2e541d45c",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This study proposes a novel Scholarship Award Recommendation System that leverages predictive modelling and ensemble learning to identify deserving students for scholarship awards.",
+  "methodology": [
+   "random forest",
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:44Z"
+  }
+ },
+ {
+  "title": "Heterogeneous Graph Transformer with Multi-View Representation Learning for Flaky Test Detection",
+  "authors": [
+   "Peng Dai",
+   "Xiaoqin Ma",
+   "Yanyang Zhao",
+   "Yunzhan Gong"
+  ],
+  "publication_date": "2026-06-07",
+  "abstract": "Continuous Integration pipelines rely on large-scale automated testing to support rapid releases. However, flaky tests exhibit non-deterministic outcomes under an identical code and configuration, substantially increasing rerun costs and hindering fault localization. Existing approaches struggle to uniformly model heterogeneous runtime evidence and its multi-relational structure in CI environments, which limits cross-project generalization and interpretability. To address this gap, this paper presents HgtFlaky, a runtime-evidence-centered multi-view heterogeneous graph learning framework. A Unified Event Model is introduced to normalize heterogeneous CI artifacts into semantically consistent event quadruples, and a heterogeneous execution graph is then constructed to capture testing entities and multiple relation types. Based on the HEG, three complementary views are derived to characterize run-level, test-level, and thread-level flaky behaviors. A heterogeneous graph Transformer is further adopted to jointly encode the multi-view graph instances and learn transferable test-level representations for flaky/non-flaky prediction. Experiments on two benchmark datasets, FlakeFlagger and IDoFT, show that HgtFlaky achieves strong and stable performance. Under 10-fold cross-validation, it obtains an F1-score of 83% on FlakeFlagger and 98% on IDoFT. Under per-project validation on FlakeFlagger, HgtFlaky achieves 78% Precision, 89% Recall, and 81% F1-score, outperforming Flakify by 8 percentage points and FlakeFlagger by 74 percentage points in F1-score.",
+  "doi": "10.3390/computers15060372",
+  "url": "https://doi.org/10.3390/computers15060372",
+  "venue": "Computers",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-566feb6dd253",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this gap, this paper presents HgtFlaky, a runtime-evidence-centered multi-view heterogeneous graph learning framework.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:34Z"
+  }
+ },
+ {
+  "title": "Government Scheme Finder AI: An Intelligent Eligibility Assessment and Recommendation System for Government Welfare Schemes",
+  "authors": [
+   "Yuvashri C",
+   "Aryan",
+   "Aditi K",
+   "Greeshma Y",
+   "Soumya"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "Government welfare schemes play an important role in providing financial assistance and social support to eligible citizens. However, many people face difficulties identifying suitable schemes because information is scattered across multiple government portals and eligibility requirements vary from one scheme to another. This paper proposes Government Scheme Finder AI, an intelligent platform designed to simplify the process of discovering government welfare schemes and assessing citizen eligibility. The system considers user details such as age, income, occupation, gender, location, caste category, and disability status to identify potentially applicable schemes. It provides personalized scheme recommendations and helps users understand the eligibility conditions of different welfare programs. The proposed system aims to reduce the time and effort required to search for relevant schemes while improving access to government welfare information. It also provides a centralized approach to scheme discovery, making information more accessible and easier to understand. The platform can be further enhanced through artificial intelligence, multilingual support, and integration with verified government data sources.",
+  "doi": "10.56975/ijcrt.v14i12.403076",
+  "url": "https://doi.org/10.56975/ijcrt.v14i12.403076",
+  "venue": "International Journal of Creative Research Thoughts",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6dd4a4e2bb65",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes Government Scheme Finder AI, an intelligent platform designed to simplify the process of discovering government welfare schemes and assessing citizen eligibility.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:41Z"
+  }
+ },
+ {
+  "title": "An Intelligent Online Payment Fraud Detection System Using Machine Learning and Explainable AI",
+  "authors": [
+   "B. Suryanarayana Murthy ADABALA RAJU"
+  ],
+  "publication_date": "2026-04-04",
+  "abstract": "With the rapid growth of digital transactions and online payment systems, financial fraud hasbecome a major concern for individuals, businesses, and financial institutions. Fraudulentactivities such as unauthorized transactions, identity theft, and payment manipulation result insignificant financial losses and undermine trust in digital platforms. Traditional fraud detectionmethods, which rely on rule-based systems, are often inefficient in identifying complex andevolving fraud patterns. This project presents an intelligent Online Payment Fraud DetectionSystem that leverages machine learning algorithms combined with explainable artificialintelligence (XAI) to improve detection accuracy and transparency. The proposed system utilizes three widely used classification algorithms: Logistic Regression,Random Forest, and Support Vector Machine (SVM). These models are trained on transactionaldatasets to identify patterns indicative of fraudulent activities. The system incorporates apreprocessing pipeline that converts categorical variables into numerical form using one-hotencoding and handles missing values using imputation techniques. The dataset is then split intotraining and testing sets to ensure reliable performance evaluation.A key feature of the system is the use of a pipeline-based architecture, which integratespreprocessing and model training into a single workflow. This ensures consistency and reducesthe risk of data leakage. Model performance is evaluated using accuracy metrics, and acomparison module allows users to analyze the effectiveness of different algorithms. Additionally, the system includes ROC curve visualization to assess classification performance interms of true positive and false positive rates",
+  "doi": "",
+  "url": "https://ijerst.org/index.php/ijerst/article/view/2367",
+  "venue": "International Journal of Engineering Research and Science & Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1ea651ca5773",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest",
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-15T03:59:21Z"
+  }
+ },
+ {
+  "title": "Progressive Web Application for Forest Inventory Management and Tree Volume Assessment",
+  "authors": [
+   "Kato Namuene",
+   "Emmanuel Njuma",
+   "Arrey-Tabot Nena"
+  ],
+  "publication_date": "2026-02-25",
+  "abstract": "Forest inventory data collection is fundamental to sustainable forest management, timber traceability, and regulatory compliance. Traditional inventory methods often involve manual data recording followed by post-fieldwork computational analysis and transcription into digital systems, creating temporal delays, transcription errors, and potential data integrity issues. This paper presents a novel Progressive Web Application (PWA) designed to streamline forest inventory data collection, tree volume calculation, and data management in real-time field conditions. The application implements two complementary volume calculation methodologies: the form factor method and the conic formula method, alongside automated quality classification and minimum diameter validation systems. Developed using modern web technologies, the PWA features robust offline functionality, low resource demands (e.g., 1.2s initial load time, 2.4MB offline cache, minimal battery impact), and standardized CSV export. Field validation with data in tropical forest (n=310 trees) confirmed high agreement between methods (Pearson r=0.995, explaining 99% of variance; mean bias -0.08 m 3 , 95% limits of agreement -0.15 to -0.01 m 3 ), with the conic method showing a 3.2% systematic underestimation suitable for calibration or complementary use. Compared to paper-based approaches, the digital app achieved a 52% reduction in time per tree (from 6.8 to 3.3 minutes), complete elimination of transcription errors, data loss, and calculation errors, and immediate data availability with direct export compatibility. User acceptance was very high (mean ratings 4.7-5.0/5), with qualitative feedback emphasizing efficiency, reliability, and data quality. The open-architecture design facilitates adaptation to diverse forest types and management systems, while the PWA framework ensures accessibility without installation barriers. This tool represents a significant advancement in digital forestry, enhancing efficiency, accuracy, and reliability in tropical forest inventory and management.",
+  "doi": "10.11648/j.scidev.20260701.14",
+  "url": "https://doi.org/10.11648/j.scidev.20260701.14",
+  "venue": "Science Development",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-01aad99384c2",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a novel Progressive Web Application (PWA) designed to streamline forest inventory data collection, tree volume calculation, and data management in real-time field conditions.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:57Z"
+  }
+ },
+ {
+  "title": "Explainable Artificial Intelligence in Banking Fraud Detection and Prevention",
+  "authors": [
+   "State University of Moldova",
+   "Iurie Caprian"
+  ],
+  "publication_date": "2026-02-01",
+  "abstract": "This study examines the integration of Explainable Artificial Intelligence (XAI) techniques in banking fraud detection, focusing on transaction-based and behavioral fraud patterns. As financial institutions increasingly adopt complex machine learning models, ensuring transparency and interpretability has become essential, particularly in regulated environments. The paper analyzes several XAI methods, including Local Interpretable Model-agnostic Explanations (LIME), SHapley Additive exPlanations (SHAP), attention mechanisms, counterfactual explanations, and prototype-based approaches. The empirical analysis is based on a combination of anonymized banking transaction datasets and simulated data designed to reflect diverse fraud scenarios. The results indicate that XAI techniques can generate interpretable and auditable explanations of model decisions while maintaining a high level of predictive accuracy. These explanations improve the understanding of fraud-related patterns, support more informed decision-making, and facilitate communication between technical and non-technical stakeholders. Moreover, the adoption of XAI enhances stakeholder trust, supports regulatory compliance, and improves operational efficiency in fraud detection processes. Nevertheless, challenges remain, including increased computational costs, model complexity, scalability, and the difficulty of ensuring that explanations are easily understood by end users. The study proposes a practical framework for implementing XAI in banking fraud detection systems and highlights future research directions, such as real-time applications and the integration of XAI with adaptive and learning-based approaches.",
+  "doi": "10.32983/2222-0712-2025-4-352-361",
+  "url": "https://doi.org/10.32983/2222-0712-2025-4-352-361",
+  "venue": "The Problems of Economy",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-05c2c0572a8a",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines the integration of Explainable Artificial Intelligence (XAI) techniques in banking fraud detection, focusing on transaction-based and behavioral fraud patterns.",
+  "methodology": [],
+  "limitations": [
+   "The study proposes a practical framework for implementing XAI in banking fraud detection systems and highlights future research directions, such as real-time applications and the integration of XAI with adaptive and learning-based approaches."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:27Z"
+  }
+ },
+ {
+  "title": "Architectural Consideration for Gamified Learning Systems: An Exploration of Offline-First Progressive Web Application",
+  "authors": [
+   "Ivan Dwi Fibrian",
+   "Teguh Priyo Utomo",
+   "Indra Lukmana",
+   "Zainal Muttaqin"
+  ],
+  "publication_date": "2026-01-29",
+  "abstract": "This paper presents a detailed exploration of the architectural development of an offline-first Progressive Web Application (PWA) prototype, specifically designed for gamified learning systems. The core research involves the technical examination of the PWA prototype, emphasizing its architectural design and crucial offline capabilities in the context of gamification elements. The study highlights the critical architectural components necessary for offline-first PWAs in educational settings, including the usage of PWA service workers and caching mechanisms. Key gamification features were identified and integrated, differentiating between those suitable for offline settings (like Points Systems, Badges/Achievements, Progress Tracking) and those requiring online connectivity (like Global Leaderboards and Social Interactions). The prototype, built using the React frontend framework and Supabase BAAS for the backend, demonstrates the potential of offline-first strategies in educational technology. It provides practical insights into the challenges and opportunities of maintaining engaging, uninterrupted learning experiences, particularly in low-connectivity environments. In conclusion, while offline-first PWAs effectively support learning activities with intermittent internet access, the research suggests that a careful balance must be managed between robust offline functionality and the richness of dynamic online interactivity to fully maximize the benefits of gamification.",
+  "doi": "10.26594/register.v11i2.5087",
+  "url": "https://doi.org/10.26594/register.v11i2.5087",
+  "venue": "Register: Jurnal Ilmiah Teknologi Sistem Informasi",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3775c6bc8dc4",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a detailed exploration of the architectural development of an offline-first Progressive Web Application (PWA) prototype, specifically designed for gamified learning systems.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:54Z"
+  }
+ },
+ {
+  "title": "Payment Fraud Detection with Data and AI",
+  "authors": [
+   "Martin Cooper"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Abstract Robin Reichwald, Head of Ecosystem Risk at Visa Europe, tells Martin Cooper MBCS about how rich data sets, established AI systems and round skillsets combine to keep us safe while we shop online.",
+  "doi": "10.1093/itnow/bwag039",
+  "url": "https://doi.org/10.1093/itnow/bwag039",
+  "venue": "ITNOW",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9482670ffdcb",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:29Z"
+  }
+ },
+ {
+  "title": "Summary of the 2nd International Flaky Test Workshop (FTW 2025)",
+  "authors": [
+   "Martin Gruber",
+   "Wing Lam",
+   "Owain Parry",
+   "August Shi"
+  ],
+  "publication_date": "2025-10-27",
+  "abstract": "Test flakiness refers to the unpredictable behavior of software tests, where a test may pass or fail even when neither the test code nor the system under test has changed. This results in reduced developer productivity, costly and repeated test reruns, hidden or overlooked defects, and diminished confidence in test suites. While the problem has received increasing attention from both practitioners and researchers in recent years, opportunities for focused discussion remain limited. The 2nd International Flaky TestWorkshop (FTW 2025) was held on April 27th, 2025, in conjunction with the 47th International Conference on Software Engineering (ICSE 2025). The program emphasized two main themes, flakiness in specific and previously neglected domains and improving flakiness mitigation techniques, and also included demonstrations of new datasets and tools to support research and practice.",
+  "doi": "10.1145/3772008.3772016",
+  "url": "https://doi.org/10.1145/3772008.3772016",
+  "venue": "ACM SIGSOFT Software Engineering Notes",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c0a5340fffb2",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:34Z"
+  }
+ },
+ {
+  "title": "Understanding and Improving Flaky Test Classification",
+  "authors": [
+   "Shanto Rahman",
+   "Saikat Dutta",
+   "August Shi"
+  ],
+  "publication_date": "2025-10-09",
+  "abstract": "Regression testing is an essential part of software development, but it suffers from the presence of flaky tests - tests that pass and fail non-deterministically when run on the same code. These unpredictable failures waste developers’ time and often hide real bugs. Prior work showed that fine-tuned large language models (LLMs) can classify flaky tests into different categories with very high accuracy. However, we find that prior approaches over-estimated the accuracy of the models due to incorrect experimental design and unrealistic datasets - making the flaky test classification problem seem simpler than it is. In this paper, we first show how prior flaky test classifiers over-estimate the prediction accuracy due to 1) flawed experiment design and 2) mis-representation of the real distribution of flaky (and non-flaky) tests in their datasets. After we fix the experimental design and construct a more realistic dataset (which we name FlakeBench), the prior state-of-the-art model shows a steep drop in F1-score, from 81.82% down to 56.62%. Motivated by these observations, we develop a new training strategy to fine-tune a flaky test classifier, FlakyLens, that improves the classification F1-score to 65.79% (9.17pp higher than the state-of-the-art). We also compare FlakyLens against recent pre-trained LLMs, such as CodeLlama and DeepSeekCoder, on the same classification task. Our results show that FlakyLens consistently outperforms these models, highlighting that general-purpose LLMs still fall short on this specialized task. Using our improved flaky test classifier, we identify the important tokens in the test code that influence the models in making correct or incorrect predictions. By leveraging attribution scores computed per code token in each test, we investigate the tokens that have higher impact on the flaky test classifier’s decision-making per flaky test category. To assess the influence of these important tokens, we introduce adversarial perturbation using these important tokens into the tests and observe whether the model’s predictions change. Our findings show that, when introducing perturbations using the most important tokens, the classification accuracy can change by as much as -18.37pp. These results highlight that these models still struggle to generalize beyond their training data and rely on identifying category-specific tokens (instead of understanding their semantic context), calling for further research into more robust training methodologies.",
+  "doi": "10.1145/3763098",
+  "url": "https://doi.org/10.1145/3763098",
+  "venue": "Proceedings of the ACM on Programming Languages",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ef108aac0844",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we first show how prior flaky test classifiers over-estimate the prediction accuracy due to 1) flawed experiment design and 2) mis-representation of the real distribution of flaky (and non-flaky) tests in their datasets.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:40Z"
+  }
+ },
+ {
+  "title": "Explainable Machine Learning for Real-Time Financial Fraud Detection and Risk-Based Transaction Monitoring in U.S. Banking and Digital Payment Systems",
+  "authors": [
+   "Masrul Hasan"
+  ],
+  "publication_date": "2025-10-01",
+  "abstract": "This study addresses real-time fraud detection in U.S. banking and digital payment systems, where transaction velocity, extreme class imbalance, adaptive adversaries, and supervisory expectations for transparent, risk-based decisions limit opaque or rule-only monitoring. It develops and evaluates an explainable ensemble machine-learning framework for real-time fraud scoring and risk-based transaction monitoring that integrates transaction and behavioral features, real-time processing, model explainability, and governance. A quantitative, cross-sectional, explanatory-predictive design was adopted. A structured questionnaire was administered to purposively sampled fraud-risk, compliance, model-development, and payment-operations professionals at U.S. banks, credit unions, payment processors, and fintech firms (n = 300 valid responses), and Random Forest, XGBoost, LightGBM, and a stacked ensemble were evaluated out of time on labeled transaction data (N = 2,400,000 illustrative transactions; fraud prevalence 0.62%). Analysis combined reliability and validity testing, Pearson correlation, multiple regression, cost-sensitive and ranking-based evaluation, probability calibration, latency testing, and SHAP-based explanation. Reliability was strong (Cronbach's α = .89–.93); the four constructs explained 68.1% of the variance in perceived monitoring effectiveness (TBFQ β = .36, RTPI β = .27, MEI β = .23, RGCM β = .19, all p ≤ .001); and the calibrated ensemble reached PR-AUC = 0.901 and ROC-AUC = 0.972 out of time, versus 0.887 and 0.968 for LightGBM, with recall of 0.76 at a 1% false-positive rate, a 99th-percentile latency of 118 ms, and tier fraud rates rising from 0.08% to 31.60%. Interpretable, calibrated ensemble scoring tied to explicit risk tiers can therefore strengthen alert prioritization, reduce customer friction, and support model-risk and compliance obligations as payment rails accelerate.",
+  "doi": "10.63125/4h9v1876",
+  "url": "https://doi.org/10.63125/4h9v1876",
+  "venue": "American Journal of Data Science and Analytics",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-bb8b0eba0c2d",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This study addresses real-time fraud detection in U.S. banking and digital payment systems, where transaction velocity, extreme class imbalance, adaptive adversaries, and supervisory expectations for transparent, risk-based decisions limit opaque or rule-only monitoring.",
+  "methodology": [
+   "random forest",
+   "XGBoost",
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:26Z"
+  }
+ },
+ {
+  "title": "Flaky Test Automation and Mitigating Test Crashes in Agile Releases",
+  "authors": [
+   "Savi Grover",
+   "Sanjay Kumar Das"
+  ],
+  "publication_date": "2025-08-08",
+  "abstract": "Flaky tests—tests that fail non-deterministically without any changes in code—pose a serious threat to the reliability and efficiency of automated testing pipelines. They lead to wasted engineering hours, reduced confidence in CI/CD systems, and increased costs. This paper provides an in-depth analysis of the causes of flaky test automation and presents actionable strategies to detect, diagnose, and mitigate test flakiness and crashes. We also explore emerging tools, AI-assisted techniques, and empirical studies that highlight industry practices for maintaining robust and deterministic test suites.In risk management and software testing industry, prevention aims to stop an event from happening in the first place, while mitigation focuses on reducing the severity or impact of an event that has already occurred or is unavoidable. Prevention is proactive, trying to stop a problem before it starts, while mitigation is reactive, managing the consequences of a problem. In this research, we are broadly describing techniques of mitigation of occurred and detected flaky test failures and automation crashes.",
+  "doi": "10.22399/ijcesen.3644",
+  "url": "https://doi.org/10.22399/ijcesen.3644",
+  "venue": "International Journal of Computational and Experimental Science and Engineering",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-84be9ced6496",
+  "first_seen": "2026-12-15",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper provides an in-depth analysis of the causes of flaky test automation and presents actionable strategies to detect, diagnose, and mitigate test flakiness and crashes.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T03:59:39Z"
+  }
+ },
+ {
   "title": "Multi-Sensor Fusion and Machine Learning for Hidden Leak Detection and Localization in Urban Water Distribution Networks: A Systematic Review and Meta-Analysis",
   "authors": [
    "Shreya Dhara",
@@ -677,7 +1795,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:19:33Z"
+   "checked_at": "2026-12-15T04:00:10Z"
   }
  },
  {
@@ -1490,7 +2608,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:19:26Z"
+   "checked_at": "2026-12-15T04:00:09Z"
   }
  },
  {
@@ -2589,7 +3707,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:46:09Z"
+   "checked_at": "2026-12-15T04:00:08Z"
   }
  },
  {
@@ -2794,7 +3912,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-12T23:20:59Z"
+   "checked_at": "2026-12-15T04:00:13Z"
   }
  },
  {
@@ -2833,7 +3951,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:20:58Z"
+   "checked_at": "2026-12-15T04:00:11Z"
   }
  },
  {
@@ -2960,7 +4078,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:02Z"
+   "checked_at": "2026-12-15T04:00:15Z"
   }
  },
  {
@@ -3046,7 +4164,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:03Z"
+   "checked_at": "2026-12-15T04:00:16Z"
   }
  },
  {
@@ -3093,7 +4211,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:04Z"
+   "checked_at": "2026-12-15T04:00:17Z"
   }
  },
  {
@@ -3519,7 +4637,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-12T00:46:05Z"
+   "checked_at": "2026-12-15T04:00:05Z"
   }
  },
  {
@@ -3561,7 +4679,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:46:07Z"
+   "checked_at": "2026-12-15T04:00:06Z"
   }
  },
  {
@@ -3603,7 +4721,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:20:58Z"
+   "checked_at": "2026-12-15T04:00:11Z"
   }
  },
  {
@@ -3642,7 +4760,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:03Z"
+   "checked_at": "2026-12-15T04:00:16Z"
   }
  },
  {
@@ -3807,7 +4925,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:01Z"
+   "checked_at": "2026-12-15T04:00:14Z"
   }
  },
  {
@@ -9242,7 +10360,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:55Z"
+   "checked_at": "2026-12-15T03:59:58Z"
   }
  },
  {
@@ -10412,7 +11530,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:59Z"
+   "checked_at": "2026-12-15T04:00:01Z"
   }
  },
  {
@@ -11166,7 +12284,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:45:57Z"
+   "checked_at": "2026-12-15T03:59:59Z"
   }
  },
  {
@@ -12486,7 +13604,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:06Z"
+   "checked_at": "2026-12-15T04:00:18Z"
   }
  },
  {
@@ -14800,7 +15918,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-12T23:21:06Z"
+   "checked_at": "2026-12-15T04:00:19Z"
   }
  },
  {
@@ -15868,7 +16986,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:46:02Z"
+   "checked_at": "2026-12-15T04:00:04Z"
   }
  },
  {
@@ -16491,7 +17609,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T00:46:01Z"
+   "checked_at": "2026-12-15T04:00:02Z"
   }
  },
  {
