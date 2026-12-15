@@ -56,8 +56,8 @@
   "problem": "Small teams notice slow pages only after users complain.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-10",
-  "last_searched": "2026-12-10",
-  "paper_count": 10
+  "last_searched": "2026-12-16",
+  "paper_count": 16
  },
  {
   "id": "code-review-aid",
@@ -66,8 +66,8 @@
   "problem": "Beginner programmers wait long for feedback on their code.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-10",
-  "last_searched": "2026-12-10",
-  "paper_count": 10
+  "last_searched": "2026-12-16",
+  "paper_count": 13
  },
  {
   "id": "api-security",
@@ -76,8 +76,8 @@
   "problem": "Web APIs often let one user read another user's data.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-10",
-  "last_searched": "2026-12-10",
-  "paper_count": 10
+  "last_searched": "2026-12-16",
+  "paper_count": 11
  },
  {
   "id": "password-habits",
@@ -86,8 +86,8 @@
   "problem": "People reuse passwords and ignore safer sign-in options.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-10",
-  "last_searched": "2026-12-10",
-  "paper_count": 10
+  "last_searched": "2026-12-16",
+  "paper_count": 14
  },
  {
   "id": "energy-monitor",
@@ -96,8 +96,8 @@
   "problem": "Residents see a monthly bill but not what caused it.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-10",
-  "last_searched": "2026-12-10",
-  "paper_count": 10
+  "last_searched": "2026-12-16",
+  "paper_count": 20
  },
  {
   "id": "txn-anomaly",

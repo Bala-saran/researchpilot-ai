@@ -5830,5 +5830,303 @@
   "input_tokens": 595,
   "output_tokens": 2569,
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "ANA-e675b0e94078",
+  "paper_id": "PAP-e8d27bd340a1",
+  "relevance": "medium",
+  "content_hash": "6070ea909316",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to evaluate whether mnemonic passwords based on culture-specific literature provide a better balance between security and memorability.",
+    "quote": "This study investigates whether mnemonic passwords derived from culture-specific literature offer an improved balance between security and memorability."
+   },
+   "problem": {
+    "text": "Fully random passwords are secure but hard for users to remember, requiring a balance between memorability and security.",
+    "quote": "While fully random passwords provide high security, they are often difficult for users to remember."
+   },
+   "methodology": [
+    {
+     "text": "Experiment 1 assessed password security by computing Shannon entropy for mnemonic passwords created from Chinese and English phrases and comparing them with fully random passwords.",
+     "quote": "Experiment 1 evaluated password security by calculating Shannon entropy for mnemonic passwords generated from different phrases in Chinese and English, and compared the security of these mnemonic passwords to the entropy of fully random passwords."
+    },
+    {
+     "text": "Experiment 2 tested participants' ability to recall passwords of varying types and lengths to evaluate memorability.",
+     "quote": "Experiment 2 examined the memorability of mnemonic passwords, experimenting with people’s ability to remember passwords of different types and lengths."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Mnemonic passwords, especially culture-specific ones, offer similar entropy to random passwords while significantly enhancing memorability.",
+     "quote": "The results show that mnemonic passwords, particularly those based culture specific mnemonics, have comparable entropy to random passwords while significantly improving memorability."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Shannon entropy calculation",
+     "quote": "calculating Shannon entropy"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T20:34:26Z",
+  "input_tokens": 308,
+  "output_tokens": 1883,
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "ANA-652f11eade72",
+  "paper_id": "PAP-ea4ae674e647",
+  "relevance": "low",
+  "content_hash": "869ad60bd9eb",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "This study aims to design and develop a web-based intelligent feedback system that provides conceptual and diagnostic feedback without displaying solution code.",
+    "quote": "Penelitian ini bertujuan merancang dan mengembangkan sistem intelligent feedback berbasis web yang memberikan umpan balik konseptual dan diagnostik tanpa menampilkan kode solusi."
+   },
+   "problem": {
+    "text": "The widespread use of generative AI in programming education tends to make students reliant on instant code solutions, skipping the trial-and-error process that develops debugging skills and algorithmic thinking.",
+    "quote": "Pemanfaatan kecerdasan buatan (Artificial Intelligence/AI) generatif yang semakin luas dalam pembelajaran pemrograman cenderung membuat mahasiswa bergantung pada solusi kode instan sehingga melewatkan proses trial and error yang melatih kemampuan debugging dan berpikir algoritmik."
+   },
+   "methodology": [
+    {
+     "text": "The study used a research and development approach and developed the system using the Extreme Programming (XP) methodology through planning, design, coding, testing, and release stages across three iterations.",
+     "quote": "Penelitian menggunakan pendekatan research and development, dan sistem dikembangkan dengan metode Extreme Programming (XP) melalui tahap planning, design, coding, testing, dan release dalam tiga iterasi."
+    },
+    {
+     "text": "The system was built using Next.js, PostgreSQL with Row-Level Security, and an LLM constrained by a locked system prompt, two-layer output guardrails, and a three-level progressive hint mechanism, logging submissions and hint requests to track AI dependency.",
+     "quote": "menggunakan large language model (LLM) yang dibatasi oleh system prompt terkunci, guardrail keluaran dua lapis, dan mekanisme hint bertahap tiga level, sementara setiap submission dan permintaan hint dicatat untuk memetakan pola ketergantungan AI."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Unit testing covered six service modules and all 12 acceptance testing scenarios passed (100%), confirming that all main features function according to specification.",
+     "quote": "Unit testing mencakup enam modul layanan, dan seluruh 12 skenario acceptance testing lolos (12/12; 100%) sehingga seluruh fungsi utama berjalan sesuai spesifikasi"
+    },
+    {
+     "text": "The system was released for a small-scale trial involving 15 students.",
+     "quote": "sistem kemudian dirilis untuk uji coba skala kecil pada 15 mahasiswa."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The impact of the system on programming skills and AI dependency has not yet been evaluated.",
+     "quote": "dampaknya terhadap kemampuan pemrograman dan ketergantungan AI masih perlu dievaluasi."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Evaluating the system's impact on student programming capability and AI reliance.",
+     "quote": "dampaknya terhadap kemampuan pemrograman dan ketergantungan AI masih perlu dievaluasi."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Next.js",
+     "quote": "Next.js"
+    },
+    {
+     "text": "PostgreSQL with Row-Level Security",
+     "quote": "PostgreSQL ber-Row-Level Security"
+    },
+    {
+     "text": "Large Language Model (LLM)",
+     "quote": "large language model (LLM)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T20:35:16Z",
+  "input_tokens": 424,
+  "output_tokens": 2505,
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "ANA-e6d42fc834c3",
+  "paper_id": "PAP-492a3cb62224",
+  "relevance": "low",
+  "content_hash": "2256934f3007",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Investigate and propose the Adaptive Multi-Layer Web Optimization (AMWO) framework to organize optimization techniques into a single adaptive pipeline.",
+    "quote": "This paper investigates how caching, compression, content-delivery-network (CDN) routing, code minification, and lazy loading can be organized into a single adaptive pipeline rather than applied as isolated, one-off fixes."
+   },
+   "problem": {
+    "text": "A large share of production websites take longer than four seconds to become interactive on average mobile connections.",
+    "quote": "a large share of production websites still take more than four seconds to become interactive on an average mobile connection."
+   },
+   "methodology": [
+    {
+     "text": "Proposed the AMWO framework to select and sequence optimization modules based on site type and asset composition.",
+     "quote": "We propose the Adaptive Multi-Layer Web Optimization (AMWO) framework, which selects and sequences optimization modules according to the type of website and the composition of its assets"
+    },
+    {
+     "text": "Benchmarked baseline and optimized versions using testing tools under matched, throttled network conditions.",
+     "quote": "Baseline and optimized versions were benchmarked with Google Lighthouse and WebPageTest under matched, throttled network conditions."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Forty publicly accessible websites across five categories: news, e-commerce, blogging, portfolio, and SaaS dashboards.",
+     "quote": "forty publicly accessible websites spanning five categories: news, e-commerce, blogging, portfolio, and SaaS dashboards."
+    }
+   ],
+   "results": [
+    {
+     "text": "The proposed framework lowered average page load time by approximately 46% and raised the mean Lighthouse score from 54 to 86, while reducing Cumulative Layout Shift and Total Blocking Time.",
+     "quote": "The proposed framework lowered average page load time by roughly 46 percent and raised the mean Lighthouse performance score from 54 to 86, while Cumulative Layout Shift and Total Blocking Time both fell substantially across every category tested."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Google Lighthouse",
+     "quote": "Google Lighthouse"
+    },
+    {
+     "text": "WebPageTest",
+     "quote": "WebPageTest"
+    },
+    {
+     "text": "Adaptive Multi-Layer Web Optimization (AMWO) framework",
+     "quote": "Adaptive Multi-Layer Web Optimization (AMWO) framework"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T20:36:27Z",
+  "input_tokens": 383,
+  "output_tokens": 1814,
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "ANA-e763cb61395a",
+  "paper_id": "PAP-c27360cc9da2",
+  "relevance": "low",
+  "content_hash": "789d5013093c",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to introduce a lightweight correction method for weak-password alert deviations to aid security operations in enterprise environments.",
+    "quote": "To address this problem, this paper proposes a lightweight correction method for weak‐password alert deviations in security operations."
+   },
+   "problem": {
+    "text": "Reported password strings in weak-password alerts often fail to match the actual weak passwords, preventing security operators from directly verifying alerts.",
+    "quote": "In practice, however, the password string reported in some weak‐password alerts does not exactly match the actual weak password, preventing security operators from directly verifying the alert by logging in with the account name and password string provided in the alert."
+   },
+   "methodology": [
+    {
+     "text": "A two-stage candidate-generation and verification process utilizing structural similarity with user registration info, recursive combination, Markov-based character transformation prediction, and weak-password dictionary filtering and ranking.",
+     "quote": "Specifically, the first stage generates candidate passwords based on the structural similarity between user registration information and chunks of the alert password string, and then applies recursive combination and Markov‐based character transformation prediction to complete the correction. Samples not corrected in the first stage are processed in a second stage, where similar passwords are filtered, ranked, and verified using the weak‐password dictionary."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset of 1,892 weak-password alerts collected from a retail enterprise's production environment and a public weak-password dictionary.",
+     "quote": "We examined 1892 weak‐password alerts collected from a retail enterprise's production environment"
+    }
+   ],
+   "results": [
+    {
+     "text": "The study identified that 18.82% of collected alerts could not be directly verified due to slight character deviations, and the proposed method achieved strong overall performance compared to existing baseline models.",
+     "quote": "The results show that the method performs well overall in terms of correction success rate, candidate‐set size, number of verification attempts, and verification time."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Markov-based character transformation prediction and baseline models including Rainbow Table Lookup, Dictionary Traversal, Personal-PCFG Validation, and PassGPT Validation.",
+     "quote": "compared it with Rainbow Table Lookup, Dictionary Traversal, Personal‐PCFG Validation, and PassGPT Validation."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T20:36:59Z",
+  "input_tokens": 613,
+  "output_tokens": 1810,
+  "first_seen": "2026-12-16"
+ },
+ {
+  "id": "ANA-b6a51ef27946",
+  "paper_id": "PAP-c33552826fb2",
+  "relevance": "low",
+  "content_hash": "c482c5260fc3",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective of this research was to evaluate and optimize the performance of the Structura e-commerce website using Core Web Vitals and load testing to enhance user experience and service resilience.",
+    "quote": "the evaluation used Core Web Vitals and load testing to assess user experience and service resilience comprehensively."
+   },
+   "problem": {
+    "text": "The website suffered from non-optimal performance on priority mobile pages, showing long loading times for main content, heavy JavaScript load, and visual instability.",
+    "quote": "initial measurements showed that its performance was not yet optimal, especially on priority pages in mobile mode."
+   },
+   "methodology": [
+    {
+     "text": "A quantitative experimental method with a before-after design was applied across the Home, Product Catalog, and Product Detail pages on mobile and desktop modes using Lighthouse, PageSpeed Insights, and Grafana k6.",
+     "quote": "This study applied a quantitative experimental method with a before-after approach. Testing was conducted on the Home, Product Catalog, and Product Detail pages in mobile and desktop modes."
+    },
+    {
+     "text": "Optimization techniques were implemented, including image compression, lazy loading, cache-control, CSS/JavaScript minification, defer/async scripts, render-blocking resource reduction, layout stabilization, and removing unnecessary external resources.",
+     "quote": "The optimizations included image compression, lazy loading, cache-control, CSS/JavaScript minification, defer/async scripts, render-blocking resource reduction, layout stabilization, and removal of unnecessary external resources."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Post-optimization metrics improved significantly, raising the overall score from 56.0 to 90.0, reducing LCP to 1.26 seconds, TBT to 120 ms, CLS to 0.001, and FCP to 0.82 seconds.",
+     "quote": "After optimization during 16-20 April 2026, the score increased from 56.0 to 90.0; LCP decreased to 1.26 seconds, TBT decreased to 120 ms, CLS decreased to 0.001, and FCP decreased to 0.82 seconds."
+    },
+    {
+     "text": "Load testing confirmed stability at 25 VU and 50 VU with a 0% error rate.",
+     "quote": "Load testing showed that the website was stable at 25 VU and 50 VU with a 0% error rate, while 100 VU indicated the hosting capacity limit."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The system hit its hosting capacity ceiling under a load of 100 virtual users, indicating a requirement for infrastructure upgrades.",
+     "quote": "100 VU indicated the hosting capacity limit. Therefore, Web Performance Optimization improved user experience and service response under operational loads, although infrastructure improvement is still required."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Lighthouse",
+     "quote": "Lighthouse"
+    },
+    {
+     "text": "PageSpeed Insights",
+     "quote": "PageSpeed Insights"
+    },
+    {
+     "text": "Grafana k6",
+     "quote": "Grafana k6"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-15T20:37:44Z",
+  "input_tokens": 615,
+  "output_tokens": 2676,
+  "first_seen": "2026-12-16"
  }
 ]

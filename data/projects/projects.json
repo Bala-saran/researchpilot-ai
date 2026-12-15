@@ -1,5 +1,152 @@
 [
  {
+  "id": "PRJ-6ce0589d5d01",
+  "topic_id": "web-vitals",
+  "aspect_id": "indic",
+  "gap_id": "GAP-6ce0589d5d01",
+  "first_seen": "2026-12-16",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Performance budget checker for pull requests (focus: Indian languages and Indian context)",
+  "objectives": [
+   "Reproduce a baseline for front-end performance regressions",
+   "Address Indian languages and Indian context",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Interdisciplinary",
+  "priority_area": "Personal productivity",
+  "problem": "Small teams notice slow pages only after users complain.",
+  "target_users": [
+   "Student developers",
+   "Small web teams"
+  ],
+  "existing_approaches": [
+   "Browser developer tools",
+   "One-off audits"
+  ],
+  "research_gap": "Hypothesis. 0 of 16 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A tool that measures pages before and after a change and explains which asset caused a regression.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Page runner",
+   "Metric collector",
+   "Baseline store",
+   "Diff explainer",
+   "Report"
+  ],
+  "technology_stack": [
+   "TypeScript",
+   "Playwright",
+   "Node.js"
+  ],
+  "dataset_requirements": [
+   "Measurements from the team's test sites"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "AI-DRIVEN APPROACHES TO REDUCING WEB PAGE LOAD TIME",
+    "url": "https://zenodo.org/records/24142715"
+   },
+   {
+    "name": "Museum Webpages Performance Dataset | Ver 1",
+    "url": "https://zenodo.org/records/14230390"
+   },
+   {
+    "name": "MO-EWC-LWRSP: Computational Models, Benchmark Data and Supporting Materials for Collective Optimization of Sustainable AI Data Centres",
+    "url": "https://zenodo.org/records/24960275"
+   },
+   {
+    "name": "Digital Maturity in Archival Institutions: A Web Performance and Traffic Analytics Dataset (2025)",
+    "url": "https://zenodo.org/records/18595323"
+   },
+   {
+    "name": "PARAMETRIC DESIGN AND THERMAL-ENERGY OPTIMIZATION OF PREFABRICATED WALL PANELS FROM LOCAL RAW MATERIALS FOR THE HOT-DRY CLIMATE OF UZBEKISTAN",
+    "url": "https://zenodo.org/records/23199006"
+   }
+  ],
+  "data_collection": "Run repeated measurements on fixed network settings.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Measurement harness"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Statistics"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Report interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Validation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Detection rate of injected regressions",
+   "False alarm rate",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for front-end performance regressions with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Noisy measurements",
+   "Limited browser coverage",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-fd9fb551a769",
+   "PAP-492a3cb62224",
+   "PAP-3de3781a3dae",
+   "PAP-de2983a66057",
+   "PAP-c33552826fb2",
+   "PAP-b87bf3de7f9c"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-cd3f46b42c1f",
   "topic_id": "scholarship-finder",
   "aspect_id": "field",

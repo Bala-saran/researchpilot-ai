@@ -1718,5 +1718,145 @@
   "date": "2026-12-15",
   "run_id": "DISC-2026-12-15-5d0caf",
   "status": "published"
+ },
+ {
+  "id": "UPD-505eb7fcaa67",
+  "idea_id": "IDEA-web-vitals",
+  "kind": "reference",
+  "text": "New related paper: Web Optimization techniques: Enhancing Website Load Performance through Combined Caching, Compression, CDN Routing, and Lazy-Loading Strategies",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-vitals).",
+  "quote": "",
+  "source": {
+   "id": "PAP-492a3cb62224",
+   "title": "Web Optimization techniques: Enhancing Website Load Performance through Combined Caching, Compression, CDN Routing, and Lazy-Loading Strategies",
+   "url": "https://doi.org/10.22214/ijraset.2026.85464",
+   "kind": "paper",
+   "origin": "Crossref, OpenAlex"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
+ },
+ {
+  "id": "UPD-30344fdb11ba",
+  "idea_id": "IDEA-web-vitals",
+  "kind": "reference",
+  "text": "New related paper: Evaluasi Dan Optimasi Kinerja Website E-Commerce Structura Menggunakan Core Web Vitals dan Load Testing",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-vitals).",
+  "quote": "",
+  "source": {
+   "id": "PAP-c33552826fb2",
+   "title": "Evaluasi Dan Optimasi Kinerja Website E-Commerce Structura Menggunakan Core Web Vitals dan Load Testing",
+   "url": "https://eprints.umm.ac.id/id/eprint/34102/49/PENDAHULUAN.pdf",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
+ },
+ {
+  "id": "UPD-dd096b471864",
+  "idea_id": "IDEA-web-vitals",
+  "kind": "reference",
+  "text": "New related paper: A Novel Approach for Evaluating Web Page Performance Based on Machine Learning Algorithms and Optimization Algorithms",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-vitals).",
+  "quote": "",
+  "source": {
+   "id": "PAP-ab8e358e775e",
+   "title": "A Novel Approach for Evaluating Web Page Performance Based on Machine Learning Algorithms and Optimization Algorithms",
+   "url": "https://doi.org/10.47392/irjaeh.2025.0597",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
+ },
+ {
+  "id": "UPD-3b75db4430a1",
+  "idea_id": "IDEA-code-review-aid",
+  "kind": "reference",
+  "text": "New related paper: Pengembangan Intelligent Feedback Konseptual Tanpa Kode Solusi Berbasis LLM dengan Extreme Programming untuk Pembelajaran Pemrograman",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (code-review-aid).",
+  "quote": "",
+  "source": {
+   "id": "PAP-ea4ae674e647",
+   "title": "Pengembangan Intelligent Feedback Konseptual Tanpa Kode Solusi Berbasis LLM dengan Extreme Programming untuk Pembelajaran Pemrograman",
+   "url": "https://doi.org/10.54914/jit.v12i2.3091",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
+ },
+ {
+  "id": "UPD-8efe265f397c",
+  "idea_id": "IDEA-password-habits",
+  "kind": "reference",
+  "text": "New related paper: A Lightweight Method for Intelligent Correction of Weak‐Password Alert Deviations in Security Operations and Maintenance",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (password-habits).",
+  "quote": "",
+  "source": {
+   "id": "PAP-c27360cc9da2",
+   "title": "A Lightweight Method for Intelligent Correction of Weak‐Password Alert Deviations in Security Operations and Maintenance",
+   "url": "https://doi.org/10.1002/spy2.70258",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
+ },
+ {
+  "id": "UPD-0ae78a63636c",
+  "idea_id": "IDEA-password-habits",
+  "kind": "reference",
+  "text": "New related paper: WiPhi: using location-specific WiFi signals for password hardening and improvement",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (password-habits).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0c52a1d85dbf",
+   "title": "WiPhi: using location-specific WiFi signals for password hardening and improvement",
+   "url": "https://doi.org/10.1186/s13635-025-00209-3",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
+ },
+ {
+  "id": "UPD-bce814a3cd5b",
+  "idea_id": "IDEA-energy-monitor",
+  "kind": "reference",
+  "text": "New related paper: Digital Twin-Enabled Framework for Intelligent Monitoring and Anomaly Detection in Multi-Zone Building Systems",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (energy-monitor).",
+  "quote": "",
+  "source": {
+   "id": "PAP-fe042a1153d2",
+   "title": "Digital Twin-Enabled Framework for Intelligent Monitoring and Anomaly Detection in Multi-Zone Building Systems",
+   "url": "https://doi.org/10.3390/buildings15224030",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-15T20:41:40Z",
+  "date": "2026-12-16",
+  "run_id": "DISC-2026-12-16-16dea1",
+  "status": "published"
  }
 ]

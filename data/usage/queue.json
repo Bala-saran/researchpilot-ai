@@ -1,5 +1,24 @@
 {
  "pending_paper_ids": [
+  "PAP-f3ba9454ebba",
+  "PAP-8332746039d1",
+  "PAP-b4288e36cf1f",
+  "PAP-ff2b0e19fff8",
+  "PAP-c5716a3587e1",
+  "PAP-748db77bed7c",
+  "PAP-f162097edaee",
+  "PAP-b87bf3de7f9c",
+  "PAP-57089e112c7a",
+  "PAP-1d11f2b51c50",
+  "PAP-8c3108767ad4",
+  "PAP-6500218b1f94",
+  "PAP-732e8bff409c",
+  "PAP-d059c0530248",
+  "PAP-ab8e358e775e",
+  "PAP-0c52a1d85dbf",
+  "PAP-fe042a1153d2",
+  "PAP-09b867860096",
+  "PAP-887dba46fb4f",
   "PAP-10e7dbceb1fc",
   "PAP-5bfb6d23d179",
   "PAP-983ff4ebddeb",
@@ -376,5 +395,5 @@
   "PAP-26e007c54a93",
   "PAP-81e79d5ec670"
  ],
- "reason": "Per-run request limit reached"
+ "reason": "Gemini unavailable"
 }

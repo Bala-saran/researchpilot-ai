@@ -1,5 +1,1002 @@
 [
  {
+  "title": "Balancing Password Security and Memorability Through Mnemonics",
+  "authors": [
+   "Yaqi Zhan"
+  ],
+  "publication_date": "2026-12-15",
+  "abstract": "Passwords play a critical role in protecting personal privacy and sensitive information. Effective passwords must balance two essential qualities: security and memorability. While fully random passwords provide high security, they are often difficult for users to remember. This study investigates whether mnemonic passwords derived from culture-specific literature offer an improved balance between security and memorability. Two experiments were conducted. Experiment 1 evaluated password security by calculating Shannon entropy for mnemonic passwords generated from different phrases in Chinese and English, and compared the security of these mnemonic passwords to the entropy of fully random passwords. Experiment 2 examined the memorability of mnemonic passwords, experimenting with people’s ability to remember passwords of different types and lengths. The results show that mnemonic passwords, particularly those based culture specific mnemonics, have comparable entropy to random passwords while significantly improving memorability. This suggests that culturally meaningful mnemonics provide a promising approach to creating passwords that are both secure and memorable, making authentication systems more user-friendly.",
+  "doi": "10.70267/ic-ccet.2026.25.8898",
+  "url": "https://doi.org/10.70267/ic-ccet.2026.25.8898",
+  "venue": "Exploring Science Academic Conference Series",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e8d27bd340a1",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates whether mnemonic passwords derived from culture-specific literature offer an improved balance between security and memorability.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:08Z"
+  }
+ },
+ {
+  "title": "Pengembangan Intelligent Feedback Konseptual Tanpa Kode Solusi Berbasis LLM dengan Extreme Programming untuk Pembelajaran Pemrograman",
+  "authors": [
+   "Uli Rizki",
+   "Arini Rosa Sinensis",
+   "M Iqbal Mustofa",
+   "Icha Fathika Sari",
+   "Miftakhul Rahman"
+  ],
+  "publication_date": "2026-12-03",
+  "abstract": "Pemanfaatan kecerdasan buatan (Artificial Intelligence/AI) generatif yang semakin luas dalam pembelajaran pemrograman cenderung membuat mahasiswa bergantung pada solusi kode instan sehingga melewatkan proses trial and error yang melatih kemampuan debugging dan berpikir algoritmik. Penelitian ini bertujuan merancang dan mengembangkan sistem intelligent feedback berbasis web yang memberikan umpan balik konseptual dan diagnostik tanpa menampilkan kode solusi. Penelitian menggunakan pendekatan research and development, dan sistem dikembangkan dengan metode Extreme Programming (XP) melalui tahap planning, design, coding, testing, dan release dalam tiga iterasi. Tahap planning menghasilkan 12 user stories berprioritas MoSCoW untuk tiga aktor, yaitu mahasiswa, dosen, dan admin. Sistem diimplementasikan dengan Next.js dan PostgreSQL ber-Row-Level Security, menggunakan large language model (LLM) yang dibatasi oleh system prompt terkunci, guardrail keluaran dua lapis, dan mekanisme hint bertahap tiga level, sementara setiap submission dan permintaan hint dicatat untuk memetakan pola ketergantungan AI. Unit testing mencakup enam modul layanan, dan seluruh 12 skenario acceptance testing lolos (12/12; 100%) sehingga seluruh fungsi utama berjalan sesuai spesifikasi; sistem kemudian dirilis untuk uji coba skala kecil pada 15 mahasiswa. Hasil ini menunjukkan kelayakan fungsional sistem, sedangkan dampaknya terhadap kemampuan pemrograman dan ketergantungan AI masih perlu dievaluasi.",
+  "doi": "10.54914/jit.v12i2.3091",
+  "url": "https://doi.org/10.54914/jit.v12i2.3091",
+  "venue": "Jurnal Informatika Terpadu",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ea4ae674e647",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:04Z"
+  }
+ },
+ {
+  "title": "Web Optimization techniques: Enhancing Website Load Performance through Combined Caching, Compression, CDN Routing, and Lazy-Loading Strategies",
+  "authors": [
+   "Mohit Ameta",
+   "Kapil Sharma",
+   "Vishal Shrivastava",
+   "Akhil Pandey"
+  ],
+  "publication_date": "2026-10-31",
+  "abstract": "Website speed is one of the strongest predictors of user retention, conversion, and search visibility, yet a large share of production websites still take more than four seconds to become interactive on an average mobile connection. This paper investigates how caching, compression, content-delivery-network (CDN) routing, code minification, and lazy loading can be organized into a single adaptive pipeline rather than applied as isolated, one-off fixes. We propose the Adaptive Multi-Layer Web Optimization (AMWO) framework, which selects and sequences optimization modules according to the type of website and the composition of its assets, and evaluate it on forty publicly accessible websites spanning five categories: news, e-commerce, blogging, portfolio, and SaaS dashboards. Baseline and optimized versions were benchmarked with Google Lighthouse and WebPageTest under matched, throttled network conditions. The proposed framework lowered average page load time by roughly 46 percent and raised the mean Lighthouse performance score from 54 to 86, while Cumulative Layout Shift and Total Blocking Time both fell substantially across every category tested. These results indicate that layering optimization techniques according to page type, instead of applying a single generic technique uniformly, produces measurably better outcomes than the singletechnique approaches reported in most of the prior literature reviewed here.",
+  "doi": "10.22214/ijraset.2026.85464",
+  "url": "https://doi.org/10.22214/ijraset.2026.85464",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-492a3cb62224",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper investigates how caching, compression, content-delivery-network (CDN) routing, code minification, and lazy loading can be organized into a single adaptive pipeline rather than applied as isolated, one-off fixes.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:30:58Z"
+  }
+ },
+ {
+  "title": "A Lightweight Method for Intelligent Correction of Weak‐Password Alert Deviations in Security Operations and Maintenance",
+  "authors": [
+   "Xiangwei Meng",
+   "Weiping Wang",
+   "Hong Song"
+  ],
+  "publication_date": "2026-10-01",
+  "abstract": "ABSTRACT Authentication is one of the most widely used security mechanisms in information systems, and weak passwords remain a risk that requires attention in enterprise security operations. To identify weak passwords in a timely manner, enterprises commonly deploy security products with weak‐password detection capabilities to monitor account names, passwords, password hashes, and related information in network traffic and generate alerts. In practice, however, the password string reported in some weak‐password alerts does not exactly match the actual weak password, preventing security operators from directly verifying the alert by logging in with the account name and password string provided in the alert. We examined 1892 weak‐password alerts collected from a retail enterprise's production environment and found that 356 alerts, accounting for 18.82%, could not be directly verified. Further analysis showed that most of these cases involved one to three missing or incorrect characters between the alert password string and the actual weak password. Such deviations reduce the credibility of weak‐password alerts and increase the cost of subsequent handling and communication with users. To address this problem, this paper proposes a lightweight correction method for weak‐password alert deviations in security operations. The method targets weak‐password alerts that cannot be directly verified and, with user authorization, uses existing enterprise user registration information and a public weak‐password dictionary to correct the alert password string. Specifically, the first stage generates candidate passwords based on the structural similarity between user registration information and chunks of the alert password string, and then applies recursive combination and Markov‐based character transformation prediction to complete the correction. Samples not corrected in the first stage are processed in a second stage, where similar passwords are filtered, ranked, and verified using the weak‐password dictionary. Through this two‐stage candidate‐generation process and controlled online verification, the method can identify the actual weak password from a relatively small candidate set. We evaluated the proposed method on real‐world enterprise datasets and compared it with Rainbow Table Lookup, Dictionary Traversal, Personal‐PCFG Validation, and PassGPT Validation. The results show that the method performs well overall in terms of correction success rate, candidate‐set size, number of verification attempts, and verification time. Compared with exhaustive traversal of a large weak‐password dictionary or general‐purpose password‐generation models, the method is better suited to targeted correction when the account and alert password string are known, and provides a lightweight aid for verifying and handling weak‐password alerts in enterprise environments.",
+  "doi": "10.1002/spy2.70258",
+  "url": "https://doi.org/10.1002/spy2.70258",
+  "venue": "SECURITY AND PRIVACY",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c27360cc9da2",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "We examined 1892 weak‐password alerts collected from a retail enterprise's production environment and found that 356 alerts, accounting for 18.82%, could not be directly verified.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:06Z"
+  }
+ },
+ {
+  "title": "Evaluasi Dan Optimasi Kinerja Website E-Commerce Structura Menggunakan Core Web Vitals dan Load Testing",
+  "authors": [
+   "Arif Irfan Muhammad"
+  ],
+  "publication_date": "2026-07-13",
+  "abstract": "E-commerce websites require fast, stable, and responsive performance so users can comfortably access product information and services. This research was conducted on structuraofficial.id because the initial measurements showed that its performance was not yet optimal, especially on priority pages in mobile mode. The baseline average from 10-15 April 2026 showed a score of 56.0, with Largest Contentful Paint (LCP) of 3.05 seconds, Total Blocking Time (TBT) of 1,748 ms, Cumulative Layout Shift (CLS) of 0.194, and First Contentful Paint (FCP) of 2.13 seconds. These results indicate issues in main content loading, JavaScript load, and visual stability. Therefore, the evaluation used Core Web Vitals and load testing to assess user experience and service resilience comprehensively. This study applied a quantitative experimental method with a before-after approach. Testing was conducted on the Home, Product Catalog, and Product Detail pages in mobile and desktop modes. The instruments used were Lighthouse/PageSpeed Insights to measure LCP, CLS, TBT, and FCP, and Grafana k6 to test average response time, P95 response time, throughput, and error rate under 25 VU, 50 VU, and 100 VU scenarios. The analysis showed that the main issues were caused by large visual assets, inefficient resource loading, render-blocking resources, static asset caching, JavaScript load, and layout stability. The optimizations included image compression, lazy loading, cache-control, CSS/JavaScript minification, defer/async scripts, render-blocking resource reduction, layout stabilization, and removal of unnecessary external resources. After optimization during 16-20 April 2026, the score increased from 56.0 to 90.0; LCP decreased to 1.26 seconds, TBT decreased to 120 ms, CLS decreased to 0.001, and FCP decreased to 0.82 seconds. Load testing showed that the website was stable at 25 VU and 50 VU with a 0% error rate, while 100 VU indicated the hosting capacity limit. Therefore, Web Performance Optimization improved user experience and service response under operational loads, although infrastructure improvement is still required.",
+  "doi": "",
+  "url": "https://eprints.umm.ac.id/id/eprint/34102/49/PENDAHULUAN.pdf",
+  "venue": "UMM Institutional Repository (Universitas Muhammadiyah Malang)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c33552826fb2",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This research was conducted on structuraofficial.id because the initial measurements showed that its performance was not yet optimal, especially on priority pages in mobile mode.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-15T20:30:58Z"
+  }
+ },
+ {
+  "title": "An LLM-Based Guided Programming Assistance System for Code Quality Feedback and Formative Assessment",
+  "authors": [
+   "Guoyang Liu"
+  ],
+  "publication_date": "2026-06-29",
+  "abstract": "Recent advancements in Large Language Models (LLMs) hold significant promise for reshaping programming education. However, critical instructional challenges such as high failure and dropout rates, insufficient feedback, and inadequate support for students’ independent analytical thinking remain prevalent. Addressing these gaps, this study introduces the Guided Programming and Analysis System (GPAS), an innovative educational approach leveraging LLM-based technology to enhance programming instruction. GPAS is designed to support autonomous learning processes by integrating multi-turn interactive thought guidance, code polishing, semantic annotation generation, and structured scoring mechanisms across multiple programming languages. Experimental results demonstrate significant effects were observed in correlation analysis with expert evaluations (r=0.668, p=6.84×10−12) and paired-sample tests on code and report-level improvements (effect sizes Cohen’s d=0.92 and 1.56, respectively, p=3.56×10−6 and p=1.64×10−10). Additionally, findings revealed that the GPAS platform significantly improved code quality, particularly benefiting lower-achieving students, and effectively captured nuanced improvements in readability, structure, and boundary handling. Moreover, GPAS emphasizes the supportive role of educators, enabling them to focus more effectively on higher-order teaching tasks while the platform handles routine instructional feedback. Collectively, these results suggest that GPAS provides a promising framework for supporting learner-centered programming education and independent problem-solving processes.",
+  "doi": "10.3390/app16136455",
+  "url": "https://doi.org/10.3390/app16136455",
+  "venue": "Applied Sciences",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f3ba9454ebba",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "Addressing these gaps, this study introduces the Guided Programming and Analysis System (GPAS), an innovative educational approach leveraging LLM-based technology to enhance programming instruction.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:00Z"
+  }
+ },
+ {
+  "title": "A novel data-analytics based process for load profiling and meter-level anomaly detection in building energy consumption time series",
+  "authors": [
+   "Marco Savino Piscitelli",
+   "Giacomo Buscemi",
+   "Carlo Roselli",
+   "Elisa Marrasso",
+   "Giovanna Pallotta",
+   "Alfonso Capozzoli"
+  ],
+  "publication_date": "2026-06-22",
+  "abstract": "The ongoing digitalization of building operations, combined with growing demands for energy efficiency and sustainability, has intensified the need for advanced methodologies to monitor building energy performance and promptly detect infrequent and unexpected consumption patterns. However, many existing anomaly detection approaches either depend on rigid threshold rules lacking adaptability or employ complex black-box models that offer limited interpretability and require high-resolution monitoring infrastructures, which are often unavailable in many existing buildings. In response to these challenges, this paper presents a novel data analytics-based methodology for detecting anomalies in building energy consumption time series, addressing the critical need for precise and scalable tools for energy performance monitoring. Tested on a university campus energy consumption time series, the proposed approach explicitly separates and models the shape and magnitude components of daily electrical load profiles, enabling a detailed characterization of typical consumption behaviors. Historical daily electricity data are clustered to identify recurring load shapes, serving as the groundwork for predictive models that estimate both the expected profile shape and total daily energy use based solely on readily available contextual variables, such as weather conditions and calendar information. By integrating classification and regression techniques with unsupervised learning, the framework generates synthetic daily load profile benchmarks, enabling continuous or recurrent comparisons with actual energy consumption. This supports timely, sub-daily anomaly detection while maintaining low computational cost. Through validation over a 24-week testing period, the framework successfully identified 17 days exhibiting anomalous consumption patterns, corresponding to a total overconsumption of approximately 1400 kWh. These results confirm the robustness and reliability of the approach in defining statistically informed operational baselines and detecting deviations. The method also provides practical diagnostic insight and supports scalable implementation, particularly in contexts where sensor infrastructure is limited.",
+  "doi": "10.1016/j.enbuild.2026.117829",
+  "url": "https://doi.org/10.1016/j.enbuild.2026.117829",
+  "venue": "Energy and Buildings",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8332746039d1",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "In response to these challenges, this paper presents a novel data analytics-based methodology for detecting anomalies in building energy consumption time series, addressing the critical need for precise and scalable tools for energy performance monitoring.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:14Z"
+  }
+ },
+ {
+  "title": "Long-Term Monitoring and Comparison of Control Strategies for Optimizing Energy Consumption in a Plus-Energy Building",
+  "authors": [
+   "Christina Betzold",
+   "Sebastian Hummel",
+   "Arno Dentel"
+  ],
+  "publication_date": "2026-06-13",
+  "abstract": "This paper presents a comprehensive evaluation of control strategies for a highly energy-efficient plus-energy terraced housing complex equipped with photovoltaic generation, modulating ground-source heat pumps, electrical and thermal energy storage systems, and activation of building thermal mass. The study combines long-term monitoring data, annual simulations, and hardware-in-the-loop (HiL) experiments to assess modulating heat-controlled operation (HC), PV-controlled (PVC), and predictive control strategies, including simple predictive control (SPC) and model predictive control (MPC). The simulation results show that the baseline HC operation already achieves a high load cover factor (LCF), defined as the fraction of total electrical demand covered by local PV generation (direct use + battery discharge) of 65.6% and a seasonal performance factor (SPF) of the central heat pumps of 5.8. PVC increases LCF (71.0%) by shifting heat pump operation toward PV-rich periods but leads to elevated storage temperatures up to 5 K and a reduced SPF of 4.8. MPC further enhances LCF by 4–7 percentage points in simulated and HiL environments. However, its real-world performance is strongly influenced by forecast quality and the limited controllability of the heat pump system. In addition, building thermal mass activation is investigated as a complementary flexibility option. Simulation and monitoring results demonstrate that moderate room temperature set-point (2 K) increases during PV availability significantly improve LCF from 20% to 55% while maintaining thermal comfort. Overall, the findings indicate that in highly efficient plus-energy buildings, robust rule-based strategies combined with thermal mass activation can achieve a large share of the attainable benefits, while the added complexity of MPC must be carefully weighed against practical limitations.",
+  "doi": "10.3390/buildings16122370",
+  "url": "https://doi.org/10.3390/buildings16122370",
+  "venue": "Buildings",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b4288e36cf1f",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a comprehensive evaluation of control strategies for a highly energy-efficient plus-energy terraced housing complex equipped with photovoltaic generation, modulating ground-source heat pumps, electrical and thermal energy storage systems, and activation of building thermal mass.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [
+   "Overall, the findings indicate that in highly efficient plus-energy buildings, robust rule-based strategies combined with thermal mass activation can achieve a large share of the attainable benefits, while the added complexity of MPC must be carefully weighed against practical limitations."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:16Z"
+  }
+ },
+ {
+  "title": "Anomaly Detection in building energy system using machine learning technique",
+  "authors": [
+   "Chidi Ukamaka Betrand",
+   "Chinwe Gilean Onukwugha",
+   "Oluchukwu Ekwealor",
+   "Mercy Eberechi Benson-Emenike",
+   "Douglas Allswell Kelechi",
+   "Donatus Onyedikachi Njoku",
+   "Christopher Ofoegbu",
+   "Nneka Oragba",
+   "Toochi Chima Ewunonu"
+  ],
+  "publication_date": "2026-06-12",
+  "abstract": "Background Energy consumption in buildings has steadily increased over time due to growing urbanization and the need for living more comfortably and working environments. The growing inefficiencies in energy consumption within buildings are caused by reliance on static monitoring systems, which often failed to detect subtle or evolving anomalies. The inability to adapt to dynamic consumption patterns, resulting in waste, higher costs, and reduced sustainability objective was to design a model capable of learning from data, identifying abnormal energy usage, and dynamically adjusting to new conditions. Methods Support Vector Machine (SVM) was applied using electricity consumption data sourced from smart meters. The dataset underwent cleaning, feature extraction, and scaling before model training and testing. The developed model achieved reliable anomaly detection, identifying irregular energy consumption with improved accuracy compared to traditional rule-based methods. Results The performance metrics of the model was Accuracy–0.97, F1 Score-0.73, Precision-0.79, Recall-0.68. The results showed reduced false alarms and enhanced adaptability to changes in energy use patterns. Conclusion The study contributed to energy efficiency, cost reduction, and sustainable building management, while also providing a replicable framework for intelligent energy monitoring. The benefits extended to facility managers and researchers by offering an adaptable system for smarter energy decision-making.",
+  "doi": "10.12688/f1000research.182125.2",
+  "url": "https://doi.org/10.12688/f1000research.182125.2",
+  "venue": "F1000Research",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ff2b0e19fff8",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Registry title or year differs from record"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": false
+   },
+   "checked_at": "2026-12-15T20:31:11Z"
+  }
+ },
+ {
+  "title": "Energy Consumption Monitoring and Anomaly Detection Module for a Smart Automatic Irrigation System",
+  "authors": [
+   "Mykola Vasylenko",
+   "Olena Zahorna"
+  ],
+  "publication_date": "2026-04-19",
+  "abstract": "Modern smart automatic irrigation systems are widely used to improve water efficiency and crop productivity. However, most existing solutions primarily focus on soil moisture control and environmental conditions, while energy consumption behavior of irrigation equipment remains insufficiently analyzed. At the same time, abnormal energy consumption often serves as an early indicator of system malfunctions, water leakage, or inefficient operation of electromechanical components. This paper presents a module for monitoring energy consumption and detecting anomalies in a smart automatic irrigation system. The proposed solution is based on continuous measurement of electrical parameters and adaptive analysis of energy consumption patterns. The module enables early detection of abnormal operating conditions, improves energy efficiency, increases system reliability, and enhances operational autonomy. The developed approach can be integrated into existing irrigation infrastructures without significant hardware modifications and is suitable for private households and scalable smart farming systems.",
+  "doi": "10.18372/1990-5548.88.20975",
+  "url": "https://doi.org/10.18372/1990-5548.88.20975",
+  "venue": "Electronics and Control Systems",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c5716a3587e1",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a module for monitoring energy consumption and detecting anomalies in a smart automatic irrigation system.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:16Z"
+  }
+ },
+ {
+  "title": "Explainable Smart-Building Energy Consumption Forecasting and Anomaly Diagnosis Framework Based on Multi-Head Transformer and Dual-Stream Detection",
+  "authors": [
+   "Yuanyu Cai",
+   "Dan Liao",
+   "Bin Liu"
+  ],
+  "publication_date": "2026-04-15",
+  "abstract": "Fine-grained energy management in smart-campus buildings requires accurate load forecasting together with reliable and interpretable anomaly diagnosis. This study presents an integrated forecasting–diagnosis framework for building energy systems. Hourly energy demand is modeled using a Transformer-based sequence-to-sequence architecture, in which a domain-aware attention mechanism is introduced to separately represent historical consumption dynamics, environmental influences, and temporal regularities commonly observed in building energy use. Anomaly diagnosis is conducted through a dual-scale strategy that supports both the timely detection of abrupt abnormal events and the identification of gradual performance degradation. Short-term anomalies are detected from forecasting residuals using adaptive thresholds, while long-term anomalies are identified by comparing current residual patterns with same-season historical baselines and validating multi-window trends over a 48 h horizon. The two detection streams are jointly used to distinguish point, pattern, and composite anomalies. To support practical operation and maintenance, SHAP-based explanations are provided to interpret both energy predictions and detected anomalies. Case studies on two educational buildings from the Building Data Genome Project 2 demonstrate that the proposed framework achieves the best overall forecasting performance against both conventional baselines and stronger recent Transformer-based models, with mean absolute percentage errors of approximately 3%. The results indicate that the proposed framework provides a practical solution for data-driven energy monitoring and decision support in smart buildings.",
+  "doi": "10.3390/app16083836",
+  "url": "https://doi.org/10.3390/app16083836",
+  "venue": "Applied Sciences",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-748db77bed7c",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an integrated forecasting–diagnosis framework for building energy systems.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:14Z"
+  }
+ },
+ {
+  "title": "An AI-Driven Framework for Energy-Efficient Environmental Monitoring in Smart Cities Using Edge Intelligence",
+  "authors": [
+   "Yichen Liu",
+   "Imam Akintomiwa Akinlade",
+   "Xiaochong Jiang",
+   "Wenting Yang",
+   "Shiqi Yang"
+  ],
+  "publication_date": "2026-03-31",
+  "abstract": "Environmental monitoring is a crucial component of the smart city infrastructure. It enables informed decision making which enhances sustainability, public health and urban planning. However, the large-scale deployments of the smart sensors have raised concerns on excessive energy consumption and redundant data collection as well as limited sensor lifespan. To resolve these issues, we present an AI-driven framework for energy-efficient environmental monitoring in smart cities utilizing edge intelligence. Our proposed framework leverages TinyML-enabled edge devices and context-aware adaptive decision-making in order to dynamically activate the sensors based on the spatiotemporal conditions, environmental statistics and energy constraints. The sensors will be dynamically activated based on a utility function that takes in factors such as real-time environmental conditions, sensor location, and remaining battery lifespan. Our framework will reduce unnecessary sensing and communication while maintaining high coverage for monitoring. We introduce a hierarchical Edge Intelligence architecture to support deployments in city-wide scales. We conducted evaluation using a city-scale simulation driven by real multi-sensor environmental traces, which demonstrates that the proposed mechanism significantly reduces energy consumption and extends sensor lifespan when compared to static, periodic, and UCB-based adaptive sensing strategies. The results highlight the potential of edge intelligence and adaptive AI techniques for building sustainable and efficient smart city monitoring systems.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2605.22824",
+  "venue": "arXiv preprint",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2605.22824",
+  "id": "PAP-f162097edaee",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "To resolve these issues, we present an AI-driven framework for energy-efficient environmental monitoring in smart cities utilizing edge intelligence.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:10Z"
+  }
+ },
+ {
+  "title": "Caching and Query Optimization for Reducing Page Load Times in Banking Portals",
+  "authors": [
+   "Shreyansh Sharma"
+  ],
+  "publication_date": "2026-03-30",
+  "abstract": "Online banking portal usage has led to rapid adoption of online banking portals and as such, responsiveness of the system and page load time have become important determinants of user satisfaction and trust. Banking applications have very strict data consistency, security and regulatory compliance needs, making the direct application of traditional performance optimization methods hard. This paper explores the use of caching and optimization of database queries as a way of minimizing page load time in banking portals without interfering with the transactional integrity. Experimental evidence shows that a large amount of performance improvements such as up to 60%-page load time reduction, higher query execution efficiency and increased system throughputs have been achieved. The results prove that a well-thought hybrid solution using caching and query optimization can provide scalable, safe, and high-performance banking portal that can be deployed in the real financial scenario.",
+  "doi": "10.47760/ijcsmc.2026.v15i03.027",
+  "url": "https://doi.org/10.47760/ijcsmc.2026.v15i03.027",
+  "venue": "International Journal of Computer Science and Mobile Computing",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b87bf3de7f9c",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper explores the use of caching and optimization of database queries as a way of minimizing page load time in banking portals without interfering with the transactional integrity.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:30:59Z"
+  }
+ },
+ {
+  "title": "The Role of Single Page Applications in Modern Web Development: Performance, Usability and Developer Productivity",
+  "authors": [
+   "Σταύρος Χαύτης Νικήτας",
+   "Stavros Chaftis Nikitas"
+  ],
+  "publication_date": "2026-02-16",
+  "abstract": "This thesis examines the role of Single Page Applications (SPA) in modern web development, with a focus on three critical dimensions: performance, usability, and developer productivity. The study begins with an overview of the historical evolution of web applications, from static HTML pages to dynamic implementations with CGI, PHP, and ASP, highlighting the decisive contribution of JavaScript and AJAX in shaping more interactive experiences and gradually establishing the SPA model. Subsequently, the fundamental distinctions between SPAs and traditional multi-page applications (MPA) are analyzed, with emphasis on speed, smooth navigation, and enhanced user experience. Examples such as Gmail, Google Maps, Trello, and Slack demonstrate the practical value and widespread adoption of the model. At the same time, the contribution of modern frameworks such as React, Angular, and Vue is presented. Through modular structures and reusable components, these frameworks significantly enhance productivity and the maintainability of complex software projects. However, the key disadvantages of SPAs are also identified. The high initial loading cost, often due to the transfer of large JavaScript bundles, can negatively affect performance on slow networks or older devices. Furthermore, search engine optimization (SEO) and accessibility remain significant challenges, due to the reliance on client-side rendering. The research methodology combines quantitative measurements—such as Time to First Byte (TTFB), First Contentful Paint (FCP), and Time to Interactive (TTI)—with qualitative assessments of user experience and development processes. Through this comparative analysis, it is demonstrated that SPAs can deliver substantial benefits when implemented with appropriate design, though they do not represent the optimal solution for every case. Overall, the thesis concludes that SPAs have played a pivotal role in the transformation of the web from an information medium into a software platform. Their value lies both in enhancing the user experience and in increasing developer productivity, while simultaneously laying the groundwork for hybrid approaches such as Progressive Web Apps (PWA) and micro-frontends, which are shaping the future of web development.",
+  "doi": "10.26258/heal.hua.7479",
+  "url": "https://doi.org/10.26258/heal.hua.7479",
+  "venue": "Harokopio University",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-57089e112c7a",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-15T20:30:55Z"
+  }
+ },
+ {
+  "title": "Optimizing Performance in Modern Web Systems and Applications: An Analysis of Caching and Load Balancing Techniques",
+  "authors": [
+   "Ebtehal Akeel Hamed",
+   "Ahmed Mahdi Abdulkadium",
+   "Enas Faris Yahya"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "To increase scalability, response speed, and fault tolerance, modern web systems must have load balancing and caching solutions. Better resource allocation and traffic management control help to prevent system overload. This is essential to satisfy the growing need for perfect digital experiences. This work intends to demonstrate an adaptive load balancing system using real-time job scheduling, predictive analytics, and multi-layer caching, integrating artificial intelligence technology. Our hybrid deep learning and storage systems lower data retrieval time and estimate traffic. This approach tremendously increases the efficiency of online systems. Unlike conventional load balancing systems, which rely on either static or rule-based traffic distribution, our approach employs artificial intelligence-based dynamic allocation to real-time resource adjustment. Our solution forecasts workload surges and pre-allocated resources suitably using deep neural networks in conjunction with past traffic data. To hasten data retrieval, the multi-layer caching approach makes use of content delivery networks (CDNs) and cloud-based storage. This lessens the double effort required and helps one discover objects more easily. Among the several advantages, the new approach offers over the old ones are a 40% decrease in energy use, a 20% improvement in resource use, and a 50% improvement in reaction time. This approach has exceeded round robin and dynamic load balancing in actual AWS simulations. These findings highlight how incorporating predictive analytics driven by artificial intelligence might improve current site designs. For cloud platforms, IoT systems, and high-traffic online applications needing efficiency and fast adaption, this approach performs well.",
+  "doi": "10.54216/fpa.210104",
+  "url": "https://doi.org/10.54216/fpa.210104",
+  "venue": "Fusion Practice and Applications",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1d11f2b51c50",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This work intends to demonstrate an adaptive load balancing system using real-time job scheduling, predictive analytics, and multi-layer caching, integrating artificial intelligence technology.",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:30:57Z"
+  }
+ },
+ {
+  "title": "Mobile Application for Monitoring and Control of Energy Consumption in Academic Buildings",
+  "authors": [
+   "Julio Joffre Barzola Monteses",
+   "Franklin Parrales–Bravo",
+   "Eduardo Flores-Morán",
+   "Khiabet Lasso González",
+   "Madelyne Orobio Vásquez",
+   "Gary Reyes"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Energy consumption in educational buildings is a growing concern due to environmental and economic implications. Many academic institutions lack effective tools for monitoring and controlling energy use, hindering data-driven decision-making for sustainability. This paper presents a mobile application that enables monitoring and analysis of electrical consumption in the FCMF-UG building, addressing the need for accessible real-time data and historical insights. The system was developed using the Scrum framework, with requirements gathered through surveys and stakeholder interviews. Key features of the app include CSV uploads of sensor readings, interactive visualization of consumption statistics, anomaly-detection alerts, and a user-friendly interface for non-technical staff. A modular architecture was implemented using a cross-platform mobile framework and a Python-based backend, ensuring scalability and offline functionality. The application was validated through functional testing and user evaluations, which indicated improved accessibility to energy data and better interpretation of consumption patterns. Results show that users can identify usage anomalies and compare trends over time, facilitating more informed energy management. The proposed solution demonstrates significant potential to optimize energy usage in academic buildings and foster sustainable practices. Its adaptable design can be extended to similar institutional contexts.",
+  "doi": "10.18687/laccei2026.1.1.2291",
+  "url": "https://doi.org/10.18687/laccei2026.1.1.2291",
+  "venue": "LACCEI International Multi-Conference for Engineering, Education and Technology (LACCEI)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-8c3108767ad4",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a mobile application that enables monitoring and analysis of electrical consumption in the FCMF-UG building, addressing the need for accessible real-time data and historical insights.",
+  "methodology": [
+   "survey",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:12Z"
+  }
+ },
+ {
+  "title": "Application of Computer Big Data Mining Algorithms in Building Energy Consumption Anomaly Detection and Energy-Saving Diagnosis",
+  "authors": [
+   "Rui Nie"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Driven by the global energy crisis and the \"dual carbon\" target, building energy consumption, as a core area of energy consumption, has made energy conservation and consumption reduction a key direction for industry development. Problem: Current building energy consumption monitoring largely relies on traditional manual inspections, which suffers from problems such as slow response, low detection accuracy, and insufficient diagnostic targeting, making it difficult to meet the needs of refined energy-saving management. This paper’s structure and content: First, it constructs a multi-dimensional data acquisition system for building energy consumption, integrating multi-source data such as basic building information, equipment operating parameters, and environmental sensing data; second, it designs an energy consumption anomaly detection model based on data mining algorithms, compares and analyzes the detection performance of three algorithms—Isolation Forest, LSTM, and Support Vector Machine (SVM)—selects the optimal algorithm, and optimizes its parameters. Finally, an energy-saving diagnostic scheme that integrates algorithm detection results with building energy consumption mechanisms is proposed to achieve precise location of anomaly causes and quantitative assessment of energy-saving potential. Experimental results show that the optimized STM algorithm performs best in all performance indicators, with accuracy, recall, and F1 score reaching 96.8%, 95.3%, and 96.0%, respectively. Compared with the second-best isolated forest algorithm, the accuracy is improved by 2.1 percentage points and the recall by 3.5 percentage points, verifying the effectiveness and practicality of the proposed method.",
+  "doi": "10.1016/j.procs.2026.03.270",
+  "url": "https://doi.org/10.1016/j.procs.2026.03.270",
+  "venue": "Procedia Computer Science",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-6500218b1f94",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper’s structure and content: First, it constructs a multi-dimensional data acquisition system for building energy consumption, integrating multi-source data such as basic building information, equipment operating parameters, and environmental sensing data; second, it designs an energy consumption anomaly detection model based on data mining algorithms, compares and analyzes the detection performance of three algorithms—Isolation Forest, LSTM, and Support Vector Machine (SVM)—selects the optimal algorithm, and optimizes its parameters.",
+  "methodology": [
+   "support vector machine",
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:14Z"
+  }
+ },
+ {
+  "title": "A Modular Semantic Kernel Agent for Automated Code Review and Refactoring Feedback",
+  "authors": [
+   "Semih Yazıcı",
+   "Seza Dursun",
+   "Bahar Önel",
+   "Tülin Işıkkent",
+   "Sedat Çelik",
+   "Erem Karalar",
+   "Mert Alacan"
+  ],
+  "publication_date": "2025-12-31",
+  "abstract": "In modern software development, maintaining clean, efficient, and reliable code is critical to team productivity and product quality. This paper introduces a modular Large Language Model (LLM)-based agent, designed using Microsoft’s Semantic Kernel framework, for automated code review and refactoring feedback. The agent leverages plugin-based function orchestration, Retrieval-Augmented Generation (RAG), and dynamic prompt engineering to analyze source code across multiple dimensions; including readability, efficiency, security, and adherence to best practices. Integrated into CI/CD pipelines and broader SDLC workflows, the system provides contextual insights , the system provides contextual insights, suggests specific improvements, and explains reasoning for each recommendation. Evaluation results across real-world open-source repositories demonstrate the agent’s effectiveness in reducing human review time while improving refactor quality. The modular design ensures adaptability to various programming languages and enterprise development environments. This research highlights the potential of agentic LLM systems to augment software engineering workflows with intelligent, transparent, and developer-aligned feedback mechanisms. Keywords: &nbsp;&nbsp; Code Review, Semantic Kernel, Plugin Orchestration, Refactoring, Large Language Models, Agentic AI, Retrieval-Augmented Generation, Prompt Engineering",
+  "doi": "10.56038/oprd.v7i1.739",
+  "url": "https://doi.org/10.56038/oprd.v7i1.739",
+  "venue": "Orclever Proceedings of Research and Development",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "code-review-aid"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-732e8bff409c",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces a modular Large Language Model (LLM)-based agent, designed using Microsoft’s Semantic Kernel framework, for automated code review and refactoring feedback.",
+  "methodology": [
+   "large language model"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:02Z"
+  }
+ },
+ {
+  "title": "Dynamic Anomaly Detection in Building Energy System using Support Vector Machine",
+  "authors": [
+   "Chidi Ukamaka Betrand",
+   "Chinwe Gilean Onukwugha",
+   "Nneka Oragba",
+   "Mercy Eberechi Benson-Emenike",
+   "Christopher Ofoegbu",
+   "Donatus Onyedikachi Njoku",
+   "Douglas Allswell Kelechi"
+  ],
+  "publication_date": "2025-11-27",
+  "abstract": "Energy consumption in buildings has steadily increased over time due to growing urbanization and the need for living more comfortably and working environments. Today, buildings, whether residential, commercial, or industrial, account for a large share of the world’s energy use. The growing inefficiencies in energy consumption within buildings caused by reliance on static monitoring systems, which often failed to detect subtle or evolving anomalies. The inability to adapt to dynamic consumption patterns, resulting in waste, higher costs, and reduced sustainability. objective was to design a model capable of learning from data, identifying abnormal energy usage, and dynamically adjusting to new conditions. Support Vector Machine (SVM), was applied using electricity consumption data sourced from smart meters. The dataset underwent cleaning, feature extraction, and scaling before model training and testing. The developed model achieved reliable anomaly detection, identifying irregular energy consumption with improved accuracy compared to traditional rule-based methods. The performance metrics of the model was; Accuracy-0.97, F1 Score-0.73, Precision-0.79, Recall0.68. The results showed reduced false alarms and enhanced adaptability to changes in energy use patterns. The study contributed to energy efficiency, cost reduction, and sustainable building management, while also providing a replicable framework for intelligent energy monitoring. The benefits extended to facility managers and researchers by offering an adaptable system for smarter energy decision-making.",
+  "doi": "10.1109/ctus-emea68989.2025.11592273",
+  "url": "https://doi.org/10.1109/ctus-emea68989.2025.11592273",
+  "venue": "IEEE Connecting the Unconnected Europe, Middle East, and Africa Regional Summit (CTUS-EMEA)",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d059c0530248",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "support vector machine"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:13Z"
+  }
+ },
+ {
+  "title": "A Novel Approach for Evaluating Web Page Performance Based on Machine Learning Algorithms and Optimization Algorithms",
+  "authors": [
+   "Mohammed Abdul Rahman",
+   "Dr. Abdul Quawi",
+   "Ms. Bhavana Molugu3"
+  ],
+  "publication_date": "2025-11-20",
+  "abstract": "The ever-increasing demand for faster, more efficient web pages necessitates advanced techniques for evaluating and improving web page performance. This paper proposes a novel approach that utilizes machine learning algorithms in combination with optimization techniques to evaluate and enhance web page performance. We explore various machine learning models, such as regression models, decision trees, and neural networks, to predict performance metrics like load time, response time, and resource consumption based on different web page configurations. Furthermore, we apply optimization algorithms, such as genetic algorithms or simulated annealing, to suggest optimal modifications that could minimize load time and maximize resource efficiency. By achieving a prediction accuracy of 92% for critical metrics such as page load time using the Random Forest model, and reducing average load times by 25% through genetic algorithm-driven optimization. The results of this approach provide both web developers and businesses with insights into how to enhance user experience while maintaining high levels of website performance.",
+  "doi": "10.47392/irjaeh.2025.0597",
+  "url": "https://doi.org/10.47392/irjaeh.2025.0597",
+  "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "web-vitals"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-ab8e358e775e",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a novel approach that utilizes machine learning algorithms in combination with optimization techniques to evaluate and enhance web page performance.",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:00Z"
+  }
+ },
+ {
+  "title": "WiPhi: using location-specific WiFi signals for password hardening and improvement",
+  "authors": [
+   "Philipp Christian Arnold",
+   "Philipp Jakubeit",
+   "Andreas Peter"
+  ],
+  "publication_date": "2025-11-13",
+  "abstract": "Abstract Having a strong password is vital in maintaining secure access to private or sensitive data. However, strong passwords require good memorization skills, placing a significant burden on human memory and cognitive capacity. Using additional authentication measures, such as token-based access, reduces the need for overly complex passwords while maintaining a high level of security. However, using additional measures introduces additional user interaction during the log-in process. In this work, we propose a password hardening scheme that provides a location based authentication mechanism. We use the information contained within the local WiFi environment to strengthen a user’s password. With our method, the requirements on the user password remain at a reasonable level, while keeping extra user involvement to a minimum. We achieve this by generating a cryptographic key from WiFi beacon frames, which we combine with the user password using a key derivation function. Furthermore, we conduct an analysis to assess the stability of local WiFi environments to determine the practicality of our proposed password hardening scheme.",
+  "doi": "10.1186/s13635-025-00209-3",
+  "url": "https://doi.org/10.1186/s13635-025-00209-3",
+  "venue": "EURASIP Journal on Information Security",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0c52a1d85dbf",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "In this work, we propose a password hardening scheme that provides a location based authentication mechanism.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:10Z"
+  }
+ },
+ {
+  "title": "Digital Twin-Enabled Framework for Intelligent Monitoring and Anomaly Detection in Multi-Zone Building Systems",
+  "authors": [
+   "Faeze Hodavand",
+   "Issa Ramaji",
+   "Naimeh Sadeghi",
+   "Sarmad Zandi Goharrizi"
+  ],
+  "publication_date": "2025-11-08",
+  "abstract": "The growing complexity of modern building systems requires advanced monitoring frameworks to improve fault detection, energy efficiency, and operational resilience. Digital Twin (DT) technology, which integrates real-time data with virtual models of physical systems, has emerged as a promising enabler for predictive diagnostics. Despite growing interest, key challenges remain, including the neglect of short- and long-term forecasting across different scenarios, insufficiently robust data preparation, and the rare validation of models on multi-zone buildings over extended test periods. To address these gaps, this study presents a comprehensive DT-enabled framework for predictive monitoring and anomaly detection, validated in a multi-zone educational building in Rhode Island, USA, using a full year of operational data for validation. The proposed framework integrates a robust data processing pipeline and a comparative analysis of machine learning models, including LSTM, RNN, GRU, ANN, XGBoost, and RF, to forecast short-term (1 h) and long-term (24 h) indoor temperature variations. The LSTM model consistently outperformed other methods, achieving R2 > 0.98 and RMSE < 0.55 °C for all tested rooms. For real-time anomaly detection, we applied the hybrid LSTM–Interquartile Range (IQR) method on one-step-ahead residuals, which successfully identified anomalous deviations from expected patterns. The model’s predictions remained within a ±1 °C error margin for over 90% of the test data, providing reliable forecasting up to 16 h ahead. This study contributes a validated, generalizable DT methodology that addresses key research gaps, offering practical tools for predictive maintenance and operational optimization in complex building environments.",
+  "doi": "10.3390/buildings15224030",
+  "url": "https://doi.org/10.3390/buildings15224030",
+  "venue": "Buildings",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "energy-monitor"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-fe042a1153d2",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these gaps, this study presents a comprehensive DT-enabled framework for predictive monitoring and anomaly detection, validated in a multi-zone educational building in Rhode Island, USA, using a full year of operational data for validation.",
+  "methodology": [
+   "XGBoost",
+   "LSTM"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:17Z"
+  }
+ },
+ {
+  "title": "Securing GitHub Enterprise: Access Control, API Governance, and Collaboration Boundaries at Scale",
+  "authors": [
+   "Vasdev Gullapalli"
+  ],
+  "publication_date": "2025-08-20",
+  "abstract": "Achieving cybersecurity on GitHub enterprise in large, multi-organization set ups is one of the challenges that require a balance between rigorous security deployment, and the rapid pace of business development, which is a core factor in business competitiveness. With enterprises growing to thousands of repositories, multiple GitHub organizations, and the growing international nature of engineering teams, there are far more opportunities to achieve more varied fragile points in applying consistent policies on security across access control, APIs, and in collaboration boundaries. The risk of loss of intellectual property to poorly governed configurations is associated not only with the loss of intellectual property but also with exposing software supply chains to software driven cyber attacks. The present paper introduces an eminent security system to GitHub Enterprise that covers the three fundamental areas: Access Control, including identity provisions based on SCIM and least-privilege role allocations and external collaborator management; API Governance, involving secure web hook configuration and API traffic processing, and cryptographic validation of automated activity; and Collaboration Boundaries, which include the visibilities of repositories and enforcing code ownership and regulating policy cross-organizationally. They include automation and AI-powered analytics that help to detect suspicious patterns of access and the possible misuse of APIs and intervene in front of a security violation that will disrupt the operations. Based on multiple years of experience in operating the security of GitHub Enterprise at an enterprise-level, the paper also has actionable strategies and governance patterns that would deliver measurable results including significant reductions in incident levels of unauthorized access, significant drops in infrastructure cost-related to operations, and improved compliance audit outcomes. Using cybersecurity principles and reinforced by AI-based monitoring, organizations develop resilient, scalable security postures and defend sensitive assets, stay regulator-ready, and developer productivity in hybrid, collaborative, and dynamic environments.",
+  "doi": "10.52783/jisem.v10i58s.12634",
+  "url": "https://doi.org/10.52783/jisem.v10i58s.12634",
+  "venue": "Journal of Information Systems Engineering and Management",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-09b867860096",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:05Z"
+  }
+ },
+ {
+  "title": "Rethinking user password management",
+  "authors": [
+   "Bryan Christ"
+  ],
+  "publication_date": "2025-07-28",
+  "abstract": "This paper critically examines the continued reliance on passwords despite its flaws. It explores how the inherent cognitive limitations of users — exemplified by Miller’s Law and the challenges of short-term memory — contribute to insecure practices such as password reuse and reliance on easily remembered, yet predictable, password structures. The paper reviews historical and contemporary research on user behaviour in password creation, highlighting how increasing complexity requirements often lead users to adopt counterproductive shortcuts and coping mechanisms. In addition to dissecting the cognitive challenges, the paper evaluates current security practices including multi-factor authentication (MFA) and highlights some prominent weaknesses. The paper proposes abandoning current password practices, which are user-centric, and adopting a new paradigm. In this model, principles are drawn from solutions in the privilege access management (PAM) and password manager realms to craft an architecture that balances security and convenience while eliminating cognitive burden. Readers will take away a comprehensive understanding of the limitations of traditional password systems, insights into modern authentication methods, and a roadmap for adopting more user-friendly and robust security practices that shift the responsibility of password complexity away from the end user. This article is also included in The Business & Management Collection which can be accessed at https://hstalks.com/business/.",
+  "doi": "10.69554/bxgu9164",
+  "url": "https://doi.org/10.69554/bxgu9164",
+  "venue": "Cyber Security: A Peer-Reviewed Journal",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-887dba46fb4f",
+  "first_seen": "2026-12-16",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper critically examines the continued reliance on passwords despite its flaws.",
+  "methodology": [],
+  "limitations": [
+   "It explores how the inherent cognitive limitations of users — exemplified by Miller’s Law and the challenges of short-term memory — contribute to insecure practices such as password reuse and reliance on easily remembered, yet predictable, password structures.",
+   "Readers will take away a comprehensive understanding of the limitations of traditional password systems, insights into modern authentication methods, and a roadmap for adopting more user-friendly and robust security practices that shift the responsibility of password complexity away from the end user."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-15T20:31:05Z"
+  }
+ },
+ {
   "title": "PROGRESSIVE WEB APPLICATION OFFLINE-FIRST MENGGUNAKAN SERVICE WORKER PADA POS WARUNG MAKAN HANA CHICKS",
   "authors": [
    "Bagas Setyawan",
@@ -1159,7 +2156,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:25Z"
+   "checked_at": "2026-12-15T20:31:51Z"
   }
  },
  {
@@ -5848,7 +6845,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:33Z"
+   "checked_at": "2026-12-15T20:32:13Z"
   }
  },
  {
@@ -6014,7 +7011,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:34Z"
+   "checked_at": "2026-12-15T20:32:14Z"
   }
  },
  {
@@ -6263,7 +7260,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:37Z"
+   "checked_at": "2026-12-15T20:32:22Z"
   }
  },
  {
@@ -6428,7 +7425,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:36Z"
+   "checked_at": "2026-12-15T20:32:18Z"
   }
  },
  {
@@ -6468,7 +7465,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:31Z"
+   "checked_at": "2026-12-15T20:31:55Z"
   }
  },
  {
@@ -8208,7 +9205,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:51Z"
+   "checked_at": "2026-12-15T20:32:27Z"
   }
  },
  {
@@ -13524,7 +14521,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:07Z"
+   "checked_at": "2026-12-15T20:31:17Z"
   }
  },
  {
@@ -14175,7 +15172,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:13Z"
+   "checked_at": "2026-12-15T20:31:32Z"
   }
  },
  {
@@ -14299,7 +15296,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:17Z"
+   "checked_at": "2026-12-15T20:31:46Z"
   }
  },
  {
@@ -14711,7 +15708,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:12Z"
+   "checked_at": "2026-12-15T20:31:32Z"
   }
  },
  {
@@ -14957,7 +15954,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:15Z"
+   "checked_at": "2026-12-15T20:31:45Z"
   }
  },
  {
@@ -15507,7 +16504,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:09Z"
+   "checked_at": "2026-12-15T20:31:27Z"
   }
  },
  {
@@ -16436,7 +17433,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:18Z"
+   "checked_at": "2026-12-15T20:31:50Z"
   }
  },
  {
@@ -17025,7 +18022,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:07Z"
+   "checked_at": "2026-12-15T20:31:18Z"
   }
  },
  {
@@ -17364,7 +18361,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:11Z"
+   "checked_at": "2026-12-15T20:31:29Z"
   }
  },
  {
@@ -17444,7 +18441,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:50Z"
+   "checked_at": "2026-12-15T20:32:25Z"
   }
  },
  {
@@ -17855,7 +18852,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-12T23:21:14Z"
+   "checked_at": "2026-12-15T20:31:34Z"
   }
  },
  {
@@ -18363,7 +19360,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:47Z"
+   "checked_at": "2026-12-15T20:32:22Z"
   }
  },
  {
@@ -18490,7 +19487,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:49Z"
+   "checked_at": "2026-12-15T20:32:23Z"
   }
  },
  {
