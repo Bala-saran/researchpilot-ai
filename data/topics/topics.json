@@ -6,8 +6,8 @@
   "problem": "Perishable goods spoil when temperature problems go unnoticed in transit.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-11",
-  "last_searched": "2026-12-11",
-  "paper_count": 10
+  "last_searched": "2026-12-17",
+  "paper_count": 13
  },
  {
   "id": "medical-reminder",
@@ -16,8 +16,8 @@
   "problem": "Older people on several medicines can forget or confuse doses.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-11",
-  "last_searched": "2026-12-11",
-  "paper_count": 10
+  "last_searched": "2026-12-17",
+  "paper_count": 16
  },
  {
   "id": "expense-sense",
@@ -26,8 +26,8 @@
   "problem": "People with irregular income find monthly budgeting tools unhelpful.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-11",
-  "last_searched": "2026-12-11",
-  "paper_count": 10
+  "last_searched": "2026-12-17",
+  "paper_count": 18
  },
  {
   "id": "lecture-captions",
@@ -36,8 +36,8 @@
   "problem": "Students cannot search long recorded lectures, and captions are often missing.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-11",
-  "last_searched": "2026-12-11",
-  "paper_count": 10
+  "last_searched": "2026-12-17",
+  "paper_count": 12
  },
  {
   "id": "waste-sorting",
@@ -46,8 +46,8 @@
   "problem": "People are unsure how to separate waste, so recyclables get mixed.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-11",
-  "last_searched": "2026-12-11",
-  "paper_count": 10
+  "last_searched": "2026-12-17",
+  "paper_count": 20
  },
  {
   "id": "web-vitals",

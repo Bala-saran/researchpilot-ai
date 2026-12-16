@@ -716,5 +716,57 @@
    "status": "Gemini unavailable",
    "pending": 394
   }
+ },
+ {
+  "id": "RUN-2026-12-16T23:10:14Z-9aeeaf",
+  "date": "2026-12-17",
+  "started_at": "2026-12-16T23:10:14Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "cold-chain",
+   "medical-reminder",
+   "expense-sense",
+   "lecture-captions",
+   "waste-sorting"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-16T23:13:49Z",
+  "new_papers": 29,
+  "duplicates_skipped": 59,
+  "new_gaps": 1,
+  "new_projects": 3,
+  "report": "reports/daily/2026-12-17.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 1,
+   "projects": 1,
+   "status": "ok",
+   "pending": 415
+  }
  }
 ]

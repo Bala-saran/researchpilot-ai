@@ -1,5 +1,58 @@
 [
  {
+  "id": "GAP-1a355fc3a861",
+  "origin": "ai",
+  "topic_id": "cold-chain",
+  "aspect_id": "ai",
+  "domain": "Edge AI/IoT",
+  "title": "Long-Term Field and Operational Validation of Predictive Cold Chain Frameworks",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "AI interpretation of quotes from 2 papers",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "existing_research": [
+   {
+    "paper_id": "PAP-1395cf44a08e",
+    "title": "A Scenario-Driven IoT–AI Approach for Predictive Cold Chain Monitoring and Decision Support in Smart Warehousing Systems",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-e06efd6b272f",
+    "title": "A Secure IoT–Blockchain Framework for Vaccine Cold‐Chain Monitoring With Predictive Analytics",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-1395cf44a08e",
+    "quote": "Effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation."
+   },
+   {
+    "paper_id": "PAP-e06efd6b272f",
+    "quote": "Future research will involve testing more complex forecasting models and testing the framework in operational conditions."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "Evaluating the long-term financial, environmental, and operational impacts of monitoring solutions in live commercial cold chains.",
+  "why_it_matters": "Simulations and short-term lab testing fail to capture practical failure modes, long-term energy consumption, product loss reduction, and operational cost savings.",
+  "further_research": [
+   "Read the full text of the cited papers.",
+   "Search for work that already addresses this."
+  ],
+  "evidence": {
+   "papers_screened": 7,
+   "papers_mentioning": 2,
+   "model": "gemini-3.5-flash",
+   "checked_at": "2026-12-16T23:20:40Z"
+  },
+  "references": [
+   "PAP-1395cf44a08e",
+   "PAP-e06efd6b272f"
+  ],
+  "first_seen": "2026-12-17",
+  "last_assessed": "2026-12-17"
+ },
+ {
   "id": "GAP-6ce0589d5d01",
   "topic_id": "web-vitals",
   "aspect_id": "indic",
@@ -908,6 +961,16 @@
     "statement": "This study presents an Explainable Artificial Intelligence of Things framework that connects IoT sensing, anomaly detection, temperature forecasting, bounded risk assessment, and operator-oriented recommendations."
    },
    {
+    "paper_id": "PAP-e06efd6b272f",
+    "title": "A Secure IoT–Blockchain Framework for Vaccine Cold‐Chain Monitoring With Predictive Analytics",
+    "statement": "ABSTRACT Objective The objective of this research is to design and test a framework for secure monitoring of a vaccine cold‐chain with the help of Internet of Things (IoT) sensors, blockchain‐based provenance verification, and predictive analytics."
+   },
+   {
+    "paper_id": "PAP-e55b625e397c",
+    "title": "Low-Cost IoT System for Real-Time Monitoring of Oncology Drug Cold Chain in Resource-Limited Settings",
+    "statement": "This study presents an adaptation of an open-source IoT-based system for real-time monitoring of oncology drug storage conditions."
+   },
+   {
     "paper_id": "PAP-c53ea40f9b6d",
     "title": "IoT‐Enabled Cold Chain Tracking and Monitoring",
     "statement": ""
@@ -921,19 +984,13 @@
     "paper_id": "PAP-f841c52502a7",
     "title": "IoT-Based Smart Cold-Chain Monitoring and Traceability Using GPS, LoRa and Blockchain",
     "statement": "This paper proposes a low-power IoT-based traceability node for real-time monitoring of cold-chain shipments, particularly for perishable agricultural products such as mangoes."
-   },
-   {
-    "paper_id": "PAP-0ce019026ce2",
-    "title": "Real-World Deployment and Performance Characterisation of Fog-Based Deep Learning for Cold-Chain Temperature Prediction over LoRaWAN",
-    "statement": "To the best of the authors' knowledge, this paper presents its first real-world deployment."
-   },
-   {
-    "paper_id": "PAP-323b8d2ef655",
-    "title": "Comparative Analysis of Unsupervised Methods for Anomaly Detection in IoT-Based Pharmaceutical Cold Chain Temperature",
-    "statement": "This research compares several unsupervised approaches for spotting temperature anomalies in an IoT-based pharmaceutical cold chain setup, benchmarking Isolation Forest against three deep learning architectures: Autoencoder, LSTM, and LSTM-Attention."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-e06efd6b272f",
+    "quote": "Future research will involve testing more complex forecasting models and testing the framework in operational conditions."
+   },
    {
     "paper_id": "PAP-92f3a7930a34",
     "quote": "However, the effect of wrapping film remains unclear and does not allow definitive conclusions."
@@ -941,14 +998,10 @@
    {
     "paper_id": "PAP-0ce019026ce2",
     "quote": "Future work includes asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
-   },
-   {
-    "paper_id": "PAP-34b1ff73fa98",
-    "quote": "The paper identifies key implementation challenges, such as data integration and infrastructure limitations, and suggests pathways for future research."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 13 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -956,10 +1009,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "cold chain temperature india",
-   "openalex_matches": 281,
+   "openalex_matches": 279,
    "repositories": {
     "count": 5,
     "query": "cold chain temperature india",
@@ -992,7 +1045,7 @@
     ]
    },
    "datasets": {
-    "count": 38,
+    "count": 39,
     "query": "cold AND chain AND temperature",
     "examples": [
      {
@@ -1017,19 +1070,22 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:34:53Z"
+   "checked_at": "2026-12-16T23:12:48Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-728fabc30abd",
+   "PRJ-53b416e5ac68"
+  ],
   "references": [
    "PAP-1395cf44a08e",
+   "PAP-e06efd6b272f",
+   "PAP-e55b625e397c",
    "PAP-c53ea40f9b6d",
    "PAP-92f3a7930a34",
-   "PAP-f841c52502a7",
-   "PAP-0ce019026ce2",
-   "PAP-323b8d2ef655"
+   "PAP-f841c52502a7"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-53b416e5ac68",
@@ -1049,6 +1105,16 @@
     "statement": "This study presents an Explainable Artificial Intelligence of Things framework that connects IoT sensing, anomaly detection, temperature forecasting, bounded risk assessment, and operator-oriented recommendations."
    },
    {
+    "paper_id": "PAP-e06efd6b272f",
+    "title": "A Secure IoT–Blockchain Framework for Vaccine Cold‐Chain Monitoring With Predictive Analytics",
+    "statement": "ABSTRACT Objective The objective of this research is to design and test a framework for secure monitoring of a vaccine cold‐chain with the help of Internet of Things (IoT) sensors, blockchain‐based provenance verification, and predictive analytics."
+   },
+   {
+    "paper_id": "PAP-e55b625e397c",
+    "title": "Low-Cost IoT System for Real-Time Monitoring of Oncology Drug Cold Chain in Resource-Limited Settings",
+    "statement": "This study presents an adaptation of an open-source IoT-based system for real-time monitoring of oncology drug storage conditions."
+   },
+   {
     "paper_id": "PAP-c53ea40f9b6d",
     "title": "IoT‐Enabled Cold Chain Tracking and Monitoring",
     "statement": ""
@@ -1062,19 +1128,13 @@
     "paper_id": "PAP-f841c52502a7",
     "title": "IoT-Based Smart Cold-Chain Monitoring and Traceability Using GPS, LoRa and Blockchain",
     "statement": "This paper proposes a low-power IoT-based traceability node for real-time monitoring of cold-chain shipments, particularly for perishable agricultural products such as mangoes."
-   },
-   {
-    "paper_id": "PAP-0ce019026ce2",
-    "title": "Real-World Deployment and Performance Characterisation of Fog-Based Deep Learning for Cold-Chain Temperature Prediction over LoRaWAN",
-    "statement": "To the best of the authors' knowledge, this paper presents its first real-world deployment."
-   },
-   {
-    "paper_id": "PAP-323b8d2ef655",
-    "title": "Comparative Analysis of Unsupervised Methods for Anomaly Detection in IoT-Based Pharmaceutical Cold Chain Temperature",
-    "statement": "This research compares several unsupervised approaches for spotting temperature anomalies in an IoT-based pharmaceutical cold chain setup, benchmarking Isolation Forest against three deep learning architectures: Autoencoder, LSTM, and LSTM-Attention."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-e06efd6b272f",
+    "quote": "Future research will involve testing more complex forecasting models and testing the framework in operational conditions."
+   },
    {
     "paper_id": "PAP-92f3a7930a34",
     "quote": "However, the effect of wrapping film remains unclear and does not allow definitive conclusions."
@@ -1082,14 +1142,10 @@
    {
     "paper_id": "PAP-0ce019026ce2",
     "quote": "Future work includes asynchronous sensor fusion, commercial cold chain deployment, alternative model architectures, and causal analysis."
-   },
-   {
-    "paper_id": "PAP-34b1ff73fa98",
-    "quote": "The paper identifies key implementation challenges, such as data integration and infrastructure limitations, and suggests pathways for future research."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 13 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1097,10 +1153,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "cold chain temperature offline",
-   "openalex_matches": 20,
+   "openalex_matches": 23,
    "repositories": {
     "count": 9,
     "query": "cold chain temperature offline",
@@ -1133,7 +1189,7 @@
     ]
    },
    "datasets": {
-    "count": 38,
+    "count": 39,
     "query": "cold AND chain AND temperature",
     "examples": [
      {
@@ -1158,19 +1214,22 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:00Z"
+   "checked_at": "2026-12-16T23:12:55Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-728fabc30abd",
+   "PRJ-53b416e5ac68"
+  ],
   "references": [
    "PAP-1395cf44a08e",
+   "PAP-e06efd6b272f",
+   "PAP-e55b625e397c",
    "PAP-c53ea40f9b6d",
    "PAP-92f3a7930a34",
-   "PAP-f841c52502a7",
-   "PAP-0ce019026ce2",
-   "PAP-323b8d2ef655"
+   "PAP-f841c52502a7"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-806c766df1a6",
@@ -1190,6 +1249,21 @@
     "statement": "OBJECTIVES: This study aimed to prioritize feature-level satisfactions within a mobile adherence application that predict sustained medication adherence among patients with chronic diseases."
    },
    {
+    "paper_id": "PAP-2085b5abb948",
+    "title": "Creation of a Mobile Health Application to Support Medication Adherence among Blind patients: The “Blind-Spot” Project",
+    "statement": "This research is intended to discuss the problem of compliance and adherence among people in general then narrows the scope of discussion to people with visual disabilities."
+   },
+   {
+    "paper_id": "PAP-b38d0c22bcc7",
+    "title": "Development of a mobile application-based medication adherence system",
+    "statement": "This study describes in detail the development of a mobile application which is designed to improve the medication adherence among patients with chronic diseases by providing real-time reminders and allowing direct communication between patients and their care providers."
+   },
+   {
+    "paper_id": "PAP-a229b89c108c",
+    "title": "[2026-09-15] Effectiveness of a Mobile Application in Promoting Medication Adherence Among Patients With Type 2 Diabetes in a Thai Primary Care Setting: A Randomized Controlled Trial",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-1021f9687e2a",
     "title": "Development and Usability Validation of a Custom Medication Adherence Mobile Application for Chronic Disease Patients in Resource-Constrained Settings: A User-Centred Mixed-Methods Study",
     "statement": "This study describes the user-centred development and formal usability validation of a custom medication adherence application designed specifically for chronic disease patients in resource-constrained ambulatory care settings in southern India."
@@ -1198,21 +1272,6 @@
     "paper_id": "PAP-60170c063392",
     "title": "Guidelines for an algorithmic model of management, strategic planning, and the development of mobile applications to support adherence to medications",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-6f8f7fe2bc22",
-    "title": "Mobile Health Applications for Medication Adherence Among Elderly Patients",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-7603c3316535",
-    "title": "MediTrack: A Mobile Health Application for Medication Adherence and Health Record Management",
-    "statement": "This paper presents MediTrack, an integrated mobile health (mHealth) application designed to assist users in managing medication schedules and maintaining organized personal health records within a unified architecture."
-   },
-   {
-    "paper_id": "PAP-620c13a1c497",
-    "title": "Evaluation of the Quality of Mobile Health Applications for Medication Adherence in Iran",
-    "statement": "This study aimed to identify and assess the quality of medication adherence applications available in the Iranian market."
    }
   ],
   "documented_limitations": [
@@ -1226,7 +1285,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 16 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1234,7 +1293,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 16,
    "papers_mentioning": 1,
    "search_phrase": "medication adherence mobile india",
    "openalex_matches": 124,
@@ -1267,19 +1326,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:07Z"
+   "checked_at": "2026-12-16T23:13:02Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-806c766df1a6"
+  ],
   "references": [
    "PAP-6a495eb2ef52",
+   "PAP-2085b5abb948",
+   "PAP-b38d0c22bcc7",
+   "PAP-a229b89c108c",
    "PAP-1021f9687e2a",
-   "PAP-60170c063392",
-   "PAP-6f8f7fe2bc22",
-   "PAP-7603c3316535",
-   "PAP-620c13a1c497"
+   "PAP-60170c063392"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-7c645f64e129",
@@ -1299,6 +1360,21 @@
     "statement": "OBJECTIVES: This study aimed to prioritize feature-level satisfactions within a mobile adherence application that predict sustained medication adherence among patients with chronic diseases."
    },
    {
+    "paper_id": "PAP-2085b5abb948",
+    "title": "Creation of a Mobile Health Application to Support Medication Adherence among Blind patients: The “Blind-Spot” Project",
+    "statement": "This research is intended to discuss the problem of compliance and adherence among people in general then narrows the scope of discussion to people with visual disabilities."
+   },
+   {
+    "paper_id": "PAP-b38d0c22bcc7",
+    "title": "Development of a mobile application-based medication adherence system",
+    "statement": "This study describes in detail the development of a mobile application which is designed to improve the medication adherence among patients with chronic diseases by providing real-time reminders and allowing direct communication between patients and their care providers."
+   },
+   {
+    "paper_id": "PAP-a229b89c108c",
+    "title": "[2026-09-15] Effectiveness of a Mobile Application in Promoting Medication Adherence Among Patients With Type 2 Diabetes in a Thai Primary Care Setting: A Randomized Controlled Trial",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-1021f9687e2a",
     "title": "Development and Usability Validation of a Custom Medication Adherence Mobile Application for Chronic Disease Patients in Resource-Constrained Settings: A User-Centred Mixed-Methods Study",
     "statement": "This study describes the user-centred development and formal usability validation of a custom medication adherence application designed specifically for chronic disease patients in resource-constrained ambulatory care settings in southern India."
@@ -1307,21 +1383,6 @@
     "paper_id": "PAP-60170c063392",
     "title": "Guidelines for an algorithmic model of management, strategic planning, and the development of mobile applications to support adherence to medications",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-6f8f7fe2bc22",
-    "title": "Mobile Health Applications for Medication Adherence Among Elderly Patients",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-7603c3316535",
-    "title": "MediTrack: A Mobile Health Application for Medication Adherence and Health Record Management",
-    "statement": "This paper presents MediTrack, an integrated mobile health (mHealth) application designed to assist users in managing medication schedules and maintaining organized personal health records within a unified architecture."
-   },
-   {
-    "paper_id": "PAP-620c13a1c497",
-    "title": "Evaluation of the Quality of Mobile Health Applications for Medication Adherence in Iran",
-    "statement": "This study aimed to identify and assess the quality of medication adherence applications available in the Iranian market."
    }
   ],
   "documented_limitations": [
@@ -1335,7 +1396,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 10 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 16 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1343,10 +1404,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 16,
    "papers_mentioning": 1,
    "search_phrase": "medication adherence mobile low-cost",
-   "openalex_matches": 279,
+   "openalex_matches": 281,
    "repositories": {
     "count": 0,
     "query": "medication adherence mobile low-cost",
@@ -1370,19 +1431,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:13Z"
+   "checked_at": "2026-12-16T23:13:09Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-806c766df1a6"
+  ],
   "references": [
    "PAP-6a495eb2ef52",
+   "PAP-2085b5abb948",
+   "PAP-b38d0c22bcc7",
+   "PAP-a229b89c108c",
    "PAP-1021f9687e2a",
-   "PAP-60170c063392",
-   "PAP-6f8f7fe2bc22",
-   "PAP-7603c3316535",
-   "PAP-620c13a1c497"
+   "PAP-60170c063392"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-2bd2e8c5a417",
@@ -1397,6 +1460,21 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-58439073379b",
+    "title": "Monetization And Financial Management: Personal Branding for Nano - Influencer",
+    "statement": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media."
+   },
+   {
+    "paper_id": "PAP-cfacb1c6a41f",
+    "title": "Financial Literacy and Income Management Practices of Fishermen in Samal District",
+    "statement": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal."
+   },
+   {
+    "paper_id": "PAP-47fe26e40388",
+    "title": "Financial technology and personal financial management: The mediating role of digital financial inclusion",
+    "statement": "Therefore, this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management."
+   },
+   {
     "paper_id": "PAP-60169718bb3b",
     "title": "FinBoardBench: Benchmarking Dynamic Wealth Management and Strategic Financial Reasoning of LLMs via Board Game Simulations",
     "statement": "To bridge this gap, we present FinBoardBench, an evaluation suite based on three classic financial board games: Cashflow, Acquire, and Monopoly."
@@ -1410,31 +1488,20 @@
     "paper_id": "PAP-4db205c76442",
     "title": "Analysis of Personal Data Exposure in Thailand",
     "statement": "This study examines the risks associated with the online exposure of the Thai National Identification Number, a key element of identity verification in both governmental and commercial transactions."
-   },
-   {
-    "paper_id": "PAP-9f7eb33286f5",
-    "title": "Enhancing Financial Literacy and Management through Goal-Directed Design and Gamification in Personal Finance Application",
-    "statement": "This study explores the development of a financial management application for young people using Alan Cooper's Goal-Directed Design method."
-   },
-   {
-    "paper_id": "PAP-ef2dc23b35c5",
-    "title": "MoneyTrax:Smart Financial Awareness and Resource Management Tool",
-    "statement": "This paper presentsMoneyTrex, an AI-powered personal finance managementsystem that leverages machine learning and natural languageprocessing (NLP) to automate expense tracking, provideintelligent financial insights, and promote disciplined savinghabits."
-   },
-   {
-    "paper_id": "PAP-64ef6b3ded88",
-    "title": "On the existence of personal equilibria",
-    "statement": ""
    }
   ],
   "documented_limitations": [
    {
     "paper_id": "PAP-4b0b125cc8e8",
     "quote": "Research limitation: This study is limited to students at a single institution, which may affect the generalizability of the findings."
+   },
+   {
+    "paper_id": "PAP-0bebacf9c8cb",
+    "quote": "Future research is recommended to examine other external factors such as social pressure and macroeconomic conditions, as well as to conduct comparative studies across different institutions to enrich the findings."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 18 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1442,10 +1509,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 18,
    "papers_mentioning": 0,
    "search_phrase": "personal financial management explainable",
-   "openalex_matches": 2302,
+   "openalex_matches": 2299,
    "repositories": {
     "count": 3,
     "query": "personal financial management explainable",
@@ -1468,7 +1535,7 @@
     ]
    },
    "datasets": {
-    "count": 65,
+    "count": 66,
     "query": "personal AND financial AND management",
     "examples": [
      {
@@ -1493,19 +1560,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:20Z"
+   "checked_at": "2026-12-16T23:13:16Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-58439073379b",
+   "PAP-cfacb1c6a41f",
+   "PAP-47fe26e40388",
    "PAP-60169718bb3b",
    "PAP-4b0b125cc8e8",
-   "PAP-4db205c76442",
-   "PAP-9f7eb33286f5",
-   "PAP-ef2dc23b35c5",
-   "PAP-64ef6b3ded88"
+   "PAP-4db205c76442"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-d8c83fe079df",
@@ -1520,6 +1587,21 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-58439073379b",
+    "title": "Monetization And Financial Management: Personal Branding for Nano - Influencer",
+    "statement": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media."
+   },
+   {
+    "paper_id": "PAP-cfacb1c6a41f",
+    "title": "Financial Literacy and Income Management Practices of Fishermen in Samal District",
+    "statement": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal."
+   },
+   {
+    "paper_id": "PAP-47fe26e40388",
+    "title": "Financial technology and personal financial management: The mediating role of digital financial inclusion",
+    "statement": "Therefore, this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management."
+   },
+   {
     "paper_id": "PAP-60169718bb3b",
     "title": "FinBoardBench: Benchmarking Dynamic Wealth Management and Strategic Financial Reasoning of LLMs via Board Game Simulations",
     "statement": "To bridge this gap, we present FinBoardBench, an evaluation suite based on three classic financial board games: Cashflow, Acquire, and Monopoly."
@@ -1533,31 +1615,20 @@
     "paper_id": "PAP-4db205c76442",
     "title": "Analysis of Personal Data Exposure in Thailand",
     "statement": "This study examines the risks associated with the online exposure of the Thai National Identification Number, a key element of identity verification in both governmental and commercial transactions."
-   },
-   {
-    "paper_id": "PAP-9f7eb33286f5",
-    "title": "Enhancing Financial Literacy and Management through Goal-Directed Design and Gamification in Personal Finance Application",
-    "statement": "This study explores the development of a financial management application for young people using Alan Cooper's Goal-Directed Design method."
-   },
-   {
-    "paper_id": "PAP-ef2dc23b35c5",
-    "title": "MoneyTrax:Smart Financial Awareness and Resource Management Tool",
-    "statement": "This paper presentsMoneyTrex, an AI-powered personal finance managementsystem that leverages machine learning and natural languageprocessing (NLP) to automate expense tracking, provideintelligent financial insights, and promote disciplined savinghabits."
-   },
-   {
-    "paper_id": "PAP-64ef6b3ded88",
-    "title": "On the existence of personal equilibria",
-    "statement": ""
    }
   ],
   "documented_limitations": [
    {
     "paper_id": "PAP-4b0b125cc8e8",
     "quote": "Research limitation: This study is limited to students at a single institution, which may affect the generalizability of the findings."
+   },
+   {
+    "paper_id": "PAP-0bebacf9c8cb",
+    "quote": "Future research is recommended to examine other external factors such as social pressure and macroeconomic conditions, as well as to conduct comparative studies across different institutions to enrich the findings."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 18 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1565,17 +1636,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 18,
    "papers_mentioning": 0,
    "search_phrase": "personal financial management field study",
-   "openalex_matches": 2409,
+   "openalex_matches": 2415,
    "repositories": {
     "count": 0,
     "query": "personal financial management field study",
     "examples": []
    },
    "datasets": {
-    "count": 65,
+    "count": 66,
     "query": "personal AND financial AND management",
     "examples": [
      {
@@ -1600,19 +1671,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:27Z"
+   "checked_at": "2026-12-16T23:13:22Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-58439073379b",
+   "PAP-cfacb1c6a41f",
+   "PAP-47fe26e40388",
    "PAP-60169718bb3b",
    "PAP-4b0b125cc8e8",
-   "PAP-4db205c76442",
-   "PAP-9f7eb33286f5",
-   "PAP-ef2dc23b35c5",
-   "PAP-64ef6b3ded88"
+   "PAP-4db205c76442"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-ab8085389310",
@@ -1661,10 +1732,14 @@
    {
     "paper_id": "PAP-8cd7934ed334",
     "quote": "The document also highlights major challenges such as computational cost, lack of regional language support, and evaluation limitations."
+   },
+   {
+    "paper_id": "PAP-481d631a6d5c",
+    "quote": "This study aimed to evaluate the strengths and limitations of implementing such systems in schools through a structured strategic analysis."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 12 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1672,7 +1747,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 12,
    "papers_mentioning": 0,
    "search_phrase": "lecture speech recognition field study",
    "openalex_matches": 149,
@@ -1683,7 +1758,7 @@
      {
       "name": "Aryia-Behroziuan/References",
       "url": "https://github.com/Aryia-Behroziuan/References",
-      "stars": 79
+      "stars": 80
      }
     ]
    },
@@ -1697,7 +1772,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:34Z"
+   "checked_at": "2026-12-16T23:13:29Z"
   },
   "similar_projects": [],
   "references": [
@@ -1709,7 +1784,7 @@
    "PAP-8cd7934ed334"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-b2686f90a968",
@@ -1758,10 +1833,14 @@
    {
     "paper_id": "PAP-8cd7934ed334",
     "quote": "The document also highlights major challenges such as computational cost, lack of regional language support, and evaluation limitations."
+   },
+   {
+    "paper_id": "PAP-481d631a6d5c",
+    "quote": "This study aimed to evaluate the strengths and limitations of implementing such systems in schools through a structured strategic analysis."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 12 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1769,10 +1848,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 12,
    "papers_mentioning": 0,
    "search_phrase": "lecture speech recognition india",
-   "openalex_matches": 37,
+   "openalex_matches": 39,
    "repositories": {
     "count": 1,
     "query": "lecture speech recognition india",
@@ -1794,7 +1873,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:41Z"
+   "checked_at": "2026-12-16T23:13:36Z"
   },
   "similar_projects": [],
   "references": [
@@ -1806,7 +1885,7 @@
    "PAP-8cd7934ed334"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-973980e077a9",
@@ -1821,9 +1900,19 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-1486df965019",
+    "title": "Automated Waste Classification System Using Computer Vision and Deep Learning",
+    "statement": "This paper presents an automated waste classification system that sorts garbage into four primary groups: recyclable, nonrecyclable, hazardous, and organic."
+   },
+   {
     "paper_id": "PAP-ec5a2697c051",
     "title": "AI-Driven Textile Waste Classification and Circular Recovery: A Survey of Computer Vision, Recycling and Policy Literature and a Proposed Platform Architecture",
     "statement": "This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps."
+   },
+   {
+    "paper_id": "PAP-4a1dbb8e4fd7",
+    "title": "AI-Powered Waste Segregation using Computer Vision & Machine Learning",
+    "statement": ""
    },
    {
     "paper_id": "PAP-0904effe60d5",
@@ -1831,27 +1920,21 @@
     "statement": "In the scope of this work, an evaluation and analysis are performed of two prominent classification strategies: OvA and OvR."
    },
    {
-    "paper_id": "PAP-250f1d12d60d",
-    "title": "EcoBin: A Two-Stage Deep Convolutional Neural Network for Contamination-Aware Waste Classification",
-    "statement": "We present EcoBin, a two-stage deep convolutional neural network that classifies household waste by its disposal pathway and that explicitly accounts for contamination."
+    "paper_id": "PAP-7caa5c8183e0",
+    "title": "Computer vision for waste sorting and recycling contamination reduction: A U.S application",
+    "statement": "This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization."
    },
    {
-    "paper_id": "PAP-18b9ffcf6438",
-    "title": "An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment",
-    "statement": "This study focuses on waste segregation, a crucial step in recycling processes to obtain raw material."
-   },
-   {
-    "paper_id": "PAP-6cb683c7adb0",
-    "title": "GlobalWasteData: A Large-Scale, Integrated Dataset for Robust Waste Classification and Environmental Monitoring",
-    "statement": "To address these issues, we introduce the GlobalWasteData (GWD) archive, a large scale dataset of 89,807 images across 14 main categories, annotated with 68 distinct subclasses."
-   },
-   {
-    "paper_id": "PAP-b27f6c815b81",
-    "title": "AI-Enabled Waste Classification as a Data-Driven Decision Support Tool for Circular Economy and Urban Sustainability",
-    "statement": "This paper evaluates both traditional machine-learning (Random Forest, SVM, AdaBoost) and deep-learning techniques including custom CNNs, VGG16, ResNet50, and three transfer-learning models (DenseNet121, EfficientNetB0, InceptionV3) for binary classification of 25 077 waste images (80/20 train/test split, augmented and resized to 150x150 px)."
+    "paper_id": "PAP-34c791d8f16b",
+    "title": "Waste Recycling of Scallop Shells in Concrete Production: Mechanical Behavior and Environmental Safety for End-of-Life Classification",
+    "statement": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-7caa5c8183e0",
+    "quote": "The study critically examines model architecture, dataset limitations, real-time constraints, and reported industrial deployments, while also assessing economic and policy implications."
+   },
    {
     "paper_id": "PAP-6cb683c7adb0",
     "quote": "Overall, this dataset offers a strong foundation for Machine Learning (ML) applications in environmental monitoring, recycling automation, and waste identification, and is publicly available to promote future research and reproducibility."
@@ -1862,7 +1945,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1870,10 +1953,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "waste classification computer india",
-   "openalex_matches": 36,
+   "openalex_matches": 37,
    "repositories": {
     "count": 1,
     "query": "waste classification computer india",
@@ -1911,19 +1994,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:48Z"
+   "checked_at": "2026-12-16T23:13:43Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-1486df965019",
    "PAP-ec5a2697c051",
+   "PAP-4a1dbb8e4fd7",
    "PAP-0904effe60d5",
-   "PAP-250f1d12d60d",
-   "PAP-18b9ffcf6438",
-   "PAP-6cb683c7adb0",
-   "PAP-b27f6c815b81"
+   "PAP-7caa5c8183e0",
+   "PAP-34c791d8f16b"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-a7de8f7030a8",
@@ -1938,9 +2021,19 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-1486df965019",
+    "title": "Automated Waste Classification System Using Computer Vision and Deep Learning",
+    "statement": "This paper presents an automated waste classification system that sorts garbage into four primary groups: recyclable, nonrecyclable, hazardous, and organic."
+   },
+   {
     "paper_id": "PAP-ec5a2697c051",
     "title": "AI-Driven Textile Waste Classification and Circular Recovery: A Survey of Computer Vision, Recycling and Policy Literature and a Proposed Platform Architecture",
     "statement": "This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps."
+   },
+   {
+    "paper_id": "PAP-4a1dbb8e4fd7",
+    "title": "AI-Powered Waste Segregation using Computer Vision & Machine Learning",
+    "statement": ""
    },
    {
     "paper_id": "PAP-0904effe60d5",
@@ -1948,27 +2041,21 @@
     "statement": "In the scope of this work, an evaluation and analysis are performed of two prominent classification strategies: OvA and OvR."
    },
    {
-    "paper_id": "PAP-250f1d12d60d",
-    "title": "EcoBin: A Two-Stage Deep Convolutional Neural Network for Contamination-Aware Waste Classification",
-    "statement": "We present EcoBin, a two-stage deep convolutional neural network that classifies household waste by its disposal pathway and that explicitly accounts for contamination."
+    "paper_id": "PAP-7caa5c8183e0",
+    "title": "Computer vision for waste sorting and recycling contamination reduction: A U.S application",
+    "statement": "This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization."
    },
    {
-    "paper_id": "PAP-18b9ffcf6438",
-    "title": "An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment",
-    "statement": "This study focuses on waste segregation, a crucial step in recycling processes to obtain raw material."
-   },
-   {
-    "paper_id": "PAP-6cb683c7adb0",
-    "title": "GlobalWasteData: A Large-Scale, Integrated Dataset for Robust Waste Classification and Environmental Monitoring",
-    "statement": "To address these issues, we introduce the GlobalWasteData (GWD) archive, a large scale dataset of 89,807 images across 14 main categories, annotated with 68 distinct subclasses."
-   },
-   {
-    "paper_id": "PAP-b27f6c815b81",
-    "title": "AI-Enabled Waste Classification as a Data-Driven Decision Support Tool for Circular Economy and Urban Sustainability",
-    "statement": "This paper evaluates both traditional machine-learning (Random Forest, SVM, AdaBoost) and deep-learning techniques including custom CNNs, VGG16, ResNet50, and three transfer-learning models (DenseNet121, EfficientNetB0, InceptionV3) for binary classification of 25 077 waste images (80/20 train/test split, augmented and resized to 150x150 px)."
+    "paper_id": "PAP-34c791d8f16b",
+    "title": "Waste Recycling of Scallop Shells in Concrete Production: Mechanical Behavior and Environmental Safety for End-of-Life Classification",
+    "statement": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-7caa5c8183e0",
+    "quote": "The study critically examines model architecture, dataset limitations, real-time constraints, and reported industrial deployments, while also assessing economic and policy implications."
+   },
    {
     "paper_id": "PAP-6cb683c7adb0",
     "quote": "Overall, this dataset offers a strong foundation for Machine Learning (ML) applications in environmental monitoring, recycling automation, and waste identification, and is publicly available to promote future research and reproducibility."
@@ -1979,7 +2066,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 10 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1987,7 +2074,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "waste classification computer offline",
    "openalex_matches": 10,
@@ -2028,19 +2115,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-11T00:35:55Z"
+   "checked_at": "2026-12-16T23:13:49Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-1486df965019",
    "PAP-ec5a2697c051",
+   "PAP-4a1dbb8e4fd7",
    "PAP-0904effe60d5",
-   "PAP-250f1d12d60d",
-   "PAP-18b9ffcf6438",
-   "PAP-6cb683c7adb0",
-   "PAP-b27f6c815b81"
+   "PAP-7caa5c8183e0",
+   "PAP-34c791d8f16b"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-11"
+  "last_assessed": "2026-12-17"
  },
  {
   "id": "GAP-a6a5feebc490",

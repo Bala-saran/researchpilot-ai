@@ -1858,5 +1858,205 @@
   "date": "2026-12-16",
   "run_id": "DISC-2026-12-16-16dea1",
   "status": "published"
+ },
+ {
+  "id": "UPD-8cda25acb385",
+  "idea_id": "IDEA-medical-reminder",
+  "kind": "reference",
+  "text": "New related paper: Creation of a Mobile Health Application to Support Medication Adherence among Blind patients: The “Blind-Spot” Project",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (medical-reminder).",
+  "quote": "",
+  "source": {
+   "id": "PAP-2085b5abb948",
+   "title": "Creation of a Mobile Health Application to Support Medication Adherence among Blind patients: The “Blind-Spot” Project",
+   "url": "https://doi.org/10.52711/0974-360x.2026.00668",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-b8d149b5fb69",
+  "idea_id": "IDEA-medical-reminder",
+  "kind": "reference",
+  "text": "New related paper: [2026-09-15] Effectiveness of a Mobile Application in Promoting Medication Adherence Among Patients With Type 2 Diabetes in a Thai Primary Care Setting: A Randomized Controlled Trial",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (medical-reminder).",
+  "quote": "",
+  "source": {
+   "id": "PAP-a229b89c108c",
+   "title": "[2026-09-15] Effectiveness of a Mobile Application in Promoting Medication Adherence Among Patients With Type 2 Diabetes in a Thai Primary Care Setting: A Randomized Controlled Trial",
+   "url": "https://doi.org/10.33165/rmj.2027.e281174",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-4166d585fa30",
+  "idea_id": "IDEA-medical-reminder",
+  "kind": "reference",
+  "text": "New related paper: DEVELOPMENT OF A MOBILE APPLICATION PROTOTYPE (ADHERENCE TRACKER) TO IMPROVE ANTIRETROVIRAL (ARV) MEDICATION ADHERENCE AMONG PEOPLE LIVING WITH HIV/AIDS (PLWHA) IN SURABAYA",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (medical-reminder).",
+  "quote": "",
+  "source": {
+   "id": "PAP-f0510c0e1b66",
+   "title": "DEVELOPMENT OF A MOBILE APPLICATION PROTOTYPE (ADHERENCE TRACKER) TO IMPROVE ANTIRETROVIRAL (ARV) MEDICATION ADHERENCE AMONG PEOPLE LIVING WITH HIV/AIDS (PLWHA) IN SURABAYA",
+   "url": "https://doi.org/10.53625/ijss.v5i4.11908",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-85bcff2e6433",
+  "idea_id": "IDEA-expense-sense",
+  "kind": "reference",
+  "text": "New related paper: Monetization And Financial Management: Personal Branding for Nano - Influencer",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (expense-sense).",
+  "quote": "",
+  "source": {
+   "id": "PAP-58439073379b",
+   "title": "Monetization And Financial Management: Personal Branding for Nano - Influencer",
+   "url": "https://doi.org/10.36985/e7w29380",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-c1a2d99537fa",
+  "idea_id": "IDEA-expense-sense",
+  "kind": "reference",
+  "text": "New related paper: Financial Literacy and Income Management Practices of Fishermen in Samal District",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (expense-sense).",
+  "quote": "",
+  "source": {
+   "id": "PAP-cfacb1c6a41f",
+   "title": "Financial Literacy and Income Management Practices of Fishermen in Samal District",
+   "url": "https://doi.org/10.58806/ijirme.2026.v5i9n19",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-205e9aa45aec",
+  "idea_id": "IDEA-expense-sense",
+  "kind": "reference",
+  "text": "New related paper: THE EFFECT OF FINANCIAL LITERACY, INCOME, AND LIFESTYLE ON PERSONAL FINANCIAL MANAGEMENT AMONG YOUNG WORKERS IN DENPASAR CITY",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (expense-sense).",
+  "quote": "",
+  "source": {
+   "id": "PAP-dfb72076f254",
+   "title": "THE EFFECT OF FINANCIAL LITERACY, INCOME, AND LIFESTYLE ON PERSONAL FINANCIAL MANAGEMENT AMONG YOUNG WORKERS IN DENPASAR CITY",
+   "url": "https://doi.org/10.36733/emas.v6i8.12326",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-c1ff0c05fc2d",
+  "idea_id": "IDEA-lecture-captions",
+  "kind": "reference",
+  "text": "New related paper: Speech-to-Text Captioning and Subtitling in Schools: The Results of a SWOT Analysis",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (lecture-captions).",
+  "quote": "",
+  "source": {
+   "id": "PAP-481d631a6d5c",
+   "title": "Speech-to-Text Captioning and Subtitling in Schools: The Results of a SWOT Analysis",
+   "url": "https://doi.org/10.3390/audiolres15040105",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-b02d7469f840",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "reference",
+  "text": "New related paper: VISION DRIVEN WASTE INTELLIGENCE FOR AUTOMATED RECYCLING DECISIONS",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "PAP-9e2e02703b54",
+   "title": "VISION DRIVEN WASTE INTELLIGENCE FOR AUTOMATED RECYCLING DECISIONS",
+   "url": "https://doi.org/10.56975/jetir.v13i2.575369",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-db373d150776",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "reference",
+  "text": "New related paper: The Design and Implementation of an Intelligent Paid Waste Recycling Bin based on Computer Vision",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "PAP-66597b4514bb",
+   "title": "The Design and Implementation of an Intelligent Paid Waste Recycling Bin based on Computer Vision",
+   "url": "https://doi.org/10.54097/4fryxk43",
+   "kind": "paper",
+   "origin": "Crossref, OpenAlex"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
+ },
+ {
+  "id": "UPD-d6729ed15c1a",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "reference",
+  "text": "New related paper: Computer Vision for Glass Waste: Technologies and Sensors",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "PAP-e34288ddd321",
+   "title": "Computer Vision for Glass Waste: Technologies and Sensors",
+   "url": "https://doi.org/10.3390/s25216634",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-16T23:25:43Z",
+  "date": "2026-12-17",
+  "run_id": "DISC-2026-12-17-323d66",
+  "status": "published"
  }
 ]

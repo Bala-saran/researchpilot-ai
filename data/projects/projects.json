@@ -1,5 +1,404 @@
 [
  {
+  "id": "PRJ-ab8085389310",
+  "topic_id": "lecture-captions",
+  "aspect_id": "field",
+  "gap_id": "GAP-ab8085389310",
+  "first_seen": "2026-12-17",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Lecture caption and search tool with correction (focus: real-world field evaluation)",
+  "objectives": [
+   "Reproduce a baseline for searchable captions for recorded lectures",
+   "Address real-world field evaluation",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "NLP",
+  "priority_area": "Personal productivity",
+  "problem": "Students cannot search long recorded lectures, and captions are often missing.",
+  "target_users": [
+   "Students",
+   "Deaf and hard-of-hearing learners"
+  ],
+  "existing_approaches": [
+   "Manual notes",
+   "Platform auto-captions"
+  ],
+  "research_gap": "Hypothesis. 0 of 12 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A tool that produces captions with an open speech model, lets users correct them and jumps to searched moments.",
+  "key_innovation": "A staged field pilot with consenting users is part of the design, with failures logged and published. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Audio extraction",
+   "Speech recognition",
+   "Caption editor",
+   "Search index",
+   "Player"
+  ],
+  "technology_stack": [
+   "Python",
+   "Whisper",
+   "FastAPI",
+   "React"
+  ],
+  "dataset_requirements": [
+   "Recordings made with speaker consent"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "A REVIEW OF MACHINE LEARNING AND DEEP LEARNING APPLICATIONS IN HEALTHCARE, AFFECTIVE COMPUTING, SAFETY MONITORING, AGRICULTURE, CYBERSECURITY AND EDUCATION",
+    "url": "https://zenodo.org/records/24393467"
+   }
+  ],
+  "data_collection": "Record sample lectures with permission and transcribe a test set.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Speech pipeline"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Search"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Accuracy study and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Word error rate on the team's test set",
+   "Time to find a topic",
+   "Task completion rate, error types and System Usability Scale score from a pilot"
+  ],
+  "expected_outcome": "A working prototype for searchable captions for recorded lectures with a measured evaluation of real-world field evaluation.",
+  "risks": [
+   "Accents and noise reduce accuracy",
+   "Recording consent",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-337af125d697",
+   "PAP-0ebb6906e100",
+   "PAP-dbd86e91c10c",
+   "PAP-58493e7b6ad6",
+   "PAP-19a537cf9892",
+   "PAP-8cd7934ed334"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "id": "PRJ-973980e077a9",
+  "topic_id": "waste-sorting",
+  "aspect_id": "indic",
+  "gap_id": "GAP-973980e077a9",
+  "first_seen": "2026-12-17",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Camera-based waste sorting guide with local rules (focus: Indian languages and Indian context)",
+  "objectives": [
+   "Reproduce a baseline for waste segregation guidance",
+   "Address Indian languages and Indian context",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Computer Vision",
+  "priority_area": "Personal productivity",
+  "problem": "People are unsure how to separate waste, so recyclables get mixed.",
+  "target_users": [
+   "Households",
+   "Campus housekeeping"
+  ],
+  "existing_approaches": [
+   "Posters",
+   "Colour-coded bins"
+  ],
+  "research_gap": "Hypothesis. 0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A phone web app that suggests a bin using local rules and says when it is unsure.",
+  "key_innovation": "Data, interface and evaluation are built around a named Indian language and setting from the start. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Camera capture",
+   "Classifier",
+   "Local rule table",
+   "Unsure path",
+   "Feedback"
+  ],
+  "technology_stack": [
+   "Python",
+   "PyTorch",
+   "ONNX",
+   "React"
+  ],
+  "dataset_requirements": [
+   "Public waste image sets after licence check, plus campus photos"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "COMPUTER VISION-BASED AUTOMATED DETECTION OF CASTING DEFECTS IN ШХ15 BEARING RINGS",
+    "url": "https://zenodo.org/records/19557672"
+   },
+   {
+    "name": "FWNet Wood Waste Dataset: A Hierarchical Image Collection for Furniture Manufacturing Recycling",
+    "url": "https://zenodo.org/records/20674124"
+   },
+   {
+    "name": "NIR-MFCO dataset: Near-infrared-based false-color images of post-consumer plastics at different material flow compositions and material flow presentations",
+    "url": "https://zenodo.org/records/7638775"
+   },
+   {
+    "name": "The Brazilian Soil Spectral Library (VIS-NIR-SWIR-MIR) Database: Open Access",
+    "url": "https://zenodo.org/records/8361419"
+   },
+   {
+    "name": "The Six Nobel Confusion: A Forensic Audit of the Brewer/CollectiveOS Anomalies",
+    "url": "https://zenodo.org/records/19519174"
+   }
+  ],
+  "data_collection": "Photograph common local items and label them.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Data"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Model"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Web app"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Evaluation and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Macro-F1 on local photos",
+   "Share correctly marked unsure",
+   "Task performance on a locally collected Indian test set, reported separately per language or region"
+  ],
+  "expected_outcome": "A working prototype for waste segregation guidance with a measured evaluation of Indian languages and Indian context.",
+  "risks": [
+   "Look-alike materials",
+   "Local rules differ",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-1486df965019",
+   "PAP-ec5a2697c051",
+   "PAP-4a1dbb8e4fd7",
+   "PAP-0904effe60d5",
+   "PAP-7caa5c8183e0",
+   "PAP-34c791d8f16b"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
+  "title": "Consumer-Facing Explanations for Fraud Alerts",
+  "problem": "People and small merchants get little explanation of why a digital payment looks unusual.",
+  "proposed_solution": "Utilize SHAP values and LIME feature importances within a constrained Large Language Model (LLM) to generate explanations of transactions for human consumption as well as justifications of transactions for a given policy.",
+  "key_innovation": "Combining SHAP values and LIME feature importances within a constrained Large Language Model (LLM) to produce end-user understandable explanations.",
+  "data_collection": "Collect digital payment transaction features, alerts, and policy constraints.",
+  "hardware": "Standard compute resources for model inference and constrained LLM execution.",
+  "expected_outcome": "Generation of end-user understandable alerts, transaction explanations for human consumption, and policy justifications for mobile payment customers and small merchants.",
+  "objectives": [
+   "Generate end-user understandable alerts for mobile payment customers",
+   "Use SHAP values and LIME feature importances within a constrained Large Language Model (LLM)",
+   "Generate explanations of transactions for human consumption and justifications of transactions for a given policy"
+  ],
+  "methodology": [
+   "Extract SHAP values and LIME feature importances from digital payment transaction data",
+   "Feed feature importances into a constrained Large Language Model (LLM)",
+   "Produce human-consumable explanations and policy justifications for unusual transactions"
+  ],
+  "architecture": [
+   "Feature Importance Extraction Module (SHAP and LIME)",
+   "Constrained Large Language Model (LLM) Module",
+   "Consumer Alert User Interface"
+  ],
+  "technology_stack": [
+   "SHAP",
+   "LIME",
+   "Large Language Model (LLM)"
+  ],
+  "evaluation_metrics": [
+   "Triage readiness",
+   "Audit defensibility",
+   "Human consumption readability"
+  ],
+  "target_users": [
+   "People and small merchants",
+   "Mobile payment customers"
+  ],
+  "id": "PRJ-c1e9516169c0",
+  "origin": "ai",
+  "topic_id": "txn-anomaly",
+  "aspect_id": "ai",
+  "gap_id": "GAP-5231fd511966",
+  "first_seen": "2026-12-17",
+  "domain": "AI/ML",
+  "priority_area": "Digital safety",
+  "generation_method": "Drafted by gemini-3.5-flash from quoted evidence. Check every claim.",
+  "existing_approaches": [
+   "Existing approaches focus primarily on producing explanations and graph rationales for internal fraud analysts and compliance auditing rather than generating end-user understandable alerts for mobile payment customers. Explainability outputs (subgraph rationales and ranked feature drivers) enabled analysts to trace alerts to recent high-salience counterparties, burst-transfer patterns, and device/session inconsistencies, improving triage readiness and audit defensibility."
+  ],
+  "research_gap": "Consumer-Facing Explanations for Fraud Alerts to generate end-user understandable alerts for mobile payment customers.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "dataset_requirements": [
+   "Digital payment transaction logs and fraud alert data"
+  ],
+  "dataset_search_results": [],
+  "risks": [
+   "Prior approaches focus primarily on internal fraud analysts and compliance auditing rather than end users",
+   "Datasets named by the model must be confirmed to exist."
+  ],
+  "estimated_cost": "Not specified. (Estimate proposed by an AI model; not a quotation)",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Machine Learning Specialist - SHAP & LIME Integration"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "LLM Engineer - Constrained Model & Policy Rules"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Backend Systems Developer - Alert Data Pipeline"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "UI/UX Designer - Mobile Payment Alert Interface"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Month 1: Define system specifications and setup transaction feature processing."
+   },
+   {
+    "month": 2,
+    "milestone": "Month 2: Implement SHAP values and LIME feature importance algorithms."
+   },
+   {
+    "month": 3,
+    "milestone": "Month 3: Develop and constrain the Large Language Model (LLM) for natural language explanation."
+   },
+   {
+    "month": 4,
+    "milestone": "Month 4: Integrate SHAP/LIME outputs with the constrained LLM framework."
+   },
+   {
+    "month": 5,
+    "milestone": "Month 5: Build consumer-facing interfaces for mobile payment customers and small merchants."
+   },
+   {
+    "month": 6,
+    "milestone": "Month 6: Conduct final evaluation of explanation quality, triage readiness, and audit defensibility."
+   }
+  ],
+  "feasibility": "Medium",
+  "references": [
+   "PAP-60c79e2bdb83",
+   "PAP-f7fbc85d9499"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "No candidate dataset found automatically; confirm data availability",
+    "Unsupported claim: Existing approaches focus primarily on producing explanations and graph rationales for internal fraud analysts and compliance auditing rather than generating end-user understandable alerts for mobile payment customers.",
+    "Missing evidence: Evidence that existing approaches focus primarily on internal fraud analysts and compliance auditing rather than generating end-user understandable alerts for mobile payment customers.",
+    "AI-drafted: manual review required"
+   ]
+  }
+ },
+ {
   "id": "PRJ-6ce0589d5d01",
   "topic_id": "web-vitals",
   "aspect_id": "indic",

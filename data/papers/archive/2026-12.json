@@ -1,5 +1,1204 @@
 [
  {
+  "title": "Automated Waste Classification System Using Computer Vision and Deep Learning",
+  "authors": [
+   "Bharathi S",
+   "Indumathi SS",
+   "Dhanusri M",
+   "Bharath Kumar M",
+   "Rubadevi G"
+  ],
+  "publication_date": "2026-12-10",
+  "abstract": "This paper presents an automated waste classification system that sorts garbage into four primary groups: recyclable, nonrecyclable, hazardous, and organic. Traditional manual segregation methods fail to separate these categories effectively, leading to landfill overflow and environmental contamination. The proposed system uses computer vision and deep learning to detect and classify waste items in real time. Images captured by a digital camera are pre-processed and evaluated by a trained neural network model. By accurately identifying organic materials for composting, recyclables for processing, hazardous waste for safe containment, and non-recyclables for landfills, the system provides a scalable solution for smart waste bins and modern recycling facilities.",
+  "doi": "10.5281/zenodo.25038375",
+  "url": "https://doi.org/10.5281/zenodo.25038375",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1486df965019",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an automated waste classification system that sorts garbage into four primary groups: recyclable, nonrecyclable, hazardous, and organic.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-16T23:12:11Z"
+  }
+ },
+ {
+  "title": "Monetization And Financial Management: Personal Branding for Nano - Influencer",
+  "authors": [
+   "Suparman Saragih",
+   "Chelsea Renata Saragih",
+   "Liharman Saragih"
+  ],
+  "publication_date": "2026-11-23",
+  "abstract": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media. The research employs a qualitative approach with an exploratory design. Data were collected through semi-structured interviews with six content creators, selected using purposive sampling. Data analysis was conducted using a thematic analysis approach, involving transcription, coding, categorization, and the interpretation of themes. The results indicate that the primary sources of income for the participants include affiliate marketing, endorsements or brand collaborations, paid promotions, and the sale of personal products. The findings imply that personal branding is crucial for generating monetization. Furthermore, the study reveals that nano-influencer tend to focus primarily on how to achieve monetization, while paying little attention to financial management and lacking an understanding of tax obligations",
+  "doi": "10.36985/e7w29380",
+  "url": "https://doi.org/10.36985/e7w29380",
+  "venue": "Jurnal Ilmiah AccUsi",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-58439073379b",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:49Z"
+  }
+ },
+ {
+  "title": "A Secure IoT–Blockchain Framework for Vaccine Cold‐Chain Monitoring With Predictive Analytics",
+  "authors": [
+   "Lakshmanan Muthusamy",
+   "Saravanakumar Sengottaiyan",
+   "Joshuva Arockia Dhanraj",
+   "Sriramkumar R"
+  ],
+  "publication_date": "2026-11-01",
+  "abstract": "ABSTRACT Objective The objective of this research is to design and test a framework for secure monitoring of a vaccine cold‐chain with the help of Internet of Things (IoT) sensors, blockchain‐based provenance verification, and predictive analytics. Methods The architecture of PharmaChain IoT Vault is an integrated system comprising low‐power IoT telemetry acquisition, secure Message Queuing Telemetry Transport (MQTT)‐based communication, integrity verification using SHA‐256, a permissioned blockchain infrastructure, off‐chain telemetry storage, and a forecasting module for transformers. A real‐world vaccine cold‐chain logistics (VCL) dataset of 26,674 observations was used for experimental evaluation, spanning 30 vaccine batches, 12 monitoring sites, and multiple distribution steps. To evaluate the feasibility of secure predictive monitoring under heterogeneous operational conditions, descriptive analysis and baseline forecasting evaluation, along with blockchain‐enabled provenance verification, were performed. Results There was a significant temporal variability in the dataset due to the changes in storage, transportation, and distribution conditions. Forecasting experiments using a baseline autoregressive model showed that it outperformed a persistence baseline, with lower mean absolute error (12.58°C) and root mean square error (15.15°C), thereby validating the use of vaccine logistics telemetry for predictive monitoring. The blockchain layer preserved the provenance of telemetry records in a tamper‐evident manner by anchoring their SHA‐256 hashes in the ledger, enabling cryptographic integrity verification. Conclusions It is shown that secure telemetry acquisition, blockchain‐based provenance verification, and predictive analytics can be integrated into a single framework for vaccine cold‐chain monitoring. The proposed architecture can be used to develop a system for trustworthy, intelligent management of cold chains and to illustrate the challenges of forecasting in a heterogeneous logistics environment. Future research will involve testing more complex forecasting models and testing the framework in operational conditions. Clinical Trial Registration Not applicable. This study does not involve a clinical trial.",
+  "doi": "10.1002/puh2.70431",
+  "url": "https://doi.org/10.1002/puh2.70431",
+  "venue": "Public Health Challenges",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e06efd6b272f",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "ABSTRACT Objective The objective of this research is to design and test a framework for secure monitoring of a vaccine cold‐chain with the help of Internet of Things (IoT) sensors, blockchain‐based provenance verification, and predictive analytics.",
+  "methodology": [
+   "transformer"
+  ],
+  "limitations": [
+   "Future research will involve testing more complex forecasting models and testing the framework in operational conditions.",
+   "This study does not involve a clinical trial."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:35Z"
+  }
+ },
+ {
+  "title": "Low-Cost IoT System for Real-Time Monitoring of Oncology Drug Cold Chain in Resource-Limited Settings",
+  "authors": [
+   "Italo Lon-Kan",
+   "Carlos Lon-Kan"
+  ],
+  "publication_date": "2026-11-01",
+  "abstract": "PURPOSE Monoclonal antibody therapies used in cancer treatment, including trastuzumab, bevacizumab, nivolumab, and pembrolizumab, require strict storage conditions between 2°C and 8°C to maintain stability and therapeutic efficacy. In many low- and middle-income countries (LMICs), cold chain monitoring still relies on manual temperature recording, which limits traceability and delays detection of temperature excursions. This study presents an adaptation of an open-source IoT-based system for real-time monitoring of oncology drug storage conditions. METHODS The proposed system is based on MHUTEMP, a low-cost IoT monitoring platform integrating an ESP32 microcontroller and a calibrated DS18B20 temperature sensor with ±0.1°C accuracy. The system uses WebSocket communication for real-time data transmission to a Node.js backend, enabling continuous monitoring with updates every 2 seconds. Data are visualized through a web-based dashboard and stored in a MongoDB database every 10 minutes for historical analysis and traceability. RESULTS The system enables continuous, real-time monitoring of storage conditions, eliminating reliance on manual recording. Its architecture allows immediate detection of temperature deviations that may compromise drug integrity. The platform demonstrates low latency (∼50 ms in local network conditions) and reliable performance, supporting both real-time visualization and historical data analysis. The open-source and cloud-independent design ensures full data ownership and scalability across multiple storage units. CONCLUSION This study demonstrates that low-cost IoT solutions can effectively support cold chain monitoring for oncology drugs in resource-limited settings. By ensuring temperature stability and enabling early detection of anomalies, the system contributes to preserving the efficacy of high-value cancer therapies and improving patient safety. This approach highlights the potential of locally developed technologies to address critical challenges in global cancer control.",
+  "doi": "10.1200/go-26-14000",
+  "url": "https://doi.org/10.1200/go-26-14000",
+  "venue": "JCO Global Oncology",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e55b625e397c",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents an adaptation of an open-source IoT-based system for real-time monitoring of oncology drug storage conditions.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:35Z"
+  }
+ },
+ {
+  "title": "Creation of a Mobile Health Application to Support Medication Adherence among Blind patients: The “Blind-Spot” Project",
+  "authors": [
+   "Mohammad M. Al-Ahmad",
+   "Sawsan Shanableh",
+   "Muaed Jamal Alomar"
+  ],
+  "publication_date": "2026-10-03",
+  "abstract": "This research is intended to discuss the problem of compliance and adherence among people in general then narrows the scope of discussion to people with visual disabilities. It aims to create a computer application which can be uses as mobile phone app to help both the visually impaired and non-visually impaired patients in taking their medications properly. This will help in reducing medication errors, improving patient’s compliance, take medications on time, safety and assure more degree of patient independency and autonomy. The application also provides patients with medical advice, drug information and dosing regimens while opens a direct contact with the pharmacist. The application will help pharmacists in the process of patient counseling and education; it also helps in medication reconciliation. This will become a manner of concordance between the patient and the pharmacist on every aspect of the treatment. An algorithm has been developed to be able to read bar codes of medications, retrieve the information from the program, analyze data related to a specific blind patient then give the right advice, alarm, reminder, warning, refill and expiry date. From the perspective of the pharmacist, light-spot will be linked to a program downloaded onto the pharmacist’s computer that enables fitting information related to the drug needed and have profiles for each patient made, making it easier for all types of patients to take their medications.",
+  "doi": "10.52711/0974-360x.2026.00668",
+  "url": "https://doi.org/10.52711/0974-360x.2026.00668",
+  "venue": "Research Journal of Pharmacy and Technology",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2085b5abb948",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This research is intended to discuss the problem of compliance and adherence among people in general then narrows the scope of discussion to people with visual disabilities.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:44Z"
+  }
+ },
+ {
+  "title": "Development of a mobile application-based medication adherence system",
+  "authors": [
+   "E.A. Adegunloye",
+   "B.C. Ubochi"
+  ],
+  "publication_date": "2026-09-30",
+  "abstract": "Medication non-adherence has brought about significant challenges to the management of chronic disease, sometimes resulting in adverse health outcomes and increased healthcare costs. This study describes in detail the development of a mobile application which is designed to improve the medication adherence among patients with chronic diseases by providing real-time reminders and allowing direct communication between patients and their care providers. This mobile application is built with Flutter and Firebase for real-time data storage and synchronization, providing a secure messaging system, customizable reminders, and access to health data of patients. The developed application has a start-up time of 1.2 seconds and an optimized application size of 15 MB. A performance evaluation of the developed system indicates that it outperforms recent published results across different metrics. Overall, the results indicate the application's usability and effectiveness in supporting adherence, as users experienced improved performance in adherence behaviors.",
+  "doi": "10.36108/laujet/6202.02.0390",
+  "url": "https://doi.org/10.36108/laujet/6202.02.0390",
+  "venue": "LAUTECH Journal of Engineering and Technology",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b38d0c22bcc7",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study describes in detail the development of a mobile application which is designed to improve the medication adherence among patients with chronic diseases by providing real-time reminders and allowing direct communication between patients and their care providers.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:36Z"
+  }
+ },
+ {
+  "title": "Financial Literacy and Income Management Practices of Fishermen in Samal District",
+  "authors": [
+   "Dhel Mark L. Montejo",
+   "Jer Leonard D. Luengo",
+   "Francis John D. Gabato",
+   "Cornelio Jr. R. Monteroso"
+  ],
+  "publication_date": "2026-09-30",
+  "abstract": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal. Using a descriptive-correlational research design, adapted and modified questionnaires were administered through total population sampling to 362 registered fishermen across all barangays. Statistical tools, including the mean, Pearson's r, and regression analysis, were used to analyze the data. The level of financial literacy among fishermen was very high, indicating that it was evident. The income management practices of fishermen were described as high, indicating that such practices were evident. Among the four indicators, budgeting was rated very high, spending and saving were rated high, while investing was rated average and described as somewhat evident. A significant positive relationship was found between financial literacy and income management practices, indicating a noticeable connection between the two variables. Regression analysis further revealed that financial literacy significantly influences income management practices, suggesting that the more knowledgeable fishermen are about financial concepts, the more effectively they apply these practices in their daily financial decisions. The results align with the Financial Capability Theory and Self-Determination Theory, which emphasize the importance of financial knowledge, behavior, and self-motivation in achieving sound financial outcomes. Based on these findings, it is recommended that fishermen maintain their budgeting, spending, and saving practices while improving their investing habits through participation in community-based seminars and trainings on investment opportunities, and that government agencies implement financial literacy programs and collaborate with local banks and financial institutions to provide accessible financial services and counseling for fisherfolk.",
+  "doi": "10.58806/ijirme.2026.v5i9n19",
+  "url": "https://doi.org/10.58806/ijirme.2026.v5i9n19",
+  "venue": "International Journal of Innovative Research in Multidisciplinary Education",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-cfacb1c6a41f",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:11:55Z"
+  }
+ },
+ {
+  "title": "[2026-09-15] Effectiveness of a Mobile Application in Promoting Medication Adherence Among Patients With Type 2 Diabetes in a Thai Primary Care Setting: A Randomized Controlled Trial",
+  "authors": [
+   "Kanyapha Chanjiragitti",
+   "Natthakorn Pongsettakul",
+   "Thunyarat Anothaisintawee"
+  ],
+  "publication_date": "2026-09-15",
+  "abstract": "Background: Medication adherence is an important factor influencing glycemic control in patients with type 2 diabetes mellitus (T2DM). While mobile health applications have been developed to support self-management, research on medication reminder apps for patients with diabetes in Thailand remains limited. Objective: To evaluate the effectiveness of a medication reminder mobile application on medication adherence compared with usual care in patients with T2DM. Methods: A randomized controlled trial was conducted at the Family Medicine Outpatient Clinic, Ramathibodi Hospital. Adults aged ≥ 18 years with T2DM, hemoglobin A1c (HbA1c) ≥ 7% or fasting blood glucose (FBG) ≥ 130 mg/dL, and suboptimal adherence (Medication Adherence Scale in Thais [MAST] < 34) were enrolled. Participants were randomly assigned (1:1) to usual care or usual care plus a medication reminder application for 3 months. The primary outcome was the change in MAST score. Secondary outcomes included changes in FBG and HbA1c. Results: Thirty-one participants were randomized (control, n = 16; intervention, n = 15). At baseline, medication adherence was significantly lower in the intervention group than in the control group (mean [SD] MAST score, 27.07 [4.82] vs 30.06 [2.46]; P = .042). After 3 months, the intervention group demonstrated a greater unadjusted improvement in MAST score (mean [SD] change, 6.87 [4.58] vs 2.69 [4.14]; between-group difference, 4.18 points; P = .012). However, after adjustment for baseline adherence using analysis of covariance, the between-group difference was no longer statistically significant (adjusted mean difference, 2.04 points; 95% CI, -0.73 to 4.80; P = .143). No statistically significant between-group differences were observed in FBG or HbA1c. Conclusions: The medication reminder application was associated with improved medication adherence among patients with T2DM; however, the between-group difference was not statistically significant after adjustment for baseline adherence. No significant improvements in glycemic outcomes were observed during the 3-month follow-up. These preliminary findings require confirmation in a larger, adequately powered randomized controlled trial.",
+  "doi": "10.33165/rmj.2027.e281174",
+  "url": "https://doi.org/10.33165/rmj.2027.e281174",
+  "venue": "Research Medical Journal",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a229b89c108c",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:46Z"
+  }
+ },
+ {
+  "title": "AI-Powered Waste Segregation using Computer Vision & Machine Learning",
+  "authors": [
+   "Preya Sanghvi",
+   "Mitrajsinh Jadeja",
+   "Vidhisha Maradiya",
+   "Dhara Joshi"
+  ],
+  "publication_date": "2026-09-01",
+  "abstract": "Waste management has become a challenge that is increasingly taking a global dimension, and for that reason, there is a need for precise and efficient waste classification for enhanced recycling methods. The current project describes a waste classification system using artificial intelligence, which involves the use of machine learning and computer vision to classify various forms of waste based on image inputs. The proposed system makes use of transfer learning for the determination of worthwhile visual attributes for enhanced classification. The system has been trained using image sets to ensure that it performs accurately when it comes to image classification. Moreover, a platform has been developed for the demonstration of the effectiveness of the automated waste classification system using image inputs to classify waste.",
+  "doi": "10.1109/icact70625.2026.11748741",
+  "url": "https://doi.org/10.1109/icact70625.2026.11748741",
+  "venue": "",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4a1dbb8e4fd7",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:12Z"
+  }
+ },
+ {
+  "title": "Designing an Integrated IoT Monitoring and Value Stream Mapping Intervention to Reduce In-Storage Food Loss in a Thai SME Cold Chain",
+  "authors": [
+   "Jirapat Wanitwattanakosol",
+   "Grerg Suriyamanee",
+   "Nadthawat Muenmanee"
+  ],
+  "publication_date": "2026-08-21",
+  "abstract": "In-storage food loss is a persistent yet under-addressed source of economic, environmental, and social waste in small and medium-sized enterprise (SME) cold chains, where continuous monitoring and lean workflows are typically absent. This study asks how such loss can be reduced under SME constraints and what benefits an intervention designed for that setting could yield. Following a design science approach in a Thai chilled warehouse case, it develops an integrated intervention coupling an Internet of Things (IoT) early-warning platform—ESP-32 and DHT22 sensing with commodity-specific alerting through the LINE Messaging API—with value stream mapping (VSM) of the depositing and withdrawing workflows. Monitoring showed that 7.4% of quality-controlled readings exceeded the 6 °C control threshold. Value stream analysis established that elapsed time is governed by information latency rather than physical work and that produce spends 290 min per handling cycle outside controlled conditions. The redesigned workflows project lead-time reductions of 47.5% and 69.4% and remove 125 min of that exposure. An ex ante Triple Bottom Line assessment estimates approximately 19,700 kg of avoided produce loss, 6500 kg CO2e, and 590,000 THB retained annually. This study contributes a complementarity account of digital monitoring and process improvement, advancing SDG Target 12.3.",
+  "doi": "10.3390/su18168582",
+  "url": "https://doi.org/10.3390/su18168582",
+  "venue": "Sustainability",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "cold-chain"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c5bcf0153d90",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study asks how such loss can be reduced under SME constraints and what benefits an intervention designed for that setting could yield.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:34Z"
+  }
+ },
+ {
+  "title": "Computer vision for waste sorting and recycling contamination reduction: A U.S application",
+  "authors": [
+   "Omotola Ogunsola"
+  ],
+  "publication_date": "2026-06-30",
+  "abstract": "Recycling contamination remains a persistent barrier to efficient material recovery in U.S. material recovery facilities, reducing bale quality, increasing processing costs, and limiting environmental gains. Although computer vision and artificial intelligence systems have been introduced to improve sorting performance, the literature remains fragmented, with limited synthesis of technical capabilities, economic viability, and environmental implications within a unified U.S. context. This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization. The study critically examines model architecture, dataset limitations, real-time constraints, and reported industrial deployments, while also assessing economic and policy implications. Findings indicate that AI consistently improves contamination reduction and material recovery in secondary sorting lines, yet challenges persist in generalization, dataset standardization, and cost scalability. The paper provides an integrated framework linking technical performance, operational economics, and environmental impact to guide future research and deployment strategies.",
+  "doi": "10.30574/msarr.2026.17.1.0084",
+  "url": "https://doi.org/10.30574/msarr.2026.17.1.0084",
+  "venue": "Magna Scientia Advanced Research and Reviews",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7caa5c8183e0",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization.",
+  "methodology": [],
+  "limitations": [
+   "The study critically examines model architecture, dataset limitations, real-time constraints, and reported industrial deployments, while also assessing economic and policy implications.",
+   "The paper provides an integrated framework linking technical performance, operational economics, and environmental impact to guide future research and deployment strategies."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:14Z"
+  }
+ },
+ {
+  "title": "Waste Recycling of Scallop Shells in Concrete Production: Mechanical Behavior and Environmental Safety for End-of-Life Classification",
+  "authors": [
+   "Farjallah Alassaad",
+   "Houssam Affan",
+   "Abdelrahman Mohamad",
+   "Amro Yaghi",
+   "Bechara Haddad"
+  ],
+  "publication_date": "2026-06-22",
+  "abstract": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass. The originality of the work lies in combining conventional mechanical and durability tests with a six-month environmental monitoring protocol under simulated rainfall and an end-of-life regulatory interpretation of chemical release. Processed shells were used as a 2/20 mm coarse fraction and characterized by a density of 2713 kg/m3, a water absorption of 2.93%, and a Los Angeles coefficient of 15.1. At 28 days, compressive strength decreased from 33.7 MPa for the reference concrete to 27.9 MPa, 28.1 MPa, and 26.7 MPa for SS20, SS30, and SS40, respectively. Water-accessible porosity increased from 7.8% to 9.9%, and carbonation depth after 70 days increased from 6.2 mm to 12.8 mm at 40% shell replacement. In contrast, chloride ion migration decreased from 19.0 × 10−12 m2/s for the reference concrete to 17.4, 16.3, and 12.1 × 10−12 m2/s at 90 days for SS20, SS30, and SS40, respectively. Environmental monitoring showed low runoff concentrations for anions and trace metals, all below the French regulatory thresholds considered in this work. Under the conditions of this study, shell replacement up to 30% appears technically feasible for non-structural or lightly loaded applications, while the environmental behavior remained compatible with an inert end-of-life classification.",
+  "doi": "10.3390/recycling11060111",
+  "url": "https://doi.org/10.3390/recycling11060111",
+  "venue": "Recycling",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-34c791d8f16b",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:15Z"
+  }
+ },
+ {
+  "title": "Smart Waste Sorting Through Advanced Computer Vision: Optimizing YOLOv11 for High-Accuracy Waste Classification",
+  "authors": [
+   "Lasmedi Afuan",
+   "Agus Darmawan",
+   "Raden Demas Amirul Plawirakusumah",
+   "Putranto Surya Wijanarko"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "This research aims to develop a high-accuracy, real-time waste classification system to overcome the inefficiencies and errors associated with manual sorting. The methodology utilizes the advanced YOLO11x-cls architecture, enhanced through transfer learning and optimized using Stochastic Gradient Descent (SGD). Based on the TrashNet dataset containing 2,390 images across five categories (cardboard, glass, metal, paper, and plastic) the study involved rigorous hyperparameter tuning, identifying an optimal initial learning rate of 0.00075. The system was subjected to systematic hyperparameter tuning using a targeted grid search strategy to identify the optimal balance between convergence speed and stability. Key findings demonstrate a superior testing accuracy of 98.16%, an F1-Score of 0.9816, and an inference speed of 35 FPS, proving the system's readiness for real-time applications. Notably, the SGD optimizer provided better stability and generalization than AdamW on this dataset. The novelty of this study lies in being among the first to implement YOLOv11 for waste management, leveraging its new C3K2 and C2PSA blocks to achieve a 1–5% F1-Score improvement over previous YOLO versions while requiring 20% fewer parameters than YOLOv8. This improvement offers a scalable, lightweight solution for edge-computing devices, directly supporting global environmental sustainability goals. The proposed system offers a scalable and hardware-efficient solution for real-time edge deployment in smart waste management infrastructure.",
+  "doi": "10.28991/hij-2026-07-02-015",
+  "url": "https://doi.org/10.28991/hij-2026-07-02-015",
+  "venue": "HighTech and Innovation Journal",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-dbf9784977c7",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This research aims to develop a high-accuracy, real-time waste classification system to overcome the inefficiencies and errors associated with manual sorting.",
+  "methodology": [
+   "transfer learning",
+   "YOLO"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:17Z"
+  }
+ },
+ {
+  "title": "Financial technology and personal financial management: The mediating role of digital financial inclusion",
+  "authors": [
+   "Ana Mufidah",
+   "Kamila Nur Afifah",
+   "Sumani Sumani"
+  ],
+  "publication_date": "2026-05-29",
+  "abstract": "Although financial technology has increased university students’ opportunity to use digital financial services, differences in their financial management behavior show that access alone does cannot guarantee good financial management. Therefore, this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management. The sample for this research was 370 respondents. Data were analyzed using PLS-SEM. According to the outcomes of the study, there is an effect between financial technology on digital financial inclusion and personal financial management. Digital financial inclusion contributes substantially to personal financial management. Furthermore, digital financial inclusion has been shown to facilitate the relationship between connection between financial technology and personal financial management. This study enriches the literature on personal financial management behaviour, particularly by examining the contribution of financial technology and the mediating role of digital financial inclusion. The practical implication is that advancing digital financial inclusion via enhanced digital infrastructure, user-oriented financial platforms, and financial literacy support from policymakers and fintech providers can facilitate future financial planning and strengthen personal financial management.",
+  "doi": "10.24123/mabis.v25i2.1117",
+  "url": "https://doi.org/10.24123/mabis.v25i2.1117",
+  "venue": "Manajemen dan Bisnis",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-47fe26e40388",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "Therefore, this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:48Z"
+  }
+ },
+ {
+  "title": "Exploring the Use of AI-Based Speech Recognition Platforms to Support Elementary Students’ Speaking Skills in Distance Learning",
+  "authors": [
+   "Saddam Fathurrachman"
+  ],
+  "publication_date": "2026-04-10",
+  "abstract": "This study explored the use of Google Assistant as an AI-based speech recognition tool to support elementary students’ speaking skills in distance learning. The study employed a descriptive qualitative approach involving 30 sixth-grade students, 5 teachers, and 2 parents from two primary schools in Indonesia during June–July 2025. The data were collected through classroom observations, semi-structured interviews, and documentation, and were analyzed thematically using Braun and Clarke’s framework to identify patterns in students’ speaking practice, perceptions, and the challenges encountered during implementation. The findings demonstrated that Google Assistant functioned as an interactive digital scaffold, providing students with flexible opportunities for repeated oral practice. Furthermore, students predominantly perceived the platform as a supportive, low-pressure, and enjoyable tool that significantly boosted their speaking confidence. However, the implementation revealed technical and pedagogical challenges, particularly regarding unequal device access, internet connectivity issues, and the necessity for clear instructional design. The study concludes that AI-based speech recognition tools hold substantial pedagogical potential for elementary distance learning, provided they are integrated within a supportive ecosystem involving active teacher facilitation and parental involvement.",
+  "doi": "10.35905/inspiring.v9i1.16462",
+  "url": "https://doi.org/10.35905/inspiring.v9i1.16462",
+  "venue": "Inspiring: English Education Journal",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-130ba7eacc15",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study explored the use of Google Assistant as an AI-based speech recognition tool to support elementary students’ speaking skills in distance learning.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:10Z"
+  }
+ },
+ {
+  "title": "The effect of reminder mobile application use on medication adherence after total thyroidectomy: a randomized controlled trial",
+  "authors": [
+   "Pınar Kaya",
+   "Sevilay Erden"
+  ],
+  "publication_date": "2026-03-09",
+  "abstract": "Abstract Purpose This study aimed to investigate the effect of using a reminder-based mobile application on medication adherence in patients who underwent total thyroidectomy. Materials and methods This randomized controlled trial followed CONSORT guidelines and included 63 patients who underwent total thyroidectomy at a university and a state hospital. The intervention group ( n = 31) used a reminder mobile application for 8 weeks, while the control group ( n = 32) received standard care. Data were collected at weeks 1, 4, and 8 using a personal information form, follow-up form, and Morisky eight-item medication adherence scale. Statistical analyses included chi-square, t -test, ANOVA, Mann–Whitney U , and Friedman tests. Results At week 4, the intervention group demonstrated significantly higher mean MMAS-8 scores compared to the control group (6.58 vs. 5.71, p = 0.016). Furthermore, at week 8, a statistically significant difference was observed between groups in terms of medication adherence levels based on MMAS-8 cutoff categories ( χ 2 = 9.6, p = 0.008). Discussion This study showed that a reminder-based mobile application effectively improved medication adherence in patients after total thyroidectomy. Increased adherence was observed in the intervention group, while a decline occurred in the control group. These findings indicate that reminder-based mobile health interventions may support medication adherence during the early postoperative period. Conclusion Reminder mobile applications can positively impact medication adherence. Integrating such tools into routine postoperative follow-up may support treatment continuity in patients receiving levothyroxine after total thyroidectomy. ClinicalTrials.gov identifier NCT05503576, registration date 08 December 2022.",
+  "doi": "10.1007/s00520-026-10533-0",
+  "url": "https://doi.org/10.1007/s00520-026-10533-0",
+  "venue": "Supportive Care in Cancer",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-11f5db2ee4af",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "Abstract Purpose This study aimed to investigate the effect of using a reminder-based mobile application on medication adherence in patients who underwent total thyroidectomy.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:40Z"
+  }
+ },
+ {
+  "title": "Automated Classification and Fiber Recovery Process Redesign for Waste Textiles Based on Computer Vision Sorting Algorithms",
+  "authors": [
+   "Bartosz Dabrowski"
+  ],
+  "publication_date": "2026-02-28",
+  "abstract": "Due to the intensification of globalization in production and consumption, the continuous growth of post-industrial textile waste has become an environmental issue. To address the urgent need for efficient and accurate classification of used textiles, this paper will introduce a fully automated classification and fiber recovery system based on advanced computer vision technology. High-resolution color near-infrared (RGB-NIR) imaging, multi-stage feature extraction, and an embedded module classifier network optimized for large-scale industrial applications are components of the designed system. A rigorous experiment used a dataset containing over 19,000 textile samples, which included various types of fibers, to simulate real-world environmental pollution around the globe. Compared to traditional manual operations or mechanized processes, the intelligent sorting system has excelled with a classification accuracy of over 96% and a fiber recovery rate of over 80%. The volume of operations and the error rate of pollutants have significantly improved. The recycling process will become more efficient. This study provides an implementation method for an industrial framework, with broader application potential beyond textile materials. Thru this work, an effective technical system is established to promote the sustainable reuse value chain of low-carbon recycled resources and to advance the equation of green industrial standards.",
+  "doi": "10.64972/jaat.2026v4.113",
+  "url": "https://doi.org/10.64972/jaat.2026v4.113",
+  "venue": "Journal of Applied Automation Technologies",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3e2fcddf34ca",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "To address the urgent need for efficient and accurate classification of used textiles, this paper will introduce a fully automated classification and fiber recovery system based on advanced computer vision technology.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:16Z"
+  }
+ },
+ {
+  "title": "The Relationship between Financial Literacy and Employee Personal Income Management in Myanmar",
+  "authors": [
+   "Yee Yee Thane",
+   "Zin Ko Ko",
+   "Nan Wai Linn",
+   "Yin Ko Ko"
+  ],
+  "publication_date": "2026-02-07",
+  "abstract": "This study explores the relationship between financial literacy and employee personal income management at MYTH Myanmar Legal Services Co., Ltd. Financial literacy encompassing budgeting, saving, investing, and managing debt is vital for promoting individual financial stability and workplace productivity. Using a descriptive mixed-method approach, the research examines how employees’ financial knowledge shapes their ability to manage income effectively. Findings reveal that most employees possess strong budgeting and saving habits but show limited engagement in investment and long-term financial planning. Respondents also expressed positive attitudes toward financial education, recognizing its role in improving decision-making and reducing financial stress. Moreover, enhanced financial literacy was found to contribute to higher job satisfaction and better performance. The study recommends implementing structured financial training and digital literacy programs to strengthen employees’ financial skills, build financial confidence, and support both personal and organizational well-being in Myanmar’s evolving financial environment",
+  "doi": "10.51583/ijltemas.2026.150100062",
+  "url": "https://doi.org/10.51583/ijltemas.2026.150100062",
+  "venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-34f4d0ae38e7",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study explores the relationship between financial literacy and employee personal income management at MYTH Myanmar Legal Services Co., Ltd.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:02Z"
+  }
+ },
+ {
+  "title": "Pilot usability study of a personalized mobile application to monitor medication adherence in hypertense patients",
+  "authors": [
+   "E Tauro",
+   "A Gorini",
+   "M Vigore",
+   "L Zanotti",
+   "M Pengo",
+   "A Croce",
+   "G Parati",
+   "E G Caiani",
+   "G Bilo"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Abstract Background The World Health Organization identifies low medication adherence as one of the main issues for increased morbidity and mortality rates among hypertense patients. Mobile applications aimed at monitoring medication adherence adopt a one-fits-all solution that is not tailored towards the needs and requirements of the final users. Purpose The aim of this study was to develop and evaluate the usability of a personalized mobile application as part of the InTakeCare platform to monitor medication adherence in chronic patients. Methods InTakeCare is a modular and scalable platform composed by a cloud database, an online server, a mobile application developed for Android devices, and a web dashboard that enabled physicians’ access and management of the therapies of their patients. Personalization was implemented through the use of Personas, fictional archetypes of potential patients, identifying their most relevant needs. Enrolled participants to the pilot study were requested to complete a survey containing information about their sociodemographic characteristics and the eHealth Literacy Scale (IT-eHEALS) questionnaire, that was used to assign them the corresponding Persona. Then, the physician created an account for them on the platform, inserting the posology and timing of the prescribed medications. For the duration of the study, participants received reminders at the defined time and 55 minutes later, with a 120 minute interval around the time set to confirm medicine intake. Based on the assigned Persona, personalized messages were automatically sent to the patient’s device to foster positive behavioral changes. After seven days, participants participated in a semi-structured interview including the System Usability Scale (SUS) questionnaire. Results Fifteen subjects (8M; 7F), with median (25th; 75th) age 61 (58; 69) years old participated in the study. IT-eHEALS scores ranged from 8 to 33, with a median value of 25 (16; 29). Overall, medium adherence to therapy was self-reported before the experiment. Post-experiment SUS questionnaire resulted in median score of 82.5 (61.25; 95.625). Semi-structured interview reported high interest and perceived innovation, with personalized messages being identified as useful and interesting, even though the information was usually already known to patients. Conclusions Participants were highly satisfied with the usability of the developed skill, with the median SUS score above the scientific literature score of 68 required for good usability. Participants perceived the solution as interesting and interactive, highlighting the presence of a doctor and the personalized messages as the most relevant features that could help them in maintaining interest towards their therapies. Further studies are required to asses the capabilities of the proposed solution on a broader population, with a longer use period to evaluate long term retention of positive behavioral changes",
+  "doi": "10.1093/ehjdh/ztaf143.080",
+  "url": "https://doi.org/10.1093/ehjdh/ztaf143.080",
+  "venue": "European Heart Journal - Digital Health",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-675f05f97b04",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "Purpose The aim of this study was to develop and evaluate the usability of a personalized mobile application as part of the InTakeCare platform to monitor medication adherence in chronic patients.",
+  "methodology": [
+   "survey",
+   "questionnaire",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:46Z"
+  }
+ },
+ {
+  "title": "VISION DRIVEN WASTE INTELLIGENCE FOR AUTOMATED RECYCLING DECISIONS",
+  "authors": [
+   "G Bhavana",
+   "V Venu Priya",
+   "D Yuva Teja",
+   "B Sneha",
+   "J Sruthi"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The sharp urbanization with the growing consumption develops the emission of solid waste that gives serious environmental and obstacles on the waste management. Well-separation of waste and recyclable stuffs is an important measure leading to a sustainable waste processing method; nevertheless, hand sorting is time consuming, laborious, and error-prone. This paper alleviates these drawbacks by proposing an automated system of waste identification using deep learning and computer vision methods. The recommended system applies an object detection model that is convolutional neural net to classify and detect the waste materials, including plastic, metal, paper, glass, and non-recyclable trash through visual images. This model examines real-time visuals or video streams to precisely identify types of waste thus making it possible to segregate the waste automatically. The system will run on edge computing platform so that there is low latency and its operation is cost-effective. It has been proven by experiments that the proposed strategy has a high classification accuracy and steady real-time performance. Moreover, the system may be combined with intelligent bins or robotic platforms to be deployed in terms of real time in urban areas. This solution would enable an effective and scaled out smart waste management and recycling usages.",
+  "doi": "10.56975/jetir.v13i2.575369",
+  "url": "https://doi.org/10.56975/jetir.v13i2.575369",
+  "venue": "Journal of Emerging Technologies and Innovative Research",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9e2e02703b54",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper alleviates these drawbacks by proposing an automated system of waste identification using deep learning and computer vision methods.",
+  "methodology": [
+   "object detection"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:10Z"
+  }
+ },
+ {
+  "title": "The Design and Implementation of an Intelligent Paid Waste Recycling Bin based on Computer Vision",
+  "authors": [
+   "Boyang Ren"
+  ],
+  "publication_date": "2025-12-30",
+  "abstract": "In the context of rapid urbanisation leading to a significant increase in household waste and the low efficiency of traditional recycling methods, this study has designed an intelligent paid rubbish recycling box integrated with computer vision technology. The system uses OpenMV for image acquisition, employs convolutional neural networks (CNN) to achieve automatic rubbish classification, and completes payment through 3D face recognition. The experiments show that CNN achieves a 98.5% recognition accuracy on the MNIST dataset, and data augmentation techniques further enhance the model's generalisation ability. The 3D face recognition algorithm has an accuracy rate of 98.5% which is superior to DeepFace's 97.3%, and the combination of rigid region matching and exclusion algorithm can balance the recognition speed and accuracy, reducing 65.1% of the computational load. The point reward mechanism of the recycling box effectively promotes user participation. This study not only improves the efficiency and classification accuracy of rubbish recycling but also lays a foundation for intelligent rubbish management and the development of the circular economy.",
+  "doi": "10.54097/4fryxk43",
+  "url": "https://doi.org/10.54097/4fryxk43",
+  "venue": "Highlights in Science Engineering and Technology",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-66597b4514bb",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "In the context of rapid urbanisation leading to a significant increase in household waste and the low efficiency of traditional recycling methods, this study has designed an intelligent paid rubbish recycling box integrated with computer vision technology.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:13Z"
+  }
+ },
+ {
+  "title": "DEVELOPMENT OF A MOBILE APPLICATION PROTOTYPE (ADHERENCE TRACKER) TO IMPROVE ANTIRETROVIRAL (ARV) MEDICATION ADHERENCE AMONG PEOPLE LIVING WITH HIV/AIDS (PLWHA) IN SURABAYA",
+  "authors": [
+   "Eko Budi Santoso"
+  ],
+  "publication_date": "2025-12-06",
+  "abstract": "Adherence to Antiretroviral (ARV) therapy remains a major challenge for People Living with HIV/AIDS (PLWHA) in Surabaya. This study aims to develop and analyze a mobile application prototype called Adherence Tracker as an effort to enhance adherence to ARV treatment. Employing a qualitative case study approach, data were collected through interviews, observations, and documentation involving PLWHA and healthcare professionals. The findings reveal that the application significantly improves medication consistency through reminder features, automated recording, and personalized motivational messages. Data analysis using the Miles and Huberman model indicated an increase in adherence levels to over 85%. In conclusion, Adherence Tracker proves effective as a user-centered technological innovation to strengthen ARV therapy management and support reproductive health resilience among PLWHA.",
+  "doi": "10.53625/ijss.v5i4.11908",
+  "url": "https://doi.org/10.53625/ijss.v5i4.11908",
+  "venue": "International Journal of Social Science",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f0510c0e1b66",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to develop and analyze a mobile application prototype called Adherence Tracker as an effort to enhance adherence to ARV treatment.",
+  "methodology": [
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:10:39Z"
+  }
+ },
+ {
+  "title": "Computer Vision for Glass Waste: Technologies and Sensors",
+  "authors": [
+   "Eduardo Adán",
+   "Antonio Adán"
+  ],
+  "publication_date": "2025-10-29",
+  "abstract": "Several reviews have been published addressing the challenges of waste collection and recycling across various sectors, including municipal, industrial, construction, and agricultural domains. These studies often emphasize the role of existing technologies in addressing recycling-related issues. Among the diverse range of waste materials, glass remains a significant component, frequently grouped with other multi-class waste types (such as plastic, cardboard, and metal) for segregation and classification processes. The primary aim of this review is to examine the technologies specifically involved in the collection and separation stages of waste in which glass represents a major or exclusive fraction. The second objective is to present the main technologies and computer vision sensors currently used in managing glass waste. This study not only references laboratory developments or experiments on standard datasets, but also includes projects, patents, and real-world implementations that are already delivering measurable results. The review discusses the technological possibilities, gaps, and challenges faced in this specialized field of research.",
+  "doi": "10.3390/s25216634",
+  "url": "https://doi.org/10.3390/s25216634",
+  "venue": "Sensors",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e34288ddd321",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study not only references laboratory developments or experiments on standard datasets, but also includes projects, patents, and real-world implementations that are already delivering measurable results.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:12Z"
+  }
+ },
+ {
+  "title": "The Effect of Financial Literacy, Financial Attitude, and Income on Personal Financial Management Behavior Among Millennials in Lhokseumawe City",
+  "authors": [
+   "Koko Bustami",
+   "Najwa Fauziah",
+   "Rina Oktaviany",
+   "Murni Murni"
+  ],
+  "publication_date": "2025-10-28",
+  "abstract": "This study examines the influence of financial literacy, financial attitude, and income on the personal financial management behavior of millennials in Lhokseumawe City. As a productive demographic, millennials face significant economic pressures, making effective financial management crucial. This study aims to determine the influence of financial literacy, financial attitude, and income on personal financial management behavior of the millennial generation in Lhokseumawe City. The population in this study consisted of all millennial generations in Lhokseumawe City aged between 29 and 44 years, totaling 47,732 people. The approach used in this study was quantitative, employing a survey method by distributing questionnaires to 100 respondents selected through simple random sampling techniques. Data analysis was carried out using multiple linear regression to test the partial and simultaneous effects of the independent variables on the dependent variable. The results of the study indicate that, partially, financial attitude has a significant effect on personal financial management behavior, while financial literacy and income do not have a significant partial effect. However, simultaneously, the three variables have a significant effect on the personal financial management behavior of the millennial generation in Lhokseumawe City. This study implies that increasing positive financial attitudes plays an important role in forming healthy financial behavior. In addition, although financial literacy and income do not have a direct effect, it remains necessary to increase financial awareness and understanding in the younger generation.",
+  "doi": "10.55324/josr.v4i10.2855",
+  "url": "https://doi.org/10.55324/josr.v4i10.2855",
+  "venue": "Journal of Social Research",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-5a0ed84859a3",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines the influence of financial literacy, financial attitude, and income on the personal financial management behavior of millennials in Lhokseumawe City.",
+  "methodology": [
+   "survey",
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:11:58Z"
+  }
+ },
+ {
+  "title": "Pengaruh financial attitude, income, locus of control, financial literacy terhadap financial management behavior gamers yang melakukan transaksi lootbox pada game Genshin Impact",
+  "authors": [
+   "Prima William Adiputra",
+   "Harlina Meidiaswati"
+  ],
+  "publication_date": "2025-09-29",
+  "abstract": "Penelitian ini bertujuan untuk meneliti faktor-faktor yang dapat memengaruhi financial management behavior gamers yang melakukan transaksi lootbox pada game Genshin Impact. Penelitian ini menggunakan pendekatan kuantitatif dengan data bersumber pada data primer yang didapatkan dari 176 responden yang dikumpulkan melalui penyebaran kuesioner. Karakteristik responden pada penelitian ini adalah gamers yang memiliki income, dan pernah melakukan transaksi pada game Genshin Impact. Data yang telah terkumpul diolah menggunakan teknik analisis SEM-PLS (Structural Equation Modelling-Partial Least Square) dengan bantuan software SmartPLS 4. Hasil penelitian ini menunjukkan bahwa variabel financial attitude dan locus of control berpengaruh signifikan terhadap financial management behavior. Sedangkan variabel income dan financial literacy tidak berpengaruh terhadap financial management behavior.",
+  "doi": "10.26740/jim.v13n3.p645-660",
+  "url": "https://doi.org/10.26740/jim.v13n3.p645-660",
+  "venue": "Jurnal Ilmu Manajemen",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-64ed68ec057a",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:04Z"
+  }
+ },
+ {
+  "title": "The Influence of Income, Financial Literacy, Financial Behavior, and Lifestyle on the Personal Financial Management of Employees at RSUD Pemangkat",
+  "authors": [
+   "Virginia Melantika Melanu",
+   "Edy Suryadi"
+  ],
+  "publication_date": "2025-09-21",
+  "abstract": "This study aims to analyze the influence of income, financial literacy, financial behavior, and lifestyle on the personal financial management of employees at RSUD Pemangkat. The research uses an associative quantitative approach with data collected through questionnaires distributed to 188 civil servants as respondents. The data analysis technique applies multiple linear regression along with instrument testing and classical assumption tests. The correlation coefficient (R) of 0.769 and the coefficient of determination (R²) of 59.2% indicate that the independent variables can explain the variation in personal financial management. The F-test results show that income, financial literacy, financial behavior, and lifestyle simultaneously have a positive and significant effect on financial management. The t-test results indicate that income, financial literacy, and financial behavior have a positive and significant effect, while lifestyle has a negative and significant effect on financial management. These findings highlight the importance of increasing income, improving financial literacy, fostering good financial behavior, and controlling a consumptive lifestyle to support effective personal financial management among employees. The practical implication is the need for financial education programs and more optimal income management strategies. Future research is recommended to examine other external factors such as social pressure and macroeconomic conditions, as well as to conduct comparative studies across different institutions to enrich the findings.",
+  "doi": "10.33122/ejeset.v6i2.849",
+  "url": "https://doi.org/10.33122/ejeset.v6i2.849",
+  "venue": "Electronic Journal of Education, Social Economics and Technology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0bebacf9c8cb",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to analyze the influence of income, financial literacy, financial behavior, and lifestyle on the personal financial management of employees at RSUD Pemangkat.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [
+   "Future research is recommended to examine other external factors such as social pressure and macroeconomic conditions, as well as to conduct comparative studies across different institutions to enrich the findings."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:00Z"
+  }
+ },
+ {
+  "title": "THE EFFECT OF FINANCIAL LITERACY, INCOME, AND LIFESTYLE ON PERSONAL FINANCIAL MANAGEMENT AMONG YOUNG WORKERS IN DENPASAR CITY",
+  "authors": [
+   "Ni Made Ary Diana Pradnya Swari",
+   "Agus Wahyudi Salasa Gama",
+   "Ni Putu Yeni Astiti"
+  ],
+  "publication_date": "2025-08-26",
+  "abstract": "Financial planners should be able to manage their funds by setting aside a portion of their income for savings and investments. This study aims to determine the influence of financial literacy, income, and lifestyle on financial management. The research method used is quantitative. The population consists of young workers in Denpasar City, and the sample size is 100 people. Data analysis techniques include Validity Test, Reliability Test, Classical Assumption Test, Multiple Linear Regression Analysis, Multiple Correlation Test, Determination Coefficient, F-Test, and t-Test. The results of the study show that financial literacy has a positive and significant effect on financial management, income has a positive and significant effect on financial management, and lifestyle has a positive and significant effect on financial management. The researcher's suggestion is that young workers in Denpasar should always use their money wisely, set aside money that can be used to help their families, always manage their lifestyle well, and always be active and focused in taking courses that discuss financial management.",
+  "doi": "10.36733/emas.v6i8.12326",
+  "url": "https://doi.org/10.36733/emas.v6i8.12326",
+  "venue": "EMAS",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-dfb72076f254",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to determine the influence of financial literacy, income, and lifestyle on financial management.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:01Z"
+  }
+ },
+ {
+  "title": "Speech-to-Text Captioning and Subtitling in Schools: The Results of a SWOT Analysis",
+  "authors": [
+   "Ambra Fastelli",
+   "Giulia Clignon",
+   "Daniele Corasaniti",
+   "Eva Orzan"
+  ],
+  "publication_date": "2025-08-12",
+  "abstract": "Background/Objectives: Poor classroom acoustics and inadequate digital environments in educational settings can pose an additional barrier for students, especially those with special needs, such as students with hearing difficulties. These challenges can hinder communication, academic achievement, and social inclusion. Speech-to-text captioning systems offer a promising assistive tool to support education. This study aimed to evaluate the strengths and limitations of implementing such systems in schools through a structured strategic analysis. Methods: The analysis method consisted of two phases. A SWOT (Strengths, Weaknesses, Opportunities, Threats) analysis was performed on data from a survey compiled by an interdisciplinary team. A subsequent TOWS analysis was used to develop strategic recommendations by cross-referencing internal and external factors. Results: The analysis highlighted key strengths, including improved communication, support for inclusive practices, and adaptability to diverse learning needs. Identified weaknesses included cognitive load, synchronization delays, and variability in student profiles. Opportunities included educational innovation, access to funding programs, and interdisciplinary collaboration. Threats included inadequate classroom technology, poor acoustics, and the risks of social stigma. The analysis yielded 17 recommendations to improve the usability and customization of the tool. Conclusions: Speech-to-text captioning systems have significant potential to promote accessibility and inclusion in education. This strategic analysis provides a structured, interdisciplinary approach to strategic planning and the successful implementation of assistive technology in schools. By combining multidisciplinary expertise with structured evaluation, it identified key design, training, and policy priorities. This approach offers a replicable model for user-centered planning and the development of assistive tools and can inform wider efforts to reduce communication barriers in inclusive education.",
+  "doi": "10.3390/audiolres15040105",
+  "url": "https://doi.org/10.3390/audiolres15040105",
+  "venue": "Audiology Research",
+  "domain": "NLP",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-481d631a6d5c",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aimed to evaluate the strengths and limitations of implementing such systems in schools through a structured strategic analysis.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "This study aimed to evaluate the strengths and limitations of implementing such systems in schools through a structured strategic analysis."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:04Z"
+  }
+ },
+ {
+  "title": "Zero-Shot Learning for Sustainable Municipal Waste Classification",
+  "authors": [
+   "Dishant Mewada",
+   "Eoin Martino Grua",
+   "Ciaran Eising",
+   "Patrick Denny",
+   "Pepijn Van de Ven",
+   "Anthony Scanlan"
+  ],
+  "publication_date": "2025-07-21",
+  "abstract": "Automated waste classification is an essential step toward efficient recycling and waste management. Traditional deep learning models, such as convolutional neural networks, rely on extensive labeled datasets to achieve high accuracy. However, the annotation process is labor-intensive and time-consuming, limiting the scalability of these approaches in real-world applications. Zero-shot learning is a machine learning paradigm that enables a model to recognize and classify objects it has never seen during training by leveraging semantic relationships and external knowledge sources. In this study, we investigate the potential of zero-shot learning for waste classification using two vision-language models: OWL-ViT and OpenCLIP. These models can classify waste without direct exposure to labeled examples by leveraging textual prompts. We apply this approach to the TrashNet dataset, which consists of images of municipal solid waste organized into six distinct categories: cardboard, glass, metal, paper, plastic, and trash. Our experimental results yield an average classification accuracy of 76.30% with Open Clip ViT-L/14-336 model, demonstrating the feasibility of zero-shot learning for waste classification while highlighting challenges in prompt sensitivity and class imbalance. Despite lower accuracy than CNN- and ViT-based classification models, zero-shot learning offers scalability and adaptability by enabling the classification of novel waste categories without retraining. This study underscores the potential of zero-shot learning in automated recycling systems, paving the way for more efficient, scalable, and annotation-free waste classification methodologies.",
+  "doi": "10.3390/recycling10040144",
+  "url": "https://doi.org/10.3390/recycling10040144",
+  "venue": "Recycling",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-11fade028a4c",
+  "first_seen": "2026-12-17",
+  "analysis_basis": "abstract-only",
+  "objective": "In this study, we investigate the potential of zero-shot learning for waste classification using two vision-language models: OWL-ViT and OpenCLIP.",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-16T23:12:15Z"
+  }
+ },
+ {
   "title": "Balancing Password Security and Memorability Through Mnemonics",
   "authors": [
    "Yaqi Zhan"
@@ -1339,7 +2538,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T03:59:30Z"
+   "checked_at": "2026-12-16T23:12:33Z"
   }
  },
  {
@@ -1789,7 +2988,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T03:59:21Z"
+   "checked_at": "2026-12-16T23:12:32Z"
   }
  },
  {
@@ -4919,7 +6118,7 @@
   ],
   "publication_date": "2026-06-01",
   "abstract": "Medication nonadherence among older adults is a persistent and costly challenge, contributing to disease progression, avoidable hospitalizations, and excess mortality. Mobile health (mHealth) applications—combining smartphones, wearables, and connected pill organizers—offer a scalable, patient-centered strategy to address complex adherence barriers such as polypharmacy, sensory and cognitive decline, transportation limitations, and fragmented care. This manuscript examines the promise and practical design of mHealth adherence tools for elderly patients, synthesizing current evidence and proposing a rigorous, ethics-aware protocol for a randomized, pragmatic trial in community and primary-care settings. We review behavioral and human-factors design principles (COM-B, Health Belief Model, self-determination theory), accessibility features (large fonts, high contrast, voice interfaces, offline mode), and clinical workflows (pharmacist counseling, medication synchronization, refill automation). Our methodology outlines a two-arm trial comparing a geriatric-optimized app—featuring adaptive reminders, simplified schedules, caregiver integration, side-effect triage, and pharmacist chat—against enhanced usual care with printed schedules and telephonic reminders. Primary outcomes include proportion of days covered (PDC) and Morisky Medication Adherence Scale (MMAS-8) scores; secondary outcomes include disease-specific biomarkers, acute care utilization, and user experience metrics. The protocol details recruitment, randomization, blinding of outcome assessors, data governance, and a safety/alert algorithm for potential adverse drug events. We also present a mock analysis template illustrating interpretable result reporting (e.g., adjusted mean differences in PDC, number needed to treat for achieving PDC ≥80%). We argue that elderly-first mHealth design, embedded within pharmacist-led care pathways and supported by caregiver partnerships, can materially improve adherence while preserving autonomy and privacy. The proposed framework is intended to be practical, reproducible, and adaptable across resource contexts.",
-  "doi": "",
+  "doi": "10.5281/zenodo.25044770",
   "url": "https://ijmrias.org/index.php/ijmrias/article/view/54",
   "venue": "International Journal of Medical Research And Innovation in Applied Science (IJMRIAS)",
   "domain": "Healthcare Technology",
@@ -5634,7 +6833,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-15T04:00:05Z"
+   "checked_at": "2026-12-16T23:12:44Z"
   }
  },
  {
@@ -5676,7 +6875,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:06Z"
+   "checked_at": "2026-12-16T23:12:46Z"
   }
  },
  {
@@ -8675,7 +9874,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:53Z"
+   "checked_at": "2026-12-16T23:12:18Z"
   }
  },
  {
@@ -8833,7 +10032,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:06:07Z"
+   "checked_at": "2026-12-16T23:12:27Z"
   }
  },
  {
@@ -9123,7 +10322,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:56Z"
+   "checked_at": "2026-12-16T23:12:21Z"
   }
  },
  {
@@ -9490,7 +10689,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:58Z"
+   "checked_at": "2026-12-16T23:12:23Z"
   }
  },
  {
@@ -9579,7 +10778,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:54Z"
+   "checked_at": "2026-12-16T23:12:19Z"
   }
  },
  {
@@ -9658,7 +10857,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:04:56Z"
+   "checked_at": "2026-12-16T23:12:21Z"
   }
  },
  {
@@ -9697,7 +10896,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:06:06Z"
+   "checked_at": "2026-12-16T23:12:25Z"
   }
  },
  {
@@ -10196,16 +11395,15 @@
    "status": "Requires manual verification",
    "confidence": "Low",
    "flags": [
-    "Missing authors",
-    "Source URL could not be checked automatically"
+    "Missing authors"
    ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-13T23:06:04Z"
+   "checked_at": "2026-12-16T23:12:24Z"
   }
  },
  {
@@ -10326,7 +11524,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:06:10Z"
+   "checked_at": "2026-12-16T23:12:30Z"
   }
  },
  {
@@ -10412,7 +11610,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:06:09Z"
+   "checked_at": "2026-12-16T23:12:28Z"
   }
  },
  {
@@ -11357,7 +12555,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T03:59:58Z"
+   "checked_at": "2026-12-16T23:12:34Z"
   }
  },
  {
@@ -11570,7 +12768,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-13T23:06:12Z"
+   "checked_at": "2026-12-16T23:12:31Z"
   }
  },
  {
@@ -12527,7 +13725,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:01Z"
+   "checked_at": "2026-12-16T23:12:37Z"
   }
  },
  {
@@ -13281,7 +14479,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T03:59:59Z"
+   "checked_at": "2026-12-16T23:12:35Z"
   }
  },
  {
@@ -17983,7 +19181,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:04Z"
+   "checked_at": "2026-12-16T23:12:40Z"
   }
  },
  {
@@ -18606,7 +19804,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:02Z"
+   "checked_at": "2026-12-16T23:12:39Z"
   }
  },
  {

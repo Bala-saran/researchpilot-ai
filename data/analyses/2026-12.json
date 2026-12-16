@@ -6128,5 +6128,500 @@
   "input_tokens": 615,
   "output_tokens": 2676,
   "first_seen": "2026-12-16"
+ },
+ {
+  "id": "ANA-3ea84ab795fb",
+  "paper_id": "PAP-1486df965019",
+  "relevance": "high",
+  "content_hash": "14d91f475e3b",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to present an automated waste classification system capable of sorting waste into recyclable, nonrecyclable, hazardous, and organic categories.",
+    "quote": "This paper presents an automated waste classification system that sorts garbage into four primary groups: recyclable, nonrecyclable, hazardous, and organic."
+   },
+   "problem": {
+    "text": "Traditional manual methods of separating waste are ineffective, causing environmental contamination and landfill overflow.",
+    "quote": "Traditional manual segregation methods fail to separate these categories effectively, leading to landfill overflow and environmental contamination."
+   },
+   "methodology": [
+    {
+     "text": "The system uses computer vision and deep learning to process images captured by a digital camera and evaluate them using a trained neural network model for real-time waste classification.",
+     "quote": "The proposed system uses computer vision and deep learning to detect and classify waste items in real time. Images captured by a digital camera are pre-processed and evaluated by a trained neural network model."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The system reliably categorizes waste types to enable composting, recycling, safe containment of hazardous materials, and proper landfill disposal, creating a scalable solution for smart waste bins.",
+     "quote": "By accurately identifying organic materials for composting, recyclables for processing, hazardous waste for safe containment, and non-recyclables for landfills, the system provides a scalable solution for smart waste bins and modern recycling facilities."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Computer Vision",
+     "quote": "computer vision"
+    },
+    {
+     "text": "Deep Learning",
+     "quote": "deep learning"
+    },
+    {
+     "text": "Digital Camera",
+     "quote": "digital camera"
+    },
+    {
+     "text": "Neural Network Model",
+     "quote": "neural network model"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:14:35Z",
+  "input_tokens": 245,
+  "output_tokens": 1382,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-6e8497df59ae",
+  "paper_id": "PAP-58439073379b",
+  "relevance": "low",
+  "content_hash": "63c56512f9be",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to understand how nano-influencers manage their finances after monetizing their social media presence.",
+    "quote": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media."
+   },
+   "problem": {
+    "text": "Nano-influencers focus primarily on earning money rather than managing their finances or understanding tax responsibilities.",
+    "quote": "nano-influencer tend to focus primarily on how to achieve monetization, while paying little attention to financial management and lacking an understanding of tax obligations"
+   },
+   "methodology": [
+    {
+     "text": "The study used an exploratory, qualitative research design.",
+     "quote": "The research employs a qualitative approach with an exploratory design."
+    },
+    {
+     "text": "Data was gathered via semi-structured interviews with six purposively sampled content creators.",
+     "quote": "Data were collected through semi-structured interviews with six content creators, selected using purposive sampling."
+    },
+    {
+     "text": "Data was analyzed using thematic analysis including transcription, coding, categorization, and theme interpretation.",
+     "quote": "Data analysis was conducted using a thematic analysis approach, involving transcription, coding, categorization, and the interpretation of themes."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Interviews conducted with six content creators.",
+     "quote": "semi-structured interviews with six content creators"
+    }
+   ],
+   "results": [
+    {
+     "text": "Participants earned income mainly through affiliate marketing, brand collaborations/endorsements, paid promotions, and selling personal products.",
+     "quote": "The results indicate that the primary sources of income for the participants include affiliate marketing, endorsements or brand collaborations, paid promotions, and the sale of personal products."
+    },
+    {
+     "text": "Personal branding plays a vital role in enabling monetization.",
+     "quote": "The findings imply that personal branding is crucial for generating monetization."
+    },
+    {
+     "text": "Nano-influencers prioritize achieving monetization over financial management and tax compliance.",
+     "quote": "the study reveals that nano-influencer tend to focus primarily on how to achieve monetization, while paying little attention to financial management and lacking an understanding of tax obligations"
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Social media platforms.",
+     "quote": "social media"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:15:23Z",
+  "input_tokens": 269,
+  "output_tokens": 1718,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-720903215201",
+  "paper_id": "PAP-e06efd6b272f",
+  "relevance": "high",
+  "content_hash": "d532bb169d63",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to design and evaluate a framework combining IoT sensors, permissioned blockchain, and predictive analytics to securely monitor vaccine cold chains.",
+    "quote": "The objective of this research is to design and test a framework for secure monitoring of a vaccine cold‐chain with the help of Internet of Things (IoT) sensors, blockchain‐based provenance verification, and predictive analytics."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "The authors designed the PharmaChain IoT Vault framework, integrating low-power IoT telemetry acquisition, secure MQTT communication, SHA-256 integrity verification, permissioned blockchain, off-chain storage, and a transformer forecasting module.",
+     "quote": "The architecture of PharmaChain IoT Vault is an integrated system comprising low‐power IoT telemetry acquisition, secure Message Queuing Telemetry Transport (MQTT)‐based communication, integrity verification using SHA‐256, a permissioned blockchain infrastructure, off‐chain telemetry storage, and a forecasting module for transformers."
+    },
+    {
+     "text": "They performed descriptive analysis, baseline forecasting evaluation, and blockchain provenance verification to evaluate secure predictive monitoring under heterogeneous conditions.",
+     "quote": "To evaluate the feasibility of secure predictive monitoring under heterogeneous operational conditions, descriptive analysis and baseline forecasting evaluation, along with blockchain‐enabled provenance verification, were performed."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A real-world vaccine cold-chain logistics (VCL) dataset containing 26,674 observations across 30 vaccine batches and 12 monitoring sites.",
+     "quote": "A real‐world vaccine cold‐chain logistics (VCL) dataset of 26,674 observations was used for experimental evaluation, spanning 30 vaccine batches, 12 monitoring sites, and multiple distribution steps."
+    }
+   ],
+   "results": [
+    {
+     "text": "Baseline autoregressive forecasting outperformed a persistence baseline with a MAE of 12.58°C and RMSE of 15.15°C.",
+     "quote": "Forecasting experiments using a baseline autoregressive model showed that it outperformed a persistence baseline, with lower mean absolute error (12.58°C) and root mean square error (15.15°C), thereby validating the use of vaccine logistics telemetry for predictive monitoring."
+    },
+    {
+     "text": "The blockchain component maintained tamper-evident record provenance by anchoring SHA-256 hashes into the ledger.",
+     "quote": "The blockchain layer preserved the provenance of telemetry records in a tamper‐evident manner by anchoring their SHA‐256 hashes in the ledger, enabling cryptographic integrity verification."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Testing more complex forecasting models and evaluating the system in operational environments.",
+     "quote": "Future research will involve testing more complex forecasting models and testing the framework in operational conditions."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "IoT Sensors",
+     "quote": "Internet of Things (IoT) sensors"
+    },
+    {
+     "text": "MQTT Communication Protocol",
+     "quote": "secure Message Queuing Telemetry Transport (MQTT)‐based communication"
+    },
+    {
+     "text": "SHA-256 Hashing",
+     "quote": "integrity verification using SHA‐256"
+    },
+    {
+     "text": "Permissioned Blockchain Infrastructure",
+     "quote": "a permissioned blockchain infrastructure"
+    },
+    {
+     "text": "Transformers",
+     "quote": "a forecasting module for transformers"
+    },
+    {
+     "text": "Autoregressive Model",
+     "quote": "baseline autoregressive model"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:16:11Z",
+  "input_tokens": 513,
+  "output_tokens": 2643,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-b10216605942",
+  "paper_id": "PAP-e55b625e397c",
+  "relevance": "high",
+  "content_hash": "683fe1215174",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Adapt an open-source IoT-based system to enable real-time monitoring of oncology drug storage conditions.",
+    "quote": "This study presents an adaptation of an open-source IoT-based system for real-time monitoring of oncology drug storage conditions."
+   },
+   "problem": {
+    "text": "Cold chain monitoring in low- and middle-income countries relies on manual temperature recording, causing limited traceability and delayed detection of temperature excursions for temperature-sensitive oncology drugs.",
+    "quote": "In many low- and middle-income countries (LMICs), cold chain monitoring still relies on manual temperature recording, which limits traceability and delays detection of temperature excursions."
+   },
+   "methodology": [
+    {
+     "text": "System developed based on the MHUTEMP platform, utilizing an ESP32 microcontroller and a calibrated DS18B20 temperature sensor with high accuracy.",
+     "quote": "The proposed system is based on MHUTEMP, a low-cost IoT monitoring platform integrating an ESP32 microcontroller and a calibrated DS18B20 temperature sensor with ±0.1°C accuracy."
+    },
+    {
+     "text": "WebSocket communication transmits real-time data to a Node.js backend every 2 seconds, displaying on a web dashboard and saving to MongoDB every 10 minutes.",
+     "quote": "Data are visualized through a web-based dashboard and stored in a MongoDB database every 10 minutes for historical analysis and traceability."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The platform provides continuous real-time monitoring with low latency (~50 ms in local networks) and immediate detection of temperature deviations.",
+     "quote": "The platform demonstrates low latency (∼50 ms in local network conditions) and reliable performance, supporting both real-time visualization and historical data analysis."
+    },
+    {
+     "text": "Offers full data ownership and scalability across storage units via an open-source, cloud-independent architecture.",
+     "quote": "The open-source and cloud-independent design ensures full data ownership and scalability across multiple storage units."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "MHUTEMP platform",
+     "quote": "MHUTEMP"
+    },
+    {
+     "text": "ESP32 microcontroller",
+     "quote": "ESP32 microcontroller"
+    },
+    {
+     "text": "DS18B20 temperature sensor",
+     "quote": "DS18B20 temperature sensor"
+    },
+    {
+     "text": "WebSocket communication",
+     "quote": "WebSocket communication"
+    },
+    {
+     "text": "Node.js backend",
+     "quote": "Node.js backend"
+    },
+    {
+     "text": "MongoDB database",
+     "quote": "MongoDB database"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:16:42Z",
+  "input_tokens": 488,
+  "output_tokens": 2212,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-f893d7f36009",
+  "paper_id": "PAP-2085b5abb948",
+  "relevance": "medium",
+  "content_hash": "4622a6cbbe9d",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The research aims to create a mobile application to assist both visually impaired and non-visually impaired patients in taking their medications correctly, reducing medication errors, and improving adherence.",
+    "quote": "It aims to create a computer application which can be uses as mobile phone app to help both the visually impaired and non-visually impaired patients in taking their medications properly."
+   },
+   "problem": {
+    "text": "The paper addresses compliance and medication adherence issues, specifically focusing on people with visual disabilities.",
+    "quote": "This research is intended to discuss the problem of compliance and adherence among people in general then narrows the scope of discussion to people with visual disabilities."
+   },
+   "methodology": [
+    {
+     "text": "An algorithm was developed to read medication barcodes, process patient-specific data, and trigger alarms, reminders, warnings, refill notifications, and expiry dates.",
+     "quote": "An algorithm has been developed to be able to read bar codes of medications, retrieve the information from the program, analyze data related to a specific blind patient then give the right advice, alarm, reminder, warning, refill and expiry date."
+    },
+    {
+     "text": "A complementary program was created for the pharmacist's computer to input drug information and maintain patient profiles.",
+     "quote": "light-spot will be linked to a program downloaded onto the pharmacist’s computer that enables fitting information related to the drug needed and have profiles for each patient made"
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Mobile phone application",
+     "quote": "mobile phone app"
+    },
+    {
+     "text": "Medication barcodes",
+     "quote": "bar codes of medications"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:17:28Z",
+  "input_tokens": 383,
+  "output_tokens": 1415,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-c312e2efb2f5",
+  "paper_id": "PAP-b38d0c22bcc7",
+  "relevance": "high",
+  "content_hash": "c737bf0f9f78",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to detail the development of a mobile application intended to enhance medication adherence in chronic disease patients by providing real-time reminders and enabling communication with care providers.",
+    "quote": "This study describes in detail the development of a mobile application which is designed to improve the medication adherence among patients with chronic diseases by providing real-time reminders and allowing direct communication between patients and their care providers."
+   },
+   "problem": {
+    "text": "Medication non-adherence causes significant issues in chronic disease management, potentially leading to adverse health outcomes and higher healthcare costs.",
+    "quote": "Medication non-adherence has brought about significant challenges to the management of chronic disease, sometimes resulting in adverse health outcomes and increased healthcare costs."
+   },
+   "methodology": [
+    {
+     "text": "Development of a mobile app featuring customizable reminders, direct messaging, and access to health data using real-time storage and synchronization.",
+     "quote": "This mobile application is built with Flutter and Firebase for real-time data storage and synchronization, providing a secure messaging system, customizable reminders, and access to health data of patients."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The app achieves a 1.2-second start-up time and a size of 15 MB.",
+     "quote": "The developed application has a start-up time of 1.2 seconds and an optimized application size of 15 MB."
+    },
+    {
+     "text": "The system surpasses recent published results across several metrics, demonstrating usability and improved adherence behaviors among users.",
+     "quote": "A performance evaluation of the developed system indicates that it outperforms recent published results across different metrics. Overall, the results indicate the application's usability and effectiveness in supporting adherence, as users experienced improved performance in adherence behaviors."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Flutter",
+     "quote": "Flutter"
+    },
+    {
+     "text": "Firebase",
+     "quote": "Firebase"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:18:13Z",
+  "input_tokens": 289,
+  "output_tokens": 1407,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-89b0cee86196",
+  "paper_id": "PAP-cfacb1c6a41f",
+  "relevance": "low",
+  "content_hash": "5870ac858887",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To evaluate the financial literacy and income management practices of fishermen in the Samal District.",
+    "quote": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "Administered adapted and modified questionnaires through total population sampling to registered fishermen using a descriptive-correlational research design.",
+     "quote": "Using a descriptive-correlational research design, adapted and modified questionnaires were administered through total population sampling to 362 registered fishermen across all barangays."
+    },
+    {
+     "text": "Analyzed data using mean, Pearson's r, and regression analysis.",
+     "quote": "Statistical tools, including the mean, Pearson's r, and regression analysis, were used to analyze the data."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Survey responses from 362 registered fishermen across all barangays.",
+     "quote": "362 registered fishermen across all barangays"
+    }
+   ],
+   "results": [
+    {
+     "text": "Fishermen demonstrated a very high level of financial literacy and high income management practices.",
+     "quote": "The level of financial literacy among fishermen was very high, indicating that it was evident. The income management practices of fishermen were described as high, indicating that such practices were evident."
+    },
+    {
+     "text": "Budgeting was rated very high, spending and saving high, and investing average.",
+     "quote": "Among the four indicators, budgeting was rated very high, spending and saving were rated high, while investing was rated average and described as somewhat evident."
+    },
+    {
+     "text": "A significant positive relationship and predictive influence exist between financial literacy and income management practices.",
+     "quote": "A significant positive relationship was found between financial literacy and income management practices, indicating a noticeable connection between the two variables."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Fishermen should sustain budgeting, spending, and saving while improving investing via community seminars and training.",
+     "quote": "it is recommended that fishermen maintain their budgeting, spending, and saving practices while improving their investing habits through participation in community-based seminars and trainings on investment opportunities"
+    },
+    {
+     "text": "Government agencies should roll out financial literacy programs and partner with financial institutions for accessible counseling and services.",
+     "quote": "government agencies implement financial literacy programs and collaborate with local banks and financial institutions to provide accessible financial services and counseling for fisherfolk."
+    }
+   ],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:18:51Z",
+  "input_tokens": 421,
+  "output_tokens": 2233,
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "ANA-df25c85626c7",
+  "paper_id": "PAP-a229b89c108c",
+  "relevance": "medium",
+  "content_hash": "7f67ee34f43c",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": " evaluate the effectiveness of a mobile medication reminder application compared to usual care in improving medication adherence among patients with T2DM.",
+    "quote": "To evaluate the effectiveness of a medication reminder mobile application on medication adherence compared with usual care in patients with T2DM."
+   },
+   "problem": {
+    "text": "Medication adherence strongly affects glycemic control in type 2 diabetes patients, but there is limited research on medication reminder apps for diabetes patients in Thailand.",
+    "quote": "Medication adherence is an important factor influencing glycemic control in patients with type 2 diabetes mellitus (T2DM). While mobile health applications have been developed to support self-management, research on medication reminder apps for patients with diabetes in Thailand remains limited."
+   },
+   "methodology": [
+    {
+     "text": "A 3-month randomized controlled trial was conducted at Ramathibodi Hospital's Family Medicine Outpatient Clinic comparing usual care to usual care plus a medication reminder app in T2DM patients aged 18 and older with poor adherence (MAST < 34) and elevated glucose levels.",
+     "quote": "A randomized controlled trial was conducted at the Family Medicine Outpatient Clinic, Ramathibodi Hospital. Adults aged ≥ 18 years with T2DM, hemoglobin A1c (HbA1c) ≥ 7% or fasting blood glucose (FBG) ≥ 130 mg/dL, and suboptimal adherence (Medication Adherence Scale in Thais [MAST] < 34) were enrolled. Participants were randomly assigned (1:1) to usual care or usual care plus a medication reminder application for 3 months."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "While unadjusted MAST scores showed greater improvement in the intervention group after 3 months, the difference was not statistically significant after adjusting for baseline adherence, nor were there significant differences in FBG or HbA1c.",
+     "quote": "After 3 months, the intervention group demonstrated a greater unadjusted improvement in MAST score (mean [SD] change, 6.87 [4.58] vs 2.69 [4.14]; between-group difference, 4.18 points; P = .012). However, after adjustment for baseline adherence using analysis of covariance, the between-group difference was no longer statistically significant (adjusted mean difference, 2.04 points; 95% CI, -0.73 to 4.80; P = .143). No statistically significant between-group differences were observed in FBG or HbA1c."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The findings are preliminary due to small sample size and lack of statistical power after baseline adjustments.",
+     "quote": "These preliminary findings require confirmation in a larger, adequately powered randomized controlled trial."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Conduct a larger, adequately powered randomized controlled trial to confirm the findings.",
+     "quote": "These preliminary findings require confirmation in a larger, adequately powered randomized controlled trial."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Medication reminder mobile application",
+     "quote": "medication reminder mobile application"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:19:41Z",
+  "input_tokens": 653,
+  "output_tokens": 2312,
+  "first_seen": "2026-12-17"
  }
 ]

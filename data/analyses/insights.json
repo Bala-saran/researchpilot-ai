@@ -50,7 +50,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "phishing",
@@ -114,7 +114,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "open-data-quality",
@@ -136,7 +136,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "transit",
@@ -201,7 +201,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "water-leak",
@@ -262,7 +262,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "cloud-cost",
@@ -280,7 +280,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "scholarship-finder",
@@ -295,7 +295,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:04:50Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "api-security",
@@ -324,30 +324,49 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:05:13Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "cold-chain",
   "name": "Temperature monitoring for perishable goods",
   "papers_compared": [
    "PAP-1395cf44a08e",
+   "PAP-e55b625e397c",
+   "PAP-e06efd6b272f",
    "PAP-c53ea40f9b6d",
    "PAP-92f3a7930a34",
    "PAP-f841c52502a7",
    "PAP-0ce019026ce2"
   ],
-  "recurring_limitations": [],
+  "recurring_limitations": [
+   {
+    "summary": "Cold chain monitoring approaches frequently lack long-term real-world operational validation, relying on simulations or revealing unexpected operational vulnerabilities during field deployment.",
+    "evidence": [
+     {
+      "paper_id": "PAP-1395cf44a08e",
+      "quote": "Effects on product loss, energy consumption, operating costs, and associated emissions require long-term field validation."
+     },
+     {
+      "paper_id": "PAP-0ce019026ce2",
+      "quote": "Critically, the deployment surfaced what simulation cannot: a sensor-triggered single point of failure"
+     }
+    ]
+   }
+  ],
   "possible_conflicts": [],
   "dataset_coverage": {
    "A seven-day labeled simulation dataset containing door-opening and cooling-failure events.": [
     "PAP-1395cf44a08e"
+   ],
+   "A real-world vaccine cold-chain logistics (VCL) dataset containing 26,674 observations across 30 vaccine batches and 12 monitoring sites.": [
+    "PAP-e06efd6b272f"
    ],
    "Sensor data collected via LoRaWAN from an apple cold-storage facility in South Africa where cold-chain breaks were induced.": [
     "PAP-0ce019026ce2"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:05:13Z"
+  "analysed_at": "2026-12-16T23:20:40Z"
  },
  {
   "id": "road-damage",
@@ -372,7 +391,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:03:48Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "txn-anomaly",
@@ -393,7 +412,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:04:12Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
  },
  {
   "id": "pwa-campus",
@@ -421,6 +440,39 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-15T04:05:13Z"
+  "analysed_at": "2026-12-16T23:19:41Z"
+ },
+ {
+  "id": "medical-reminder",
+  "name": "Medication adherence support",
+  "papers_compared": [
+   "PAP-6a495eb2ef52",
+   "PAP-2085b5abb948",
+   "PAP-b38d0c22bcc7",
+   "PAP-a229b89c108c"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [
+   {
+    "summary": "There are conflicting findings regarding whether mobile reminder applications provide statistically significant improvements in medication adherence when baseline levels are controlled.",
+    "evidence": [
+     {
+      "paper_id": "PAP-b38d0c22bcc7",
+      "quote": "Overall, the results indicate the application's usability and effectiveness in supporting adherence, as users experienced improved performance in adherence behaviors."
+     },
+     {
+      "paper_id": "PAP-a229b89c108c",
+      "quote": "However, after adjustment for baseline adherence using analysis of covariance, the between-group difference was no longer statistically significant (adjusted mean difference, 2.04 points; 95% CI, -0.73 to 4.80; P = .143)."
+     }
+    ]
+   }
+  ],
+  "dataset_coverage": {
+   "Study cohort of 463 adult participants with chronic diseases.": [
+    "PAP-6a495eb2ef52"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-16T23:21:14Z"
  }
 ]
