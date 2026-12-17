@@ -2058,5 +2058,105 @@
   "date": "2026-12-17",
   "run_id": "DISC-2026-12-17-323d66",
   "status": "published"
+ },
+ {
+  "id": "UPD-8745d45a1388",
+  "idea_id": "IDEA-crop-advisory",
+  "kind": "reference",
+  "text": "New related paper: Mobile-Friendly Deep Learning for Plant Disease Detection: A Lightweight CNN Benchmark Across 101 Classes of 33 Crops",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (crop-advisory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0c29339b2c8b",
+   "title": "Mobile-Friendly Deep Learning for Plant Disease Detection: A Lightweight CNN Benchmark Across 101 Classes of 33 Crops",
+   "url": "https://arxiv.org/abs/2508.10817",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-17T20:57:56Z",
+  "date": "2026-12-18",
+  "run_id": "DISC-2026-12-18-b86c13",
+  "status": "published"
+ },
+ {
+  "id": "UPD-3a211e8c125f",
+  "idea_id": "IDEA-indic-learning",
+  "kind": "reference",
+  "text": "New related paper: Relationship of reading interest and reading habits with reading comprehension among university students",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (indic-learning).",
+  "quote": "",
+  "source": {
+   "id": "PAP-af20c0a2c85a",
+   "title": "Relationship of reading interest and reading habits with reading comprehension among university students",
+   "url": "https://doi.org/10.55493/5019.v16i1.6407",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-17T20:57:56Z",
+  "date": "2026-12-18",
+  "run_id": "DISC-2026-12-18-b86c13",
+  "status": "published"
+ },
+ {
+  "id": "UPD-277e7471488f",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-23f1d4b6df6f",
+   "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+   "url": "https://arxiv.org/abs/2612.17579",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-17T20:57:56Z",
+  "date": "2026-12-18",
+  "run_id": "DISC-2026-12-18-b86c13",
+  "status": "published"
+ },
+ {
+  "id": "UPD-f97bf825aceb",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-107fe2c2d318",
+   "title": "Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching",
+   "url": "https://arxiv.org/abs/2612.25156",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-17T20:57:56Z",
+  "date": "2026-12-18",
+  "run_id": "DISC-2026-12-18-b86c13",
+  "status": "published"
+ },
+ {
+  "id": "UPD-5651dee37f4a",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: Balancing confidence and precision in real-time bus arrival time prediction with uncertainty quantification",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-954cb8f37b73",
+   "title": "Balancing confidence and precision in real-time bus arrival time prediction with uncertainty quantification",
+   "url": "https://doi.org/10.1016/j.cacaie.2026.100006",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-17T20:57:56Z",
+  "date": "2026-12-18",
+  "run_id": "DISC-2026-12-18-b86c13",
+  "status": "published"
  }
 ]

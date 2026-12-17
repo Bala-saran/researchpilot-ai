@@ -8,11 +8,13 @@
    "PAP-a58182ad4291",
    "PAP-bab5290cfa36",
    "PAP-e7aea5551327",
-   "PAP-007a88e9a2ae"
+   "PAP-007a88e9a2ae",
+   "PAP-0c599eaada3d",
+   "PAP-0c29339b2c8b"
   ],
   "recurring_limitations": [
    {
-    "summary": "Models demonstrate significant accuracy degradation when transitioning from standard benchmark datasets to heterogeneous non-IID client distributions or real-world field datasets.",
+    "summary": "Model accuracy degrades significantly when transitioning from controlled benchmark datasets (e.g., PlantVillage) to heterogeneous field conditions or non-IID distributions.",
     "evidence": [
      {
       "paper_id": "PAP-bab5290cfa36",
@@ -25,7 +27,21 @@
     ]
    }
   ],
-  "possible_conflicts": [],
+  "possible_conflicts": [
+   {
+    "summary": "Discrepancy regarding the benchmark accuracy ceiling of MobileNetV2 on PlantVillage classification.",
+    "evidence": [
+     {
+      "paper_id": "PAP-3b7f69eeddbe",
+      "quote": "The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference."
+     },
+     {
+      "paper_id": "PAP-a58182ad4291",
+      "quote": "A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes."
+     }
+    ]
+   }
+  ],
   "dataset_coverage": {
    "The public PlantVillage dataset, which includes 38 crop–disease classes.": [
     "PAP-3b7f69eeddbe"
@@ -47,23 +63,27 @@
    ],
    "A dataset consisting of 6,840 curated greenhouse images covering tomato, cucumber, pepper, and eggplant leaves across 8 disease categories and healthy tissue.": [
     "PAP-007a88e9a2ae"
+   ],
+   "A combined dataset made up of Plant Doc, PlantVillage, and PlantWild.": [
+    "PAP-0c29339b2c8b"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:54:24Z"
  },
  {
   "id": "phishing",
   "name": "Scam message detection for first-time digital users",
   "papers_compared": [
    "PAP-fcf1b7bbc793",
+   "PAP-23f1d4b6df6f",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
    "PAP-2661196f46de"
   ],
   "recurring_limitations": [
    {
-    "summary": "Decision tree classifiers exhibit lower performance and reduced stability compared to other text classification models, particularly when using sentence embedding representations.",
+    "summary": "Decision tree classifiers demonstrate lower performance and stability compared to other machine learning models across both TF-IDF and sentence embedding representations.",
     "evidence": [
      {
       "paper_id": "PAP-39e8e4d87f5a",
@@ -78,7 +98,20 @@
   ],
   "possible_conflicts": [
    {
-    "summary": "Studies reporting on 27,000-message datasets present conflicting accuracy figures for identical model architectures such as Decision Trees and K-Nearest Neighbors under TF-IDF and sentence embeddings.",
+    "summary": "Disagreement on whether the training-to-test performance gap of Support Vector Classifiers under TF-IDF representation signifies controlled generalization or a generalization gap.",
+    "evidence": [
+     {
+      "paper_id": "PAP-39e8e4d87f5a",
+      "quote": "Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization."
+     },
+     {
+      "paper_id": "PAP-5d90c94c6d80",
+      "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap."
+     }
+    ]
+   },
+   {
+    "summary": "Conflicting reported test accuracies for Decision Tree classifiers across TF-IDF and sentence embedding representations.",
     "evidence": [
      {
       "paper_id": "PAP-39e8e4d87f5a",
@@ -87,14 +120,6 @@
      {
       "paper_id": "PAP-5d90c94c6d80",
       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
-     },
-     {
-      "paper_id": "PAP-39e8e4d87f5a",
-      "quote": "The K-Nearest Neighbors classifier followed closely at 90.27%"
-     },
-     {
-      "paper_id": "PAP-5d90c94c6d80",
-      "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
      }
     ]
    }
@@ -102,6 +127,9 @@
   "dataset_coverage": {
    "A dataset consisting of 2,107 SMS messages in a near-balanced distribution.": [
     "PAP-fcf1b7bbc793"
+   ],
+   "A dataset consisting of 2,110 labeled benign and smishing SMS messages.": [
+    "PAP-23f1d4b6df6f"
    ],
    "A dataset of 27,000 annotated messages from Indian cyber cell sources combined with 2,000 synthetically generated records.": [
     "PAP-39e8e4d87f5a"
@@ -114,7 +142,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:55:16Z"
  },
  {
   "id": "open-data-quality",
@@ -136,7 +164,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "transit",
@@ -148,15 +176,16 @@
    "PAP-36aa9fb4090b",
    "PAP-e04789c0c6fd",
    "PAP-24390c4e0086",
-   "PAP-5f396967a9d2"
+   "PAP-5f396967a9d2",
+   "PAP-954cb8f37b73"
   ],
   "recurring_limitations": [
    {
-    "summary": "Evaluations are frequently restricted to single routes or lack original empirical testing, limiting claims regarding broad applicability.",
+    "summary": "Models are frequently evaluated on single bus routes or conceptual architectures without multi-route and real-world system validation.",
     "evidence": [
      {
       "paper_id": "PAP-acaa3f83860f",
-      "quote": "No original experimental results or measured prediction improvements are claimed in this study."
+      "quote": "Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system"
      },
      {
       "paper_id": "PAP-4b96ad070670",
@@ -167,7 +196,7 @@
   ],
   "possible_conflicts": [
    {
-    "summary": "Studies disagree on the impact and necessity of integrating weather data for short-term bus arrival time prediction.",
+    "summary": "Studies disagree on the significance of weather data in short-term bus arrival time prediction frameworks.",
     "evidence": [
      {
       "paper_id": "PAP-24390c4e0086",
@@ -201,7 +230,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "water-leak",
@@ -262,7 +291,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "cloud-cost",
@@ -280,7 +309,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "scholarship-finder",
@@ -295,7 +324,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "api-security",
@@ -324,7 +353,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "cold-chain",
@@ -391,7 +420,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "txn-anomaly",
@@ -412,7 +441,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "pwa-campus",
@@ -440,7 +469,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-16T23:19:41Z"
+  "analysed_at": "2026-12-17T20:57:10Z"
  },
  {
   "id": "medical-reminder",

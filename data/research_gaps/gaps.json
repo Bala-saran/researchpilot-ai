@@ -1,5 +1,211 @@
 [
  {
+  "id": "GAP-2a8436a8392b",
+  "topic_id": "transit",
+  "aspect_id": "offline",
+  "domain": "Interdisciplinary",
+  "title": "Bus arrival information where tracking is sparse: limited attention to offline or on-device operation",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+    "statement": "This paper presents SmartTransit AI, a proposed full-stack intelligent public bus transportation platform designed to integrate passenger services, transport operator management, administrative functions, and predictive analytics."
+   },
+   {
+    "paper_id": "PAP-bd391d756370",
+    "title": "Artificial Intelligent Public Bus Arrivals for Smart Cities: A Survey",
+    "statement": "This article aims at exploring the applications of smart bus systems and gives an overview of the main terms related to public transportation systems in smart cities and introduces several relevant technologies."
+   },
+   {
+    "paper_id": "PAP-d023db2938d4",
+    "title": "CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection",
+    "statement": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection."
+   },
+   {
+    "paper_id": "PAP-107fe2c2d318",
+    "title": "Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching",
+    "statement": "This paper revisits the linear adaptive bus holding control framework with three modifications."
+   },
+   {
+    "paper_id": "PAP-4b96ad070670",
+    "title": "A Multi-Scale Traffic-State Gated Attention Network for Bus Arrival Time Prediction",
+    "statement": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network."
+   },
+   {
+    "paper_id": "PAP-36aa9fb4090b",
+    "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
+    "statement": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "quote": "The paper describes the system architecture, functional modules, data requirements, prediction methodology, API design, and proposed evaluation protocol, with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+   },
+   {
+    "paper_id": "PAP-bd391d756370",
+    "quote": "It is expected that this review will serve as a useful reference for future research in the fields of smart buses and smart cities."
+   },
+   {
+    "paper_id": "PAP-4b96ad070670",
+    "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 19 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'bus arrival time offline'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 19,
+   "papers_mentioning": 0,
+   "search_phrase": "bus arrival time offline",
+   "openalex_matches": 33,
+   "repositories": {
+    "count": 5,
+    "query": "bus arrival time offline",
+    "examples": [
+     {
+      "name": "jasontan89/sg-bus-kaki-pwa",
+      "url": "https://github.com/jasontan89/sg-bus-kaki-pwa",
+      "stars": 0
+     },
+     {
+      "name": "ChrisBrooksbank/cm123go",
+      "url": "https://github.com/ChrisBrooksbank/cm123go",
+      "stars": 1
+     },
+     {
+      "name": "itz-priya/BUS-TRACKING-SYSTEM-FRONT-END-",
+      "url": "https://github.com/itz-priya/BUS-TRACKING-SYSTEM-FRONT-END-",
+      "stars": 0
+     },
+     {
+      "name": "sinhong2011/probus-hk",
+      "url": "https://github.com/sinhong2011/probus-hk",
+      "stars": 0
+     },
+     {
+      "name": "webgonow/athens-bus",
+      "url": "https://github.com/webgonow/athens-bus",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 15,
+    "query": "bus AND arrival AND time",
+    "examples": [
+     {
+      "name": "Data on Bus Headway, Boarding Time, Dwell Time and Number of On-board Passengers at Terminal 3, Oshodi Transport Interchange, Lagos State, Nigeria",
+      "url": "https://zenodo.org/records/15013206"
+     },
+     {
+      "name": "Sample data for rt2gtfs package",
+      "url": "https://zenodo.org/records/19889312"
+     },
+     {
+      "name": "A Benchmark Dataset for Bus Travel and Dwell Time Prediction",
+      "url": "https://zenodo.org/records/24366847"
+     },
+     {
+      "name": "Correspondances du soir entre trains et bus, tram ou métro dans 47 grandes gares françaises, 3, 7 et 8 novembre 2026 (données de l'étude « Le dernier bus attend-il le dernier train ? »)",
+      "url": "https://zenodo.org/records/23648692"
+     },
+     {
+      "name": "Data from: Unveiling the paths of COVID-19 in a large city based on public transportation data",
+      "url": "https://zenodo.org/records/7655082"
+     }
+    ]
+   },
+   "checked_at": "2026-12-17T20:43:06Z"
+  },
+  "similar_projects": [
+   "PRJ-0511b48dbdbf"
+  ],
+  "references": [
+   "PAP-acaa3f83860f",
+   "PAP-bd391d756370",
+   "PAP-d023db2938d4",
+   "PAP-107fe2c2d318",
+   "PAP-4b96ad070670",
+   "PAP-36aa9fb4090b"
+  ],
+  "first_seen": "2026-12-18",
+  "last_assessed": "2026-12-18"
+ },
+ {
+  "id": "GAP-1506c191729a",
+  "origin": "ai",
+  "topic_id": "transit",
+  "aspect_id": "ai",
+  "domain": "Interdisciplinary",
+  "title": "Unified Telemetry Imputation and Real-Time Uncertainty Calibration for Sparse Bus Tracking",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "AI interpretation of quotes from 3 papers",
+  "confidence": "Medium",
+  "validation_status": "Not manually validated",
+  "existing_research": [
+   {
+    "paper_id": "PAP-36aa9fb4090b",
+    "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-954cb8f37b73",
+    "title": "Balancing confidence and precision in real-time bus arrival time prediction with uncertainty quantification",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-36aa9fb4090b",
+    "quote": "introduces a forward-looking target-imputation mechanism to address data sparsity while retaining more than 90% of the original telemetry."
+   },
+   {
+    "paper_id": "PAP-954cb8f37b73",
+    "quote": "The model incorporates conformalized quantile regression and a grouping calibration mechanism to address challenges posed by data skewness and variability, ensuring an optimal balance between prediction confidence and precision."
+   },
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "quote": "with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "Combining telemetry imputation techniques for handling missing vehicle position updates with formal uncertainty quantification to provide calibrated confidence intervals under high data sparsity.",
+  "why_it_matters": "In transit systems with sparse or intermittent tracking data, raw location feeds suffer from missing records and high prediction variance. Fusing target-imputation with uncertainty quantification ensures arrival estimates remain both complete and reliably bounded for passengers and dispatchers.",
+  "further_research": [
+   "Read the full text of the cited papers.",
+   "Search for work that already addresses this."
+  ],
+  "evidence": {
+   "papers_screened": 8,
+   "papers_mentioning": 3,
+   "model": "gemini-3.5-flash",
+   "checked_at": "2026-12-17T20:57:10Z"
+  },
+  "references": [
+   "PAP-36aa9fb4090b",
+   "PAP-954cb8f37b73",
+   "PAP-acaa3f83860f"
+  ],
+  "first_seen": "2026-12-18",
+  "last_assessed": "2026-12-18"
+ },
+ {
   "id": "GAP-1a355fc3a861",
   "origin": "ai",
   "topic_id": "cold-chain",
@@ -5586,7 +5792,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:39Z"
+   "checked_at": "2026-12-17T20:42:32Z"
   },
   "similar_projects": [
    "PRJ-de56a5a513fc"
@@ -5600,7 +5806,7 @@
    "PAP-9e9423b31bd5"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-0c8fe90e629a",
@@ -5722,6 +5928,11 @@
     "statement": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection."
    },
    {
+    "paper_id": "PAP-107fe2c2d318",
+    "title": "Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching",
+    "statement": "This paper revisits the linear adaptive bus holding control framework with three modifications."
+   },
+   {
     "paper_id": "PAP-4b96ad070670",
     "title": "A Multi-Scale Traffic-State Gated Attention Network for Bus Arrival Time Prediction",
     "statement": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network."
@@ -5730,11 +5941,6 @@
     "paper_id": "PAP-36aa9fb4090b",
     "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
     "statement": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
-   },
-   {
-    "paper_id": "PAP-e04789c0c6fd",
-    "title": "Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction",
-    "statement": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
    }
   ],
   "documented_limitations": [
@@ -5752,7 +5958,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 17 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5760,10 +5966,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 17,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "bus arrival time india",
-   "openalex_matches": 86,
+   "openalex_matches": 87,
    "repositories": {
     "count": 6,
     "query": "bus arrival time india",
@@ -5796,7 +6002,7 @@
     ]
    },
    "datasets": {
-    "count": 12,
+    "count": 15,
     "query": "bus AND arrival AND time",
     "examples": [
      {
@@ -5821,19 +6027,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:47:13Z"
+   "checked_at": "2026-12-17T20:42:59Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-0511b48dbdbf"
+  ],
   "references": [
    "PAP-acaa3f83860f",
    "PAP-bd391d756370",
    "PAP-d023db2938d4",
+   "PAP-107fe2c2d318",
    "PAP-4b96ad070670",
-   "PAP-36aa9fb4090b",
-   "PAP-e04789c0c6fd"
+   "PAP-36aa9fb4090b"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-561a202f2734",
@@ -7516,6 +7724,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-af20c0a2c85a",
+    "title": "Relationship of reading interest and reading habits with reading comprehension among university students",
+    "statement": "This study looks at how students’ interest in reading, their reading habits and reading comprehension are connected."
+   },
+   {
     "paper_id": "PAP-233f84566655",
     "title": "Effectiveness of Enhanced Reading Comprehension Through Active Reading Strategy (ERCARS) for Reading Comprehension among Grade 10 Students",
     "statement": "This study examined the effectiveness of the Enhanced Reading Comprehension through Active Reading Strategy (ERCARS), particularly its questioning dimension, in improving reading comprehension among Grade 10 students."
@@ -7539,11 +7752,6 @@
     "paper_id": "PAP-ddb2f1daca88",
     "title": "Investigating reading habits and their impact on reading performance among Indian undergraduate students",
     "statement": "This study investigates the reading habits, genre preferences, and reading behaviors of undergraduate students and examines how these factors influence their reading performance."
-   },
-   {
-    "paper_id": "PAP-1a1673eb50c7",
-    "title": "Differences in EAP Versus EGP Reading Comprehension in ESP Students",
-    "statement": "This paper focuses on how first-year psychology and pedagogy students acquire both academic and general reading comprehension through their learning stages."
    }
   ],
   "documented_limitations": [
@@ -7561,7 +7769,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7569,10 +7777,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support explainable",
-   "openalex_matches": 1173,
+   "openalex_matches": 1190,
    "repositories": {
     "count": 1,
     "query": "reading comprehension support explainable",
@@ -7585,7 +7793,7 @@
     ]
    },
    "datasets": {
-    "count": 46,
+    "count": 47,
     "query": "reading AND comprehension AND support",
     "examples": [
      {
@@ -7610,19 +7818,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:25Z"
+   "checked_at": "2026-12-17T20:42:18Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-af20c0a2c85a",
    "PAP-233f84566655",
    "PAP-3842dc7275c9",
    "PAP-d681c6a8812d",
    "PAP-15c8006b878c",
-   "PAP-ddb2f1daca88",
-   "PAP-1a1673eb50c7"
+   "PAP-ddb2f1daca88"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-84c2b2632daf",
@@ -7637,6 +7845,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-af20c0a2c85a",
+    "title": "Relationship of reading interest and reading habits with reading comprehension among university students",
+    "statement": "This study looks at how students’ interest in reading, their reading habits and reading comprehension are connected."
+   },
+   {
     "paper_id": "PAP-233f84566655",
     "title": "Effectiveness of Enhanced Reading Comprehension Through Active Reading Strategy (ERCARS) for Reading Comprehension among Grade 10 Students",
     "statement": "This study examined the effectiveness of the Enhanced Reading Comprehension through Active Reading Strategy (ERCARS), particularly its questioning dimension, in improving reading comprehension among Grade 10 students."
@@ -7660,11 +7873,6 @@
     "paper_id": "PAP-ddb2f1daca88",
     "title": "Investigating reading habits and their impact on reading performance among Indian undergraduate students",
     "statement": "This study investigates the reading habits, genre preferences, and reading behaviors of undergraduate students and examines how these factors influence their reading performance."
-   },
-   {
-    "paper_id": "PAP-1a1673eb50c7",
-    "title": "Differences in EAP Versus EGP Reading Comprehension in ESP Students",
-    "statement": "This paper focuses on how first-year psychology and pedagogy students acquire both academic and general reading comprehension through their learning stages."
    }
   ],
   "documented_limitations": [
@@ -7682,7 +7890,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7690,17 +7898,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support field study",
-   "openalex_matches": 1066,
+   "openalex_matches": 1073,
    "repositories": {
     "count": 0,
     "query": "reading comprehension support field study",
     "examples": []
    },
    "datasets": {
-    "count": 46,
+    "count": 47,
     "query": "reading AND comprehension AND support",
     "examples": [
      {
@@ -7725,19 +7933,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:32Z"
+   "checked_at": "2026-12-17T20:42:25Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-af20c0a2c85a",
    "PAP-233f84566655",
    "PAP-3842dc7275c9",
    "PAP-d681c6a8812d",
    "PAP-15c8006b878c",
-   "PAP-ddb2f1daca88",
-   "PAP-1a1673eb50c7"
+   "PAP-ddb2f1daca88"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-ba6388f67839",
@@ -7808,7 +8016,7 @@
    "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "Indian sign language explainable",
-   "openalex_matches": 292,
+   "openalex_matches": 293,
    "repositories": {
     "count": 8,
     "query": "Indian sign language explainable",
@@ -7866,7 +8074,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:46Z"
+   "checked_at": "2026-12-17T20:42:39Z"
   },
   "similar_projects": [
    "PRJ-de56a5a513fc"
@@ -7880,7 +8088,7 @@
    "PAP-9e9423b31bd5"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-3aa597b0dcbe",
@@ -8015,6 +8223,11 @@
     "statement": ""
    },
    {
+    "paper_id": "PAP-23f1d4b6df6f",
+    "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+    "statement": "In this paper, we frame smishing analysis as a problem of understanding attackers' psychological techniques (PTs) employed within the message to exploit certain user cognitive or psychological factors (PFs)."
+   },
+   {
     "paper_id": "PAP-39e8e4d87f5a",
     "title": "A Comprehensive Evaluation of Text Classification Methods for Phishing and Smishing Detection Using TF–IDF and Semantic Sentence Embeddings",
     "statement": "This study presents a systematic comparative analysis of text classification techniques for detecting these threats, evaluating traditional TF-IDF vectorization against modern sentence embedding representations."
@@ -8033,11 +8246,6 @@
     "paper_id": "PAP-2125ac3497e1",
     "title": "Multilingual Smishing Detection for Indian Dialects",
     "statement": "To face these challenges, this study proposes a robust multilingual smishing detection system targeting Indian languages."
-   },
-   {
-    "paper_id": "PAP-a4cc2b53939e",
-    "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -8047,7 +8255,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8055,10 +8263,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection field study",
-   "openalex_matches": 1,
+   "openalex_matches": 2,
    "repositories": {
     "count": 0,
     "query": "phishing smishing detection field study",
@@ -8082,21 +8290,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:53Z"
+   "checked_at": "2026-12-17T20:42:45Z"
   },
   "similar_projects": [
    "PRJ-a301f6d52db6"
   ],
   "references": [
    "PAP-fcf1b7bbc793",
+   "PAP-23f1d4b6df6f",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
    "PAP-2661196f46de",
-   "PAP-2125ac3497e1",
-   "PAP-a4cc2b53939e"
+   "PAP-2125ac3497e1"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-5df735137e6b",
@@ -8114,6 +8322,11 @@
     "paper_id": "PAP-fcf1b7bbc793",
     "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
     "statement": ""
+   },
+   {
+    "paper_id": "PAP-23f1d4b6df6f",
+    "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+    "statement": "In this paper, we frame smishing analysis as a problem of understanding attackers' psychological techniques (PTs) employed within the message to exploit certain user cognitive or psychological factors (PFs)."
    },
    {
     "paper_id": "PAP-39e8e4d87f5a",
@@ -8134,11 +8347,6 @@
     "paper_id": "PAP-2125ac3497e1",
     "title": "Multilingual Smishing Detection for Indian Dialects",
     "statement": "To face these challenges, this study proposes a robust multilingual smishing detection system targeting Indian languages."
-   },
-   {
-    "paper_id": "PAP-a4cc2b53939e",
-    "title": "PhishGuard: Interpretable Machine Learning for Real-Time Phishing Detection on Mobile Devices",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -8148,7 +8356,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8156,7 +8364,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection low-cost",
    "openalex_matches": 2,
@@ -8183,21 +8391,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:59Z"
+   "checked_at": "2026-12-17T20:42:52Z"
   },
   "similar_projects": [
    "PRJ-a301f6d52db6"
   ],
   "references": [
    "PAP-fcf1b7bbc793",
+   "PAP-23f1d4b6df6f",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
    "PAP-2661196f46de",
-   "PAP-2125ac3497e1",
-   "PAP-a4cc2b53939e"
+   "PAP-2125ac3497e1"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-5efaa2cfda21",
@@ -8244,7 +8452,7 @@
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 27 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 29 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8252,10 +8460,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 27,
+   "papers_screened": 29,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection india",
-   "openalex_matches": 1891,
+   "openalex_matches": 1896,
    "repositories": {
     "count": 64,
     "query": "crop disease detection india",
@@ -8288,7 +8496,7 @@
     ]
    },
    "datasets": {
-    "count": 51,
+    "count": 52,
     "query": "crop AND disease AND detection",
     "examples": [
      {
@@ -8313,7 +8521,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:11Z"
+   "checked_at": "2026-12-17T20:42:04Z"
   },
   "similar_projects": [
    "PRJ-16f598be668c"
@@ -8327,7 +8535,7 @@
    "PAP-4dbc7f100576"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-f88c09479d71",
@@ -8374,7 +8582,7 @@
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 27 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 29 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8382,10 +8590,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 27,
+   "papers_screened": 29,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection privacy",
-   "openalex_matches": 307,
+   "openalex_matches": 309,
    "repositories": {
     "count": 11,
     "query": "crop disease detection privacy",
@@ -8418,7 +8626,7 @@
     ]
    },
    "datasets": {
-    "count": 51,
+    "count": 52,
     "query": "crop AND disease AND detection",
     "examples": [
      {
@@ -8443,7 +8651,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:46:18Z"
+   "checked_at": "2026-12-17T20:42:11Z"
   },
   "similar_projects": [
    "PRJ-16f598be668c"
@@ -8457,7 +8665,7 @@
    "PAP-4dbc7f100576"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-18"
  },
  {
   "id": "GAP-73adf4cd0ab1",

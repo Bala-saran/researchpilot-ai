@@ -7714,5 +7714,661 @@
    "input_tokens": 420,
    "output_tokens": 797
   }
+ },
+ "982a0ce43075": {
+  "data": {
+   "objective": {
+    "text": "The study aims to investigate the relationships between students' reading interest, reading habits, and reading comprehension.",
+    "quote": "This study looks at how students’ interest in reading, their reading habits and reading comprehension are connected."
+   },
+   "problem": {
+    "text": "Rapid technological development has changed student reading behaviors, creating a need to examine factors influencing reading comprehension.",
+    "quote": "However, the rapid development of technology has dramatically changed the ways students read. Because of this shift, we must examine the factors that help or hinder reading comprehension."
+   },
+   "methodology": [
+    {
+     "text": "The study used a correlational design, gathering data on reading interest and habits via a questionnaire, assessing reading comprehension through a standardized test, and analyzing results using Pearson's correlation and multiple linear regression.",
+     "quote": "Using an approach with a correlational design, we aimed to uncover these relationships."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Data collected from 340 students across 17 programmes at Sebelas April University in Sumedang, Indonesia.",
+     "quote": "340 students from 17 programmes at Sebelas April University in Sumedang, Indonesia"
+    }
+   ],
+   "results": [
+    {
+     "text": "Reading interest positively correlates with reading comprehension (r = 0.521; p = 0.001), reading habits have a stronger positive correlation (r = 0.614; p < 0.001), and together they explain 47.2% of reading comprehension skills.",
+     "quote": "The results show that reading interest is positively and significantly related to reading comprehension (r = 0.521; p = 0.001). Reading habits have a stronger relationship with reading comprehension (r = 0.614; p < 0.001). The regression results indicate that reading interest and reading habits together account for 47.2% of students’ reading comprehension skills."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:43:57Z",
+   "prompt_version": "1",
+   "input_tokens": 407,
+   "output_tokens": 2277
+  }
+ },
+ "df18600edc66": {
+  "data": {
+   "objective": {
+    "text": "The authors propose SMSPsych, an automated framework that receives raw SMS messages and maps them to psychological technique (PT) and factor (PF) labels.",
+    "quote": "To address these challenges, we propose SMSPsych, an automated method that takes in any raw SMS text message as input and maps it to corresponding PT and PF labels."
+   },
+   "problem": {
+    "text": "Current smishing defenses typically rely on binary classification based on textual and technical features, lacking psychological context, while reliable mapping of cognitive factors and techniques is hindered by a lack of ground-truth datasets.",
+    "quote": "However, most existing defenses tackle this problem as binary classifiers (benign or malicious) that act on message textual and technical features, which lack cognitive or psychological context."
+   },
+   "methodology": [
+    {
+     "text": "Candidate labels are initially proposed using frontier LLMs and then refined by human reviewers.",
+     "quote": "We use three proprietary frontier LLMs (Claude, GPT, and Grok) only to propose candidate labels that are finalized through human review."
+    },
+    {
+     "text": "The authors evaluate 11 mapping model configurations, comprising five generative models with 3.8B-9B parameters using zero-shot prompting and low-rank fine-tuning, alongside a fine-tuned 110M-parameter encoder.",
+     "quote": "We then evaluate eleven configurations of substantially smaller mapping models on a corpus of 2,110 labeled (smishing and benign) SMS messages, including five generative models (with 3.8B-9B parameters) under zero-shot prompting and low-rank fine-tuning, and a fine-tuned 110M-parameter encoder."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset consisting of 2,110 labeled benign and smishing SMS messages.",
+     "quote": "a corpus of 2,110 labeled (smishing and benign) SMS messages"
+    }
+   ],
+   "results": [
+    {
+     "text": "Compact models can successfully perform multi-label mapping of SMS messages to psychological factors and techniques.",
+     "quote": "Overall, our results show that compact models can support multi-label mapping of SMSes to PT and PF labels."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The paper explicitly excludes smishing detection and detection accuracy evaluation from its scope.",
+     "quote": "It is important to note that smishing detection and evaluating their accuracy are outside the scope of this paper."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Proprietary frontier LLMs including Claude, GPT, and Grok.",
+     "quote": "Claude, GPT, and Grok"
+    },
+    {
+     "text": "Generative models (3.8B-9B parameters) configured with zero-shot prompting and low-rank fine-tuning.",
+     "quote": "five generative models (with 3.8B-9B parameters) under zero-shot prompting and low-rank fine-tuning"
+    },
+    {
+     "text": "A fine-tuned 110M-parameter encoder model.",
+     "quote": "a fine-tuned 110M-parameter encoder"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:47:44Z",
+   "prompt_version": "1",
+   "input_tokens": 423,
+   "output_tokens": 3143
+  }
+ },
+ "bb0c07c78233": {
+  "data": {
+   "objective": {
+    "text": "Revisit the linear adaptive bus holding control framework to create a simple nonlinear holding law for single-line bus bunching.",
+    "quote": "This paper revisits the linear adaptive bus holding control framework with three modifications."
+   },
+   "problem": {
+    "text": "Existing bus holding controls rely on deterministic dwell-time models, require dwell-time predictions and large slack for nonnegativity, and it is questionable whether reinforcement learning truly outperforms analytical control.",
+    "quote": "Are We Really Outperforming Analytical Control with Reinforcement Learning?"
+   },
+   "methodology": [
+    {
+     "text": "Replaced the deterministic dwell-time model with an M/G/1 boarding process allowing passengers arriving during dwelling to board.",
+     "quote": "replace its deterministic dwell-time model with a more realistic M/G/1 boarding process in which passengers who arrive during dwelling can also board"
+    },
+    {
+     "text": "Shifted control decisions from bus arrival times to ready-to-depart (RTD) times so the control law uses realized dwell time.",
+     "quote": "shift control decisions from bus arrival times to ready-to-depart (RTD) times, the moment boarding is complete, so the control law uses the realized dwell time instead of predicting it"
+    },
+    {
+     "text": "Applied a nonlinear ramp function to keep computed holding time nonnegative.",
+     "quote": "apply a nonlinear ramp function that keeps the computed holding time nonnegative, so the slack no longer has to be large to guarantee nonnegativity and instead becomes a free tuning parameter"
+    },
+    {
+     "text": "Evaluated modifications in simulation on an idealized homogeneous route and a route calibrated to a real bus line.",
+     "quote": "We test these modifications in simulation on both an idealized homogeneous route and a route calibrated to bus line No. 8 in Chengdu, China."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Data calibrated to bus line No. 8 in Chengdu, China.",
+     "quote": "bus line No. 8 in Chengdu, China"
+    }
+   ],
+   "results": [
+    {
+     "text": "The proposed nonlinear RTD control outperforms conventional linear arrival-based control and tuned reinforcement learning agents.",
+     "quote": "Our proposed nonlinear RTD control outperforms both the conventional linear arrival-based control and carefully tuned reinforcement learning agents, the latter even on the headway objective they are trained for."
+    },
+    {
+     "text": "Traditional schedule-based holding within the framework is generally Pareto efficient for schedule adherence without using real-time headway information.",
+     "quote": "Within our nonlinear RTD framework, traditional schedule-based holding is generally Pareto efficient for schedule adherence despite using no real-time headway information."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Reinforcement Learning",
+     "quote": "reinforcement learning"
+    },
+    {
+     "text": "M/G/1 boarding process model",
+     "quote": "M/G/1 boarding process"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:49:05Z",
+   "prompt_version": "1",
+   "input_tokens": 450,
+   "output_tokens": 3202
+  }
+ },
+ "239366f8b862": {
+  "data": {
+   "objective": {
+    "text": "Introduce UncertBAT, a novel framework that provides both predicted bus arrival times and arrival time windows with a high degree of confidence through uncertainty quantification.",
+    "quote": "This paper introduces UncertBAT, a novel framework designed to address this gap. UncertBAT provides not only the predicted BAT but also an arrival time window with a high degree of confidence."
+   },
+   "problem": {
+    "text": "Pointwise bus arrival time prediction models lack uncertainty quantification, which is necessary for passenger planning and for improving operator credibility.",
+    "quote": "However, there is a lack of research on quantifying the uncertainties associated with these predictions, which is essential for better passenger planning and enhancing the credibility and reliability of bus operators."
+   },
+   "methodology": [
+    {
+     "text": "Incorporates conformalized quantile regression along with a grouping calibration mechanism to deal with data variability and skewness while balancing prediction confidence and precision.",
+     "quote": "The model incorporates conformalized quantile regression and a grouping calibration mechanism to address challenges posed by data skewness and variability, ensuring an optimal balance between prediction confidence and precision."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Experiments show the framework effectively predicts bus arrival times and offers flexibility in outputting optimal arrival time windows based on confidence or precision needs.",
+     "quote": "Several experiments conducted in the study demonstrate the model’s effectiveness in BAT prediction. Additionally, the model exhibits high flexibility in generating optimal arrival time windows that meet specific confidence requirements or precision-based requirements in related uncertainty-aware tasks."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "UncertBAT",
+     "quote": "UncertBAT"
+    },
+    {
+     "text": "Conformalized quantile regression",
+     "quote": "conformalized quantile regression"
+    },
+    {
+     "text": "Grouping calibration mechanism",
+     "quote": "grouping calibration mechanism"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:49:48Z",
+   "prompt_version": "1",
+   "input_tokens": 322,
+   "output_tokens": 1413
+  }
+ },
+ "177665ebec43": {
+  "data": {
+   "objective": {
+    "text": "Propose a deep learning-based crop disease diagnostic system utilizing IoT and image processing for real-time plant health monitoring.",
+    "quote": "In order to provide real-time plant health monitoring in smart agriculture, this study proposes a deep learning-based crop disease diagnostic system that makes use of IoT and image processing."
+   },
+   "problem": {
+    "text": "Traditional farming relies on manual inspection, which causes delays in disease identification, slow decision-making, and crop loss.",
+    "quote": "With this method, farmers may make decisions more quickly, decrease manual inspection, and identify diseases earlier."
+   },
+   "methodology": [
+    {
+     "text": "Sensors connected to the Internet collect temperature, humidity, and soil moisture data, while camera modules capture images of crop leaves.",
+     "quote": "The suggested system uses Internet-connected sensors to gather data on temperature, humidity, and soil moisture. Additionally, it uses camera modules to capture high-resolution images of crop leaves."
+    },
+    {
+     "text": "Convolutional Neural Networks (CNNs) analyze the captured leaf images to identify and classify crop diseases automatically.",
+     "quote": "CNNs, which are sophisticated deep learning models, are used to scan and analyze these images. They automatically recognize and categorize agricultural diseases with accuracy."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Experimental results demonstrate the proposed system is more precise, scalable, and effective than existing approaches.",
+     "quote": "Experiments show that this technology is more precise, effective, and scalable than existing techniques."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Internet of Things (IoT)",
+     "quote": "makes use of IoT and image processing"
+    },
+    {
+     "text": "Convolutional Neural Networks (CNNs)",
+     "quote": "CNNs, which are sophisticated deep learning models, are used to scan and analyze these images."
+    },
+    {
+     "text": "Internet-connected sensors",
+     "quote": "The suggested system uses Internet-connected sensors to gather data on temperature, humidity, and soil moisture."
+    },
+    {
+     "text": "Camera modules",
+     "quote": "Additionally, it uses camera modules to capture high-resolution images of crop leaves."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:50:37Z",
+   "prompt_version": "1",
+   "input_tokens": 291,
+   "output_tokens": 1866
+  }
+ },
+ "d132b90baa9a": {
+  "data": {
+   "objective": {
+    "text": "Develop a mobile-friendly plant disease detection solution capable of classifying 101 plant diseases across 33 crops.",
+    "quote": "We have developed a mobile-friendly solution which can accurately classify 101 plant diseases across 33 crops."
+   },
+   "problem": {
+    "text": "Plant diseases threaten global food security, highlighting the need for accurate early detection systems.",
+    "quote": "Plant diseases are a major threat to food security globally. It is important to develop early detection systems which can accurately detect."
+   },
+   "methodology": [
+    {
+     "text": "Combined multiple datasets and benchmarked several lightweight computer vision architectures designed for efficiency on resource-constrained mobile devices.",
+     "quote": "We built a comprehensive dataset by combining different datasets, Plant Doc, PlantVillage, and PlantWild, all of which are for the same purpose. We evaluated performance across several lightweight architectures - MobileNetV2, MobileNetV3, MobileNetV3-Large, and EfficientNet-B0, B1 - specifically chosen for their efficiency on resource-constrained devices."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A combined dataset made up of Plant Doc, PlantVillage, and PlantWild.",
+     "quote": "Plant Doc, PlantVillage, and PlantWild"
+    }
+   ],
+   "results": [
+    {
+     "text": "EfficientNet-B1 achieved the highest performance with a 94.7% classification accuracy, offering an ideal balance between accuracy and computational efficiency for mobile deployment.",
+     "quote": "EfficientNet-B1 delivering our best performance at 94.7% classification accuracy."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "MobileNetV2, MobileNetV3, MobileNetV3-Large, EfficientNet-B0, and EfficientNet-B1 lightweight CNN architectures.",
+     "quote": "MobileNetV2, MobileNetV3, MobileNetV3-Large, and EfficientNet-B0, B1"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:51:07Z",
+   "prompt_version": "1",
+   "input_tokens": 323,
+   "output_tokens": 1599
+  }
+ },
+ "9c05eb7ab7bb": {
+  "data": {
+   "objective": {
+    "text": "Develop an AI-based waste classification system using machine learning and computer vision to classify different forms of waste from images for better recycling.",
+    "quote": "The current project describes a waste classification system using artificial intelligence, which involves the use of machine learning and computer vision to classify various forms of waste based on image inputs."
+   },
+   "problem": {
+    "text": "Waste management is a growing global challenge that requires precise and efficient classification to enhance recycling methods.",
+    "quote": "Waste management has become a challenge that is increasingly taking a global dimension, and for that reason, there is a need for precise and efficient waste classification for enhanced recycling methods."
+   },
+   "methodology": [
+    {
+     "text": "Utilizing transfer learning to extract relevant visual features for better classification accuracy.",
+     "quote": "The proposed system makes use of transfer learning for the determination of worthwhile visual attributes for enhanced classification."
+    },
+    {
+     "text": "Training the system on image datasets for effective waste classification.",
+     "quote": "The system has been trained using image sets to ensure that it performs accurately when it comes to image classification."
+    },
+    {
+     "text": "Developing a platform to demonstrate the automated waste classification system.",
+     "quote": "Moreover, a platform has been developed for the demonstration of the effectiveness of the automated waste classification system using image inputs to classify waste."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Image sets used to train the system.",
+     "quote": "The system has been trained using image sets to ensure that it performs accurately when it comes to image classification."
+    }
+   ],
+   "results": [
+    {
+     "text": "A platform was successfully developed to demonstrate automated waste classification using image inputs.",
+     "quote": "Moreover, a platform has been developed for the demonstration of the effectiveness of the automated waste classification system using image inputs to classify waste."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Artificial Intelligence",
+     "quote": "The current project describes a waste classification system using artificial intelligence, which involves the use of machine learning and computer vision to classify various forms of waste based on image inputs."
+    },
+    {
+     "text": "Machine Learning",
+     "quote": "The current project describes a waste classification system using artificial intelligence, which involves the use of machine learning and computer vision to classify various forms of waste based on image inputs."
+    },
+    {
+     "text": "Computer Vision",
+     "quote": "The current project describes a waste classification system using artificial intelligence, which involves the use of machine learning and computer vision to classify various forms of waste based on image inputs."
+    },
+    {
+     "text": "Transfer Learning",
+     "quote": "The proposed system makes use of transfer learning for the determination of worthwhile visual attributes for enhanced classification."
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:51:59Z",
+   "prompt_version": "1",
+   "input_tokens": 253,
+   "output_tokens": 2474
+  }
+ },
+ "7b1d9ff5a6af": {
+  "data": {
+   "objective": {
+    "text": "The study aims to investigate how in-storage food loss can be reduced under SME constraints and what benefits an intervention designed for that setting could yield.",
+    "quote": "This study asks how such loss can be reduced under SME constraints and what benefits an intervention designed for that setting could yield."
+   },
+   "problem": {
+    "text": "In-storage food loss is a persistent source of economic, environmental, and social waste in SME cold chains where continuous monitoring and lean workflows are lacking.",
+    "quote": "In-storage food loss is a persistent yet under-addressed source of economic, environmental, and social waste in small and medium-sized enterprise (SME) cold chains, where continuous monitoring and lean workflows are typically absent."
+   },
+   "methodology": [
+    {
+     "text": "The authors followed a design science approach in a Thai chilled warehouse case, developing an intervention that combines an IoT early-warning platform with value stream mapping (VSM) of depositing and withdrawing workflows.",
+     "quote": "Following a design science approach in a Thai chilled warehouse case, it develops an integrated intervention coupling an Internet of Things (IoT) early-warning platform—ESP-32 and DHT22 sensing with commodity-specific alerting through the LINE Messaging API—with value stream mapping (VSM) of the depositing and withdrawing workflows."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Monitoring indicated that 7.4% of quality-controlled temperature readings exceeded the 6 °C control threshold.",
+     "quote": "Monitoring showed that 7.4% of quality-controlled readings exceeded the 6 °C control threshold."
+    },
+    {
+     "text": "Value stream analysis established that produce spends 290 minutes per handling cycle outside controlled conditions due to information latency.",
+     "quote": "Value stream analysis established that elapsed time is governed by information latency rather than physical work and that produce spends 290 min per handling cycle outside controlled conditions."
+    },
+    {
+     "text": "Redesigned workflows project lead-time reductions of 47.5% and 69.4% and eliminate 125 minutes of temperature exposure.",
+     "quote": "The redesigned workflows project lead-time reductions of 47.5% and 69.4% and remove 125 min of that exposure."
+    },
+    {
+     "text": "An ex ante Triple Bottom Line assessment estimates annual avoided produce loss of ~19,700 kg, 6,500 kg CO2e, and 590,000 THB retained.",
+     "quote": "An ex ante Triple Bottom Line assessment estimates approximately 19,700 kg of avoided produce loss, 6500 kg CO2e, and 590,000 THB retained annually."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "ESP-32 microcontroller",
+     "quote": "ESP-32"
+    },
+    {
+     "text": "DHT22 sensing",
+     "quote": "DHT22 sensing"
+    },
+    {
+     "text": "LINE Messaging API",
+     "quote": "LINE Messaging API"
+    },
+    {
+     "text": "Value stream mapping (VSM)",
+     "quote": "value stream mapping (VSM)"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:52:35Z",
+   "prompt_version": "1",
+   "input_tokens": 418,
+   "output_tokens": 1867
+  }
+ },
+ "f42801e6f434": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Localized and Voice-Guided Interfaces for Inclusive AI Adoption",
+     "not_addressed": "Most AI advisory applications focus primarily on technical model accuracy and offline capability, missing accessible design features tailored for low-literacy users and addressing socio-technical adoption barriers.",
+     "why_it_matters": "Addressing non-technical barriers such as device ownership disparities, literacy, and language gaps is critical for ensuring equitable access and usage among vulnerable smallholder demographics, particularly women.",
+     "evidence": [
+      {
+       "paper_id": "PAP-f63345f71d22",
+       "quote": "Addressing them requires gender-responsive interventions prioritizing equitable access, localized design (local-language and voice-guided interfaces), and structured group-based support."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Model accuracy degrades significantly when transitioning from controlled benchmark datasets (e.g., PlantVillage) to heterogeneous field conditions or non-IID distributions.",
+     "evidence": [
+      {
+       "paper_id": "PAP-bab5290cfa36",
+       "quote": "On PlantVillage, the model achieved 99.04% training accuracy, 98.21% validation accuracy, and 98.66% test accuracy. On the field dataset, it achieved 90.28% accuracy."
+      },
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "In this setting, label skew reduced federated accuracy by 0.6-1.6 percentage points relative to centralized training."
+      }
+     ]
+    },
+    {
+     "summary": "Gradient-based explainability tools (e.g., SmoothGrad, Grad-CAM) suffer from limited reliability and localization accuracy when explaining disease visual features.",
+     "evidence": [
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Discrepancy regarding the benchmark accuracy ceiling of MobileNetV2 on PlantVillage classification.",
+     "evidence": [
+      {
+       "paper_id": "PAP-3b7f69eeddbe",
+       "quote": "The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference."
+      },
+      {
+       "paper_id": "PAP-a58182ad4291",
+       "quote": "A MobileNetV2 model trained centrally on PlantVillage achieved 99.38% test accuracy (standard deviation 0.05 over three seeds) on a fixed test set of 5,428 images across 38 classes."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:54:24Z",
+   "prompt_version": "1",
+   "input_tokens": 2425,
+   "output_tokens": 3602
+  }
+ },
+ "f58a4f544006": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Real-world smartphone testing and probability calibration for operational deployment",
+     "not_addressed": "Testing smishing detection and explanation systems directly on physical smartphone devices with calibrated probabilities and external validation.",
+     "why_it_matters": "Ensuring that detection and explanation systems operate effectively on mobile hardware with reliable probability scores is essential for real-world user protection.",
+     "evidence": [
+      {
+       "paper_id": "PAP-2661196f46de",
+       "quote": "for operational effectiveness and the usefulness of explanations, external validation, probability calibration, and SMS testing with smartphones are still required."
+      }
+     ]
+    },
+    {
+     "title": "Integrating smishing detection accuracy evaluation into psychological mapping models",
+     "not_addressed": "Evaluating actual smishing detection accuracy within compact models designed to map psychological techniques and factors.",
+     "why_it_matters": "Combining threat detection with psychological technique identification can provide richer contextual warnings for vulnerable users, but current psychological mapping models do not evaluate detection accuracy.",
+     "evidence": [
+      {
+       "paper_id": "PAP-23f1d4b6df6f",
+       "quote": "It is important to note that smishing detection and evaluating their accuracy are outside the scope of this paper."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Decision tree classifiers demonstrate lower performance and stability compared to other machine learning models across both TF-IDF and sentence embedding representations.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Disagreement on whether the training-to-test performance gap of Support Vector Classifiers under TF-IDF representation signifies controlled generalization or a generalization gap.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap."
+      }
+     ]
+    },
+    {
+     "summary": "Conflicting reported test accuracies for Decision Tree classifiers across TF-IDF and sentence embedding representations.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:55:16Z",
+   "prompt_version": "1",
+   "input_tokens": 1924,
+   "output_tokens": 4407
+  }
+ },
+ "46a6354c763a": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Unified Telemetry Imputation and Real-Time Uncertainty Calibration for Sparse Bus Tracking",
+     "not_addressed": "Combining telemetry imputation techniques for handling missing vehicle position updates with formal uncertainty quantification to provide calibrated confidence intervals under high data sparsity.",
+     "why_it_matters": "In transit systems with sparse or intermittent tracking data, raw location feeds suffer from missing records and high prediction variance. Fusing target-imputation with uncertainty quantification ensures arrival estimates remain both complete and reliably bounded for passengers and dispatchers.",
+     "evidence": [
+      {
+       "paper_id": "PAP-36aa9fb4090b",
+       "quote": "introduces a forward-looking target-imputation mechanism to address data sparsity while retaining more than 90% of the original telemetry."
+      },
+      {
+       "paper_id": "PAP-954cb8f37b73",
+       "quote": "The model incorporates conformalized quantile regression and a grouping calibration mechanism to address challenges posed by data skewness and variability, ensuring an optimal balance between prediction confidence and precision."
+      },
+      {
+       "paper_id": "PAP-acaa3f83860f",
+       "quote": "with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Models are frequently evaluated on single bus routes or conceptual architectures without multi-route and real-world system validation.",
+     "evidence": [
+      {
+       "paper_id": "PAP-acaa3f83860f",
+       "quote": "Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system"
+      },
+      {
+       "paper_id": "PAP-4b96ad070670",
+       "quote": "These results demonstrate the effectiveness of the proposed method on the evaluated route, while broader multi-route validation remains an important direction for future work."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Studies disagree on the significance of weather data in short-term bus arrival time prediction frameworks.",
+     "evidence": [
+      {
+       "paper_id": "PAP-24390c4e0086",
+       "quote": "Variable importance analysis highlighted instantaneous speed and recent travel history as dominant predictors, while weather showed minimal short-term impact."
+      },
+      {
+       "paper_id": "PAP-e04789c0c6fd",
+       "quote": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-17T20:57:10Z",
+   "prompt_version": "1",
+   "input_tokens": 2549,
+   "output_tokens": 3767
+  }
  }
 }

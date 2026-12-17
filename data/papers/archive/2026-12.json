@@ -1,5 +1,255 @@
 [
  {
+  "title": "Relationship of reading interest and reading habits with reading comprehension among university students",
+  "authors": [
+   "Asep Saepurokhman",
+   "Ece Sukmana",
+   "Deden Dicky Dermawan"
+  ],
+  "publication_date": "2026-12-14",
+  "abstract": "Reading comprehension is one of the competencies that support students’ academic success. However, the rapid development of technology has dramatically changed the ways students read. Because of this shift, we must examine the factors that help or hinder reading comprehension. This study looks at how students’ interest in reading, their reading habits and reading comprehension are connected. Using an approach with a correlational design, we aimed to uncover these relationships. We recruited 340 students from 17 programmes at Sebelas April University in Sumedang, Indonesia, to participate in this research. We gathered data about reading interests and reading habits through a questionnaire. We assessed reading comprehension using a standardized test. We analysed the data using Pearson’s correlation and multiple linear regression. The results show that reading interest is positively and significantly related to reading comprehension (r = 0.521; p = 0.001). Reading habits have a stronger relationship with reading comprehension (r = 0.614; p < 0.001). The regression results indicate that reading interest and reading habits together account for 47.2% of students’ reading comprehension skills. This shows that reading comprehension is impacted by things like how motivated a person is to read and how they behave while reading. Therefore, efforts to improve students’ reading comprehension skills should focus on fostering reading interest and establishing sustainable reading habits.",
+  "doi": "10.55493/5019.v16i1.6407",
+  "url": "https://doi.org/10.55493/5019.v16i1.6407",
+  "venue": "International Journal of English Language and Literature Studies",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-af20c0a2c85a",
+  "first_seen": "2026-12-18",
+  "analysis_basis": "abstract-only",
+  "objective": "This study looks at how students’ interest in reading, their reading habits and reading comprehension are connected.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-17T20:41:36Z"
+  }
+ },
+ {
+  "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+  "authors": [
+   "Seyed Mohammad Sanjari",
+   "Mir Mehedi A. Pritom",
+   "Cori Faklaris"
+  ],
+  "publication_date": "2026-12-10",
+  "abstract": "Smishing (SMS phishing) is a growing fraudulent threat that relies more on exploiting users' cognitive vulnerabilities rather than technical vulnerabilities. However, most existing defenses tackle this problem as binary classifiers (benign or malicious) that act on message textual and technical features, which lack cognitive or psychological context. In this paper, we frame smishing analysis as a problem of understanding attackers' psychological techniques (PTs) employed within the message to exploit certain user cognitive or psychological factors (PFs). Another major challenge in reliable PF/PT mapping is the absence of ground-truth dataset. To address these challenges, we propose SMSPsych, an automated method that takes in any raw SMS text message as input and maps it to corresponding PT and PF labels. We use three proprietary frontier LLMs (Claude, GPT, and Grok) only to propose candidate labels that are finalized through human review. We then evaluate eleven configurations of substantially smaller mapping models on a corpus of 2,110 labeled (smishing and benign) SMS messages, including five generative models (with 3.8B-9B parameters) under zero-shot prompting and low-rank fine-tuning, and a fine-tuned 110M-parameter encoder. It is important to note that smishing detection and evaluating their accuracy are outside the scope of this paper. Overall, our results show that compact models can support multi-label mapping of SMSes to PT and PF labels.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.17579",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.17579",
+  "id": "PAP-23f1d4b6df6f",
+  "first_seen": "2026-12-18",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we frame smishing analysis as a problem of understanding attackers' psychological techniques (PTs) employed within the message to exploit certain user cognitive or psychological factors (PFs).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-17T20:41:36Z"
+  }
+ },
+ {
+  "title": "Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching",
+  "authors": [
+   "Minyu Shen",
+   "Yuxin Tian",
+   "Li Zhen",
+   "Le Zhang",
+   "Weihua Gu",
+   "Feng Xiao"
+  ],
+  "publication_date": "2026-10-11",
+  "abstract": "This paper revisits the linear adaptive bus holding control framework with three modifications. First, we replace its deterministic dwell-time model with a more realistic M/G/1 boarding process in which passengers who arrive during dwelling can also board. Second, we shift control decisions from bus arrival times to ready-to-depart (RTD) times, the moment boarding is complete, so the control law uses the realized dwell time instead of predicting it. Third, we apply a nonlinear ramp function that keeps the computed holding time nonnegative, so the slack no longer has to be large to guarantee nonnegativity and instead becomes a free tuning parameter. The resulting control subsumes the classical adaptive controls in the literature as special cases. We prove finite-horizon probabilistic stability of the nonlinear RTD-based Simple Control under the coupled M/G/1 boarding model. We derive an explicit slack condition for this stability guarantee. We test these modifications in simulation on both an idealized homogeneous route and a route calibrated to bus line No. 8 in Chengdu, China. Our proposed nonlinear RTD control outperforms both the conventional linear arrival-based control and carefully tuned reinforcement learning agents, the latter even on the headway objective they are trained for. Within our nonlinear RTD framework, traditional schedule-based holding is generally Pareto efficient for schedule adherence despite using no real-time headway information. This contradicts the long-standing view that it is inferior to adaptive control. Therefore, we argue that the proposed nonlinear RTD-based holding controls, despite their simplicity, suffice for effective single-line bunching mitigation.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.25156",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.25156",
+  "id": "PAP-107fe2c2d318",
+  "first_seen": "2026-12-18",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper revisits the linear adaptive bus holding control framework with three modifications.",
+  "methodology": [
+   "reinforcement learning",
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-17T20:41:36Z"
+  }
+ },
+ {
+  "title": "Balancing confidence and precision in real-time bus arrival time prediction with uncertainty quantification",
+  "authors": [
+   "Beiyu Song",
+   "Changlin Li",
+   "Edward Chung",
+   "Hongbo Ye"
+  ],
+  "publication_date": "2026-04-21",
+  "abstract": "Accurate and reliable real-time bus arrival time (BAT) predictions are crucial for improving passenger satisfaction and operational efficiency. Existing pointwise BAT prediction models have demonstrated their effectiveness in estimating single values close to the true arrival time. However, there is a lack of research on quantifying the uncertainties associated with these predictions, which is essential for better passenger planning and enhancing the credibility and reliability of bus operators. This paper introduces UncertBAT, a novel framework designed to address this gap. UncertBAT provides not only the predicted BAT but also an arrival time window with a high degree of confidence. The model incorporates conformalized quantile regression and a grouping calibration mechanism to address challenges posed by data skewness and variability, ensuring an optimal balance between prediction confidence and precision. Several experiments conducted in the study demonstrate the model’s effectiveness in BAT prediction. Additionally, the model exhibits high flexibility in generating optimal arrival time windows that meet specific confidence requirements or precision-based requirements in related uncertainty-aware tasks.",
+  "doi": "10.1016/j.cacaie.2026.100006",
+  "url": "https://doi.org/10.1016/j.cacaie.2026.100006",
+  "venue": "Computer-Aided Civil and Infrastructure Engineering",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-954cb8f37b73",
+  "first_seen": "2026-12-18",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper introduces UncertBAT, a novel framework designed to address this gap.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-17T20:41:36Z"
+  }
+ },
+ {
+  "title": "IOT-ENABLED DEEP LEARNING FRAMEWORK FOR CROP DISEASE DETECTION USING IMAGE PROCESSING TECHNIQUES",
+  "authors": [
+   "G.GIRISHMA",
+   "Dr.J.MAHESWAR REDDY"
+  ],
+  "publication_date": "2026-03-20",
+  "abstract": "In order to provide real-time plant health monitoring in smart agriculture, this study proposes a deep learning-based crop disease diagnostic system that makes use of IoT and image processing. The suggested system uses Internet-connected sensors to gather data on temperature, humidity, and soil moisture. Additionally, it uses camera modules to capture high-resolution images of crop leaves. CNNs, which are sophisticated deep learning models, are used to scan and analyze these images. They automatically recognize and categorize agricultural diseases with accuracy. With this method, farmers may make decisions more quickly, decrease manual inspection, and identify diseases earlier. Experiments show that this technology is more precise, effective, and scalable than existing techniques. It is therefore perfect for large-scale farming. This study encourages prudent agricultural management, minimizes crop loss, and enhances resource utilization.",
+  "doi": "10.65713/jeev2i102",
+  "url": "https://doi.org/10.65713/jeev2i102",
+  "venue": "JEE",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0c599eaada3d",
+  "first_seen": "2026-12-18",
+  "analysis_basis": "abstract-only",
+  "objective": "In order to provide real-time plant health monitoring in smart agriculture, this study proposes a deep learning-based crop disease diagnostic system that makes use of IoT and image processing.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-17T20:41:34Z"
+  }
+ },
+ {
+  "title": "Mobile-Friendly Deep Learning for Plant Disease Detection: A Lightweight CNN Benchmark Across 101 Classes of 33 Crops",
+  "authors": [
+   "Anand Kumar",
+   "Harminder Pal Monga",
+   "Tapasi Brahma",
+   "Satyam Kalra",
+   "Navas Sherif"
+  ],
+  "publication_date": "2025-08-14",
+  "abstract": "Plant diseases are a major threat to food security globally. It is important to develop early detection systems which can accurately detect. The advancement in computer vision techniques has the potential to solve this challenge. We have developed a mobile-friendly solution which can accurately classify 101 plant diseases across 33 crops. We built a comprehensive dataset by combining different datasets, Plant Doc, PlantVillage, and PlantWild, all of which are for the same purpose. We evaluated performance across several lightweight architectures - MobileNetV2, MobileNetV3, MobileNetV3-Large, and EfficientNet-B0, B1 - specifically chosen for their efficiency on resource-constrained devices. The results were promising, with EfficientNet-B1 delivering our best performance at 94.7% classification accuracy. This architecture struck an optimal balance between accuracy and computational efficiency, making it well-suited for real-world deployment on mobile devices.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2508.10817",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2508.10817",
+  "id": "PAP-0c29339b2c8b",
+  "first_seen": "2026-12-18",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-17T20:41:33Z"
+  }
+ },
+ {
   "title": "Automated Waste Classification System Using Computer Vision and Deep Learning",
   "authors": [
    "Bharathi S",
@@ -1394,7 +1644,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:30:58Z"
+   "checked_at": "2026-12-17T20:41:57Z"
   }
  },
  {
@@ -1571,7 +1821,7 @@
     "doi": true,
     "registry_match": false
    },
-   "checked_at": "2026-12-15T20:31:11Z"
+   "checked_at": "2026-12-17T20:41:57Z"
   }
  },
  {
@@ -1774,7 +2024,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:30:55Z"
+   "checked_at": "2026-12-17T20:41:56Z"
   }
  },
  {
@@ -3991,7 +4241,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:10Z"
+   "checked_at": "2026-12-17T20:41:41Z"
   }
  },
  {
@@ -4804,7 +5054,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:09Z"
+   "checked_at": "2026-12-17T20:41:39Z"
   }
  },
  {
@@ -5903,7 +6153,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:08Z"
+   "checked_at": "2026-12-17T20:41:38Z"
   }
  },
  {
@@ -6108,7 +6358,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-15T04:00:13Z"
+   "checked_at": "2026-12-17T20:41:45Z"
   }
  },
  {
@@ -6144,10 +6394,10 @@
    "method": "DOI lookup and URL request",
    "checks": {
     "url": true,
-    "doi": null,
+    "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:11Z"
+   "checked_at": "2026-12-17T20:41:43Z"
   }
  },
  {
@@ -6274,7 +6524,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:15Z"
+   "checked_at": "2026-12-17T20:41:48Z"
   }
  },
  {
@@ -6360,7 +6610,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:16Z"
+   "checked_at": "2026-12-17T20:41:48Z"
   }
  },
  {
@@ -6407,7 +6657,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:17Z"
+   "checked_at": "2026-12-17T20:41:49Z"
   }
  },
  {
@@ -6917,7 +7167,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:11Z"
+   "checked_at": "2026-12-17T20:41:43Z"
   }
  },
  {
@@ -6956,7 +7206,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:16Z"
+   "checked_at": "2026-12-17T20:41:48Z"
   }
  },
  {
@@ -7121,7 +7371,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:14Z"
+   "checked_at": "2026-12-17T20:41:46Z"
   }
  },
  {
@@ -15719,7 +15969,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:17Z"
+   "checked_at": "2026-12-17T20:41:58Z"
   }
  },
  {
@@ -15799,7 +16049,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T04:00:18Z"
+   "checked_at": "2026-12-17T20:41:51Z"
   }
  },
  {
@@ -17702,7 +17952,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:27Z"
+   "checked_at": "2026-12-17T20:42:00Z"
   }
  },
  {
@@ -18113,7 +18363,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-15T04:00:19Z"
+   "checked_at": "2026-12-17T20:41:52Z"
   }
  },
  {
@@ -19220,7 +19470,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:18Z"
+   "checked_at": "2026-12-17T20:41:58Z"
   }
  },
  {
@@ -19559,7 +19809,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:29Z"
+   "checked_at": "2026-12-17T20:42:01Z"
   }
  },
  {
