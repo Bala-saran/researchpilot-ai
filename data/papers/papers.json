@@ -1,5 +1,265 @@
 [
  {
+  "title": "A Nighttime Road Pothole Detection Algorithm Based on EALC-YOLO11s",
+  "authors": [
+   "Jianbo Gao",
+   "Zhenbo Sun",
+   "Kaize Wang",
+   "Wei Liu",
+   "Zhenxing Yao"
+  ],
+  "publication_date": "2026-12-15",
+  "abstract": "To address the limited use of edge and texture information, the difficulty in extracting subtle differences between potholes and the surrounding pavement, and the challenge of adapting feature compensation to changing illumination in nighttime pothole detection using the existing YOLO11s model, an improved nighttime pothole detection algorithm, EALC-YOLO11s (Exposure-Adaptive Local Contrast YOLO11s), is proposed. The objective is to improve the model’s ability to distinguish road potholes from the surrounding pavement under varying nighttime illumination. First, a local residual compensation branch is introduced to provide supplementary information on pothole edges and textures by computing the difference between each spatial location and its neighborhood mean. Second, multi-scale feature normalization and depthwise separable convolutions are combined to normalize the response magnitudes of compensation features across different scales while controlling the additional computational overhead of the compensation branches. Finally, a brightness-adaptive fusion mechanism is designed to dynamically adjust the fusion weights of compensation features according to the input image brightness, allowing the compensation strength to vary with illumination conditions. Test results on the NPD dataset show that the improved EALC-YOLO11s increases average precision at an IoU threshold of 0.50 (AP50) from 85.07% to 86.50%, the F1 score from 84.86% to 86.48%, precision from 86.61% to 89.18%, and recall from 83.17% to 83.93%. In three independent training runs, mean precision increased from 86.79% to 88.02%, while mean AP50 changed from 86.49% to 86.53%. In the single-run comparison, AP75 decreased from 54.38% to 50.65% and mAP50–95 was nearly unchanged. These results support the use of EALC-YOLO11s for nighttime pothole screening under the tested conditions.",
+  "doi": "10.3390/pr14244088",
+  "url": "https://doi.org/10.3390/pr14244088",
+  "venue": "Processes",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f3840542371a",
+  "first_seen": "2026-12-19",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-18T20:42:52Z"
+  }
+ },
+ {
+  "title": "How Much Annotation Does Automatic Road Condition Scoring Need? A Compact Action-Camera Dataset and Kilometer-Level Validation of the Brazilian Maintenance Condition Index",
+  "authors": [
+   "Régis Désiré Philippe De Bel",
+   "Paulo Eduardo Palma Baptista",
+   "Rheno Batista Tormin Filho",
+   "Kethelen Amanda da Silva dos Santos",
+   "Victor Israel Anchieta de Medeiros",
+   "Mateus Reis Santos",
+   "Josiel Loureiro de Moraes",
+   "Ruan Louzada Saturnino da Silva",
+   "Steferson Ryan Venâncio Barbosa Ferreira",
+   "Raoni Florentino da Silva Teixeira"
+  ],
+  "publication_date": "2026-12-11",
+  "abstract": "Brazil's federal highway agency rates every kilometer of its paved network with the Maintenance Condition Index (ICM), which can now be surveyed with roof-mounted action cameras. We ask how much annotated imagery an automatic system needs to reproduce the kilometer-level pavement component of the index. We built a compact dataset from action-camera surveys of one concession highway, split by recording. We trained pothole and patch detectors and a crack segmentation model on nested subsets of 500 to 34,316 images. We chose the training-set size using a rule fixed in advance. Following road-damage challenge solutions, the detector fuses two YOLO26 models and a detection transformer. Detections are counted per kilometer with a geometric counting band, and the index is compared with manual annotation on 41 held-out kilometers. Detection accuracy rose by about five AP50 points per doubling of the training set up to 8,000 images and then gained little (mean mAP50 over three seeds 0.642 with 8,000 images, 0.651 with all 34,316); crack segmentation stopped improving at about 2,000 images (mask AP50 near 0.50). The ensemble reached mAP50 0.678, compared with 0.637 for the best single model (95 The study quantifies the annotation effort needed for an agency index and validates the index per kilometer rather than per image. A few thousand annotated frames from an agency's own surveys are enough to train a system that pre-fills ICM surveys for the human review the 2025 resolution foresees. The selected training subset and the test set are publicly released.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.18544",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.18544",
+  "id": "PAP-2df81d8bb3ca",
+  "first_seen": "2026-12-19",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer",
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-18T20:42:51Z"
+  }
+ },
+ {
+  "title": "Digital Accessibility Evaluation and Improvement for Public Websites: AWCAG 2.2Audit and a Compliant Prototype",
+  "authors": [
+   "Dhivya Bharathi.P"
+  ],
+  "publication_date": "2026-12-08",
+  "abstract": "People use government and public-service websites to pay taxes, apply for scholarships and get certificates. Yet many of these sites shut out persons with disabilities. This paper looks at 10 public websites and checks them against the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA. We used automated tools, manual checks and task-based screen reader testing. The common barriers are sorted by the four WCAG principles. We then give fixes that are ranked by priority and cost little. To show these fixes work in practice, we built a page prototype called Accessible Gov. It uses HTML5,CSS3 and vanilla JavaScript and it comes in a \"before\" and an \"after\" version. The results show that most barriers can be removed with changes that follow the standards.",
+  "doi": "10.26562/irjcs.2026.v1312.33",
+  "url": "https://doi.org/10.26562/irjcs.2026.v1312.33",
+  "venue": "International Research Journal of Computer Science",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-378a54727cfc",
+  "first_seen": "2026-12-19",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper looks at 10 public websites and checks them against the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-18T20:42:53Z"
+  }
+ },
+ {
+  "title": "Using Artificial intelligence for accurate pothole detection on urban roads : Case study Botswana",
+  "authors": [
+   "Kumbirayi Nyachionjeka",
+   "Nametsegang Monei",
+   "Likuni King",
+   "Sajid Mubashir Sheikh",
+   "Monageng Kgwadi"
+  ],
+  "publication_date": "2025-12-10",
+  "abstract": "Road infrastructure is a critical element for transportation in Botswana. However, one of the most significant issues affecting road quality is the presence of potholes, which result from degradation over time due to weather, traffic, and poor maintenance. Potholes on roads can cause accidents, vehicle damage and increased maintenance costs for drivers and authorities. As a developing nation, Botswana faces significant challenges in maintaining its road infrastructure, particularly due to potholes. Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies. The proposed Convolutional Neural Network system utilises real-time image analysis to enhance detection accuracy compared to traditional methods. A comprehensive dataset of annotated pothole images and standard road surfaces was created for training the Convolutional Neural Network model, which processed live video feeds from a smartphone camera for real-time detection. Performance metrics such as accuracy and precision were used to evaluate the effectiveness of the Convolutional Neural Network system based pothole detection system. In this it was demonstrated that automated solutions minimise manual labour and reduce errors prevalent in current practices.",
+  "doi": "10.1109/africon66545.2025.11533760",
+  "url": "https://doi.org/10.1109/africon66545.2025.11533760",
+  "venue": "IEEE AFRICON",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-cb5310d233fc",
+  "first_seen": "2026-12-19",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "convolutional neural network"
+  ],
+  "limitations": [
+   "Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-18T20:42:51Z"
+  }
+ },
+ {
+  "title": "Modern Logistics Management for Online Retailers",
+  "authors": [
+   "Çağdaş Ateş",
+   "Tuğçe Bal"
+  ],
+  "publication_date": "2025-11-20",
+  "abstract": "Rapid advances in digitalization have brought about a radical transformation in the retail sector, accelerating the transition from traditional to online retail. Shifts in customer habits, particularly following the Covid-19 pandemic, have led to significant increases in e-commerce volume. This rapid growth in online sales has intensified competition, requiring businesses to respond more quickly to changing customer expectations. In this context, the importance of modern logistics management in online retail is increasing, and business processes are being enhanced with digital solutions. Another focus of this section, and central to online retailing, is the last-mile delivery process. Increasing order volume, traffic density, and environmental impacts have made last-mile delivery one of the most expensive and challenging logistics processes. To overcome these challenges, tangible technologies such as autonomous vehicles, drones, electric vehicles, and parcel lockers, as well as intangible technologies such as the Internet of Things (IoT), artificial intelligence, decision support systems, and crowdsourcing, are coming to the forefront. Similarly, technology-based innovations such as IoT, Radio Frequency Identification (RFID), Augmented Reality (AR), Mixed Reality (MR), and drone applications significantly contribute to customer satisfaction by increasing the transparency and speed of logistics processes. With all these digitalization processes, modern logistics management has become a critical element in achieving competitive advantage for online retailers. This study aims to present the existing literature on modern logistics practices in online retail and to offer guidance for both researchers and practitioners. In this context, the study provides only theoretical information. It aims to assess the practical impact of digital technologies by considering not only streaming but also real-time applications. This holistic perspective is particularly important in today's online retail environment, where technological advancements are reshaping inventory management and last-mile delivery processes.",
+  "doi": "10.58830/ozgur.pub944.c3957",
+  "url": "https://doi.org/10.58830/ozgur.pub944.c3957",
+  "venue": "Özgür Yayınları eBooks",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9b802e0c73e9",
+  "first_seen": "2026-12-19",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to present the existing literature on modern logistics practices in online retail and to offer guidance for both researchers and practitioners.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-18T20:42:50Z"
+  }
+ },
+ {
+  "title": "A Low-Cost IoT Sensor and Preliminary Machine-Learning Feasibility Study for Monitoring In-Cabin Air Quality: A Pilot Case from Almaty",
+  "authors": [
+   "Nurdaulet Tasmurzayev",
+   "Bibars Amangeldy",
+   "Gaukhar Smagulova",
+   "Zhanel Baigarayeva",
+   "Aigerim Imash"
+  ],
+  "publication_date": "2025-07-21",
+  "abstract": "The air quality within urban public transport is a critical determinant of passenger health. In the crowded and poorly ventilated cabins of Almaty’s metro, buses, and trolleybuses, concentrations of CO2 and PM2.5 often accumulate, elevating the risk of respiratory and cardiovascular diseases. This study investigates the air quality along three of the city’s busiest transport corridors, analyzing how the concentrations of CO2, PM2.5, and PM10, as well as the temperature and relative humidity, fluctuate with the passenger density and time of day. Continuous measurements were collected using the Tynys mobile IoT device, which was bench-calibrated against a commercial reference sensor. Several machine learning models (logistic regression, decision tree, XGBoost, and random forest) were trained on synchronized environmental and occupancy data, with the XGBoost model achieving the highest predictive accuracy at 91.25%. Our analysis confirms that passenger occupancy is the primary driver of in-cabin pollution and that these machine learning models effectively capture the nonlinear relationships among environmental variables. Since the surveyed routes serve Almaty’s most densely populated districts, improving the ventilation on these lines is of immediate importance to public health. Furthermore, the high-temporal-resolution data revealed short-term pollution spikes that correspond with peak ridership, advancing the current understanding of exposure risks in transit. These findings highlight the urgent need to combine real-time monitoring with ventilation upgrades. They also demonstrate the practical value of using low-cost IoT technologies and data-driven analytics to safeguard public health in urban mobility systems.",
+  "doi": "10.3390/s25144521",
+  "url": "https://doi.org/10.3390/s25144521",
+  "venue": "Sensors",
+  "domain": "Edge AI/IoT",
+  "topic_ids": [
+   "air-quality"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0f3e7c1d4a50",
+  "first_seen": "2026-12-19",
+  "analysis_basis": "abstract-only",
+  "objective": "This study investigates the air quality along three of the city’s busiest transport corridors, analyzing how the concentrations of CO2, PM2.5, and PM10, as well as the temperature and relative humidity, fluctuate with the passenger density and time of day.",
+  "methodology": [
+   "random forest",
+   "XGBoost"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-18T20:42:51Z"
+  }
+ },
+ {
   "title": "Relationship of reading interest and reading habits with reading comprehension among university students",
   "authors": [
    "Asep Saepurokhman",
@@ -287,7 +547,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:11Z"
+   "checked_at": "2026-12-18T20:43:17Z"
   }
  },
  {
@@ -3605,7 +3865,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:51Z"
+   "checked_at": "2026-12-18T20:43:04Z"
   }
  },
  {
@@ -8294,7 +8554,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:13Z"
+   "checked_at": "2026-12-18T20:43:08Z"
   }
  },
  {
@@ -8460,7 +8720,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:14Z"
+   "checked_at": "2026-12-18T20:43:09Z"
   }
  },
  {
@@ -8709,7 +8969,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:22Z"
+   "checked_at": "2026-12-18T20:43:12Z"
   }
  },
  {
@@ -8874,7 +9134,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:18Z"
+   "checked_at": "2026-12-18T20:43:10Z"
   }
  },
  {
@@ -8914,7 +9174,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:55Z"
+   "checked_at": "2026-12-18T20:43:06Z"
   }
  },
  {
@@ -10124,7 +10384,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:18Z"
+   "checked_at": "2026-12-18T20:43:19Z"
   }
  },
  {
@@ -10572,7 +10832,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:21Z"
+   "checked_at": "2026-12-18T20:43:22Z"
   }
  },
  {
@@ -10654,7 +10914,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:27Z"
+   "checked_at": "2026-12-18T20:43:16Z"
   }
  },
  {
@@ -11028,7 +11288,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:19Z"
+   "checked_at": "2026-12-18T20:43:20Z"
   }
  },
  {
@@ -16620,7 +16880,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:32Z"
+   "checked_at": "2026-12-18T20:42:54Z"
   }
  },
  {
@@ -16744,7 +17004,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:46Z"
+   "checked_at": "2026-12-18T20:43:01Z"
   }
  },
  {
@@ -17156,7 +17416,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:32Z"
+   "checked_at": "2026-12-18T20:42:56Z"
   }
  },
  {
@@ -17402,7 +17662,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:45Z"
+   "checked_at": "2026-12-18T20:42:59Z"
   }
  },
  {
@@ -18881,7 +19141,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:50Z"
+   "checked_at": "2026-12-18T20:43:03Z"
   }
  },
  {
@@ -19889,7 +20149,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:25Z"
+   "checked_at": "2026-12-18T20:43:14Z"
   }
  },
  {
@@ -20300,7 +20560,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:31:34Z"
+   "checked_at": "2026-12-18T20:42:57Z"
   }
  },
  {
@@ -20808,7 +21068,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:22Z"
+   "checked_at": "2026-12-18T20:43:12Z"
   }
  },
  {
@@ -20935,7 +21195,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-15T20:32:23Z"
+   "checked_at": "2026-12-18T20:43:13Z"
   }
  },
  {

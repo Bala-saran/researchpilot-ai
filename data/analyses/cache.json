@@ -8370,5 +8370,224 @@
    "input_tokens": 2549,
    "output_tokens": 3767
   }
+ },
+ "976d2c5c2eea": {
+  "data": {
+   "objective": {
+    "text": "The objective is to enhance the model's capability to differentiate road potholes from surrounding pavement across varying nighttime illumination levels.",
+    "quote": "The objective is to improve the model’s ability to distinguish road potholes from the surrounding pavement under varying nighttime illumination."
+   },
+   "problem": {
+    "text": "Existing YOLO11s models face challenges in utilizing edge and texture details, identifying subtle differences between potholes and pavement, and adapting feature compensation to changing nighttime lighting.",
+    "quote": "To address the limited use of edge and texture information, the difficulty in extracting subtle differences between potholes and the surrounding pavement, and the challenge of adapting feature compensation to changing illumination in nighttime pothole detection using the existing YOLO11s model"
+   },
+   "methodology": [
+    {
+     "text": "Incorporated a local residual compensation branch that calculates spatial location differences relative to neighborhood means to supply pothole edge and texture details.",
+     "quote": "First, a local residual compensation branch is introduced to provide supplementary information on pothole edges and textures by computing the difference between each spatial location and its neighborhood mean."
+    },
+    {
+     "text": "Combined multi-scale feature normalization with depthwise separable convolutions to regulate compensation feature magnitudes across scales while minimizing computational overhead.",
+     "quote": "Second, multi-scale feature normalization and depthwise separable convolutions are combined to normalize the response magnitudes of compensation features across different scales while controlling the additional computational overhead of the compensation branches."
+    },
+    {
+     "text": "Created a brightness-adaptive fusion mechanism to dynamically alter feature fusion weights based on input image illumination.",
+     "quote": "Finally, a brightness-adaptive fusion mechanism is designed to dynamically adjust the fusion weights of compensation features according to the input image brightness, allowing the compensation strength to vary with illumination conditions."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "NPD dataset used for testing pothole detection performance.",
+     "quote": "NPD dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "Testing on the NPD dataset demonstrated increases in AP50 (85.07% to 86.50%), F1 score (84.86% to 86.48%), precision (86.61% to 89.18%), and recall (83.17% to 83.93%).",
+     "quote": "Test results on the NPD dataset show that the improved EALC-YOLO11s increases average precision at an IoU threshold of 0.50 (AP50) from 85.07% to 86.50%, the F1 score from 84.86% to 86.48%, precision from 86.61% to 89.18%, and recall from 83.17% to 83.93%."
+    },
+    {
+     "text": "Over three training runs, mean precision improved from 86.79% to 88.02% and mean AP50 rose from 86.49% to 86.53%.",
+     "quote": "In three independent training runs, mean precision increased from 86.79% to 88.02%, while mean AP50 changed from 86.49% to 86.53%."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "In single-run comparisons, AP75 dropped from 54.38% to 50.65% and mAP50–95 remained practically static.",
+     "quote": "In the single-run comparison, AP75 decreased from 54.38% to 50.65% and mAP50–95 was nearly unchanged."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "EALC-YOLO11s",
+     "quote": "EALC-YOLO11s (Exposure-Adaptive Local Contrast YOLO11s)"
+    },
+    {
+     "text": "YOLO11s",
+     "quote": "YOLO11s model"
+    },
+    {
+     "text": "Depthwise separable convolutions",
+     "quote": "depthwise separable convolutions"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-18T20:45:46Z",
+   "prompt_version": "1",
+   "input_tokens": 551,
+   "output_tokens": 3250
+  }
+ },
+ "41b1e2ef0d6b": {
+  "data": {
+   "objective": {
+    "text": "To determine how much annotated imagery an automated system requires to replicate the kilometer-level pavement component of the Brazilian Maintenance Condition Index (ICM).",
+    "quote": "We ask how much annotated imagery an automatic system needs to reproduce the kilometer-level pavement component of the index."
+   },
+   "problem": {
+    "text": "Infrequent and resource-intensive road condition surveys require manual effort, necessitating clarity on the minimum amount of annotated data needed to train automated scoring systems effectively.",
+    "quote": "We ask how much annotated imagery an automatic system needs to reproduce the kilometer-level pavement component of the index."
+   },
+   "methodology": [
+    {
+     "text": "Created a compact dataset from roof-mounted action-camera surveys of a concession highway, organized into nested subsets ranging from 500 to 34,316 images.",
+     "quote": "We built a compact dataset from action-camera surveys of one concession highway, split by recording. We trained pothole and patch detectors and a crack segmentation model on nested subsets of 500 to 34,316 images."
+    },
+    {
+     "text": "Ensembled two YOLO26 models and a detection transformer to detect potholes and patches, along with a crack segmentation model.",
+     "quote": "Following road-damage challenge solutions, the detector fuses two YOLO26 models and a detection transformer."
+    },
+    {
+     "text": "Counted detections per kilometer using a geometric counting band and evaluated the index against manual annotations across 41 held-out kilometers.",
+     "quote": "Detections are counted per kilometer with a geometric counting band, and the index is compared with manual annotation on 41 held-out kilometers."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset composed of action-camera highway survey images split into nested subsets (500 to 34,316 images) and a test set of 41 held-out kilometers.",
+     "quote": "We built a compact dataset from action-camera surveys of one concession highway, split by recording."
+    }
+   ],
+   "results": [
+    {
+     "text": "Detection accuracy gained roughly five AP50 points per doubling up to 8,000 images (mean mAP50 0.642), with diminishing returns up to 34,316 images (mean mAP50 0.651).",
+     "quote": "Detection accuracy rose by about five AP50 points per doubling of the training set up to 8,000 images and then gained little (mean mAP50 over three seeds 0.642 with 8,000 images, 0.651 with all 34,316)"
+    },
+    {
+     "text": "Crack segmentation performance plateaued at approximately 2,000 images with a mask AP50 near 0.50.",
+     "quote": "crack segmentation stopped improving at about 2,000 images (mask AP50 near 0.50)."
+    },
+    {
+     "text": "The model ensemble achieved an mAP50 of 0.678 compared to 0.637 for the best single model.",
+     "quote": "The ensemble reached mAP50 0.678, compared with 0.637 for the best single model"
+    },
+    {
+     "text": "A few thousand annotated frames are sufficient to train an automated system to pre-fill highway condition surveys.",
+     "quote": "A few thousand annotated frames from an agency's own surveys are enough to train a system that pre-fills ICM surveys for the human review the 2025 resolution foresees."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Roof-mounted action cameras",
+     "quote": "roof-mounted action cameras"
+    },
+    {
+     "text": "YOLO26",
+     "quote": "two YOLO26 models"
+    },
+    {
+     "text": "Detection Transformer",
+     "quote": "a detection transformer"
+    },
+    {
+     "text": "Crack segmentation model",
+     "quote": "crack segmentation model"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-18T20:46:40Z",
+   "prompt_version": "1",
+   "input_tokens": 498,
+   "output_tokens": 2759
+  }
+ },
+ "bf154e99e26b": {
+  "data": {
+   "objective": {
+    "text": "The paper evaluates 10 public websites against WCAG 2.2 Level AA standards and proposes standard-compliant fixes demonstrated through a website prototype named Accessible Gov.",
+    "quote": "This paper looks at 10 public websites and checks them against the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA."
+   },
+   "problem": {
+    "text": "Public service and government websites are often inaccessible to individuals with disabilities.",
+    "quote": "Yet many of these sites shut out persons with disabilities."
+   },
+   "methodology": [
+    {
+     "text": "Assessed 10 public websites using automated tools, manual evaluation, and task-oriented screen reader testing.",
+     "quote": "We used automated tools, manual checks and task-based screen reader testing."
+    },
+    {
+     "text": "Categorized accessibility barriers by WCAG principles and created prioritized, low-cost solutions.",
+     "quote": "The common barriers are sorted by the four WCAG principles. We then give fixes that are ranked by priority and cost little."
+    },
+    {
+     "text": "Constructed a prototype web page in before and after states to test the implementation of the solutions.",
+     "quote": "To show these fixes work in practice, we built a page prototype called Accessible Gov. It uses HTML5,CSS3 and vanilla JavaScript and it comes in a \"before\" and an \"after\" version."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset composed of 10 public websites evaluated for accessibility barriers.",
+     "quote": "10 public websites"
+    }
+   ],
+   "results": [
+    {
+     "text": "Demonstrated that standard-compliant modifications can eliminate most accessibility barriers.",
+     "quote": "The results show that most barriers can be removed with changes that follow the standards."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "WCAG 2.2 Level AA",
+     "quote": "Web Content Accessibility Guidelines (WCAG) 2.2 Level AA"
+    },
+    {
+     "text": "Screen readers",
+     "quote": "screen reader testing"
+    },
+    {
+     "text": "HTML5",
+     "quote": "HTML5"
+    },
+    {
+     "text": "CSS3",
+     "quote": "CSS3"
+    },
+    {
+     "text": "Vanilla JavaScript",
+     "quote": "vanilla JavaScript"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-18T20:48:23Z",
+   "prompt_version": "1",
+   "input_tokens": 291,
+   "output_tokens": 1529
+  }
  }
 }

@@ -730,7 +730,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "1 of 20 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 21 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -738,12 +738,12 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 1,
    "search_phrase": "inventory management small offline",
    "openalex_matches": 74,
    "repositories": {
-    "count": 124,
+    "count": 126,
     "query": "inventory management small offline",
     "examples": [
      {
@@ -774,7 +774,7 @@
     ]
    },
    "datasets": {
-    "count": 50,
+    "count": 51,
     "query": "inventory AND management AND small",
     "examples": [
      {
@@ -799,7 +799,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T23:21:20Z"
+   "checked_at": "2026-12-18T20:43:24Z"
   },
   "similar_projects": [],
   "references": [
@@ -811,7 +811,7 @@
    "PAP-5dba3a52827d"
   ],
   "first_seen": "2026-12-13",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-25e95ef33a16",
@@ -871,7 +871,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -879,17 +879,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "low-cost air quality privacy",
-   "openalex_matches": 118,
+   "openalex_matches": 119,
    "repositories": {
     "count": 0,
     "query": "low-cost air quality privacy",
     "examples": []
    },
    "datasets": {
-    "count": 168,
+    "count": 170,
     "query": "low-cost AND air AND quality",
     "examples": [
      {
@@ -901,12 +901,12 @@
       "url": "https://zenodo.org/records/7198378"
      },
      {
-      "name": "iSCAPE Low Cost Sensor Development Data",
-      "url": "https://zenodo.org/records/3570688"
-     },
-     {
       "name": "DiY Sensor Dataset for Air Pollution Monitoring",
       "url": "https://zenodo.org/records/13887798"
+     },
+     {
+      "name": "iSCAPE Low Cost Sensor Development Data",
+      "url": "https://zenodo.org/records/3570688"
      },
      {
       "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
@@ -914,7 +914,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T23:21:41Z"
+   "checked_at": "2026-12-18T20:43:44Z"
   },
   "similar_projects": [
    "PRJ-8b1daaed2d0b"
@@ -928,7 +928,7 @@
    "PAP-c357409589e5"
   ],
   "first_seen": "2026-12-13",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-904d95a5af61",
@@ -4829,7 +4829,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4837,10 +4837,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "inventory management small field study",
-   "openalex_matches": 1104,
+   "openalex_matches": 1110,
    "repositories": {
     "count": 1,
     "query": "inventory management small field study",
@@ -4853,7 +4853,7 @@
     ]
    },
    "datasets": {
-    "count": 50,
+    "count": 51,
     "query": "inventory AND management AND small",
     "examples": [
      {
@@ -4878,7 +4878,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T23:21:27Z"
+   "checked_at": "2026-12-18T20:43:31Z"
   },
   "similar_projects": [],
   "references": [
@@ -4890,7 +4890,7 @@
    "PAP-5dba3a52827d"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-72f1c599f9a1",
@@ -5189,7 +5189,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5197,17 +5197,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "low-cost air quality offline",
-   "openalex_matches": 74,
+   "openalex_matches": 75,
    "repositories": {
     "count": 0,
     "query": "low-cost air quality offline",
     "examples": []
    },
    "datasets": {
-    "count": 168,
+    "count": 170,
     "query": "low-cost AND air AND quality",
     "examples": [
      {
@@ -5219,12 +5219,12 @@
       "url": "https://zenodo.org/records/7198378"
      },
      {
-      "name": "iSCAPE Low Cost Sensor Development Data",
-      "url": "https://zenodo.org/records/3570688"
-     },
-     {
       "name": "DiY Sensor Dataset for Air Pollution Monitoring",
       "url": "https://zenodo.org/records/13887798"
+     },
+     {
+      "name": "iSCAPE Low Cost Sensor Development Data",
+      "url": "https://zenodo.org/records/3570688"
      },
      {
       "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
@@ -5232,7 +5232,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T23:21:34Z"
+   "checked_at": "2026-12-18T20:43:37Z"
   },
   "similar_projects": [
    "PRJ-8b1daaed2d0b"
@@ -5246,7 +5246,7 @@
    "PAP-c357409589e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-0aa037ce8d29",
@@ -5326,7 +5326,7 @@
     "query": "citizen AND complaint AND classification",
     "examples": []
    },
-   "checked_at": "2026-12-12T23:21:47Z"
+   "checked_at": "2026-12-18T20:43:51Z"
   },
   "similar_projects": [
    "PRJ-0aa037ce8d29"
@@ -5340,7 +5340,7 @@
    "PAP-f192578ff4e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-c723b8f2fe58",
@@ -5409,7 +5409,7 @@
     "query": "citizen AND complaint AND classification",
     "examples": []
    },
-   "checked_at": "2026-12-12T23:21:54Z"
+   "checked_at": "2026-12-18T20:43:58Z"
   },
   "similar_projects": [
    "PRJ-0aa037ce8d29"
@@ -5423,7 +5423,7 @@
    "PAP-f192578ff4e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-5ca67c882c3b",
@@ -5437,6 +5437,16 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-f3840542371a",
+    "title": "A Nighttime Road Pothole Detection Algorithm Based on EALC-YOLO11s",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-2df81d8bb3ca",
+    "title": "How Much Annotation Does Automatic Road Condition Scoring Need? A Compact Action-Camera Dataset and Kilometer-Level Validation of the Brazilian Maintenance Condition Index",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-0409862c30d1",
     "title": "Smart Road Pothole Detection: A Low-Cost Ultrasonic Robot for Early Pothole Warning",
@@ -5456,16 +5466,6 @@
     "paper_id": "PAP-b2930e1eff24",
     "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
     "statement": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement."
-   },
-   {
-    "paper_id": "PAP-741d984b9fbb",
-    "title": "Benchmarking Yolov8n, Yolov11n, and Yolov12n for Smart Road Pothole Detection",
-    "statement": "This study seeks to evaluate the performance of YOLOv8n, YOLOv11n, and YOLOv12n in the context of smart road pothole detection."
-   },
-   {
-    "paper_id": "PAP-b8a94edeb8d9",
-    "title": "BS Dataset: A Tailor-Made Urban Road Pothole Dataset for Real-Time Detection and Safety-Oriented Monitoring",
-    "statement": "This work presents a tailor-made dataset for road pothole detection in urban environments, referred to as the Bridgestone Dataset (BS Dataset)."
    }
   ],
   "documented_limitations": [
@@ -5474,12 +5474,16 @@
     "quote": "To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time."
    },
    {
+    "paper_id": "PAP-cb5310d233fc",
+    "quote": "Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies."
+   },
+   {
     "paper_id": "PAP-97d98a47eb80",
     "quote": "However, existing smartphone-based detection methods have limitations."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 16 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5487,7 +5491,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "road damage pothole explainable",
    "openalex_matches": 24,
@@ -5523,7 +5527,7 @@
     ]
    },
    "datasets": {
-    "count": 20,
+    "count": 21,
     "query": "road AND damage AND pothole",
     "examples": [
      {
@@ -5535,32 +5539,34 @@
       "url": "https://zenodo.org/records/23275540"
      },
      {
-      "name": "CAMBER Dataset – Road Survey Video #75",
-      "url": "https://zenodo.org/records/23667464"
-     },
-     {
-      "name": "CAMBER Dataset – Road Survey Video #34",
-      "url": "https://zenodo.org/records/23478555"
+      "name": "BR-RoadDefects-GoPro: annotated action-camera images of potholes, patches and cracking on Brazilian highways",
+      "url": "https://zenodo.org/records/24990106"
      },
      {
       "name": "CAMBER Dataset – Road Survey Video #32",
       "url": "https://zenodo.org/records/23421884"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #74",
+      "url": "https://zenodo.org/records/23667114"
      }
     ]
    },
-   "checked_at": "2026-12-12T23:22:01Z"
+   "checked_at": "2026-12-18T20:44:05Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-5ca67c882c3b"
+  ],
   "references": [
+   "PAP-f3840542371a",
+   "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
    "PAP-74c89434ec4e",
    "PAP-170f9f9dd1cd",
-   "PAP-b2930e1eff24",
-   "PAP-741d984b9fbb",
-   "PAP-b8a94edeb8d9"
+   "PAP-b2930e1eff24"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-e5e3aac9a7b7",
@@ -5574,6 +5580,16 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-f3840542371a",
+    "title": "A Nighttime Road Pothole Detection Algorithm Based on EALC-YOLO11s",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-2df81d8bb3ca",
+    "title": "How Much Annotation Does Automatic Road Condition Scoring Need? A Compact Action-Camera Dataset and Kilometer-Level Validation of the Brazilian Maintenance Condition Index",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-0409862c30d1",
     "title": "Smart Road Pothole Detection: A Low-Cost Ultrasonic Robot for Early Pothole Warning",
@@ -5593,16 +5609,6 @@
     "paper_id": "PAP-b2930e1eff24",
     "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
     "statement": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement."
-   },
-   {
-    "paper_id": "PAP-741d984b9fbb",
-    "title": "Benchmarking Yolov8n, Yolov11n, and Yolov12n for Smart Road Pothole Detection",
-    "statement": "This study seeks to evaluate the performance of YOLOv8n, YOLOv11n, and YOLOv12n in the context of smart road pothole detection."
-   },
-   {
-    "paper_id": "PAP-b8a94edeb8d9",
-    "title": "BS Dataset: A Tailor-Made Urban Road Pothole Dataset for Real-Time Detection and Safety-Oriented Monitoring",
-    "statement": "This work presents a tailor-made dataset for road pothole detection in urban environments, referred to as the Bridgestone Dataset (BS Dataset)."
    }
   ],
   "documented_limitations": [
@@ -5611,12 +5617,16 @@
     "quote": "To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time."
    },
    {
+    "paper_id": "PAP-cb5310d233fc",
+    "quote": "Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies."
+   },
+   {
     "paper_id": "PAP-97d98a47eb80",
     "quote": "However, existing smartphone-based detection methods have limitations."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 16 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5624,17 +5634,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "road damage pothole privacy",
-   "openalex_matches": 20,
+   "openalex_matches": 21,
    "repositories": {
     "count": 0,
     "query": "road damage pothole privacy",
     "examples": []
    },
    "datasets": {
-    "count": 20,
+    "count": 21,
     "query": "road AND damage AND pothole",
     "examples": [
      {
@@ -5646,32 +5656,34 @@
       "url": "https://zenodo.org/records/23275540"
      },
      {
-      "name": "CAMBER Dataset – Road Survey Video #75",
-      "url": "https://zenodo.org/records/23667464"
-     },
-     {
-      "name": "CAMBER Dataset – Road Survey Video #34",
-      "url": "https://zenodo.org/records/23478555"
+      "name": "BR-RoadDefects-GoPro: annotated action-camera images of potholes, patches and cracking on Brazilian highways",
+      "url": "https://zenodo.org/records/24990106"
      },
      {
       "name": "CAMBER Dataset – Road Survey Video #32",
       "url": "https://zenodo.org/records/23421884"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #74",
+      "url": "https://zenodo.org/records/23667114"
      }
     ]
    },
-   "checked_at": "2026-12-12T23:22:08Z"
+   "checked_at": "2026-12-18T20:44:12Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-5ca67c882c3b"
+  ],
   "references": [
+   "PAP-f3840542371a",
+   "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
    "PAP-74c89434ec4e",
    "PAP-170f9f9dd1cd",
-   "PAP-b2930e1eff24",
-   "PAP-741d984b9fbb",
-   "PAP-b8a94edeb8d9"
+   "PAP-b2930e1eff24"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-de56a5a513fc",
@@ -6109,6 +6121,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-378a54727cfc",
+    "title": "Digital Accessibility Evaluation and Improvement for Public Websites: AWCAG 2.2Audit and a Compliant Prototype",
+    "statement": "This paper looks at 10 public websites and checks them against the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA."
+   },
+   {
     "paper_id": "PAP-775cf563fc4f",
     "title": "SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
     "statement": "This study aimed to analyze the implementation of SIDeKaNG as a government communication platform in supporting digital village development and enhancing community digital literacy."
@@ -6132,11 +6149,6 @@
     "paper_id": "PAP-12e346d9e8a8",
     "title": "TECHNOPHOBIA AND DIGITAL LITERACY IN DIGITAL ZAKAT WEBSITE DESIGN: A REVIEW OF BARRIERS, DESIGN STRATEGIES, AND RESEARCH GAPS",
     "statement": "The aim of this narrative review is to provide synthesis of the literature on the adoption of digital zakat, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context."
-   },
-   {
-    "paper_id": "PAP-39930d74a8ea",
-    "title": "Twenty Years Later: Measuring the Accessibility of the U.S. State Government Websites",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -6154,7 +6166,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6162,10 +6174,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government explainable",
-   "openalex_matches": 871,
+   "openalex_matches": 884,
    "repositories": {
     "count": 2,
     "query": "accessibility evaluation government explainable",
@@ -6208,19 +6220,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T23:22:14Z"
+   "checked_at": "2026-12-18T20:44:19Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-378a54727cfc",
    "PAP-775cf563fc4f",
    "PAP-0c56686817ae",
    "PAP-4670f85388a8",
    "PAP-817bf575bf63",
-   "PAP-12e346d9e8a8",
-   "PAP-39930d74a8ea"
+   "PAP-12e346d9e8a8"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-d7b6844e5a34",
@@ -6234,6 +6246,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-378a54727cfc",
+    "title": "Digital Accessibility Evaluation and Improvement for Public Websites: AWCAG 2.2Audit and a Compliant Prototype",
+    "statement": "This paper looks at 10 public websites and checks them against the Web Content Accessibility Guidelines (WCAG) 2.2 Level AA."
+   },
    {
     "paper_id": "PAP-775cf563fc4f",
     "title": "SIDeKaNG as a Government Communication Medium: Digital Village and Community Literacy",
@@ -6258,11 +6275,6 @@
     "paper_id": "PAP-12e346d9e8a8",
     "title": "TECHNOPHOBIA AND DIGITAL LITERACY IN DIGITAL ZAKAT WEBSITE DESIGN: A REVIEW OF BARRIERS, DESIGN STRATEGIES, AND RESEARCH GAPS",
     "statement": "The aim of this narrative review is to provide synthesis of the literature on the adoption of digital zakat, digital literacy, technophobia, usability, accessibility, security, trust, website design, and institutional context."
-   },
-   {
-    "paper_id": "PAP-39930d74a8ea",
-    "title": "Twenty Years Later: Measuring the Accessibility of the U.S. State Government Websites",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -6280,7 +6292,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6288,10 +6300,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government field study",
-   "openalex_matches": 1467,
+   "openalex_matches": 1471,
    "repositories": {
     "count": 0,
     "query": "accessibility evaluation government field study",
@@ -6323,19 +6335,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T23:22:21Z"
+   "checked_at": "2026-12-18T20:44:26Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-378a54727cfc",
    "PAP-775cf563fc4f",
    "PAP-0c56686817ae",
    "PAP-4670f85388a8",
    "PAP-817bf575bf63",
-   "PAP-12e346d9e8a8",
-   "PAP-39930d74a8ea"
+   "PAP-12e346d9e8a8"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-13"
+  "last_assessed": "2026-12-19"
  },
  {
   "id": "GAP-cbe255206f65",

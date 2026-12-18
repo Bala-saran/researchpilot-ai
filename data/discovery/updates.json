@@ -2158,5 +2158,65 @@
   "date": "2026-12-18",
   "run_id": "DISC-2026-12-18-b86c13",
   "status": "published"
+ },
+ {
+  "id": "UPD-ba660a267982",
+  "idea_id": "IDEA-msme-inventory",
+  "kind": "reference",
+  "text": "New related paper: Modern Logistics Management for Online Retailers",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (msme-inventory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-9b802e0c73e9",
+   "title": "Modern Logistics Management for Online Retailers",
+   "url": "https://doi.org/10.58830/ozgur.pub944.c3957",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-18T20:55:43Z",
+  "date": "2026-12-19",
+  "run_id": "DISC-2026-12-19-cc0433",
+  "status": "published"
+ },
+ {
+  "id": "UPD-a7ea100b8437",
+  "idea_id": "IDEA-air-quality",
+  "kind": "reference",
+  "text": "New related paper: A Low-Cost IoT Sensor and Preliminary Machine-Learning Feasibility Study for Monitoring In-Cabin Air Quality: A Pilot Case from Almaty",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (air-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-0f3e7c1d4a50",
+   "title": "A Low-Cost IoT Sensor and Preliminary Machine-Learning Feasibility Study for Monitoring In-Cabin Air Quality: A Pilot Case from Almaty",
+   "url": "https://doi.org/10.3390/s25144521",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-18T20:55:43Z",
+  "date": "2026-12-19",
+  "run_id": "DISC-2026-12-19-cc0433",
+  "status": "published"
+ },
+ {
+  "id": "UPD-88371d31a35a",
+  "idea_id": "IDEA-road-damage",
+  "kind": "reference",
+  "text": "New related paper: Using Artificial intelligence for accurate pothole detection on urban roads : Case study Botswana",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (road-damage).",
+  "quote": "",
+  "source": {
+   "id": "PAP-cb5310d233fc",
+   "title": "Using Artificial intelligence for accurate pothole detection on urban roads : Case study Botswana",
+   "url": "https://doi.org/10.1109/africon66545.2025.11533760",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-18T20:55:43Z",
+  "date": "2026-12-19",
+  "run_id": "DISC-2026-12-19-cc0433",
+  "status": "published"
  }
 ]

@@ -1,13 +1,13 @@
 {
- "last_attempt": "2026-12-17T20:57:10Z",
- "last_attempt_date": "2026-12-18",
+ "last_attempt": "2026-12-18T20:54:57Z",
+ "last_attempt_date": "2026-12-19",
  "last_status": "partial",
  "schedule": {
   "time_ist": "07:00",
   "cron_utc": "30 1 * * *"
  },
  "ai": "paused",
- "evidence_total": 583,
+ "evidence_total": 590,
  "collectors": {
   "papers": true,
   "limitations": true,
@@ -16,8 +16,8 @@
   "announcements": true
  },
  "requests": {
-  "date": "2026-12-18",
-  "count": 1,
+  "date": "2026-12-19",
+  "count": 2,
   "daily_limit": 3
  }
 }
