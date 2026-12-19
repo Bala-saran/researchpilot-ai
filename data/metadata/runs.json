@@ -872,5 +872,57 @@
    "status": "Gemini unavailable",
    "pending": 416
   }
+ },
+ {
+  "id": "RUN-2026-12-19T19:55:42Z-347ccc",
+  "date": "2026-12-20",
+  "started_at": "2026-12-19T19:55:42Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "deep-compress",
+   "water-leak",
+   "focus-privacy",
+   "cloud-cost",
+   "rural-triage"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-19T20:00:44Z",
+  "new_papers": 1,
+  "duplicates_skipped": 85,
+  "new_gaps": 0,
+  "new_projects": 0,
+  "report": "reports/daily/2026-12-20.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 6,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "Per-run request limit reached",
+   "pending": 411
+  }
  }
 ]

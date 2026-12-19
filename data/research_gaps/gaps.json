@@ -4530,6 +4530,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-616963f2a4b4",
+    "title": "Use of Mobile Health (mHealth) by Community Health Workers in Supporting People with Type 2 Diabetes Mellitus: A Scoping Review",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-c8df1dde2d6d",
     "title": "Community Health Worker Programs for Chronic Disease Management in Urban Settings: A Scoping Review",
     "statement": ""
@@ -4553,11 +4558,6 @@
     "paper_id": "PAP-db408a0d5abb",
     "title": "Implementation and evaluation of a community health workers-led digital integrated diseases screening system to provide healthcare for patients at community level in Rwanda",
     "statement": "This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up."
-   },
-   {
-    "paper_id": "PAP-7b2909a22a99",
-    "title": "Strategi Supervisi Suportif dalam Meningkatkan Kinerja Community Health Worker (CHW): A Scoping Review",
-    "statement": "Objective of this study was to identify effective supportive supervision strategies to improve CHW performance through a scoping review."
    }
   ],
   "documented_limitations": [
@@ -4571,7 +4571,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 10 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 11 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4579,10 +4579,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 11,
    "papers_mentioning": 1,
    "search_phrase": "community health worker explainable",
-   "openalex_matches": 4384,
+   "openalex_matches": 4372,
    "repositories": {
     "count": 9,
     "query": "community health worker explainable",
@@ -4598,13 +4598,13 @@
       "stars": 0
      },
      {
-      "name": "sreenidhigurram761/Hackthon_OutBreak-watch",
-      "url": "https://github.com/sreenidhigurram761/Hackthon_OutBreak-watch",
+      "name": "reloi6038-ux/meditriage-ai",
+      "url": "https://github.com/reloi6038-ux/meditriage-ai",
       "stars": 0
      },
      {
-      "name": "reloi6038-ux/meditriage-ai",
-      "url": "https://github.com/reloi6038-ux/meditriage-ai",
+      "name": "sreenidhigurram761/Hackthon_OutBreak-watch",
+      "url": "https://github.com/sreenidhigurram761/Hackthon_OutBreak-watch",
       "stars": 0
      },
      {
@@ -4640,19 +4640,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:07:09Z"
+   "checked_at": "2026-12-19T20:00:37Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-616963f2a4b4",
    "PAP-c8df1dde2d6d",
    "PAP-56af27778570",
    "PAP-5442b56e5725",
    "PAP-996c760d5141",
-   "PAP-db408a0d5abb",
-   "PAP-7b2909a22a99"
+   "PAP-db408a0d5abb"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-f6cb5be9a21c",
@@ -4666,6 +4666,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-616963f2a4b4",
+    "title": "Use of Mobile Health (mHealth) by Community Health Workers in Supporting People with Type 2 Diabetes Mellitus: A Scoping Review",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-c8df1dde2d6d",
     "title": "Community Health Worker Programs for Chronic Disease Management in Urban Settings: A Scoping Review",
@@ -4690,11 +4695,6 @@
     "paper_id": "PAP-db408a0d5abb",
     "title": "Implementation and evaluation of a community health workers-led digital integrated diseases screening system to provide healthcare for patients at community level in Rwanda",
     "statement": "This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up."
-   },
-   {
-    "paper_id": "PAP-7b2909a22a99",
-    "title": "Strategi Supervisi Suportif dalam Meningkatkan Kinerja Community Health Worker (CHW): A Scoping Review",
-    "statement": "Objective of this study was to identify effective supportive supervision strategies to improve CHW performance through a scoping review."
    }
   ],
   "documented_limitations": [
@@ -4708,7 +4708,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 10 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 11 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4716,10 +4716,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 10,
+   "papers_screened": 11,
    "papers_mentioning": 1,
    "search_phrase": "community health worker field study",
-   "openalex_matches": 6313,
+   "openalex_matches": 6331,
    "repositories": {
     "count": 1,
     "query": "community health worker field study",
@@ -4727,7 +4727,7 @@
      {
       "name": "danderfer/Comp_Sci_Sem_2",
       "url": "https://github.com/danderfer/Comp_Sci_Sem_2",
-      "stars": 236
+      "stars": 237
      }
     ]
    },
@@ -4757,19 +4757,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:07:16Z"
+   "checked_at": "2026-12-19T20:00:44Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-616963f2a4b4",
    "PAP-c8df1dde2d6d",
    "PAP-56af27778570",
    "PAP-5442b56e5725",
    "PAP-996c760d5141",
-   "PAP-db408a0d5abb",
-   "PAP-7b2909a22a99"
+   "PAP-db408a0d5abb"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-c29018223fc1",
@@ -6414,14 +6414,14 @@
    "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "model compression quantization explainable",
-   "openalex_matches": 203,
+   "openalex_matches": 209,
    "repositories": {
     "count": 0,
     "query": "model compression quantization explainable",
     "examples": []
    },
    "datasets": {
-    "count": 30,
+    "count": 32,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -6429,12 +6429,12 @@
       "url": "https://zenodo.org/records/24269294"
      },
      {
-      "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
-      "url": "https://zenodo.org/records/13790575"
-     },
-     {
       "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
       "url": "https://zenodo.org/records/23361332"
+     },
+     {
+      "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
+      "url": "https://zenodo.org/records/13790575"
      },
      {
       "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
@@ -6446,7 +6446,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:15Z"
+   "checked_at": "2026-12-19T19:59:36Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
@@ -6460,7 +6460,7 @@
    "PAP-458d4413e371"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-af937a41edda",
@@ -6534,7 +6534,7 @@
     "examples": []
    },
    "datasets": {
-    "count": 30,
+    "count": 32,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -6542,12 +6542,12 @@
       "url": "https://zenodo.org/records/24269294"
      },
      {
-      "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
-      "url": "https://zenodo.org/records/13790575"
-     },
-     {
       "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
       "url": "https://zenodo.org/records/23361332"
+     },
+     {
+      "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
+      "url": "https://zenodo.org/records/13790575"
      },
      {
       "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
@@ -6559,7 +6559,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:21Z"
+   "checked_at": "2026-12-19T19:59:42Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
@@ -6573,7 +6573,7 @@
    "PAP-458d4413e371"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-04093876a896",
@@ -6636,19 +6636,23 @@
    "papers_screened": 22,
    "papers_mentioning": 2,
    "search_phrase": "water leak detection field study",
-   "openalex_matches": 487,
+   "openalex_matches": 489,
    "repositories": {
     "count": 0,
     "query": "water leak detection field study",
     "examples": []
    },
    "datasets": {
-    "count": 30,
+    "count": 32,
     "query": "water AND leak AND detection",
     "examples": [
      {
       "name": "Acoustic data for the manuscript entitled 'Self-supervised acoustic leakage detection for water distribution systems: A real-time diagnosis framework under data scarcity'",
       "url": "https://zenodo.org/records/18631450"
+     },
+     {
+      "name": "CoLMar: Frame-Level Bounding Box Annotations for Underwater Gas Plume Detection",
+      "url": "https://zenodo.org/records/25301263"
      },
      {
       "name": "Supporting data for paper submission to JHE (Aug. 2024)",
@@ -6661,14 +6665,10 @@
      {
       "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
       "url": "https://zenodo.org/records/17369487"
-     },
-     {
-      "name": "Supporting data for the submission to the WRR journal",
-      "url": "https://zenodo.org/records/6413965"
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:28Z"
+   "checked_at": "2026-12-19T19:59:51Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
@@ -6682,7 +6682,7 @@
    "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-a5201fb1c14e",
@@ -6753,7 +6753,7 @@
    "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "water leak detection india",
-   "openalex_matches": 50,
+   "openalex_matches": 49,
    "repositories": {
     "count": 4,
     "query": "water leak detection india",
@@ -6781,12 +6781,16 @@
     ]
    },
    "datasets": {
-    "count": 30,
+    "count": 32,
     "query": "water AND leak AND detection",
     "examples": [
      {
       "name": "Acoustic data for the manuscript entitled 'Self-supervised acoustic leakage detection for water distribution systems: A real-time diagnosis framework under data scarcity'",
       "url": "https://zenodo.org/records/18631450"
+     },
+     {
+      "name": "CoLMar: Frame-Level Bounding Box Annotations for Underwater Gas Plume Detection",
+      "url": "https://zenodo.org/records/25301263"
      },
      {
       "name": "Supporting data for paper submission to JHE (Aug. 2024)",
@@ -6799,14 +6803,10 @@
      {
       "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
       "url": "https://zenodo.org/records/17369487"
-     },
-     {
-      "name": "Supporting data for the submission to the WRR journal",
-      "url": "https://zenodo.org/records/6413965"
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:35Z"
+   "checked_at": "2026-12-19T19:59:58Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
@@ -6820,7 +6820,7 @@
    "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-64ed7635b80f",
@@ -6883,7 +6883,7 @@
    "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students explainable",
-   "openalex_matches": 46,
+   "openalex_matches": 45,
    "repositories": {
     "count": 0,
     "query": "smartphone distraction students explainable",
@@ -6903,7 +6903,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:42Z"
+   "checked_at": "2026-12-19T20:00:10Z"
   },
   "similar_projects": [
    "PRJ-64ed7635b80f"
@@ -6917,7 +6917,7 @@
    "PAP-22daa55a3334"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-cd8d192eb263",
@@ -7000,7 +7000,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:49Z"
+   "checked_at": "2026-12-19T20:00:17Z"
   },
   "similar_projects": [
    "PRJ-64ed7635b80f"
@@ -7014,7 +7014,7 @@
    "PAP-22daa55a3334"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-623c8d29e61b",
@@ -7105,7 +7105,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:06:55Z"
+   "checked_at": "2026-12-19T20:00:23Z"
   },
   "similar_projects": [
    "PRJ-623c8d29e61b"
@@ -7119,7 +7119,7 @@
    "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-c8ce6c65857f",
@@ -7221,7 +7221,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-13T23:07:02Z"
+   "checked_at": "2026-12-19T20:00:30Z"
   },
   "similar_projects": [
    "PRJ-623c8d29e61b"
@@ -7235,7 +7235,7 @@
    "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-14"
+  "last_assessed": "2026-12-20"
  },
  {
   "id": "GAP-e674d8c7db32",

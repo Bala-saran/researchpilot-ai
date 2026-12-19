@@ -1,5 +1,43 @@
 [
  {
+  "title": "Use of Mobile Health (mHealth) by Community Health Workers in Supporting People with Type 2 Diabetes Mellitus: A Scoping Review",
+  "authors": [
+   "Widya Rahmawati",
+   "Rizka Dinari"
+  ],
+  "publication_date": "2026-12-12",
+  "abstract": "Background: Type 2 diabetes mellitus (T2DM) remains a growing global public health challenge. Community health workers (CHWs). Increasingly utilize mobile health (mHealth) technologies to support T2DM care. However, the link between mHealth modalities, CHW tasks, and patient outcomes remains poorly mapped. Purpose: To map mHealth tools used by CHWs, identify tasks they support, summarize reported health outcomes, and explore concurrent non-digital interventions for T2DM management. Methods: This scoping review followed the Joanna Briggs Institute (JBI) methodology and PRISMA-ScR guidelines. Studies involving CHWs using mHealth tools (mobile applications, tablets, telephone, or SMS) for adult T2DM care were eligible. PubMed, Scopus, and ScienceDirect were searched without date restrictions, supplemented by reference list screening. Data were charted using a standardized form and summarized descriptively, including an mHealth–task–outcome matrix. Concurrent non-digital care components were also documented. Results: Of 1,324 records identified, 983 were screened after deduplication, 92 full texts were assessed, and 19 were included (12 from the United States, 7 from low- and middle-income countries [LMICs]; 10 randomized controlled trials (RCTs). Clinical decision support (CDS) applications were the most common mHealth modality (7) and supported all screening interventions (6), exclusively in LMICs. Telephone/SMS and CHW–clinician telehealth (5) primarily supported monitoring and medication adherence. Patient monitoring was the most frequently supported CHW task (14), followed by adherence support (11) and screening (6). Among 11 articles evaluating HbA1c outcomes, two demonstrated significantly greater reductions than controls, one reported a higher proportion achieving a reduction of ≥0.5% HbA1c, three reported within-group reductions only, and five showed no statistically significant differences. Concurrent non-digital care components were reported in 11 articles, with only one RCT assessing the effect of the digital component separately. Conclusion: mHealth predominantly supports patient monitoring, whereas CDS-assisted screening is concentrated in LMICs. Although reported outcomes generally align with CHW tasks, independent mHealth effects of mHealth remain difficult to establish. Integrating mHealth into CHW-led care may strengthen early detection, monitoring, and linkage to clinical services, particularly in resource-limited settings.",
+  "doi": "",
+  "url": "https://ejournal.unjaya.ac.id/index.php/unichs/article/view/2340",
+  "venue": "Proceedings Unjaya International Conference of Health Sciences",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-616963f2a4b4",
+  "first_seen": "2026-12-20",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-19T19:56:03Z"
+  }
+ },
+ {
   "title": "A Nighttime Road Pothole Detection Algorithm Based on EALC-YOLO11s",
   "authors": [
    "Jianbo Gao",
@@ -3048,7 +3086,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:33Z"
+   "checked_at": "2026-12-19T19:57:27Z"
   }
  },
  {
@@ -3498,7 +3536,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:32Z"
+   "checked_at": "2026-12-19T19:57:23Z"
   }
  },
  {
@@ -4501,7 +4539,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:41Z"
+   "checked_at": "2026-12-19T19:59:31Z"
   }
  },
  {
@@ -5314,7 +5352,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:39Z"
+   "checked_at": "2026-12-19T19:59:29Z"
   }
  },
  {
@@ -6413,7 +6451,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:38Z"
+   "checked_at": "2026-12-19T19:59:28Z"
   }
  },
  {
@@ -7343,7 +7381,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-16T23:12:44Z"
+   "checked_at": "2026-12-19T19:58:56Z"
   }
  },
  {
@@ -7385,7 +7423,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:46Z"
+   "checked_at": "2026-12-19T19:59:06Z"
   }
  },
  {
@@ -10542,7 +10580,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:27Z"
+   "checked_at": "2026-12-19T19:56:44Z"
   }
  },
  {
@@ -11199,7 +11237,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:23Z"
+   "checked_at": "2026-12-19T19:56:40Z"
   }
  },
  {
@@ -11367,7 +11405,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:21Z"
+   "checked_at": "2026-12-19T19:56:03Z"
   }
  },
  {
@@ -11406,7 +11444,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:25Z"
+   "checked_at": "2026-12-19T19:56:43Z"
   }
  },
  {
@@ -11913,7 +11951,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-16T23:12:24Z"
+   "checked_at": "2026-12-19T19:56:41Z"
   }
  },
  {
@@ -12034,7 +12072,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:30Z"
+   "checked_at": "2026-12-19T19:57:20Z"
   }
  },
  {
@@ -12120,7 +12158,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:28Z"
+   "checked_at": "2026-12-19T19:56:45Z"
   }
  },
  {
@@ -13065,7 +13103,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:34Z"
+   "checked_at": "2026-12-19T19:57:27Z"
   }
  },
  {
@@ -13278,7 +13316,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:31Z"
+   "checked_at": "2026-12-19T19:57:22Z"
   }
  },
  {
@@ -14235,7 +14273,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:37Z"
+   "checked_at": "2026-12-19T19:58:12Z"
   }
  },
  {
@@ -14989,7 +15027,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:35Z"
+   "checked_at": "2026-12-19T19:58:11Z"
   }
  },
  {
@@ -19691,7 +19729,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:40Z"
+   "checked_at": "2026-12-19T19:58:55Z"
   }
  },
  {
@@ -20314,7 +20352,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-16T23:12:39Z"
+   "checked_at": "2026-12-19T19:58:14Z"
   }
  },
  {

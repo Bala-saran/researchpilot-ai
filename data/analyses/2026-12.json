@@ -7339,5 +7339,378 @@
   "input_tokens": 291,
   "output_tokens": 1529,
   "first_seen": "2026-12-19"
+ },
+ {
+  "id": "ANA-5f8f09e56526",
+  "paper_id": "PAP-616963f2a4b4",
+  "relevance": "high",
+  "content_hash": "2c1848218ad8",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": " Map mHealth tools utilized by CHWs, identify the supported tasks, summarize reported health outcomes, and explore non-digital interventions used concurrently in managing T2DM.",
+    "quote": "To map mHealth tools used by CHWs, identify tasks they support, summarize reported health outcomes, and explore concurrent non-digital interventions for T2DM management."
+   },
+   "problem": {
+    "text": "The relationship connecting mHealth modalities, CHW responsibilities, and clinical patient outcomes is poorly mapped.",
+    "quote": "However, the link between mHealth modalities, CHW tasks, and patient outcomes remains poorly mapped."
+   },
+   "methodology": [
+    {
+     "text": "The study followed JBI methodology and PRISMA-ScR guidelines for conducting a scoping review.",
+     "quote": "This scoping review followed the Joanna Briggs Institute (JBI) methodology and PRISMA-ScR guidelines."
+    },
+    {
+     "text": "Searched PubMed, Scopus, and ScienceDirect without date constraints, complemented by screening reference lists.",
+     "quote": "PubMed, Scopus, and ScienceDirect were searched without date restrictions, supplemented by reference list screening."
+    },
+    {
+     "text": "Charted extracted data using a standardized form and descriptively summarized the results, creating an mHealth-task-outcome matrix.",
+     "quote": "Data were charted using a standardized form and summarized descriptively, including an mHealth–task–outcome matrix."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "PubMed, Scopus, and ScienceDirect databases.",
+     "quote": "PubMed, Scopus, and ScienceDirect were searched without date restrictions, supplemented by reference list screening."
+    }
+   ],
+   "results": [
+    {
+     "text": "Out of 1,324 records identified, 19 studies were included, including 10 RCTs, 12 studies from the US, and 7 from LMICs.",
+     "quote": "Of 1,324 records identified, 983 were screened after deduplication, 92 full texts were assessed, and 19 were included (12 from the United States, 7 from low- and middle-income countries [LMICs]; 10 randomized controlled trials (RCTs)."
+    },
+    {
+     "text": "Clinical decision support applications were the most frequent mHealth modality in 7 studies and supported all 6 screening interventions, exclusively in LMICs.",
+     "quote": "Clinical decision support (CDS) applications were the most common mHealth modality (7) and supported all screening interventions (6), exclusively in LMICs."
+    },
+    {
+     "text": "Patient monitoring was the top CHW task supported by mHealth (14 studies), followed by adherence support (11) and screening (6).",
+     "quote": "Patient monitoring was the most frequently supported CHW task (14), followed by adherence support (11) and screening (6)."
+    },
+    {
+     "text": "Among 11 studies assessing HbA1c outcomes, two showed significantly greater reductions than control groups, one reported higher proportions achieving a reduction of >=0.5% HbA1c, three showed within-group reductions only, and five showed no statistically significant differences.",
+     "quote": "Among 11 articles evaluating HbA1c outcomes, two demonstrated significantly greater reductions than controls, one reported a higher proportion achieving a reduction of ≥0.5% HbA1c, three reported within-group reductions only, and five showed no statistically significant differences."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "11 articles reported concurrent non-digital care components, but only one RCT assessed the independent effect of the digital component separately.",
+     "quote": "Concurrent non-digital care components were reported in 11 articles, with only one RCT assessing the effect of the digital component separately."
+    },
+    {
+     "text": "Establishing independent mHealth effects remains challenging.",
+     "quote": "independent mHealth effects of mHealth remain difficult to establish."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Mobile health tools such as mobile apps, tablets, telephone, and SMS.",
+     "quote": "mHealth tools (mobile applications, tablets, telephone, or SMS)"
+    },
+    {
+     "text": "Clinical decision support (CDS) applications.",
+     "quote": "Clinical decision support (CDS) applications were the most common mHealth modality (7)"
+    },
+    {
+     "text": "CHW-clinician telehealth.",
+     "quote": "Telephone/SMS and CHW–clinician telehealth (5) primarily supported monitoring and medication adherence."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-19T20:01:37Z",
+  "input_tokens": 632,
+  "output_tokens": 3997,
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "ANA-dc42e3f6363f",
+  "paper_id": "PAP-cb5310d233fc",
+  "relevance": "high",
+  "content_hash": "d3835c9fd67e",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective is to use a Convolutional Neural Network system with real-time image analysis to enhance pothole detection accuracy compared to traditional methods.",
+    "quote": "The proposed Convolutional Neural Network system utilises real-time image analysis to enhance detection accuracy compared to traditional methods."
+   },
+   "problem": {
+    "text": "Potholes cause accidents, vehicle damage, and high maintenance costs, but existing maintenance strategies are hindered by funding limitations and inefficiencies in manual detection and reporting.",
+    "quote": "Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies."
+   },
+   "methodology": [
+    {
+     "text": "A Convolutional Neural Network model was trained using an annotated dataset of pothole images and standard road surfaces to process live video feeds from a smartphone camera for real-time detection.",
+     "quote": "A comprehensive dataset of annotated pothole images and standard road surfaces was created for training the Convolutional Neural Network model, which processed live video feeds from a smartphone camera for real-time detection."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A comprehensive dataset consisting of annotated pothole images and standard road surfaces.",
+     "quote": "A comprehensive dataset of annotated pothole images and standard road surfaces was created"
+    }
+   ],
+   "results": [
+    {
+     "text": "Automated solutions were shown to reduce manual labour and minimize errors common in traditional practices.",
+     "quote": "In this it was demonstrated that automated solutions minimise manual labour and reduce errors prevalent in current practices."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Convolutional Neural Network",
+     "quote": "Convolutional Neural Network"
+    },
+    {
+     "text": "Smartphone camera",
+     "quote": "smartphone camera"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-19T20:03:55Z",
+  "input_tokens": 335,
+  "output_tokens": 1851,
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "ANA-e24362a712e4",
+  "paper_id": "PAP-9b802e0c73e9",
+  "relevance": "low",
+  "content_hash": "e572a8d88b93",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to present existing literature on modern logistics practices in online retail and offer guidance for both researchers and practitioners.",
+    "quote": "This study aims to present the existing literature on modern logistics practices in online retail and to offer guidance for both researchers and practitioners."
+   },
+   "problem": {
+    "text": "Increasing order volume, traffic density, and environmental impacts have made last-mile delivery one of the most expensive and challenging processes in online retail logistics.",
+    "quote": "Increasing order volume, traffic density, and environmental impacts have made last-mile delivery one of the most expensive and challenging logistics processes."
+   },
+   "methodology": [
+    {
+     "text": "The study conducts a theoretical synthesis of existing literature regarding modern logistics management and digital technologies in online retail.",
+     "quote": "In this context, the study provides only theoretical information."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The paper only presents theoretical information without empirical study or primary data analysis.",
+     "quote": "In this context, the study provides only theoretical information."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Tangible technologies including autonomous vehicles, drones, electric vehicles, and parcel lockers.",
+     "quote": "autonomous vehicles, drones, electric vehicles, and parcel lockers"
+    },
+    {
+     "text": "Intangible and decision technologies including IoT, artificial intelligence, decision support systems, and crowdsourcing.",
+     "quote": "Internet of Things (IoT), artificial intelligence, decision support systems, and crowdsourcing"
+    },
+    {
+     "text": "Identification and reality technologies such as RFID, AR, and MR.",
+     "quote": "Radio Frequency Identification (RFID), Augmented Reality (AR), Mixed Reality (MR)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-19T20:07:47Z",
+  "input_tokens": 466,
+  "output_tokens": 1958,
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "ANA-37a197e73c3b",
+  "paper_id": "PAP-0f3e7c1d4a50",
+  "relevance": "medium",
+  "content_hash": "fc20f1846f07",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "This study investigates air quality across three busy public transport corridors in Almaty, analyzing how CO2, PM2.5, PM10, temperature, and relative humidity fluctuate with passenger density and time of day.",
+    "quote": "This study investigates the air quality along three of the city’s busiest transport corridors, analyzing how the concentrations of CO2, PM2.5, and PM10, as well as the temperature and relative humidity, fluctuate with the passenger density and time of day."
+   },
+   "problem": {
+    "text": "Poor ventilation and high crowding in urban public transport cause CO2 and PM2.5 to accumulate, elevating health risks for passengers.",
+    "quote": "In the crowded and poorly ventilated cabins of Almaty’s metro, buses, and trolleybuses, concentrations of CO2 and PM2.5 often accumulate, elevating the risk of respiratory and cardiovascular diseases."
+   },
+   "methodology": [
+    {
+     "text": "Continuous air quality measurements were gathered with a mobile IoT device bench-calibrated against a reference sensor, and multiple machine learning models were trained on synchronized environmental and occupancy data.",
+     "quote": "Continuous measurements were collected using the Tynys mobile IoT device, which was bench-calibrated against a commercial reference sensor. Several machine learning models (logistic regression, decision tree, XGBoost, and random forest) were trained on synchronized environmental and occupancy data"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Continuous environmental and passenger occupancy measurements collected via the Tynys mobile IoT device along three public transport routes in Almaty.",
+     "quote": "Continuous measurements were collected using the Tynys mobile IoT device, which was bench-calibrated against a commercial reference sensor."
+    }
+   ],
+   "results": [
+    {
+     "text": "The XGBoost model attained the highest predictive accuracy of 91.25%, confirming passenger occupancy as the main factor driving in-cabin pollution.",
+     "quote": "with the XGBoost model achieving the highest predictive accuracy at 91.25%. Our analysis confirms that passenger occupancy is the primary driver of in-cabin pollution"
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Tynys mobile IoT device, commercial reference sensor, logistic regression, decision tree, XGBoost, and random forest.",
+     "quote": "Tynys mobile IoT device, which was bench-calibrated against a commercial reference sensor. Several machine learning models (logistic regression, decision tree, XGBoost, and random forest)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-19T20:09:02Z",
+  "input_tokens": 449,
+  "output_tokens": 2728,
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "ANA-dc428a14726a",
+  "paper_id": "PAP-7caa5c8183e0",
+  "relevance": "medium",
+  "content_hash": "6ecadf891bf5",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to provide a systematic literature review evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization.",
+    "quote": "This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization."
+   },
+   "problem": {
+    "text": "Recycling contamination hinders material recovery in material recovery facilities, and existing research lacks a unified synthesis of technical, economic, and environmental aspects in a U.S. context.",
+    "quote": "Recycling contamination remains a persistent barrier to efficient material recovery in U.S. material recovery facilities, reducing bale quality, increasing processing costs, and limiting environmental gains. Although computer vision and artificial intelligence systems have been introduced to improve sorting performance, the literature remains fragmented, with limited synthesis of technical capabilities, economic viability, and environmental implications within a unified U.S. context."
+   },
+   "methodology": [
+    {
+     "text": "The authors conducted a systematic literature review examining model architectures, dataset limitations, real-time constraints, industrial deployments, and economic/policy implications.",
+     "quote": "The study critically examines model architecture, dataset limitations, real-time constraints, and reported industrial deployments, while also assessing economic and policy implications."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "AI integration consistently enhances material recovery and reduces contamination in secondary sorting lines.",
+     "quote": "Findings indicate that AI consistently improves contamination reduction and material recovery in secondary sorting lines"
+    },
+    {
+     "text": "An integrated framework was established to guide deployment strategies and future research by linking technical performance, economics, and environmental impact.",
+     "quote": "The paper provides an integrated framework linking technical performance, operational economics, and environmental impact to guide future research and deployment strategies."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Persistent challenges include model generalization, lack of dataset standardization, and cost scalability issues.",
+     "quote": "yet challenges persist in generalization, dataset standardization, and cost scalability."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "The study presents an integrated framework to steer future research and deployment strategies for automated waste sorting.",
+     "quote": "The paper provides an integrated framework linking technical performance, operational economics, and environmental impact to guide future research and deployment strategies."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Computer vision",
+     "quote": "computer vision"
+    },
+    {
+     "text": "Artificial intelligence",
+     "quote": "artificial intelligence"
+    },
+    {
+     "text": "Robotic sorting",
+     "quote": "robotic sorting"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-19T20:10:11Z",
+  "input_tokens": 315,
+  "output_tokens": 1854,
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "ANA-e18f14ad619c",
+  "paper_id": "PAP-34c791d8f16b",
+  "relevance": "low",
+  "content_hash": "e6c9e85bb350",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to investigate the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass.",
+    "quote": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "The authors combined conventional mechanical and durability tests with a six-month environmental monitoring protocol under simulated rainfall and an end-of-life regulatory interpretation of chemical release.",
+     "quote": "The originality of the work lies in combining conventional mechanical and durability tests with a six-month environmental monitoring protocol under simulated rainfall and an end-of-life regulatory interpretation of chemical release."
+    },
+    {
+     "text": "Processed scallop shells were used as a 2/20 mm coarse fraction with specific physical characteristics.",
+     "quote": "Processed shells were used as a 2/20 mm coarse fraction and characterized by a density of 2713 kg/m3, a water absorption of 2.93%, and a Los Angeles coefficient of 15.1."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "At 28 days, compressive strength dropped from 33.7 MPa for the reference concrete to 27.9 MPa, 28.1 MPa, and 26.7 MPa for replacement rates of 20%, 30%, and 40%, respectively.",
+     "quote": "At 28 days, compressive strength decreased from 33.7 MPa for the reference concrete to 27.9 MPa, 28.1 MPa, and 26.7 MPa for SS20, SS30, and SS40, respectively."
+    },
+    {
+     "text": "Water-accessible porosity increased from 7.8% to 9.9%, and 70-day carbonation depth increased from 6.2 mm to 12.8 mm at 40% replacement.",
+     "quote": "Water-accessible porosity increased from 7.8% to 9.9%, and carbonation depth after 70 days increased from 6.2 mm to 12.8 mm at 40% shell replacement."
+    },
+    {
+     "text": "Chloride ion migration at 90 days decreased from 19.0 × 10−12 m2/s for reference concrete to 17.4, 16.3, and 12.1 × 10−12 m2/s for SS20, SS30, and SS40.",
+     "quote": "In contrast, chloride ion migration decreased from 19.0 × 10−12 m2/s for the reference concrete to 17.4, 16.3, and 12.1 × 10−12 m2/s at 90 days for SS20, SS30, and SS40, respectively."
+    },
+    {
+     "text": "Environmental monitoring demonstrated low runoff concentrations of trace metals and anions, remaining below French regulatory limits.",
+     "quote": "Environmental monitoring showed low runoff concentrations for anions and trace metals, all below the French regulatory thresholds considered in this work."
+    },
+    {
+     "text": "Up to 30% shell replacement is technically feasible for non-structural or lightly loaded concrete applications, maintaining an inert end-of-life regulatory classification.",
+     "quote": "Under the conditions of this study, shell replacement up to 30% appears technically feasible for non-structural or lightly loaded applications, while the environmental behavior remained compatible with an inert end-of-life classification."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Processed scallop shells as coarse aggregates in concrete",
+     "quote": "Processed shells were used as a 2/20 mm coarse fraction"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-19T20:10:57Z",
+  "input_tokens": 512,
+  "output_tokens": 2962,
+  "first_seen": "2026-12-20"
  }
 ]
