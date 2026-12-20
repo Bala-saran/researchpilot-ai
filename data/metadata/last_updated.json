@@ -30,10 +30,12 @@
   "reports/daily/2026-12-05-run2.md"
  ],
  "weekly_reports": [
+  "reports/weekly/2026-12-20-weekly.md",
   "reports/weekly/2026-12-14-weekly.md",
   "reports/weekly/2026-12-07-weekly.md"
  ],
  "weekly_pdfs": [
+  "reports/weekly/2026-12-20-weekly.pdf",
   "reports/weekly/2026-12-14-weekly.pdf",
   "reports/weekly/2026-12-07-weekly.pdf"
  ],
