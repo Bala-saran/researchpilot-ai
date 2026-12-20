@@ -436,7 +436,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -444,10 +444,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "payment fraud detection privacy",
-   "openalex_matches": 613,
+   "openalex_matches": 626,
    "repositories": {
     "count": 20,
     "query": "payment fraud detection privacy",
@@ -505,9 +505,10 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:00:41Z"
+   "checked_at": "2026-12-20T20:14:57Z"
   },
   "similar_projects": [
+   "PRJ-c1e9516169c0",
    "PRJ-2b2026feaa20"
   ],
   "references": [
@@ -519,7 +520,7 @@
    "PAP-60c79e2bdb83"
   ],
   "first_seen": "2026-12-15",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-5231fd511966",
@@ -3617,7 +3618,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3625,12 +3626,12 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "payment fraud detection india",
-   "openalex_matches": 307,
+   "openalex_matches": 319,
    "repositories": {
-    "count": 24,
+    "count": 25,
     "query": "payment fraud detection india",
     "examples": [
      {
@@ -3686,9 +3687,10 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:00:34Z"
+   "checked_at": "2026-12-20T20:14:50Z"
   },
   "similar_projects": [
+   "PRJ-c1e9516169c0",
    "PRJ-2b2026feaa20"
   ],
   "references": [
@@ -3700,7 +3702,7 @@
    "PAP-60c79e2bdb83"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-2b2026feaa20",
@@ -3927,7 +3929,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:00:48Z"
+   "checked_at": "2026-12-20T20:15:04Z"
   },
   "similar_projects": [
    "PRJ-7ea0fc54bef3"
@@ -3941,7 +3943,7 @@
    "PAP-0e12de2d7bf6"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-23c3288be012",
@@ -4040,7 +4042,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:00:54Z"
+   "checked_at": "2026-12-20T20:15:10Z"
   },
   "similar_projects": [
    "PRJ-7ea0fc54bef3"
@@ -4054,7 +4056,7 @@
    "PAP-0e12de2d7bf6"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-cd3f46b42c1f",
@@ -4121,7 +4123,7 @@
    "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "scholarship eligibility recommendation field study",
-   "openalex_matches": 67,
+   "openalex_matches": 65,
    "repositories": {
     "count": 1,
     "query": "scholarship eligibility recommendation field study",
@@ -4147,9 +4149,11 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:01:01Z"
+   "checked_at": "2026-12-20T20:15:17Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-cd3f46b42c1f"
+  ],
   "references": [
    "PAP-01c89e26240f",
    "PAP-869d0df2dde1",
@@ -4159,7 +4163,7 @@
    "PAP-55240e8e8766"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-eced8f1f9b67",
@@ -4246,9 +4250,11 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:01:08Z"
+   "checked_at": "2026-12-20T20:15:24Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-cd3f46b42c1f"
+  ],
   "references": [
    "PAP-01c89e26240f",
    "PAP-869d0df2dde1",
@@ -4258,7 +4264,7 @@
    "PAP-55240e8e8766"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-86500067700e",
@@ -4329,7 +4335,7 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "progressive web application explainable",
-   "openalex_matches": 256,
+   "openalex_matches": 258,
    "repositories": {
     "count": 4,
     "query": "progressive web application explainable",
@@ -4382,7 +4388,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:01:15Z"
+   "checked_at": "2026-12-20T20:15:31Z"
   },
   "similar_projects": [],
   "references": [
@@ -4394,7 +4400,7 @@
    "PAP-5bfb6d23d179"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-ef825169cba3",
@@ -4465,7 +4471,7 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "progressive web application field study",
-   "openalex_matches": 471,
+   "openalex_matches": 481,
    "repositories": {
     "count": 1,
     "query": "progressive web application field study",
@@ -4503,7 +4509,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T04:01:22Z"
+   "checked_at": "2026-12-20T20:15:37Z"
   },
   "similar_projects": [],
   "references": [
@@ -4515,7 +4521,7 @@
    "PAP-5bfb6d23d179"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-f5c005bf9f3c",
@@ -7298,7 +7304,7 @@
    "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "open government data explainable",
-   "openalex_matches": 4491,
+   "openalex_matches": 4498,
    "repositories": {
     "count": 14,
     "query": "open government data explainable",
@@ -7331,7 +7337,7 @@
     ]
    },
    "datasets": {
-    "count": 1465,
+    "count": 1513,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -7347,16 +7353,16 @@
       "url": "https://zenodo.org/records/23659898"
      },
      {
-      "name": "Data Set on Local Government Indicators in Chile",
-      "url": "https://zenodo.org/records/7747171"
-     },
-     {
       "name": "UNESCO–ISC CODATA Survey on the Implementation of the \"Data Policies for Times of Crisis Facilitated by Open Science\" (DPTC) Resources – anonymised public-release dataset",
       "url": "https://zenodo.org/records/23157204"
+     },
+     {
+      "name": "Data Set on Local Government Indicators in Chile",
+      "url": "https://zenodo.org/records/7747171"
      }
     ]
    },
-   "checked_at": "2026-12-15T04:00:20Z"
+   "checked_at": "2026-12-20T20:14:36Z"
   },
   "similar_projects": [],
   "references": [
@@ -7368,7 +7374,7 @@
    "PAP-772ebb85ca36"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-d5d606c95ffa",
@@ -7431,14 +7437,14 @@
    "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "open government data field study",
-   "openalex_matches": 5893,
+   "openalex_matches": 5945,
    "repositories": {
     "count": 0,
     "query": "open government data field study",
     "examples": []
    },
    "datasets": {
-    "count": 1465,
+    "count": 1513,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -7454,16 +7460,16 @@
       "url": "https://zenodo.org/records/23659898"
      },
      {
-      "name": "Data Set on Local Government Indicators in Chile",
-      "url": "https://zenodo.org/records/7747171"
-     },
-     {
       "name": "UNESCO–ISC CODATA Survey on the Implementation of the \"Data Policies for Times of Crisis Facilitated by Open Science\" (DPTC) Resources – anonymised public-release dataset",
       "url": "https://zenodo.org/records/23157204"
+     },
+     {
+      "name": "Data Set on Local Government Indicators in Chile",
+      "url": "https://zenodo.org/records/7747171"
      }
     ]
    },
-   "checked_at": "2026-12-15T04:00:27Z"
+   "checked_at": "2026-12-20T20:14:43Z"
   },
   "similar_projects": [],
   "references": [
@@ -7475,7 +7481,7 @@
    "PAP-772ebb85ca36"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-15"
+  "last_assessed": "2026-12-21"
  },
  {
   "id": "GAP-e1c25aea5cea",

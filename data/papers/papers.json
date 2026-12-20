@@ -1,5 +1,49 @@
 [
  {
+  "title": "Using QR Codes for Payment Card Fraud Detection",
+  "authors": [
+   "Rachid Chelouah",
+   "Prince Nwaekwu"
+  ],
+  "publication_date": "2026-01-04",
+  "abstract": "Debit and credit card payments have become the preferred method of payment for consumers, replacing paper checks and cash. However, this shift has also led to an increase in concerns regarding identity theft and payment security. To address these challenges, it is crucial to develop an effective, secure, and reliable payment system. This research presents a comprehensive study on payment card fraud detection using deep learning techniques. The introduction highlights the significance of a strong financial system supported by a quick and secure payment system. It emphasizes the need for advanced methods to detect fraudulent activities in card transactions. The proposed methodology focuses on the conversion of a comma-separated values (CSV) dataset into quick response (QR) code images, enabling the application of deep neural networks and transfer learning. This representation enables leveraging pre-trained image-based architectures by encoding numeric transaction attributes into visual patterns suitable for convolutional neural networks. The feature extraction process involves the use of a convolutional neural network, specifically a residual network architecture. The results obtained through the under-sampling dataset balancing method revealed promising performance in terms of precision, accuracy, recall, and F1 score for the traditional models such as K-nearest neighbors (KNN), Decision Tree, Random Forest, AdaBoost, Bagging, and Gaussian Naïve Bayes. Furthermore, the proposed deep neural network model achieved high precision, indicating its effectiveness in detecting card fraud. The model also achieved high accuracy, recall, and F1 score, showcasing its superior performance compared to traditional machine learning models. In summary, this research contributes to the field of payment card fraud detection by leveraging deep learning techniques. The proposed methodology offers a sophisticated approach to detecting fraudulent activities in card payment systems, addressing the growing concerns of identity theft and payment security. By deploying the trained model in an Android application, real-time fraud detection becomes possible, further enhancing the security of card transactions. The findings of this study provide insights and avenues for future advancements in the field of payment card fraud detection.",
+  "doi": "10.3390/info17010039",
+  "url": "https://doi.org/10.3390/info17010039",
+  "venue": "Information",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-64e32b452b9b",
+  "first_seen": "2026-12-21",
+  "analysis_basis": "abstract-only",
+  "objective": "This research presents a comprehensive study on payment card fraud detection using deep learning techniques.",
+  "methodology": [
+   "convolutional neural network",
+   "random forest",
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-20T20:14:09Z"
+  }
+ },
+ {
   "title": "Use of Mobile Health (mHealth) by Community Health Workers in Supporting People with Type 2 Diabetes Mellitus: A Scoping Review",
   "authors": [
    "Widya Rahmawati",
@@ -1942,7 +1986,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:57Z"
+   "checked_at": "2026-12-20T20:14:25Z"
   }
  },
  {
@@ -2119,7 +2163,7 @@
     "doi": true,
     "registry_match": false
    },
-   "checked_at": "2026-12-17T20:41:57Z"
+   "checked_at": "2026-12-20T20:14:27Z"
   }
  },
  {
@@ -2322,7 +2366,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:56Z"
+   "checked_at": "2026-12-20T20:14:24Z"
   }
  },
  {
@@ -6656,7 +6700,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-17T20:41:45Z"
+   "checked_at": "2026-12-20T20:14:12Z"
   }
  },
  {
@@ -6695,7 +6739,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:43Z"
+   "checked_at": "2026-12-20T20:14:10Z"
   }
  },
  {
@@ -6822,7 +6866,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:48Z"
+   "checked_at": "2026-12-20T20:14:15Z"
   }
  },
  {
@@ -6908,7 +6952,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:48Z"
+   "checked_at": "2026-12-20T20:14:15Z"
   }
  },
  {
@@ -6955,7 +6999,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:49Z"
+   "checked_at": "2026-12-20T20:14:17Z"
   }
  },
  {
@@ -7465,7 +7509,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:43Z"
+   "checked_at": "2026-12-20T20:14:10Z"
   }
  },
  {
@@ -7504,7 +7548,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:48Z"
+   "checked_at": "2026-12-20T20:14:16Z"
   }
  },
  {
@@ -7669,7 +7713,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:46Z"
+   "checked_at": "2026-12-20T20:14:14Z"
   }
  },
  {
@@ -16267,7 +16311,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:58Z"
+   "checked_at": "2026-12-20T20:14:27Z"
   }
  },
  {
@@ -16347,7 +16391,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:51Z"
+   "checked_at": "2026-12-20T20:14:19Z"
   }
  },
  {
@@ -16918,7 +16962,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-18T20:42:54Z"
+   "checked_at": "2026-12-20T20:14:31Z"
   }
  },
  {
@@ -17454,7 +17498,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-18T20:42:56Z"
+   "checked_at": "2026-12-20T20:14:33Z"
   }
  },
  {
@@ -18250,7 +18294,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:42:00Z"
+   "checked_at": "2026-12-20T20:14:29Z"
   }
  },
  {
@@ -18661,7 +18705,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-17T20:41:52Z"
+   "checked_at": "2026-12-20T20:14:20Z"
   }
  },
  {
@@ -19768,7 +19812,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:41:58Z"
+   "checked_at": "2026-12-20T20:14:28Z"
   }
  },
  {
@@ -20107,7 +20151,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-17T20:42:01Z"
+   "checked_at": "2026-12-20T20:14:30Z"
   }
  },
  {
@@ -20598,7 +20642,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-18T20:42:57Z"
+   "checked_at": "2026-12-20T20:14:34Z"
   }
  },
  {

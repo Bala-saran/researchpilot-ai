@@ -1,5 +1,6 @@
 {
  "pending_paper_ids": [
+  "PAP-64e32b452b9b",
   "PAP-dbf9784977c7",
   "PAP-47fe26e40388",
   "PAP-130ba7eacc15",
@@ -412,5 +413,5 @@
   "PAP-26e007c54a93",
   "PAP-81e79d5ec670"
  ],
- "reason": "Per-run request limit reached"
+ "reason": "Gemini unavailable"
 }
