@@ -286,14 +286,14 @@
     "statement": ""
    },
    {
-    "paper_id": "PAP-de2983a66057",
-    "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
-    "statement": ""
-   },
-   {
     "paper_id": "PAP-c33552826fb2",
     "title": "Evaluasi Dan Optimasi Kinerja Website E-Commerce Structura Menggunakan Core Web Vitals dan Load Testing",
     "statement": "This research was conducted on structuraofficial.id because the initial measurements showed that its performance was not yet optimal, especially on priority pages in mobile mode."
+   },
+   {
+    "paper_id": "PAP-de2983a66057",
+    "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
+    "statement": ""
    },
    {
     "paper_id": "PAP-b87bf3de7f9c",
@@ -314,7 +314,7 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "web performance optimization india",
-   "openalex_matches": 178,
+   "openalex_matches": 180,
    "repositories": {
     "count": 19,
     "query": "web performance optimization india",
@@ -347,7 +347,7 @@
     ]
    },
    "datasets": {
-    "count": 41,
+    "count": 43,
     "query": "web AND performance AND optimization",
     "examples": [
      {
@@ -372,19 +372,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:32:36Z"
+   "checked_at": "2026-12-21T23:23:42Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-6ce0589d5d01"
+  ],
   "references": [
    "PAP-fd9fb551a769",
    "PAP-492a3cb62224",
    "PAP-3de3781a3dae",
-   "PAP-de2983a66057",
    "PAP-c33552826fb2",
+   "PAP-de2983a66057",
    "PAP-b87bf3de7f9c"
   ],
   "first_seen": "2026-12-16",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-7666e3294b83",
@@ -2417,14 +2419,14 @@
     "statement": ""
    },
    {
-    "paper_id": "PAP-de2983a66057",
-    "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
-    "statement": ""
-   },
-   {
     "paper_id": "PAP-c33552826fb2",
     "title": "Evaluasi Dan Optimasi Kinerja Website E-Commerce Structura Menggunakan Core Web Vitals dan Load Testing",
     "statement": "This research was conducted on structuraofficial.id because the initial measurements showed that its performance was not yet optimal, especially on priority pages in mobile mode."
+   },
+   {
+    "paper_id": "PAP-de2983a66057",
+    "title": "Lighthouse Audit Dataset: Browse and Audio Preview Page Performance in BeatHive Digital Sound Asset Marketplace (Baseline and Post-Optimization)",
+    "statement": ""
    },
    {
     "paper_id": "PAP-b87bf3de7f9c",
@@ -2445,11 +2447,16 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "web performance optimization explainable",
-   "openalex_matches": 855,
+   "openalex_matches": 861,
    "repositories": {
     "count": 11,
     "query": "web performance optimization explainable",
     "examples": [
+     {
+      "name": "vishal723694/wildrank-website",
+      "url": "https://github.com/vishal723694/wildrank-website",
+      "stars": 2
+     },
      {
       "name": "aston89/Firefox-Waterfox-Mercury-Webrender-optimization-guide",
       "url": "https://github.com/aston89/Firefox-Waterfox-Mercury-Webrender-optimization-guide",
@@ -2469,16 +2476,11 @@
       "name": "javvadimanikanta-source/sql_query_analyzer",
       "url": "https://github.com/javvadimanikanta-source/sql_query_analyzer",
       "stars": 1
-     },
-     {
-      "name": "vishal723694/wildrank-website",
-      "url": "https://github.com/vishal723694/wildrank-website",
-      "stars": 1
      }
     ]
    },
    "datasets": {
-    "count": 41,
+    "count": 43,
     "query": "web AND performance AND optimization",
     "examples": [
      {
@@ -2503,19 +2505,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:32:29Z"
+   "checked_at": "2026-12-21T23:23:35Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-6ce0589d5d01"
+  ],
   "references": [
    "PAP-fd9fb551a769",
    "PAP-492a3cb62224",
    "PAP-3de3781a3dae",
-   "PAP-de2983a66057",
    "PAP-c33552826fb2",
+   "PAP-de2983a66057",
    "PAP-b87bf3de7f9c"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-4836d1588df9",
@@ -2680,7 +2684,7 @@
    "papers_screened": 13,
    "papers_mentioning": 1,
    "search_phrase": "automated code review privacy",
-   "openalex_matches": 507,
+   "openalex_matches": 517,
    "repositories": {
     "count": 14,
     "query": "automated code review privacy",
@@ -2713,7 +2717,7 @@
     ]
    },
    "datasets": {
-    "count": 257,
+    "count": 268,
     "query": "automated AND code AND review",
     "examples": [
      {
@@ -2738,7 +2742,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:32:53Z"
+   "checked_at": "2026-12-21T23:23:51Z"
   },
   "similar_projects": [],
   "references": [
@@ -2750,7 +2754,7 @@
    "PAP-71773c7a10c3"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-5e2dbe897790",
@@ -2817,11 +2821,16 @@
    "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "automated code review explainable",
-   "openalex_matches": 802,
+   "openalex_matches": 830,
    "repositories": {
-    "count": 14,
+    "count": 15,
     "query": "automated code review explainable",
     "examples": [
+     {
+      "name": "yadhidhya/legacy-review-studio",
+      "url": "https://github.com/yadhidhya/legacy-review-studio",
+      "stars": 0
+     },
      {
       "name": "jhansisrilatha36-dev/Intelligent-Code-Reviewer-AI",
       "url": "https://github.com/jhansisrilatha36-dev/Intelligent-Code-Reviewer-AI",
@@ -2841,16 +2850,11 @@
       "name": "rishank-kesarwani/ai-pr-review-platform",
       "url": "https://github.com/rishank-kesarwani/ai-pr-review-platform",
       "stars": 0
-     },
-     {
-      "name": "mohsince-04/git-diff-analyzer",
-      "url": "https://github.com/mohsince-04/git-diff-analyzer",
-      "stars": 0
      }
     ]
    },
    "datasets": {
-    "count": 257,
+    "count": 268,
     "query": "automated AND code AND review",
     "examples": [
      {
@@ -2875,7 +2879,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:33:00Z"
+   "checked_at": "2026-12-21T23:23:58Z"
   },
   "similar_projects": [],
   "references": [
@@ -2887,7 +2891,7 @@
    "PAP-71773c7a10c3"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-549fcbbc1a49",
@@ -2939,7 +2943,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 11 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 12 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2947,10 +2951,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 11,
+   "papers_screened": 12,
    "papers_mentioning": 0,
    "search_phrase": "broken access control explainable",
-   "openalex_matches": 342,
+   "openalex_matches": 350,
    "repositories": {
     "count": 1,
     "query": "broken access control explainable",
@@ -2962,33 +2966,8 @@
      }
     ]
    },
-   "datasets": {
-    "count": 21,
-    "query": "broken AND access AND control",
-    "examples": [
-     {
-      "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
-      "url": "https://zenodo.org/records/24850825"
-     },
-     {
-      "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
-      "url": "https://zenodo.org/records/21627535"
-     },
-     {
-      "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
-      "url": "https://zenodo.org/records/24331042"
-     },
-     {
-      "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
-      "url": "https://zenodo.org/records/23058750"
-     },
-     {
-      "name": "CaughtOffside Football News Corpus",
-      "url": "https://zenodo.org/records/23400299"
-     }
-    ]
-   },
-   "checked_at": "2026-12-15T20:33:10Z"
+   "datasets": null,
+   "checked_at": "2026-12-21T23:25:04Z"
   },
   "similar_projects": [
    "PRJ-b9d32d09a653"
@@ -3002,7 +2981,7 @@
    "PAP-8fe6015eb5f3"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-b9d32d09a653",
@@ -3054,7 +3033,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 11 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 12 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3062,10 +3041,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 11,
+   "papers_screened": 12,
    "papers_mentioning": 0,
    "search_phrase": "broken access control india",
-   "openalex_matches": 99,
+   "openalex_matches": 100,
    "repositories": {
     "count": 1,
     "query": "broken access control india",
@@ -3073,37 +3052,12 @@
      {
       "name": "zszszszsz/.config",
       "url": "https://github.com/zszszszsz/.config",
-      "stars": 375
+      "stars": 380
      }
     ]
    },
-   "datasets": {
-    "count": 21,
-    "query": "broken AND access AND control",
-    "examples": [
-     {
-      "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
-      "url": "https://zenodo.org/records/24850825"
-     },
-     {
-      "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
-      "url": "https://zenodo.org/records/21627535"
-     },
-     {
-      "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
-      "url": "https://zenodo.org/records/24331042"
-     },
-     {
-      "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
-      "url": "https://zenodo.org/records/23058750"
-     },
-     {
-      "name": "CaughtOffside Football News Corpus",
-      "url": "https://zenodo.org/records/23400299"
-     }
-    ]
-   },
-   "checked_at": "2026-12-15T20:33:17Z"
+   "datasets": null,
+   "checked_at": "2026-12-21T23:25:11Z"
   },
   "similar_projects": [
    "PRJ-b9d32d09a653"
@@ -3117,7 +3071,7 @@
    "PAP-8fe6015eb5f3"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-c5441070aae2",
@@ -3142,6 +3096,11 @@
     "statement": "This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits."
    },
    {
+    "paper_id": "PAP-0bd2db76acb2",
+    "title": "Password Policies and User Behavior in Small Offices",
+    "statement": "This paper brings together published evidence on what password policies do to user behavior and to breach outcomes in organizations of roughly one to one hundred staff, and adds a test on real incident records and an analytical model."
+   },
+   {
     "paper_id": "PAP-c27360cc9da2",
     "title": "A Lightweight Method for Intelligent Correction of Weak‐Password Alert Deviations in Security Operations and Maintenance",
     "statement": "We examined 1892 weak‐password alerts collected from a retail enterprise's production environment and found that 356 alerts, accounting for 18.82%, could not be directly verified."
@@ -3155,11 +3114,6 @@
     "paper_id": "PAP-b0bdfeb3fe58",
     "title": "Examining User Behavior and Cognitive Biases in Personal Password Security",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-6f3c652fbc57",
-    "title": "Post-quantum secure server-aided password-based authentication using Module-LWE",
-    "statement": "In this work, we introduce a novel post-quantum secure server-aided password-based authentication scheme based on the Module Learning With Errors (M-LWE) problem."
    }
   ],
   "documented_limitations": [
@@ -3177,7 +3131,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3185,10 +3139,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "password security behaviour field study",
-   "openalex_matches": 27,
+   "openalex_matches": 28,
    "repositories": {
     "count": 0,
     "query": "password security behaviour field study",
@@ -3208,7 +3162,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:33:23Z"
+   "checked_at": "2026-12-21T23:25:22Z"
   },
   "similar_projects": [
    "PRJ-c5441070aae2"
@@ -3216,13 +3170,13 @@
   "references": [
    "PAP-e8d27bd340a1",
    "PAP-64aea1f02369",
+   "PAP-0bd2db76acb2",
    "PAP-c27360cc9da2",
    "PAP-bd2c607d0d2b",
-   "PAP-b0bdfeb3fe58",
-   "PAP-6f3c652fbc57"
+   "PAP-b0bdfeb3fe58"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-614632d8c242",
@@ -3247,6 +3201,11 @@
     "statement": "This paper investigates to which extent security-related behaviours in the daily student life have the potential to become security-increasing habits."
    },
    {
+    "paper_id": "PAP-0bd2db76acb2",
+    "title": "Password Policies and User Behavior in Small Offices",
+    "statement": "This paper brings together published evidence on what password policies do to user behavior and to breach outcomes in organizations of roughly one to one hundred staff, and adds a test on real incident records and an analytical model."
+   },
+   {
     "paper_id": "PAP-c27360cc9da2",
     "title": "A Lightweight Method for Intelligent Correction of Weak‐Password Alert Deviations in Security Operations and Maintenance",
     "statement": "We examined 1892 weak‐password alerts collected from a retail enterprise's production environment and found that 356 alerts, accounting for 18.82%, could not be directly verified."
@@ -3260,11 +3219,6 @@
     "paper_id": "PAP-b0bdfeb3fe58",
     "title": "Examining User Behavior and Cognitive Biases in Personal Password Security",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-6f3c652fbc57",
-    "title": "Post-quantum secure server-aided password-based authentication using Module-LWE",
-    "statement": "In this work, we introduce a novel post-quantum secure server-aided password-based authentication scheme based on the Module Learning With Errors (M-LWE) problem."
    }
   ],
   "documented_limitations": [
@@ -3282,7 +3236,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3290,7 +3244,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "password security behaviour india",
    "openalex_matches": 12,
@@ -3313,7 +3267,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:33:30Z"
+   "checked_at": "2026-12-21T23:25:29Z"
   },
   "similar_projects": [
    "PRJ-c5441070aae2"
@@ -3321,13 +3275,13 @@
   "references": [
    "PAP-e8d27bd340a1",
    "PAP-64aea1f02369",
+   "PAP-0bd2db76acb2",
    "PAP-c27360cc9da2",
    "PAP-bd2c607d0d2b",
-   "PAP-b0bdfeb3fe58",
-   "PAP-6f3c652fbc57"
+   "PAP-b0bdfeb3fe58"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-a0044366c776",
@@ -3341,6 +3295,16 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Partly supported by statements in abstracts",
   "existing_research": [
+   {
+    "paper_id": "PAP-2f05ac5c7ea1",
+    "title": "Enrichment of the HEPscore Benchmark by Energy Consumption Assessment",
+    "statement": "This study introduces an energy measurement extension for HEPscore, de-signed to operate across diverse hardware platforms without requiring administrative privileges or physical modifications."
+   },
+   {
+    "paper_id": "PAP-b2ae78d44184",
+    "title": "ECDA: Electricity Consumption Anomaly Detection and Monitoring System",
+    "statement": "This paper describes ECDA (Electricity Consumption Anomaly Detection), a web-based project developed to analyse uploaded electricity-consumption data and monitor incoming readings."
+   },
    {
     "paper_id": "PAP-12b7b2d4262f",
     "title": "Mixture-of-Experts Deep Reinforcement Learning for Reliability-Constrained Energy-Efficient PDCCH Monitoring in Internet of Thing Device",
@@ -3360,16 +3324,6 @@
     "paper_id": "PAP-ff2b0e19fff8",
     "title": "Anomaly Detection in building energy system using machine learning technique",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-a3f502193d80",
-    "title": "An Empirical Analysis of Mobile Energy Consumption Across User Configurations",
-    "statement": "This research aims to bridge the gap between technical energy analysis and practical user application by quantifying the energy consumption of different user-controlled parameters."
-   },
-   {
-    "paper_id": "PAP-c5716a3587e1",
-    "title": "Energy Consumption Monitoring and Anomaly Detection Module for a Smart Automatic Irrigation System",
-    "statement": "This paper presents a module for monitoring energy consumption and detecting anomalies in a smart automatic irrigation system."
    }
   ],
   "documented_limitations": [
@@ -3379,7 +3333,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "2 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3387,10 +3341,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 2,
    "search_phrase": "energy consumption monitoring field study",
-   "openalex_matches": 3385,
+   "openalex_matches": 3444,
    "repositories": {
     "count": 1,
     "query": "energy consumption monitoring field study",
@@ -3403,7 +3357,7 @@
     ]
    },
    "datasets": {
-    "count": 175,
+    "count": 178,
     "query": "energy AND consumption AND monitoring",
     "examples": [
      {
@@ -3428,19 +3382,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:33:37Z"
+   "checked_at": "2026-12-21T23:25:37Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-2f05ac5c7ea1",
+   "PAP-b2ae78d44184",
    "PAP-12b7b2d4262f",
    "PAP-8332746039d1",
    "PAP-b4288e36cf1f",
-   "PAP-ff2b0e19fff8",
-   "PAP-a3f502193d80",
-   "PAP-c5716a3587e1"
+   "PAP-ff2b0e19fff8"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-88883fc6f7dd",
@@ -3454,6 +3408,16 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-2f05ac5c7ea1",
+    "title": "Enrichment of the HEPscore Benchmark by Energy Consumption Assessment",
+    "statement": "This study introduces an energy measurement extension for HEPscore, de-signed to operate across diverse hardware platforms without requiring administrative privileges or physical modifications."
+   },
+   {
+    "paper_id": "PAP-b2ae78d44184",
+    "title": "ECDA: Electricity Consumption Anomaly Detection and Monitoring System",
+    "statement": "This paper describes ECDA (Electricity Consumption Anomaly Detection), a web-based project developed to analyse uploaded electricity-consumption data and monitor incoming readings."
+   },
    {
     "paper_id": "PAP-12b7b2d4262f",
     "title": "Mixture-of-Experts Deep Reinforcement Learning for Reliability-Constrained Energy-Efficient PDCCH Monitoring in Internet of Thing Device",
@@ -3473,16 +3437,6 @@
     "paper_id": "PAP-ff2b0e19fff8",
     "title": "Anomaly Detection in building energy system using machine learning technique",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-a3f502193d80",
-    "title": "An Empirical Analysis of Mobile Energy Consumption Across User Configurations",
-    "statement": "This research aims to bridge the gap between technical energy analysis and practical user application by quantifying the energy consumption of different user-controlled parameters."
-   },
-   {
-    "paper_id": "PAP-c5716a3587e1",
-    "title": "Energy Consumption Monitoring and Anomaly Detection Module for a Smart Automatic Irrigation System",
-    "statement": "This paper presents a module for monitoring energy consumption and detecting anomalies in a smart automatic irrigation system."
    }
   ],
   "documented_limitations": [
@@ -3500,7 +3454,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3508,10 +3462,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "energy consumption monitoring india",
-   "openalex_matches": 694,
+   "openalex_matches": 701,
    "repositories": {
     "count": 2,
     "query": "energy consumption monitoring india",
@@ -3529,7 +3483,7 @@
     ]
    },
    "datasets": {
-    "count": 175,
+    "count": 178,
     "query": "energy AND consumption AND monitoring",
     "examples": [
      {
@@ -3554,19 +3508,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-15T20:33:44Z"
+   "checked_at": "2026-12-21T23:25:44Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-2f05ac5c7ea1",
+   "PAP-b2ae78d44184",
    "PAP-12b7b2d4262f",
    "PAP-8332746039d1",
    "PAP-b4288e36cf1f",
-   "PAP-ff2b0e19fff8",
-   "PAP-a3f502193d80",
-   "PAP-c5716a3587e1"
+   "PAP-ff2b0e19fff8"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-16"
+  "last_assessed": "2026-12-22"
  },
  {
   "id": "GAP-0743f82d7f8d",
