@@ -1,5 +1,130 @@
 [
  {
+  "title": "A Unified Classification of Waste Plastic Chemical Recycling: Pyrolysis, Gasification, Depolymerization, and Dissolution",
+  "authors": [
+   "Joo‐Sik Kim"
+  ],
+  "publication_date": "2026-10-21",
+  "abstract": "Waste plastic valorization has become a critical challenge in achieving global circular economy goals and mitigating climate change. However, the field suffers from fundamental inconsistencies in terminology and classification that impede scientific communication, technology development, and policy formulation. This study critically analyzes existing classification frameworks for waste plastic valorization technologies and identifies major sources of confusion: (i) ambiguous classification of dissolution processes across physical and chemical recycling categories; (ii) conflation of dissolution with chemical depolymerization despite their distinct mechanisms and products; (iii) inconsistent definitions of pyrolysis and gasification that blur the distinction between fundamentally different thermochemical processes; (iv) arbitrary temperature‐based subcategorization of pyrolysis lacking scientific basis; and (v) misleading designation of energy recovery as “thermal recycling.” I propose a coherent classification scheme based on process‐type logic: dissolution is repositioned within chemical recycling based on its operational characteristics, chemical recycling and feedstock recycling are explicitly differentiated, and energy recovery is divided into direct (combustion of waste plastic) and indirect (combustion of thermochemically‐derived fuels) pathways. This unified framework aims to establish a common foundation for education, research, and evidence‐based policymaking in sustainable waste plastic management.",
+  "doi": "10.1002/cssc.71177",
+  "url": "https://doi.org/10.1002/cssc.71177",
+  "venue": "ChemSusChem",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-aba55effec81",
+  "first_seen": "2026-12-23",
+  "analysis_basis": "abstract-only",
+  "objective": "This study critically analyzes existing classification frameworks for waste plastic valorization technologies and identifies major sources of confusion: (i) ambiguous classification of dissolution processes across physical and chemical recycling categories; (ii) conflation of dissolution with chemical depolymerization despite their distinct mechanisms and products; (iii) inconsistent definitions of pyrolysis and gasification that blur the distinction between fundamentally different thermochemical processes; (iv) arbitrary temperature‐based subcategorization of pyrolysis lacking scientific basis; and (v) misleading designation of energy recovery as “thermal recycling.” I propose a coherent classification scheme based on process‐type logic: dissolution is repositioned within chemical recycling based on its operational characteristics, chemical recycling and feedstock recycling are explicitly differentiated, and energy recovery is divided into direct (combustion of waste plastic) and indirect (combustion of thermochemically‐derived fuels) pathways.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-22T21:38:58Z"
+  }
+ },
+ {
+  "title": "Hyperspectral Classification Strategies for Robotic Sorting of Non-Contaminated Hospital Plastic Waste: A System Design and Methodology Framework",
+  "authors": [
+   "Holger Neumann",
+   "Marc Krech",
+   "Daniel Fiß",
+   "Jens Friedrich",
+   "Christian Vogel"
+  ],
+  "publication_date": "2026-10-13",
+  "abstract": "Non-contaminated plastic waste from healthcare facilities is largely non-infectious and rich in recoverable polymers, yet it is routinely incinerated because no automated sorting process suited to the clinical setting has been established. This paper presents the design of a sensor fusion system and a hyperspectral classification methodology for this stream; experimental results are not yet available and will be reported in a follow-up study. Near-infrared hyperspectral imaging, an RGB line-scan camera, and an inductive metal sensor are integrated on a collaborative robot platform and combined in a late-fusion pipeline for polymer identification, object detection, and metal discrimination. Two hyperspectral classification strategies are specified: reference-spectrum distance matching, which requires no labeled training data, and supervised machine learning, which depends on a labeled dataset. A conceptual comparison based on their methodological properties and on published evidence leads to their use as successive development phases, with the first strategy helping to build the training set for the second. An analytical assessment based on sensor datasheet values indicates the sensor specification required for production line speeds, which the pipeline accommodates without changes to the classification methodology. The regulatory scope of the recoverable fraction under German waste legislation is treated as a design input that determines the target material classes and the open-set rejection behavior required of the classifiers. Open design parameters and a staged validation pathway are identified.",
+  "doi": "10.3390/recycling11100185",
+  "url": "https://doi.org/10.3390/recycling11100185",
+  "venue": "Recycling",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-db223dd3a56f",
+  "first_seen": "2026-12-23",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents the design of a sensor fusion system and a hyperspectral classification methodology for this stream; experimental results are not yet available and will be reported in a follow-up study.",
+  "methodology": [
+   "object detection"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-22T21:38:58Z"
+  }
+ },
+ {
+  "title": "Effectiveness of the SAHABAT OBAT Mobile Health Application in Improving Medication Adherence, Self-Management, and Usability Among Patients with Chronic Diseases: A Quasi-Experimental Study",
+  "authors": [
+   "Obar Obar",
+   "Yopi Nugraha",
+   "Sifa Fauziah"
+  ],
+  "publication_date": "2026-07-31",
+  "abstract": "Medication adherence and self-management remain major challenges in chronic disease management, contributing to poor health outcomes and increased healthcare utilization. Although mobile health (mHealth) interventions have shown promise, evidence on locally developed applications in Indonesia remains limited. This study evaluated the effectiveness of the SAHABAT OBAT mobile health application in improving medication adherence, self-management, and usability among patients with chronic diseases. A quasi-experimental one-group pretest–posttest study was conducted among 30 adults with hypertension, diabetes mellitus, or heart disease who used the application for four weeks. Medication adherence, self-management, and usability were assessed using the MMAS-8, Partners in Health Scale, and System Usability Scale. Data were analyzed using the Wilcoxon signed-rank test. Medication adherence increased significantly (5.60±2.27 vs. 6.60±1.67; p=0.003; r=0.55), as did self-management (44.70±7.34 vs. 46.03±6.07; p=0.006; r=0.50). The application achieved an excellent usability score (SUS=91.68). Integrating reminders, education, and self-monitoring into a single mobile platform may strengthen patient engagement and support sustainable self-management. SAHABAT OBAT effectively improved medication adherence and self-management while demonstrating excellent usability, supporting its integration into primary healthcare for chronic disease management.",
+  "doi": "10.35568/healthcare.v8i2.8001",
+  "url": "https://doi.org/10.35568/healthcare.v8i2.8001",
+  "venue": "HealthCare Nursing Journal",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-cd54bc04117e",
+  "first_seen": "2026-12-23",
+  "analysis_basis": "abstract-only",
+  "objective": "This study evaluated the effectiveness of the SAHABAT OBAT mobile health application in improving medication adherence, self-management, and usability among patients with chronic diseases.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-22T21:38:57Z"
+  }
+ },
+ {
   "title": "Enrichment of the HEPscore Benchmark by Energy Consumption Assessment",
   "authors": [
    "Taras V. Panchenko",
@@ -1183,7 +1308,8 @@
    "waste-sorting"
   ],
   "sources": [
-   "Crossref"
+   "Crossref",
+   "OpenAlex"
   ],
   "arxiv_id": "",
   "id": "PAP-7caa5c8183e0",
@@ -3294,7 +3420,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:57:27Z"
+   "checked_at": "2026-12-22T21:39:29Z"
   }
  },
  {
@@ -3735,16 +3861,18 @@
   ],
   "limitations": [],
   "verification": {
-   "status": "Partially verified",
-   "confidence": "Medium",
-   "flags": [],
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:57:23Z"
+   "checked_at": "2026-12-22T21:39:28Z"
   }
  },
  {
@@ -4747,7 +4875,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:59:31Z"
+   "checked_at": "2026-12-22T21:39:44Z"
   }
  },
  {
@@ -5560,7 +5688,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:59:29Z"
+   "checked_at": "2026-12-22T21:39:42Z"
   }
  },
  {
@@ -6659,7 +6787,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:59:28Z"
+   "checked_at": "2026-12-22T21:39:41Z"
   }
  },
  {
@@ -6903,7 +7031,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:10Z"
+   "checked_at": "2026-12-22T21:39:45Z"
   }
  },
  {
@@ -7589,7 +7717,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-19T19:58:56Z"
+   "checked_at": "2026-12-22T21:39:38Z"
   }
  },
  {
@@ -7631,7 +7759,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:59:06Z"
+   "checked_at": "2026-12-22T21:39:39Z"
   }
  },
  {
@@ -7673,7 +7801,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:10Z"
+   "checked_at": "2026-12-22T21:39:45Z"
   }
  },
  {
@@ -10788,7 +10916,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:56:44Z"
+   "checked_at": "2026-12-22T21:39:12Z"
   }
  },
  {
@@ -11654,7 +11782,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:56:43Z"
+   "checked_at": "2026-12-22T21:39:01Z"
   }
  },
  {
@@ -12161,7 +12289,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-19T19:56:41Z"
+   "checked_at": "2026-12-22T21:38:59Z"
   }
  },
  {
@@ -12282,7 +12410,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:57:20Z"
+   "checked_at": "2026-12-22T21:39:16Z"
   }
  },
  {
@@ -12368,7 +12496,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:56:45Z"
+   "checked_at": "2026-12-22T21:39:15Z"
   }
  },
  {
@@ -13313,7 +13441,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:57:27Z"
+   "checked_at": "2026-12-22T21:39:30Z"
   }
  },
  {
@@ -13526,7 +13654,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:57:22Z"
+   "checked_at": "2026-12-22T21:39:18Z"
   }
  },
  {
@@ -14483,7 +14611,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:58:12Z"
+   "checked_at": "2026-12-22T21:39:33Z"
   }
  },
  {
@@ -15237,7 +15365,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:58:11Z"
+   "checked_at": "2026-12-22T21:39:31Z"
   }
  },
  {
@@ -19939,7 +20067,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:58:55Z"
+   "checked_at": "2026-12-22T21:39:36Z"
   }
  },
  {
@@ -20564,7 +20692,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-19T19:58:14Z"
+   "checked_at": "2026-12-22T21:39:35Z"
   }
  },
  {

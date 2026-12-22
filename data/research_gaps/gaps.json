@@ -1221,7 +1221,7 @@
    "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "cold chain temperature india",
-   "openalex_matches": 279,
+   "openalex_matches": 281,
    "repositories": {
     "count": 5,
     "query": "cold chain temperature india",
@@ -1279,7 +1279,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-16T23:12:48Z"
+   "checked_at": "2026-12-22T21:39:48Z"
   },
   "similar_projects": [
    "PRJ-728fabc30abd",
@@ -1294,7 +1294,7 @@
    "PAP-f841c52502a7"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-53b416e5ac68",
@@ -1365,7 +1365,7 @@
    "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "cold chain temperature offline",
-   "openalex_matches": 23,
+   "openalex_matches": 24,
    "repositories": {
     "count": 9,
     "query": "cold chain temperature offline",
@@ -1423,7 +1423,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-16T23:12:55Z"
+   "checked_at": "2026-12-22T21:39:55Z"
   },
   "similar_projects": [
    "PRJ-728fabc30abd",
@@ -1438,7 +1438,7 @@
    "PAP-f841c52502a7"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-806c766df1a6",
@@ -1478,9 +1478,9 @@
     "statement": "This study describes the user-centred development and formal usability validation of a custom medication adherence application designed specifically for chronic disease patients in resource-constrained ambulatory care settings in southern India."
    },
    {
-    "paper_id": "PAP-60170c063392",
-    "title": "Guidelines for an algorithmic model of management, strategic planning, and the development of mobile applications to support adherence to medications",
-    "statement": ""
+    "paper_id": "PAP-cd54bc04117e",
+    "title": "Effectiveness of the SAHABAT OBAT Mobile Health Application in Improving Medication Adherence, Self-Management, and Usability Among Patients with Chronic Diseases: A Quasi-Experimental Study",
+    "statement": "This study evaluated the effectiveness of the SAHABAT OBAT mobile health application in improving medication adherence, self-management, and usability among patients with chronic diseases."
    }
   ],
   "documented_limitations": [
@@ -1494,7 +1494,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 16 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 17 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1502,10 +1502,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 17,
    "papers_mentioning": 1,
    "search_phrase": "medication adherence mobile india",
-   "openalex_matches": 124,
+   "openalex_matches": 125,
    "repositories": {
     "count": 1,
     "query": "medication adherence mobile india",
@@ -1535,7 +1535,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:02Z"
+   "checked_at": "2026-12-22T21:40:02Z"
   },
   "similar_projects": [
    "PRJ-806c766df1a6"
@@ -1546,10 +1546,10 @@
    "PAP-b38d0c22bcc7",
    "PAP-a229b89c108c",
    "PAP-1021f9687e2a",
-   "PAP-60170c063392"
+   "PAP-cd54bc04117e"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-7c645f64e129",
@@ -1589,9 +1589,9 @@
     "statement": "This study describes the user-centred development and formal usability validation of a custom medication adherence application designed specifically for chronic disease patients in resource-constrained ambulatory care settings in southern India."
    },
    {
-    "paper_id": "PAP-60170c063392",
-    "title": "Guidelines for an algorithmic model of management, strategic planning, and the development of mobile applications to support adherence to medications",
-    "statement": ""
+    "paper_id": "PAP-cd54bc04117e",
+    "title": "Effectiveness of the SAHABAT OBAT Mobile Health Application in Improving Medication Adherence, Self-Management, and Usability Among Patients with Chronic Diseases: A Quasi-Experimental Study",
+    "statement": "This study evaluated the effectiveness of the SAHABAT OBAT mobile health application in improving medication adherence, self-management, and usability among patients with chronic diseases."
    }
   ],
   "documented_limitations": [
@@ -1605,7 +1605,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 16 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 17 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1613,10 +1613,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 17,
    "papers_mentioning": 1,
    "search_phrase": "medication adherence mobile low-cost",
-   "openalex_matches": 281,
+   "openalex_matches": 285,
    "repositories": {
     "count": 0,
     "query": "medication adherence mobile low-cost",
@@ -1640,7 +1640,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:09Z"
+   "checked_at": "2026-12-22T21:40:09Z"
   },
   "similar_projects": [
    "PRJ-806c766df1a6"
@@ -1651,10 +1651,10 @@
    "PAP-b38d0c22bcc7",
    "PAP-a229b89c108c",
    "PAP-1021f9687e2a",
-   "PAP-60170c063392"
+   "PAP-cd54bc04117e"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-2bd2e8c5a417",
@@ -1721,7 +1721,7 @@
    "papers_screened": 18,
    "papers_mentioning": 0,
    "search_phrase": "personal financial management explainable",
-   "openalex_matches": 2299,
+   "openalex_matches": 2327,
    "repositories": {
     "count": 3,
     "query": "personal financial management explainable",
@@ -1744,7 +1744,7 @@
     ]
    },
    "datasets": {
-    "count": 66,
+    "count": 67,
     "query": "personal AND financial AND management",
     "examples": [
      {
@@ -1760,16 +1760,16 @@
       "url": "https://zenodo.org/records/24708955"
      },
      {
-      "name": "Quantifying the Relationship Between Climatic Conditions and Personal Financial and Health Wellbeing",
-      "url": "https://zenodo.org/records/17288036"
-     },
-     {
       "name": "THE RELATIONSHIP BETWEEN FINANCIAL LITERACY AND PERSONAL FINANCIAL DECISION-MAKING AMONG YOUNG ADULTS IN UZBEKISTAN",
       "url": "https://zenodo.org/records/24185383"
+     },
+     {
+      "name": "Quantifying the Relationship Between Climatic Conditions and Personal Financial and Health Wellbeing",
+      "url": "https://zenodo.org/records/17288036"
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:16Z"
+   "checked_at": "2026-12-22T21:40:16Z"
   },
   "similar_projects": [],
   "references": [
@@ -1781,7 +1781,7 @@
    "PAP-4db205c76442"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-d8c83fe079df",
@@ -1848,14 +1848,14 @@
    "papers_screened": 18,
    "papers_mentioning": 0,
    "search_phrase": "personal financial management field study",
-   "openalex_matches": 2415,
+   "openalex_matches": 2445,
    "repositories": {
     "count": 0,
     "query": "personal financial management field study",
     "examples": []
    },
    "datasets": {
-    "count": 66,
+    "count": 67,
     "query": "personal AND financial AND management",
     "examples": [
      {
@@ -1871,16 +1871,16 @@
       "url": "https://zenodo.org/records/24708955"
      },
      {
-      "name": "Quantifying the Relationship Between Climatic Conditions and Personal Financial and Health Wellbeing",
-      "url": "https://zenodo.org/records/17288036"
-     },
-     {
       "name": "THE RELATIONSHIP BETWEEN FINANCIAL LITERACY AND PERSONAL FINANCIAL DECISION-MAKING AMONG YOUNG ADULTS IN UZBEKISTAN",
       "url": "https://zenodo.org/records/24185383"
+     },
+     {
+      "name": "Quantifying the Relationship Between Climatic Conditions and Personal Financial and Health Wellbeing",
+      "url": "https://zenodo.org/records/17288036"
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:22Z"
+   "checked_at": "2026-12-22T21:40:22Z"
   },
   "similar_projects": [],
   "references": [
@@ -1892,7 +1892,7 @@
    "PAP-4db205c76442"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-ab8085389310",
@@ -1967,23 +1967,29 @@
      {
       "name": "Aryia-Behroziuan/References",
       "url": "https://github.com/Aryia-Behroziuan/References",
-      "stars": 80
+      "stars": 81
      }
     ]
    },
    "datasets": {
-    "count": 1,
+    "count": 2,
     "query": "lecture AND speech AND recognition",
     "examples": [
      {
       "name": "A REVIEW OF MACHINE LEARNING AND DEEP LEARNING APPLICATIONS IN HEALTHCARE, AFFECTIVE COMPUTING, SAFETY MONITORING, AGRICULTURE, CYBERSECURITY AND EDUCATION",
       "url": "https://zenodo.org/records/24393467"
+     },
+     {
+      "name": "Delivered Audio-Visual Synchronisation of AI-Generated Talking-Head Video: A Photodiode and Line-Output Measurement Compared with SyncNet Lip-Sync Metrics",
+      "url": "https://zenodo.org/records/23594780"
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:29Z"
+   "checked_at": "2026-12-22T21:40:29Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-ab8085389310"
+  ],
   "references": [
    "PAP-337af125d697",
    "PAP-0ebb6906e100",
@@ -1993,7 +1999,7 @@
    "PAP-8cd7934ed334"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-b2686f90a968",
@@ -2073,18 +2079,24 @@
     ]
    },
    "datasets": {
-    "count": 1,
+    "count": 2,
     "query": "lecture AND speech AND recognition",
     "examples": [
      {
       "name": "A REVIEW OF MACHINE LEARNING AND DEEP LEARNING APPLICATIONS IN HEALTHCARE, AFFECTIVE COMPUTING, SAFETY MONITORING, AGRICULTURE, CYBERSECURITY AND EDUCATION",
       "url": "https://zenodo.org/records/24393467"
+     },
+     {
+      "name": "Delivered Audio-Visual Synchronisation of AI-Generated Talking-Head Video: A Photodiode and Line-Output Measurement Compared with SyncNet Lip-Sync Metrics",
+      "url": "https://zenodo.org/records/23594780"
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:36Z"
+   "checked_at": "2026-12-22T21:40:36Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-ab8085389310"
+  ],
   "references": [
    "PAP-337af125d697",
    "PAP-0ebb6906e100",
@@ -2094,7 +2106,7 @@
    "PAP-8cd7934ed334"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-973980e077a9",
@@ -2119,6 +2131,16 @@
     "statement": "This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps."
    },
    {
+    "paper_id": "PAP-aba55effec81",
+    "title": "A Unified Classification of Waste Plastic Chemical Recycling: Pyrolysis, Gasification, Depolymerization, and Dissolution",
+    "statement": "This study critically analyzes existing classification frameworks for waste plastic valorization technologies and identifies major sources of confusion: (i) ambiguous classification of dissolution processes across physical and chemical recycling categories; (ii) conflation of dissolution with chemical depolymerization despite their distinct mechanisms and products; (iii) inconsistent definitions of pyrolysis and gasification that blur the distinction between fundamentally different thermochemical processes; (iv) arbitrary temperature‐based subcategorization of pyrolysis lacking scientific basis; and (v) misleading designation of energy recovery as “thermal recycling.” I propose a coherent classification scheme based on process‐type logic: dissolution is repositioned within chemical recycling based on its operational characteristics, chemical recycling and feedstock recycling are explicitly differentiated, and energy recovery is divided into direct (combustion of waste plastic) and indirect (combustion of thermochemically‐derived fuels) pathways."
+   },
+   {
+    "paper_id": "PAP-db223dd3a56f",
+    "title": "Hyperspectral Classification Strategies for Robotic Sorting of Non-Contaminated Hospital Plastic Waste: A System Design and Methodology Framework",
+    "statement": "This paper presents the design of a sensor fusion system and a hyperspectral classification methodology for this stream; experimental results are not yet available and will be reported in a follow-up study."
+   },
+   {
     "paper_id": "PAP-4a1dbb8e4fd7",
     "title": "AI-Powered Waste Segregation using Computer Vision & Machine Learning",
     "statement": ""
@@ -2127,16 +2149,6 @@
     "paper_id": "PAP-0904effe60d5",
     "title": "Efficient Waste Sorting for Circular Economy: A Confidence-guided comparison between One-Vs-All and One-Vs-Rest Classification Strategies with Human-in-the-Loop for Automated Waste Sorting",
     "statement": "In the scope of this work, an evaluation and analysis are performed of two prominent classification strategies: OvA and OvR."
-   },
-   {
-    "paper_id": "PAP-7caa5c8183e0",
-    "title": "Computer vision for waste sorting and recycling contamination reduction: A U.S application",
-    "statement": "This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization."
-   },
-   {
-    "paper_id": "PAP-34c791d8f16b",
-    "title": "Waste Recycling of Scallop Shells in Concrete Production: Mechanical Behavior and Environmental Safety for End-of-Life Classification",
-    "statement": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass."
    }
   ],
   "documented_limitations": [
@@ -2154,7 +2166,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2162,7 +2174,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "waste classification computer india",
    "openalex_matches": 37,
@@ -2203,19 +2215,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:43Z"
+   "checked_at": "2026-12-22T21:40:43Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-973980e077a9"
+  ],
   "references": [
    "PAP-1486df965019",
    "PAP-ec5a2697c051",
+   "PAP-aba55effec81",
+   "PAP-db223dd3a56f",
    "PAP-4a1dbb8e4fd7",
-   "PAP-0904effe60d5",
-   "PAP-7caa5c8183e0",
-   "PAP-34c791d8f16b"
+   "PAP-0904effe60d5"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-a7de8f7030a8",
@@ -2240,6 +2254,16 @@
     "statement": "This paper summarizes the conclusions of 24 recent studies in automated identification and traceability, AI-based and sensor-based fibre classification, chemical- and thermo-chemical-recycling, value-added material recovery, methodology for assessing sustainability of recycling and policy for a circular economy and puts them together in a set of research gaps."
    },
    {
+    "paper_id": "PAP-aba55effec81",
+    "title": "A Unified Classification of Waste Plastic Chemical Recycling: Pyrolysis, Gasification, Depolymerization, and Dissolution",
+    "statement": "This study critically analyzes existing classification frameworks for waste plastic valorization technologies and identifies major sources of confusion: (i) ambiguous classification of dissolution processes across physical and chemical recycling categories; (ii) conflation of dissolution with chemical depolymerization despite their distinct mechanisms and products; (iii) inconsistent definitions of pyrolysis and gasification that blur the distinction between fundamentally different thermochemical processes; (iv) arbitrary temperature‐based subcategorization of pyrolysis lacking scientific basis; and (v) misleading designation of energy recovery as “thermal recycling.” I propose a coherent classification scheme based on process‐type logic: dissolution is repositioned within chemical recycling based on its operational characteristics, chemical recycling and feedstock recycling are explicitly differentiated, and energy recovery is divided into direct (combustion of waste plastic) and indirect (combustion of thermochemically‐derived fuels) pathways."
+   },
+   {
+    "paper_id": "PAP-db223dd3a56f",
+    "title": "Hyperspectral Classification Strategies for Robotic Sorting of Non-Contaminated Hospital Plastic Waste: A System Design and Methodology Framework",
+    "statement": "This paper presents the design of a sensor fusion system and a hyperspectral classification methodology for this stream; experimental results are not yet available and will be reported in a follow-up study."
+   },
+   {
     "paper_id": "PAP-4a1dbb8e4fd7",
     "title": "AI-Powered Waste Segregation using Computer Vision & Machine Learning",
     "statement": ""
@@ -2248,16 +2272,6 @@
     "paper_id": "PAP-0904effe60d5",
     "title": "Efficient Waste Sorting for Circular Economy: A Confidence-guided comparison between One-Vs-All and One-Vs-Rest Classification Strategies with Human-in-the-Loop for Automated Waste Sorting",
     "statement": "In the scope of this work, an evaluation and analysis are performed of two prominent classification strategies: OvA and OvR."
-   },
-   {
-    "paper_id": "PAP-7caa5c8183e0",
-    "title": "Computer vision for waste sorting and recycling contamination reduction: A U.S application",
-    "statement": "This study presents a systematic literature review that addresses that gap by evaluating recent advances in vision-based waste classification, robotic sorting integration, contamination detection, and AI-enabled performance optimization."
-   },
-   {
-    "paper_id": "PAP-34c791d8f16b",
-    "title": "Waste Recycling of Scallop Shells in Concrete Production: Mechanical Behavior and Environmental Safety for End-of-Life Classification",
-    "statement": "This study investigates the feasibility of recycling scallop shells as a partial substitute for natural coarse aggregates in concrete at replacement rates of 20%, 30%, and 40% by mass."
    }
   ],
   "documented_limitations": [
@@ -2275,7 +2289,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2283,7 +2297,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "waste classification computer offline",
    "openalex_matches": 10,
@@ -2324,19 +2338,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-16T23:13:49Z"
+   "checked_at": "2026-12-22T21:40:50Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-973980e077a9"
+  ],
   "references": [
    "PAP-1486df965019",
    "PAP-ec5a2697c051",
+   "PAP-aba55effec81",
+   "PAP-db223dd3a56f",
    "PAP-4a1dbb8e4fd7",
-   "PAP-0904effe60d5",
-   "PAP-7caa5c8183e0",
-   "PAP-34c791d8f16b"
+   "PAP-0904effe60d5"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-17"
+  "last_assessed": "2026-12-23"
  },
  {
   "id": "GAP-a6a5feebc490",

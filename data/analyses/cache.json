@@ -8938,5 +8938,519 @@
    "input_tokens": 512,
    "output_tokens": 2962
   }
+ },
+ "9b6e8ee8099f": {
+  "data": {
+   "objective": {
+    "text": "To establish a coherent classification scheme for waste plastic valorization technologies to provide a foundation for education, research, and policymaking.",
+    "quote": "This unified framework aims to establish a common foundation for education, research, and evidence‐based policymaking in sustainable waste plastic management."
+   },
+   "problem": {
+    "text": "The field of waste plastic valorization suffers from inconsistent terminology and classification, which hinders scientific communication, technology development, and policy formulation.",
+    "quote": "the field suffers from fundamental inconsistencies in terminology and classification that impede scientific communication, technology development, and policy formulation."
+   },
+   "methodology": [
+    {
+     "text": "Critically analyzed existing classification frameworks for waste plastic valorization to identify major sources of confusion and develop a process-type logic framework.",
+     "quote": "This study critically analyzes existing classification frameworks for waste plastic valorization technologies and identifies major sources of confusion"
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Proposed a unified classification framework that repositions dissolution under chemical recycling, differentiates chemical recycling from feedstock recycling, and divides energy recovery into direct and indirect pathways.",
+     "quote": "I propose a coherent classification scheme based on process‐type logic: dissolution is repositioned within chemical recycling based on its operational characteristics, chemical recycling and feedstock recycling are explicitly differentiated, and energy recovery is divided into direct (combustion of waste plastic) and indirect (combustion of thermochemically‐derived fuels) pathways."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Waste plastic recycling processes including pyrolysis, gasification, depolymerization, and dissolution.",
+     "quote": "Pyrolysis, Gasification, Depolymerization, and Dissolution"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:41:08Z",
+   "prompt_version": "1",
+   "input_tokens": 369,
+   "output_tokens": 2047
+  }
+ },
+ "ab3847ce5cb5": {
+  "data": {
+   "objective": {
+    "text": "Present the design of a sensor fusion system and a hyperspectral classification methodology for sorting non-contaminated hospital plastic waste.",
+    "quote": "This paper presents the design of a sensor fusion system and a hyperspectral classification methodology for this stream;"
+   },
+   "problem": {
+    "text": "Non-contaminated healthcare plastic waste is rich in recoverable polymers but routinely incinerated because no automated sorting process suited for clinical settings exists.",
+    "quote": "Non-contaminated plastic waste from healthcare facilities is largely non-infectious and rich in recoverable polymers, yet it is routinely incinerated because no automated sorting process suited to the clinical setting has been established."
+   },
+   "methodology": [
+    {
+     "text": "Integrated near-infrared hyperspectral imaging, an RGB line-scan camera, and an inductive metal sensor on a collaborative robot platform using a late-fusion pipeline.",
+     "quote": "Near-infrared hyperspectral imaging, an RGB line-scan camera, and an inductive metal sensor are integrated on a collaborative robot platform and combined in a late-fusion pipeline for polymer identification, object detection, and metal discrimination."
+    },
+    {
+     "text": "Specified two classification strategies: reference-spectrum distance matching and supervised machine learning.",
+     "quote": "Two hyperspectral classification strategies are specified: reference-spectrum distance matching, which requires no labeled training data, and supervised machine learning, which depends on a labeled dataset."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Experimental results are not yet available.",
+     "quote": "experimental results are not yet available and will be reported in a follow-up study."
+    },
+    {
+     "text": "An analytical assessment based on sensor datasheets showed the pipeline accommodates production line speed specifications without altering classification methodology.",
+     "quote": "An analytical assessment based on sensor datasheet values indicates the sensor specification required for production line speeds, which the pipeline accommodates without changes to the classification methodology."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Experimental evaluation results are not yet available.",
+     "quote": "experimental results are not yet available and will be reported in a follow-up study."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Experimental results will be reported in a follow-up study.",
+     "quote": "experimental results are not yet available and will be reported in a follow-up study."
+    },
+    {
+     "text": "Execution of a staged validation pathway.",
+     "quote": "Open design parameters and a staged validation pathway are identified."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Near-infrared hyperspectral imaging",
+     "quote": "Near-infrared hyperspectral imaging"
+    },
+    {
+     "text": "RGB line-scan camera",
+     "quote": "RGB line-scan camera"
+    },
+    {
+     "text": "Inductive metal sensor",
+     "quote": "inductive metal sensor"
+    },
+    {
+     "text": "Collaborative robot platform",
+     "quote": "collaborative robot platform"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:41:52Z",
+   "prompt_version": "1",
+   "input_tokens": 396,
+   "output_tokens": 3444
+  }
+ },
+ "e907a2769824": {
+  "data": {
+   "objective": {
+    "text": "This study aimed to evaluate the effectiveness of the SAHABAT OBAT mobile health application in enhancing medication adherence, self-management, and usability for chronic disease patients.",
+    "quote": "This study evaluated the effectiveness of the SAHABAT OBAT mobile health application in improving medication adherence, self-management, and usability among patients with chronic diseases."
+   },
+   "problem": {
+    "text": "Medication adherence and self-management are major challenges in managing chronic diseases, leading to negative health outcomes and higher healthcare utilization.",
+    "quote": "Medication adherence and self-management remain major challenges in chronic disease management, contributing to poor health outcomes and increased healthcare utilization."
+   },
+   "methodology": [
+    {
+     "text": "A four-week quasi-experimental one-group pretest-posttest study was conducted with 30 adults suffering from hypertension, diabetes mellitus, or heart disease.",
+     "quote": "A quasi-experimental one-group pretest–posttest study was conducted among 30 adults with hypertension, diabetes mellitus, or heart disease who used the application for four weeks."
+    },
+    {
+     "text": "Outcome measures were evaluated using MMAS-8, Partners in Health Scale, and System Usability Scale.",
+     "quote": "Medication adherence, self-management, and usability were assessed using the MMAS-8, Partners in Health Scale, and System Usability Scale."
+    },
+    {
+     "text": "The collected data were analyzed using the Wilcoxon signed-rank test.",
+     "quote": "Data were analyzed using the Wilcoxon signed-rank test."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Medication adherence scores improved significantly from 5.60±2.27 to 6.60±1.67.",
+     "quote": "Medication adherence increased significantly (5.60±2.27 vs. 6.60±1.67; p=0.003; r=0.55)"
+    },
+    {
+     "text": "Self-management scores showed a statistically significant increase from 44.70±7.34 to 46.03±6.07.",
+     "quote": "as did self-management (44.70±7.34 vs. 46.03±6.07; p=0.006; r=0.50)."
+    },
+    {
+     "text": "The application received an excellent System Usability Scale score of 91.68.",
+     "quote": "The application achieved an excellent usability score (SUS=91.68)."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Support the integration of the application into primary healthcare systems for chronic disease management.",
+     "quote": "supporting its integration into primary healthcare for chronic disease management."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "SAHABAT OBAT mobile health application",
+     "quote": "SAHABAT OBAT mobile health application"
+    },
+    {
+     "text": "Mobile health (mHealth) interventions",
+     "quote": "mobile health (mHealth) interventions"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:43:32Z",
+   "prompt_version": "1",
+   "input_tokens": 455,
+   "output_tokens": 2531
+  }
+ },
+ "2afed225ed5d": {
+  "data": {
+   "objective": {
+    "text": "The study aims to introduce an energy measurement extension for HEPscore operating across diverse hardware platforms without needing physical modifications or administrative privileges.",
+    "quote": "This study introduces an energy measurement extension for HEPscore, de-signed to operate across diverse hardware platforms without requiring administrative privileges or physical modifications."
+   },
+   "problem": {
+    "text": "The HEPscore benchmark lacks energy consumption metrics needed to address the growing importance of energy efficiency in large-scale computing infrastructure.",
+    "quote": "The HEPscore benchmark, widely used for evaluating computational performance in high-energy physics, has been identified as requiring energy consumption metrics to address the increasing importance of energy efficiency in large-scale computing infra-structures."
+   },
+   "methodology": [
+    {
+     "text": "Utilizes the processor RAPL interface and dynamically selects appropriate measurement methods, falling back to alternative methods when RAPL is unavailable.",
+     "quote": "The extension utilizes the Running Average Power Limit (RAPL) interface available in modern processors and dynamically selects the most suitable measurement method based on system capabilities. When RAPL access is un-available, the system automatically switches to alternative measurement approaches."
+    },
+    {
+     "text": "Validates software measurements against reference data gathered by external hardware monitoring devices on the power supply circuit.",
+     "quote": "To validate the accuracy of the software-based measurements, external hardware monitoring devices were used to collect reference data directly from the power supply circuit."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Standard High-Energy Physics (HEP) workloads.",
+     "quote": "standard HEP workloads"
+    }
+   ],
+   "results": [
+    {
+     "text": "Results show a significant correlation between software measurements and hardware reference data across multiple test platforms running standard HEP workloads.",
+     "quote": "Ob-tained results demonstrate a significant correlation across multiple test platforms running standard HEP workloads."
+    },
+    {
+     "text": "Integrates energy data into standard reports to compute metrics like HEPscore/Watt, fulfilling HEPiX Benchmarking Working Group requirements.",
+     "quote": "The developed extension integrates energy consumption data into standard HEPscore reports, enabling the calculation of energy efficiency metrics such as HEPscore/Watt. This implementation meets the requirements of the HEPiX Bench-marking Working Group, providing a reliable and portable solution for quantifying energy efficiency alongside computational performance."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "HEPscore",
+     "quote": "HEPscore"
+    },
+    {
+     "text": "Running Average Power Limit (RAPL)",
+     "quote": "Running Average Power Limit (RAPL)"
+    },
+    {
+     "text": "External hardware monitoring devices",
+     "quote": "external hardware monitoring devices"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:43:53Z",
+   "prompt_version": "1",
+   "input_tokens": 355,
+   "output_tokens": 1677
+  }
+ },
+ "f9110291125f": {
+  "data": {
+   "objective": {
+    "text": "The objective is to describe ECDA, a web-based system created to analyze uploaded electricity consumption data and monitor real-time incoming readings.",
+    "quote": "This paper describes ECDA (Electricity Consumption Anomaly Detection), a web-based project developed to analyse uploaded electricity-consumption data and monitor incoming readings."
+   },
+   "problem": {
+    "text": "Electricity consumption data often includes unexpected spikes and altered usage patterns that need review.",
+    "quote": "Electricity consumption data can contain unusual increases and changes in usage patterns that may require review."
+   },
+   "methodology": [
+    {
+     "text": "For CSV analysis, the application validates timestamps and consumption values, computes a rolling expected value, and merges Isolation Forest outputs with statistical deviation checks.",
+     "quote": "In CSV analysis, the application validates timestamp and consumption columns, calculates a rolling expected value, and combines Isolation Forest output with a statistical deviation check."
+    },
+    {
+     "text": "For live monitoring, readings generated via a software simulator or external device are evaluated against a recent median baseline using rule-based thresholds and saved in SQLite.",
+     "quote": "In Live Monitoring, readings can be generated by a software simulator or submitted by an external meter/gateway through an authenticated HTTP endpoint. Live readings are compared with a recent median baseline using a rule-based threshold and stored in SQLite."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Illustrative preloaded historical preview data used for prototyping.",
+     "quote": "The simulator and preloaded historical preview data are illustrative"
+    }
+   ],
+   "results": [
+    {
+     "text": "No accuracy measurements or field validation results are claimed in the paper.",
+     "quote": "No measured detection-accuracy result or field validation result is claimed in this paper."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The project is currently a prototype using illustrative data, live monitoring relies on simple threshold rules rather than Isolation Forest, and external metering needs a pre-configured gateway.",
+     "quote": "The current implementation is a prototype. The simulator and preloaded historical preview data are illustrative, the live detector is a threshold rule rather than the Isolation Forest model, and the external meter endpoint requires a separately configured device or gateway."
+    },
+    {
+     "text": "No field validation or measured detection accuracy results are provided.",
+     "quote": "No measured detection-accuracy result or field validation result is claimed in this paper."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Python and Flask web framework",
+     "quote": "implemented using Python and Flask"
+    },
+    {
+     "text": "Pandas and NumPy data processing libraries",
+     "quote": "Pandas and NumPy for data processing"
+    },
+    {
+     "text": "scikit-learn Isolation Forest model",
+     "quote": "scikit-learn's Isolation Forest for part of the uploaded-CSV analysis"
+    },
+    {
+     "text": "SQLite database",
+     "quote": "SQLite for account and monitoring-data storage"
+    },
+    {
+     "text": "Browser-based charts",
+     "quote": "browser-based charts for visualisation"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:44:18Z",
+   "prompt_version": "1",
+   "input_tokens": 400,
+   "output_tokens": 2561
+  }
+ },
+ "f4bbcd2c24c6": {
+  "data": {
+   "objective": {
+    "text": "Synthesize literature on how password policies affect user behavior and breach outcomes in small offices, combined with an empirical analysis of intrusion records and theoretical modeling.",
+    "quote": "This paper brings together published evidence on what password policies do to user behavior and to breach outcomes in organizations of roughly one to one hundred staff, and adds a test on real incident records and an analytical model."
+   },
+   "problem": {
+    "text": "Small offices typically formulate password policies without security specialists, during a decade in which authoritative guidance underwent major shifts.",
+    "quote": "Small offices usually set their password rules without a security specialist, and the advice open to them reversed direction within a decade."
+   },
+   "methodology": [
+    {
+     "text": "Comparison of password policy guidance from NIST, NCSC, Microsoft, Cyber Essentials, and the FTC, along with a literature review covering password reuse, composition rules, expiry, password managers, MFA, and phishing.",
+     "quote": "It compares the current texts of the US National Institute of Standards and Technology, the UK National Cyber Security Centre, Microsoft, Cyber Essentials and the US Federal Trade Commission; reviews studies of reuse, composition rules, expiry, password managers, multi-factor authentication and phishing; and reads the 2025 and 2026 Verizon breach reports and the UK Cyber Security Breaches Survey 2025/2026."
+    },
+    {
+     "text": "Analytical cost-minimization modeling and quantitative evaluation on incident data.",
+     "quote": "adds a test on real incident records and an analytical model."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "VERIS Community Database (2010 to 2025)",
+     "quote": "VERIS Community Database (2010 to 2025)"
+    },
+    {
+     "text": "2025 and 2026 Verizon breach reports",
+     "quote": "2025 and 2026 Verizon breach reports"
+    },
+    {
+     "text": "UK Cyber Security Breaches Survey 2025/2026",
+     "quote": "UK Cyber Security Breaches Survey 2025/2026"
+    }
+   ],
+   "results": [
+    {
+     "text": "Analysis of 1,294 intrusions showed small offices (1-100 staff) were 7.0 percentage points more likely than large organizations (>1,000 staff) to be breached via stolen credentials or password guessing (95% CI: -3.7 to 17.7 points), showing no statistically reliable difference by organization size.",
+     "quote": "In 1,294 externally caused intrusions with a known hacking method in the VERIS Community Database (2010 to 2025), victims with 1 to 100 employees were 7.0 percentage points more likely than victims with over 1,000 employees to have been entered with stolen credentials or password guessing, once sector and year were held fixed; the 95 percent interval runs from -3.7 to 17.7 points, so no reliable size difference is shown."
+    },
+    {
+     "text": "Theoretical modeling shows second-factor authentication lowers the optimal password length requirement, and password length alone mitigates at most 27.6% of password-route hazard.",
+     "quote": "A cost-minimization model implies that a second factor lowers the best minimum password length, and calibration to the incident data puts the most that length alone can remove at 27.6 percent of password-route hazard."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Direct behavioral security research focusing specifically on small offices is virtually nonexistent.",
+     "quote": "Behavioral research on small offices themselves remains almost absent."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "multi-factor authentication",
+     "quote": "multi-factor authentication"
+    },
+    {
+     "text": "password managers",
+     "quote": "password managers"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:45:00Z",
+   "prompt_version": "1",
+   "input_tokens": 508,
+   "output_tokens": 3464
+  }
+ },
+ "5fc37399dde3": {
+  "data": {
+   "objective": {
+    "text": "The authors present BACScan, a black-box approach designed to detect Broken-Access-Control (BAC) vulnerabilities in web applications.",
+    "quote": "In this work, we present BACScan, a novel black-box approach to detect BAC vulnerabilities in web applications."
+   },
+   "problem": {
+    "text": "Broken-Access-Control vulnerabilities enable attackers to bypass security mechanisms to perform unauthorized actions, but effective and reliable detection methods are still limited.",
+    "quote": "Despite substantial attention given to BAC vulnerabilities, effective and reliable approaches to detecting these issues remain limited."
+   },
+   "methodology": [
+    {
+     "text": "BACScan uses a feedback-driven oracle that determines if unauthorized read or modification operations happened by inferring operationally-dependent web pages and analyzing operational feedback.",
+     "quote": "BACScan introduces an innovative feedback-driven oracle, which determines whether unauthorized read or modification operations have occurred by inferring operationally-dependent web pages and analyzing the operational feedback."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A evaluation set consisting of 20 real-world web applications.",
+     "quote": "20 real-world applications"
+    }
+   ],
+   "results": [
+    {
+     "text": "BACScan identified 89 vulnerabilities (including 54 previously unreported ones) across 20 real-world applications, leading to 35 assigned CVE IDs.",
+     "quote": "We evaluated BACScan on 20 real-world applications and successfully identified 89 vulnerabilities, including 54 previously unreported ones, outperforming state-of-the-art tools. We reported all newly identified vulnerabilities to the affected vendors. To date, 35 new CVE IDs have been assigned."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "BACScan",
+     "quote": "BACScan"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:45:22Z",
+   "prompt_version": "1",
+   "input_tokens": 349,
+   "output_tokens": 1181
+  }
+ },
+ "a3fd6471eb4c": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to develop a deep learning-based payment card fraud detection system by transforming numeric transaction data into visual QR code patterns for analysis by convolutional neural networks.",
+    "quote": "This research presents a comprehensive study on payment card fraud detection using deep learning techniques."
+   },
+   "problem": {
+    "text": "The widespread shift toward payment cards over cash and paper checks has heightened security concerns such as identity theft and card fraud.",
+    "quote": "However, this shift has also led to an increase in concerns regarding identity theft and payment security."
+   },
+   "methodology": [
+    {
+     "text": "Converting a CSV transaction dataset into QR code images to represent numeric attributes as visual patterns suitable for CNN feature extraction using a residual network architecture.",
+     "quote": "The proposed methodology focuses on the conversion of a comma-separated values (CSV) dataset into quick response (QR) code images, enabling the application of deep neural networks and transfer learning."
+    },
+    {
+     "text": "Applying an under-sampling method to balance the dataset and comparing a deep neural network model against traditional machine learning classifiers.",
+     "quote": "The results obtained through the under-sampling dataset balancing method revealed promising performance in terms of precision, accuracy, recall, and F1 score for the traditional models such as K-nearest neighbors (KNN), Decision Tree, Random Forest, AdaBoost, Bagging, and Gaussian Naïve Bayes."
+    },
+    {
+     "text": "Deploying the trained deep neural network model within an Android application for real-time fraud detection.",
+     "quote": "By deploying the trained model in an Android application, real-time fraud detection becomes possible, further enhancing the security of card transactions."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A transaction dataset in comma-separated values (CSV) format converted into QR code images.",
+     "quote": "conversion of a comma-separated values (CSV) dataset into quick response (QR) code images"
+    }
+   ],
+   "results": [
+    {
+     "text": "Traditional models like KNN, Decision Tree, Random Forest, AdaBoost, Bagging, and Gaussian Naïve Bayes showed promising performance using under-sampled balanced data.",
+     "quote": "The results obtained through the under-sampling dataset balancing method revealed promising performance in terms of precision, accuracy, recall, and F1 score for the traditional models such as K-nearest neighbors (KNN), Decision Tree, Random Forest, AdaBoost, Bagging, and Gaussian Naïve Bayes."
+    },
+    {
+     "text": "The deep neural network model achieved superior accuracy, precision, recall, and F1 score compared to traditional machine learning models.",
+     "quote": "Furthermore, the proposed deep neural network model achieved high precision, indicating its effectiveness in detecting card fraud. The model also achieved high accuracy, recall, and F1 score, showcasing its superior performance compared to traditional machine learning models."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Deep Neural Networks",
+     "quote": "application of deep neural networks"
+    },
+    {
+     "text": "Convolutional Neural Network / Residual Network",
+     "quote": "The feature extraction process involves the use of a convolutional neural network, specifically a residual network architecture."
+    },
+    {
+     "text": "QR Codes",
+     "quote": "quick response (QR) code images"
+    },
+    {
+     "text": "Transfer Learning",
+     "quote": "transfer learning"
+    },
+    {
+     "text": "Traditional ML models (KNN, Decision Tree, Random Forest, AdaBoost, Bagging, Gaussian Naïve Bayes)",
+     "quote": "traditional models such as K-nearest neighbors (KNN), Decision Tree, Random Forest, AdaBoost, Bagging, and Gaussian Naïve Bayes."
+    },
+    {
+     "text": "Android application",
+     "quote": "Android application"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-22T21:45:41Z",
+   "prompt_version": "1",
+   "input_tokens": 506,
+   "output_tokens": 1994
+  }
  }
 }

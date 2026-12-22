@@ -69,7 +69,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:54:24Z"
+  "analysed_at": "2026-12-22T21:45:41Z"
  },
  {
   "id": "phishing",
@@ -142,7 +142,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:55:16Z"
+  "analysed_at": "2026-12-22T21:45:41Z"
  },
  {
   "id": "open-data-quality",
@@ -230,7 +230,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-22T21:45:41Z"
  },
  {
   "id": "water-leak",

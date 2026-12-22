@@ -2258,5 +2258,65 @@
   "date": "2026-12-22",
   "run_id": "DISC-2026-12-22-cd1e44",
   "status": "published"
+ },
+ {
+  "id": "UPD-2e56a80100d5",
+  "idea_id": "IDEA-medical-reminder",
+  "kind": "reference",
+  "text": "New related paper: Effectiveness of the SAHABAT OBAT Mobile Health Application in Improving Medication Adherence, Self-Management, and Usability Among Patients with Chronic Diseases: A Quasi-Experimental Study",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (medical-reminder).",
+  "quote": "",
+  "source": {
+   "id": "PAP-cd54bc04117e",
+   "title": "Effectiveness of the SAHABAT OBAT Mobile Health Application in Improving Medication Adherence, Self-Management, and Usability Among Patients with Chronic Diseases: A Quasi-Experimental Study",
+   "url": "https://doi.org/10.35568/healthcare.v8i2.8001",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-22T21:46:29Z",
+  "date": "2026-12-23",
+  "run_id": "DISC-2026-12-23-493daf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-63fb88f53eef",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "reference",
+  "text": "New related paper: A Unified Classification of Waste Plastic Chemical Recycling: Pyrolysis, Gasification, Depolymerization, and Dissolution",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "PAP-aba55effec81",
+   "title": "A Unified Classification of Waste Plastic Chemical Recycling: Pyrolysis, Gasification, Depolymerization, and Dissolution",
+   "url": "https://doi.org/10.1002/cssc.71177",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-22T21:46:29Z",
+  "date": "2026-12-23",
+  "run_id": "DISC-2026-12-23-493daf",
+  "status": "published"
+ },
+ {
+  "id": "UPD-253e5b606772",
+  "idea_id": "IDEA-waste-sorting",
+  "kind": "reference",
+  "text": "New related paper: Hyperspectral Classification Strategies for Robotic Sorting of Non-Contaminated Hospital Plastic Waste: A System Design and Methodology Framework",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (waste-sorting).",
+  "quote": "",
+  "source": {
+   "id": "PAP-db223dd3a56f",
+   "title": "Hyperspectral Classification Strategies for Robotic Sorting of Non-Contaminated Hospital Plastic Waste: A System Design and Methodology Framework",
+   "url": "https://doi.org/10.3390/recycling11100185",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-22T21:46:29Z",
+  "date": "2026-12-23",
+  "run_id": "DISC-2026-12-23-493daf",
+  "status": "published"
  }
 ]
