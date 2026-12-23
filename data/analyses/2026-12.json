@@ -8258,5 +8258,544 @@
   "input_tokens": 506,
   "output_tokens": 1994,
   "first_seen": "2026-12-23"
+ },
+ {
+  "id": "ANA-4779d8fc0a84",
+  "paper_id": "PAP-d04eea772e8e",
+  "relevance": "medium",
+  "content_hash": "12e62d0d0117",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The authors introduce ISL-Connect, a large-scale video dataset of isolated Indian Sign Language (ISL) words collected from 15 Deaf signers in unconstrained environments.",
+    "quote": "To address this gap, we introduce ISL-Connect, a large-scale video dataset of isolated ISL words collected from 15 Deaf signers using commodity tablets in unconstrained environments."
+   },
+   "problem": {
+    "text": "Large-scale sign language datasets capturing real-world environmental and user variability for Indian Sign Language (ISL) remain scarce.",
+    "quote": "large-scale datasets for Indian Sign Language (ISL) remain limited, especially in free-living conditions."
+   },
+   "methodology": [
+    {
+     "text": "Collected over 86,000 isolated ISL word videos spanning 500 concepts from 15 Deaf signers using commodity tablets in diverse settings.",
+     "quote": "collected from 15 Deaf signers using commodity tablets in unconstrained environments. It comprises over 86,000 videos spanning 500 concepts (approximately 174 repetitions per concept), capturing variability in backgrounds, lighting conditions, and signing styles."
+    },
+    {
+     "text": "Benchmarked three recognition models (PopSign ASL v1.0, MASA, and an I3D-based model) under signer-dependent and leave-one-signer-out evaluations across 489 merged classes.",
+     "quote": "We benchmark three recognition pipelines, PopSign ASL v1.0, MASA and an I3D-based model, under signer-dependent and leave-one-signer-out settings across 489 classes, obtained by merging synonyms and homonyms within the 500-concept vocabulary."
+    },
+    {
+     "text": "Evaluated model transferability from ISL-Connect to other ISL datasets.",
+     "quote": "Trained on ISL-Connect, a model achieves 62.89% and 72.87% Top-1 accuracy on INCLUDE and FDMSE-ISL datasets for signs with matching forms across datasets."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "ISL-Connect dataset",
+     "quote": "ISL-Connect, a large-scale video dataset of isolated ISL words collected from 15 Deaf signers using commodity tablets in unconstrained environments"
+    },
+    {
+     "text": "INCLUDE dataset",
+     "quote": "INCLUDE"
+    },
+    {
+     "text": "FDMSE-ISL dataset",
+     "quote": "FDMSE-ISL datasets"
+    }
+   ],
+   "results": [
+    {
+     "text": "Under leave-one-signer-out evaluation, PopSign ASL v1.0, MASA, and the I3D-based model achieved Top-1 accuracies of 90.53%, 86.63%, and 88.02%, respectively.",
+     "quote": "Under leave-one-signer-out evaluation, they reach Top-1 accuracies of 90.53%, 86.63%, and 88.02%, respectively."
+    },
+    {
+     "text": "A model trained on ISL-Connect achieved 62.89% and 72.87% Top-1 accuracy when transferred to INCLUDE and FDMSE-ISL datasets for matching sign forms.",
+     "quote": "Trained on ISL-Connect, a model achieves 62.89% and 72.87% Top-1 accuracy on INCLUDE and FDMSE-ISL datasets for signs with matching forms across datasets."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "PopSign ASL v1.0",
+     "quote": "PopSign ASL v1.0"
+    },
+    {
+     "text": "MASA",
+     "quote": "MASA"
+    },
+    {
+     "text": "I3D-based model",
+     "quote": "I3D-based model"
+    },
+    {
+     "text": "Commodity tablets",
+     "quote": "commodity tablets"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:30:22Z",
+  "input_tokens": 471,
+  "output_tokens": 2937,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-e8ceb762b7f7",
+  "paper_id": "PAP-2653a700a9d7",
+  "relevance": "medium",
+  "content_hash": "bf6b38b53818",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The authors propose a trust-aware hybrid explainable AI system combining multiple detectors to classify messages into legitimate, spam, and phishing.",
+    "quote": "The authors suggest the application of such a trust-aware hybrid explainable AI (XAI) system comprising three detectors: a random forest (RF) model, a bidirectional long short-term memory (BiLSTM) network (which extracts the features of the message and uses the contextual information for phishing detection), and a rule-based engine (which compares the content and headers of the message with known phishing rules)."
+   },
+   "problem": {
+    "text": "Phishing tricking people into revealing sensitive information is costly and difficult to prevent because attackers can bypass static rules and blacklists by altering URLs or rephrasing messages.",
+    "quote": "Phishing is one of the most costly and challenging cybercrimes to fight as it involves tricking people into sharing their most sensitive data – passwords and bank account information. Even if threats are known, they will be filtered through blacklist and static rules but attackers could easily circumvent the filters by simply changing the URL or rephrasing a message."
+   },
+   "methodology": [
+    {
+     "text": "The system combines outputs from a random forest model, a BiLSTM network, and a rule-based engine using a weighted score combination rather than simple voting, providing a trust score and SHAP/LIME-style explanations.",
+     "quote": "The framework does not rely on each detector acting as a form of voting but rather combines the output of the detectors in a weighted score combination and attaches a trust score as well as explanations (SHAP/LIME style) with each contribution by the individual detector in a module."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "An independently labelled message corpus containing 10,191 ham, smishing, and spam instances.",
+     "quote": "Section 5.5 reports a formal three-class evaluation on an independently labelled message corpus (n=10,191; ham, smishing, and spam), achieving 97.45% accuracy with a macro F1-score of 97.44%; separately, hybrid fusion was evaluated on 460 paired URL-and-text instances, achieving 94.13% accuracy."
+    },
+    {
+     "text": "A dataset of 460 paired URL-and-text instances used for hybrid fusion evaluation.",
+     "quote": "separately, hybrid fusion was evaluated on 460 paired URL-and-text instances, achieving 94.13% accuracy."
+    }
+   ],
+   "results": [
+    {
+     "text": "Independently, the BiLSTM achieved 99.46% accuracy (precision 99.36%, recall 99.34%, F1-score 99.35%, ROC-AUC 0.9995) and the random forest model achieved 97% accuracy.",
+     "quote": "BiLSTM obtained 99.46% accuracy (precision 99.36%, recall 99.34%, F1-score 99.35%, ROC-AUC 0.9995) while random forest achieved 97% accuracy."
+    },
+    {
+     "text": "The fused hybrid model evaluated on 460 samples reached 94.13% accuracy, 92.62% precision, 99.01% recall, and 95.71% F1-score.",
+     "quote": "In joint availability we obtained a fused hybrid model using 460 samples and its accuracy was 94.13% (precision was 92.62%, recall was 99.01%, and F1-score was 95.71%)."
+    },
+    {
+     "text": "A three-class evaluation on a corpus of 10,191 messages achieved 97.45% accuracy and a macro F1-score of 97.44%.",
+     "quote": "Section 5.5 reports a formal three-class evaluation on an independently labelled message corpus (n=10,191; ham, smishing, and spam), achieving 97.45% accuracy with a macro F1-score of 97.44%"
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Random Forest (RF)",
+     "quote": "a random forest (RF) model"
+    },
+    {
+     "text": "Bidirectional Long Short-Term Memory (BiLSTM)",
+     "quote": "a bidirectional long short-term memory (BiLSTM) network"
+    },
+    {
+     "text": "Rule-based Engine",
+     "quote": "a rule-based engine"
+    },
+    {
+     "text": "SHAP / LIME explanations",
+     "quote": "attaches a trust score as well as explanations (SHAP/LIME style)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:30:49Z",
+  "input_tokens": 671,
+  "output_tokens": 3654,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-e0a505979cb6",
+  "paper_id": "PAP-972a14330adb",
+  "relevance": "high",
+  "content_hash": "3ddb3c7b4483",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To develop CropGuard-Net, a lightweight, MobileNetV2-based convolutional neural network for smartphone-oriented crop disease detection.",
+    "quote": "This paper presents CropGuard-Net, a lightweight, MobileNetV2-based convolutional neural network for smartphone-oriented crop disease detection"
+   },
+   "problem": {
+    "text": "Crop diseases present a major threat to smallholder agriculture in Nigeria, where a shortage of extension workers leads to delayed diagnoses and crop yield loss.",
+    "quote": "Crop diseases are one of the biggest threats to smallholder agriculture in Nigeria, and a shortage of agricultural extension workers means diagnosis is often delayed until yield losses are already underway."
+   },
+   "methodology": [
+    {
+     "text": "Reconciled inconsistent class-folder names from PlantDoc into a unified, class-stratified corpus of 2,578 images across 28 disease/healthy categories spanning 13 plant species.",
+     "quote": "PlantDoc's released train and test partitions used inconsistent class-folder names, so these were first reconciled into a unified, class-stratified corpus of 2,578 images across 28 disease and healthy leaf categories spanning 13 plant species."
+    },
+    {
+     "text": "Applied a two-phase transfer-learning protocol by first training a lightweight classification head on a frozen MobileNetV2 backbone and then fine-tuning the top 30 backbone layers.",
+     "quote": "A two-phase transfer-learning protocol trained a lightweight classification head on a frozen MobileNetV2 backbone, then fine-tuned the top 30 backbone layers to adapt the learned features to field- condition imagery."
+    },
+    {
+     "text": "Built a checkpointed, resumable training pipeline tolerant to interruptions from free-tier cloud notebooks.",
+     "quote": "together with a checkpointed, resumable training pipeline that tolerates the session interruptions typical of free-tier cloud notebooks."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "PlantDoc public dataset containing real-world, field-photographed leaf images.",
+     "quote": "PlantDoc, a public dataset of real-world, field-photographed leaf images"
+    }
+   ],
+   "results": [
+    {
+     "text": "CropGuard-Net attained 58.5% accuracy and a weighted F1-score of 0.59 on a held-out test set, outperforming VGG16 and ResNet50 baselines.",
+     "quote": "On a held-out test set, CropGuard-Net reached 58.5% accuracy and a weighted F1-score of 0.59, clearly ahead of VGG16 (44.3% accuracy, F1 = 0.41) and ResNet50 (8.8% accuracy, F1 = 0.04) baselines trained under an equivalent frozen-backbone budget."
+    },
+    {
+     "text": "The final model exported to a 2.75 MB TensorFlow Lite artefact suitable for entry-level Android smartphones.",
+     "quote": "The final model exports to a 2.75 MB TensorFlow Lite artefact, comfortably within the storage limits of entry-level Android smartphones common among Nigerian farmers."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Performance and accuracy on uncontrolled field imagery are significantly lower than performance achieved on curated laboratory benchmarks.",
+     "quote": "accuracy on uncontrolled field imagery is noticeably lower than on curated laboratory benchmarks, a gap that deployment-focused agricultural AI research does not always report."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "MobileNetV2",
+     "quote": "MobileNetV2-based convolutional neural network"
+    },
+    {
+     "text": "TensorFlow Lite",
+     "quote": "TensorFlow Lite artefact"
+    },
+    {
+     "text": "VGG16",
+     "quote": "VGG16 (44.3% accuracy, F1 = 0.41)"
+    },
+    {
+     "text": "ResNet50",
+     "quote": "ResNet50 (8.8% accuracy, F1 = 0.04)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:31:23Z",
+  "input_tokens": 564,
+  "output_tokens": 3489,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-d1b3496d3259",
+  "paper_id": "PAP-e3a107627143",
+  "relevance": "high",
+  "content_hash": "b9f47eef2a89",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To introduce a robust semi-supervised framework for plant disease detection that leverages unlabeled data while reducing the need for large annotated datasets.",
+    "quote": "we presented an Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network (U-SSDNet) that leverages unlabeled data while maintaining robustness."
+   },
+   "problem": {
+    "text": "Conventional deep learning models for plant disease detection rely heavily on expensive, hard-to-prepare annotated datasets, affected by high intra-class variation, subtle inter-class similarities, and label noise.",
+    "quote": "Conventional deep learning models for plant disease detection depend on large annotated datasets, which are expensive to obtain and challenging to prepare due to challenges commonly observed across crop disease detection tasks, including (i) high intra-class variation caused by diverse symptom expressions across growth stages, (ii) subtle inter-class similarities between diseased and healthy tissues, and (iii) the risk of noisy labels degrading model reliability."
+   },
+   "methodology": [
+    {
+     "text": "Applied discrete wavelet transform preprocessing to improve lesion visibility and decrease intra-class variation.",
+     "quote": "First, discrete wavelet transform preprocessing is applied to enhance lesion visibility and reduce intra- class variation."
+    },
+    {
+     "text": "Used KL divergence to refine pseudo-labels and mitigate confirmation bias.",
+     "quote": "Subsequently, the KL divergence is employed to refine the pseudo-labels and reduce the impact of confirmation bias."
+    },
+    {
+     "text": "Incorporated supervised contrastive learning to enhance feature distinction and class separation.",
+     "quote": "At the same time, supervised contrastive learning is applied to make the features more distin- guishable and improve the separation among different classes."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Sugarcane leaf disease datasets used as a representative case study.",
+     "quote": "sugarcane leaf disease datasets"
+    }
+   ],
+   "results": [
+    {
+     "text": "The framework achieved diagnostic performance comparable to fully supervised models using significantly fewer annotated samples and outperformed baseline state-of-the-art approaches.",
+     "quote": "demonstrate that the proposed approach achieves performance close to that of fully supervised models while requiring far fewer annotated samples and consistently outperforms state-of-the-art supervised and semi-supervised approaches."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "U-SSDNet (Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network)",
+     "quote": "Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network (U-SSDNet)"
+    },
+    {
+     "text": "Discrete Wavelet Transform",
+     "quote": "discrete wavelet transform"
+    },
+    {
+     "text": "KL Divergence",
+     "quote": "KL divergence"
+    },
+    {
+     "text": "Supervised Contrastive Learning",
+     "quote": "supervised contrastive learning"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:31:40Z",
+  "input_tokens": 390,
+  "output_tokens": 2026,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-ca48400671a5",
+  "paper_id": "PAP-927339721d35",
+  "relevance": "low",
+  "content_hash": "a1aeb04a467c",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The research aims to determine how the pre-questioning method can improve the reading comprehension of second-grade students at SMP Negeri 1 Mangoli.",
+    "quote": "The aim of this research was to know about how the students’ reading comprehension can be improve by using pre questioning method at the second grade students of SMP Negeri 1 Mangoli."
+   },
+   "problem": {
+    "text": "Students at SMP Negeri 1 Mangoli experience difficulties in reading comprehension due to poor vocabulary mastery, misunderstandings, and translating text word by word.",
+    "quote": "the students of SMP Negeri 1 Mangoli have some problems in reading. They got lacks in vocabulary mastery, missed understanding, and they still translate word by word."
+   },
+   "methodology": [
+    {
+     "text": "The study employed a classroom action research design.",
+     "quote": "this research used classroom action research."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The study involved 22 second-grade students at SMP Negeri 1 Mangoli out of a total population of 138 students.",
+     "quote": "The subject of this research were the second grade students of SMP Negeri 1 Mangoli, they were 22 students."
+    }
+   ],
+   "results": [
+    {
+     "text": "In Cycle I, 5 of 22 students passed the passing grade of 70, while 17 students scored below it.",
+     "quote": "The students’ result in cycle I, it was showed that just 5 students reach the result were success or in other word just 5 of 22 students pass the passing grade (70). While there were 17 of 22 students got the score under the passing grade."
+    },
+    {
+     "text": "In Cycle II, 20 of 22 students passed the passing grade of 70, while only 2 students scored below it.",
+     "quote": "While, the students’ result in cycle II, there were 20 of 22 students reached the result were success or in other word 20 students pass the passing grade (70). While just two students got the score under the passing grade."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:32:01Z",
+  "input_tokens": 436,
+  "output_tokens": 2147,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-0551ebbbdbb7",
+  "paper_id": "PAP-f910514d376b",
+  "relevance": "high",
+  "content_hash": "669316236cdd",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To develop a machine learning-based system that recognizes Indian Sign Language (ISL) gestures and converts them into text to facilitate effective communication for individuals with hearing and speech impairments.",
+    "quote": "presents a machine learning-based system designed to recognize Indian Sign Language (ISL) gestures and convert them into text, enabling effective communication for individuals with hearing and speech impairments."
+   },
+   "problem": {
+    "text": "Lack of effective communication solutions for individuals with hearing and speech impairments.",
+    "quote": "enabling effective communication for individuals with hearing and speech impairments"
+   },
+   "methodology": [
+    {
+     "text": "Utilized computer vision techniques and a standard webcam to capture gestures without requiring specialized external sensors.",
+     "quote": "utilizes computer vision techniques and a standard webcam for gesture recognition, eliminating the need for specialized external sensors."
+    },
+    {
+     "text": "Trained a deep learning model on an ISL dataset for real-time sign recognition.",
+     "quote": "A deep learning model is trained on a diverse ISL dataset to achieve real-time recognition"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A diverse Indian Sign Language dataset.",
+     "quote": "diverse ISL dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "Achieved real-time recognition with high accuracy and demonstrated the capability to accurately interpret various ISL signs through extensive testing.",
+     "quote": "achieve real-time recognition with high accuracy. The system is evaluated through extensive testing, demonstrating its ability to accurately interpret various ISL signs."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Expand gesture coverage, improve model robustness, and integrate multilingual capabilities.",
+     "quote": "expanding gesture coverage, enhancing model robustness, and integrating multilingual capabilities to support a wider user base."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Machine Learning",
+     "quote": "machine learning"
+    },
+    {
+     "text": "Computer Vision",
+     "quote": "computer vision"
+    },
+    {
+     "text": "Standard Webcam",
+     "quote": "standard webcam"
+    },
+    {
+     "text": "Deep Learning",
+     "quote": "deep learning"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:32:43Z",
+  "input_tokens": 265,
+  "output_tokens": 2060,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-1d7d1d730eb6",
+  "paper_id": "PAP-47477892a7c0",
+  "relevance": "medium",
+  "content_hash": "9c1bf2eeee43",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Design and implement a real-time fleet tracking and diagnostic system integrating CAN bus and GPS technology.",
+    "quote": "This paper presents the design and implementation of a real-time fleet tracking and diagnostic system that integrates Controller Area Network (CAN) bus communication with Global Positioning System (GPS) technology."
+   },
+   "problem": {
+    "text": "Real-time monitoring of vehicle performance and location has become critical for large fleet operations.",
+    "quote": "the need for real-time monitoring of vehicle performance and location has become increasingly critical, particularly for large fleet operations."
+   },
+   "methodology": [
+    {
+     "text": "Collect vehicle operational parameters via CAN protocol and continuous location updates via GPS.",
+     "quote": "The proposed system acquires essential vehicular parameters—including engine speed (RPM), coolant temperature, vehicle speed, fuel level, and diagnostic trouble codes—directly from the vehicle’s electronic control units via the CAN protocol. Concurrently, GPS data provides continuous location updates."
+    },
+    {
+     "text": "Transmit collected data to a centralized server using wireless networks for visualization on a web dashboard.",
+     "quote": "All information is transmitted to a centralized server using wireless communication (e.g., GSM/4G) for real-time visualization and analysis via a web-based dashboard."
+    }
+   ],
+   "datasets": [],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Controller Area Network (CAN) bus",
+     "quote": "Controller Area Network (CAN) bus"
+    },
+    {
+     "text": "Global Positioning System (GPS)",
+     "quote": "Global Positioning System (GPS)"
+    },
+    {
+     "text": "GSM/4G wireless communication",
+     "quote": "GSM/4G"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:33:06Z",
+  "input_tokens": 281,
+  "output_tokens": 1946,
+  "first_seen": "2026-12-24"
+ },
+ {
+  "id": "ANA-f42df15b074c",
+  "paper_id": "PAP-dbf9784977c7",
+  "relevance": "high",
+  "content_hash": "d4a303294443",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to create a real-time, high-accuracy waste classification system to eliminate errors and inefficiencies in manual sorting.",
+    "quote": "This research aims to develop a high-accuracy, real-time waste classification system to overcome the inefficiencies and errors associated with manual sorting."
+   },
+   "problem": {
+    "text": "Manual waste sorting is inefficient and prone to errors.",
+    "quote": "inefficiencies and errors associated with manual sorting."
+   },
+   "methodology": [
+    {
+     "text": "The authors applied transfer learning and Stochastic Gradient Descent (SGD) optimization to the YOLO11x-cls model, tuning hyperparameters with a targeted grid search.",
+     "quote": "The methodology utilizes the advanced YOLO11x-cls architecture, enhanced through transfer learning and optimized using Stochastic Gradient Descent (SGD)."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The TrashNet dataset, comprising 2,390 images categorized into cardboard, glass, metal, paper, and plastic.",
+     "quote": "TrashNet dataset containing 2,390 images across five categories (cardboard, glass, metal, paper, and plastic)"
+    }
+   ],
+   "results": [
+    {
+     "text": "The model attained a testing accuracy of 98.16%, an F1-Score of 0.9816, and operated at an inference speed of 35 FPS.",
+     "quote": "Key findings demonstrate a superior testing accuracy of 98.16%, an F1-Score of 0.9816, and an inference speed of 35 FPS, proving the system's readiness for real-time applications."
+    },
+    {
+     "text": "The architecture improved F1-Score by 1–5% compared to prior YOLO versions while using 20% fewer parameters than YOLOv8.",
+     "quote": "achieve a 1–5% F1-Score improvement over previous YOLO versions while requiring 20% fewer parameters than YOLOv8."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "YOLO11x-cls / YOLOv11",
+     "quote": "YOLO11x-cls architecture"
+    },
+    {
+     "text": "Stochastic Gradient Descent (SGD)",
+     "quote": "Stochastic Gradient Descent (SGD)"
+    },
+    {
+     "text": "C3K2 and C2PSA architecture blocks",
+     "quote": "C3K2 and C2PSA blocks"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-23T21:33:25Z",
+  "input_tokens": 436,
+  "output_tokens": 1579,
+  "first_seen": "2026-12-24"
  }
 ]

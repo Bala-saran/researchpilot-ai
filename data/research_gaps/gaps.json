@@ -1014,6 +1014,11 @@
     "statement": "We propose CANMentor, a large-small model collaboration framework in which a cloud-side large language model (LLM) teacher supervises vehicle-side lightweight IDS models for CAN bus intrusion detection."
    },
    {
+    "paper_id": "PAP-107fe2c2d318",
+    "title": "Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching",
+    "statement": "This paper revisits the linear adaptive bus holding control framework with three modifications."
+   },
+   {
     "paper_id": "PAP-4b96ad070670",
     "title": "A Multi-Scale Traffic-State Gated Attention Network for Bus Arrival Time Prediction",
     "statement": "This paper proposes a Spatial Attention Multi-Scale Traffic-State Gated Long Short-Term Memory (SA-MS-TG-LSTM) network."
@@ -1022,11 +1027,6 @@
     "paper_id": "PAP-36aa9fb4090b",
     "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
     "statement": "This study addresses these limitations by proposing a scalable, proactive transit-control framework that integrates deep learning with cooperative multi-agent systems (MASs)."
-   },
-   {
-    "paper_id": "PAP-e04789c0c6fd",
-    "title": "Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction",
-    "statement": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
    }
   ],
   "documented_limitations": [
@@ -1036,7 +1036,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "3 of 17 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "4 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1044,10 +1044,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 17,
-   "papers_mentioning": 3,
+   "papers_screened": 20,
+   "papers_mentioning": 4,
    "search_phrase": "bus arrival time explainable",
-   "openalex_matches": 101,
+   "openalex_matches": 102,
    "repositories": {
     "count": 1,
     "query": "bus arrival time explainable",
@@ -1060,7 +1060,7 @@
     ]
    },
    "datasets": {
-    "count": 12,
+    "count": 15,
     "query": "bus AND arrival AND time",
     "examples": [
      {
@@ -1085,19 +1085,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-12T00:47:06Z"
+   "checked_at": "2026-12-23T21:29:02Z"
   },
-  "similar_projects": [],
+  "similar_projects": [
+   "PRJ-0511b48dbdbf"
+  ],
   "references": [
    "PAP-acaa3f83860f",
    "PAP-bd391d756370",
    "PAP-d023db2938d4",
+   "PAP-107fe2c2d318",
    "PAP-4b96ad070670",
-   "PAP-36aa9fb4090b",
-   "PAP-e04789c0c6fd"
+   "PAP-36aa9fb4090b"
   ],
   "first_seen": "2026-12-12",
-  "last_assessed": "2026-12-12"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-9db538518b7f",
@@ -5674,6 +5676,11 @@
   "evidence_label": "Partly supported by statements in abstracts",
   "existing_research": [
    {
+    "paper_id": "PAP-d04eea772e8e",
+    "title": "ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers",
+    "statement": "To address this gap, we introduce ISL-Connect, a large-scale video dataset of isolated ISL words collected from 15 Deaf signers using commodity tablets in unconstrained environments."
+   },
+   {
     "paper_id": "PAP-09de491f9a96",
     "title": "Toward Real-Time Recognition of Continuous Indian Sign Language: A Multi-Modal Approach Using RGB and Pose",
     "statement": "This paper presents a review-oriented multi-modal framework for real-time recognition of continuous ISL using complementary Red-Green-Blue (RGB) video and human-pose information."
@@ -5697,11 +5704,6 @@
     "paper_id": "PAP-f875429a17ca",
     "title": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars",
     "statement": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model."
-   },
-   {
-    "paper_id": "PAP-9e9423b31bd5",
-    "title": "Indian Sign Language Recognition and Translation System",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -5711,7 +5713,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "4 of 20 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "4 of 22 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5719,10 +5721,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 4,
    "search_phrase": "Indian sign language low-cost",
-   "openalex_matches": 74,
+   "openalex_matches": 75,
    "repositories": {
     "count": 5,
     "query": "Indian sign language low-cost",
@@ -5771,30 +5773,30 @@
       "url": "https://zenodo.org/records/24517454"
      },
      {
-      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
-      "url": "https://zenodo.org/records/4010759"
-     },
-     {
       "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
       "url": "https://zenodo.org/records/23004815"
+     },
+     {
+      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "url": "https://zenodo.org/records/4010759"
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:32Z"
+   "checked_at": "2026-12-23T21:28:35Z"
   },
   "similar_projects": [
    "PRJ-de56a5a513fc"
   ],
   "references": [
+   "PAP-d04eea772e8e",
    "PAP-09de491f9a96",
    "PAP-6545b34ff8db",
    "PAP-77585a3f43c6",
    "PAP-5cb7e9a04949",
-   "PAP-f875429a17ca",
-   "PAP-9e9423b31bd5"
+   "PAP-f875429a17ca"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-0c8fe90e629a",
@@ -5946,7 +5948,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5954,7 +5956,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "bus arrival time india",
    "openalex_matches": 87,
@@ -6015,7 +6017,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:59Z"
+   "checked_at": "2026-12-23T21:29:09Z"
   },
   "similar_projects": [
    "PRJ-0511b48dbdbf"
@@ -6029,7 +6031,7 @@
    "PAP-36aa9fb4090b"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-561a202f2734",
@@ -7757,7 +7759,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7765,10 +7767,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support explainable",
-   "openalex_matches": 1190,
+   "openalex_matches": 1238,
    "repositories": {
     "count": 1,
     "query": "reading comprehension support explainable",
@@ -7806,7 +7808,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:18Z"
+   "checked_at": "2026-12-23T21:28:21Z"
   },
   "similar_projects": [],
   "references": [
@@ -7818,7 +7820,7 @@
    "PAP-ddb2f1daca88"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-84c2b2632daf",
@@ -7878,7 +7880,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7886,10 +7888,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support field study",
-   "openalex_matches": 1073,
+   "openalex_matches": 1115,
    "repositories": {
     "count": 0,
     "query": "reading comprehension support field study",
@@ -7921,7 +7923,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:25Z"
+   "checked_at": "2026-12-23T21:28:28Z"
   },
   "similar_projects": [],
   "references": [
@@ -7933,7 +7935,7 @@
    "PAP-ddb2f1daca88"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-ba6388f67839",
@@ -7947,6 +7949,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-d04eea772e8e",
+    "title": "ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers",
+    "statement": "To address this gap, we introduce ISL-Connect, a large-scale video dataset of isolated ISL words collected from 15 Deaf signers using commodity tablets in unconstrained environments."
+   },
    {
     "paper_id": "PAP-09de491f9a96",
     "title": "Toward Real-Time Recognition of Continuous Indian Sign Language: A Multi-Modal Approach Using RGB and Pose",
@@ -7971,11 +7978,6 @@
     "paper_id": "PAP-f875429a17ca",
     "title": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars",
     "statement": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model."
-   },
-   {
-    "paper_id": "PAP-9e9423b31bd5",
-    "title": "Indian Sign Language Recognition and Translation System",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -7993,7 +7995,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8001,10 +8003,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "Indian sign language explainable",
-   "openalex_matches": 293,
+   "openalex_matches": 299,
    "repositories": {
     "count": 8,
     "query": "Indian sign language explainable",
@@ -8053,30 +8055,30 @@
       "url": "https://zenodo.org/records/24517454"
      },
      {
-      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
-      "url": "https://zenodo.org/records/4010759"
-     },
-     {
       "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
       "url": "https://zenodo.org/records/23004815"
+     },
+     {
+      "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
+      "url": "https://zenodo.org/records/4010759"
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:39Z"
+   "checked_at": "2026-12-23T21:28:42Z"
   },
   "similar_projects": [
    "PRJ-de56a5a513fc"
   ],
   "references": [
+   "PAP-d04eea772e8e",
    "PAP-09de491f9a96",
    "PAP-6545b34ff8db",
    "PAP-77585a3f43c6",
    "PAP-5cb7e9a04949",
-   "PAP-f875429a17ca",
-   "PAP-9e9423b31bd5"
+   "PAP-f875429a17ca"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-3aa597b0dcbe",
@@ -8206,14 +8208,19 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
-    "paper_id": "PAP-fcf1b7bbc793",
-    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "paper_id": "PAP-2653a700a9d7",
+    "title": "A Trust-Aware Hybrid Explainable AI Framework for Intelligent Phishing Detection",
     "statement": ""
    },
    {
     "paper_id": "PAP-23f1d4b6df6f",
     "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
     "statement": "In this paper, we frame smishing analysis as a problem of understanding attackers' psychological techniques (PTs) employed within the message to exploit certain user cognitive or psychological factors (PFs)."
+   },
+   {
+    "paper_id": "PAP-fcf1b7bbc793",
+    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "statement": ""
    },
    {
     "paper_id": "PAP-39e8e4d87f5a",
@@ -8229,11 +8236,6 @@
     "paper_id": "PAP-2661196f46de",
     "title": "Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
     "statement": "In this study, an explainable machine-learning pipeline is evaluated on a public dataset of 5,971 legitimate, spam and smishing messages."
-   },
-   {
-    "paper_id": "PAP-2125ac3497e1",
-    "title": "Multilingual Smishing Detection for Indian Dialects",
-    "statement": "To face these challenges, this study proposes a robust multilingual smishing detection system targeting Indian languages."
    }
   ],
   "documented_limitations": [
@@ -8243,7 +8245,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8251,7 +8253,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection field study",
    "openalex_matches": 2,
@@ -8278,21 +8280,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:45Z"
+   "checked_at": "2026-12-23T21:28:49Z"
   },
   "similar_projects": [
    "PRJ-a301f6d52db6"
   ],
   "references": [
-   "PAP-fcf1b7bbc793",
+   "PAP-2653a700a9d7",
    "PAP-23f1d4b6df6f",
+   "PAP-fcf1b7bbc793",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
-   "PAP-2661196f46de",
-   "PAP-2125ac3497e1"
+   "PAP-2661196f46de"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-5df735137e6b",
@@ -8307,14 +8309,19 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
-    "paper_id": "PAP-fcf1b7bbc793",
-    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "paper_id": "PAP-2653a700a9d7",
+    "title": "A Trust-Aware Hybrid Explainable AI Framework for Intelligent Phishing Detection",
     "statement": ""
    },
    {
     "paper_id": "PAP-23f1d4b6df6f",
     "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
     "statement": "In this paper, we frame smishing analysis as a problem of understanding attackers' psychological techniques (PTs) employed within the message to exploit certain user cognitive or psychological factors (PFs)."
+   },
+   {
+    "paper_id": "PAP-fcf1b7bbc793",
+    "title": "On the Robustness of Small Language Models for Smishing Detection Against Adversarial Text Perturbations",
+    "statement": ""
    },
    {
     "paper_id": "PAP-39e8e4d87f5a",
@@ -8330,11 +8337,6 @@
     "paper_id": "PAP-2661196f46de",
     "title": "Intelligent Smishing Threat Detection for Explainable Mobile Cybersecurity Decision Support",
     "statement": "In this study, an explainable machine-learning pipeline is evaluated on a public dataset of 5,971 legitimate, spam and smishing messages."
-   },
-   {
-    "paper_id": "PAP-2125ac3497e1",
-    "title": "Multilingual Smishing Detection for Indian Dialects",
-    "statement": "To face these challenges, this study proposes a robust multilingual smishing detection system targeting Indian languages."
    }
   ],
   "documented_limitations": [
@@ -8344,7 +8346,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 21 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8352,7 +8354,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection low-cost",
    "openalex_matches": 2,
@@ -8379,21 +8381,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:52Z"
+   "checked_at": "2026-12-23T21:28:56Z"
   },
   "similar_projects": [
    "PRJ-a301f6d52db6"
   ],
   "references": [
-   "PAP-fcf1b7bbc793",
+   "PAP-2653a700a9d7",
    "PAP-23f1d4b6df6f",
+   "PAP-fcf1b7bbc793",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
-   "PAP-2661196f46de",
-   "PAP-2125ac3497e1"
+   "PAP-2661196f46de"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-5efaa2cfda21",
@@ -8407,6 +8409,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-972a14330adb",
+    "title": "CropGuard-Net: A Convolutional Neural Network Framework for Smartphone-Based Crop Disease Detection Among Smallholder Farmers in Nigeria",
+    "statement": "This paper presents CropGuard-Net, a lightweight, MobileNetV2-based convolutional neural network for smartphone-oriented crop disease detection, built around PlantDoc, a public dataset of real-world, field-photographed leaf images, together with a checkpointed, resumable training pipeline that tolerates the session interruptions typical of free-tier cloud notebooks."
+   },
    {
     "paper_id": "PAP-3b7f69eeddbe",
     "title": "An AI-Based Framework for Crop Disease Detection and Smart Treatment Recommendation System",
@@ -8428,19 +8435,14 @@
     "statement": "This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight."
    },
    {
-    "paper_id": "PAP-471f1c8a5f39",
-    "title": "Crop Disease Detection Using AI",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-4dbc7f100576",
-    "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
-    "statement": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa."
+    "paper_id": "PAP-e3a107627143",
+    "title": "Uncertainty-Aware Semi-Supervised Framework with Supervised Contrastive Learning for Sugarcane Leaf Disease Detection",
+    "statement": "To handle these challenges, we presented an Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network (U-SSDNet) that leverages unlabeled data while maintaining robustness."
    }
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 29 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 31 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8448,10 +8450,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 29,
+   "papers_screened": 31,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection india",
-   "openalex_matches": 1896,
+   "openalex_matches": 1903,
    "repositories": {
     "count": 64,
     "query": "crop disease detection india",
@@ -8462,8 +8464,8 @@
       "stars": 8
      },
      {
-      "name": "yesh00008/crop-diseases-detection",
-      "url": "https://github.com/yesh00008/crop-diseases-detection",
+      "name": "yeshh008/crop-diseases-detection",
+      "url": "https://github.com/yeshh008/crop-diseases-detection",
       "stars": 4
      },
      {
@@ -8484,7 +8486,7 @@
     ]
    },
    "datasets": {
-    "count": 52,
+    "count": 53,
     "query": "crop AND disease AND detection",
     "examples": [
      {
@@ -8509,21 +8511,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:04Z"
+   "checked_at": "2026-12-23T21:28:08Z"
   },
   "similar_projects": [
    "PRJ-16f598be668c"
   ],
   "references": [
+   "PAP-972a14330adb",
    "PAP-3b7f69eeddbe",
    "PAP-f63345f71d22",
    "PAP-a58182ad4291",
    "PAP-bab5290cfa36",
-   "PAP-471f1c8a5f39",
-   "PAP-4dbc7f100576"
+   "PAP-e3a107627143"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-f88c09479d71",
@@ -8537,6 +8539,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-972a14330adb",
+    "title": "CropGuard-Net: A Convolutional Neural Network Framework for Smartphone-Based Crop Disease Detection Among Smallholder Farmers in Nigeria",
+    "statement": "This paper presents CropGuard-Net, a lightweight, MobileNetV2-based convolutional neural network for smartphone-oriented crop disease detection, built around PlantDoc, a public dataset of real-world, field-photographed leaf images, together with a checkpointed, resumable training pipeline that tolerates the session interruptions typical of free-tier cloud notebooks."
+   },
    {
     "paper_id": "PAP-3b7f69eeddbe",
     "title": "An AI-Based Framework for Crop Disease Detection and Smart Treatment Recommendation System",
@@ -8558,19 +8565,14 @@
     "statement": "This study develops a lightweight convolutional neural network (CNN) to classify potato leaves into three categories: healthy, early blight, and late blight."
    },
    {
-    "paper_id": "PAP-471f1c8a5f39",
-    "title": "Crop Disease Detection Using AI",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-4dbc7f100576",
-    "title": "Machine Learning for Early Crop Disease Detection: Using Smartphone Images and Computer Vision to Help Smallholder Farmers",
-    "statement": "This article critically examines the use of machine learning, smartphone images, and computer vision for the early detection of crop diseases in smallholder farming systems, with particular emphasis on East Africa."
+    "paper_id": "PAP-e3a107627143",
+    "title": "Uncertainty-Aware Semi-Supervised Framework with Supervised Contrastive Learning for Sugarcane Leaf Disease Detection",
+    "statement": "To handle these challenges, we presented an Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network (U-SSDNet) that leverages unlabeled data while maintaining robustness."
    }
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 29 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 31 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8578,10 +8580,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 29,
+   "papers_screened": 31,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection privacy",
-   "openalex_matches": 309,
+   "openalex_matches": 312,
    "repositories": {
     "count": 11,
     "query": "crop disease detection privacy",
@@ -8614,7 +8616,7 @@
     ]
    },
    "datasets": {
-    "count": 52,
+    "count": 53,
     "query": "crop AND disease AND detection",
     "examples": [
      {
@@ -8639,21 +8641,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-17T20:42:11Z"
+   "checked_at": "2026-12-23T21:28:15Z"
   },
   "similar_projects": [
    "PRJ-16f598be668c"
   ],
   "references": [
+   "PAP-972a14330adb",
    "PAP-3b7f69eeddbe",
    "PAP-f63345f71d22",
    "PAP-a58182ad4291",
    "PAP-bab5290cfa36",
-   "PAP-471f1c8a5f39",
-   "PAP-4dbc7f100576"
+   "PAP-e3a107627143"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-18"
+  "last_assessed": "2026-12-24"
  },
  {
   "id": "GAP-73adf4cd0ab1",

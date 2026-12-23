@@ -2318,5 +2318,105 @@
   "date": "2026-12-23",
   "run_id": "DISC-2026-12-23-493daf",
   "status": "published"
+ },
+ {
+  "id": "UPD-85e0796589a9",
+  "idea_id": "IDEA-indic-learning",
+  "kind": "reference",
+  "text": "New related paper: The use of prequestion method to improve students reading comprehension",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (indic-learning).",
+  "quote": "",
+  "source": {
+   "id": "PAP-927339721d35",
+   "title": "The use of prequestion method to improve students reading comprehension",
+   "url": "https://doi.org/10.24114/jalu.v14i4.66033",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-23T21:36:30Z",
+  "date": "2026-12-24",
+  "run_id": "DISC-2026-12-24-20798b",
+  "status": "published"
+ },
+ {
+  "id": "UPD-cd8b80812ce5",
+  "idea_id": "IDEA-sign-access",
+  "kind": "reference",
+  "text": "New related paper: ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "PAP-d04eea772e8e",
+   "title": "ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers",
+   "url": "https://arxiv.org/abs/2612.32802",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-23T21:36:30Z",
+  "date": "2026-12-24",
+  "run_id": "DISC-2026-12-24-20798b",
+  "status": "published"
+ },
+ {
+  "id": "UPD-2f3b45cba037",
+  "idea_id": "IDEA-sign-access",
+  "kind": "reference",
+  "text": "New related paper: Indian Sign Language Recognition System Using Machine Language",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (sign-access).",
+  "quote": "",
+  "source": {
+   "id": "PAP-f910514d376b",
+   "title": "Indian Sign Language Recognition System Using Machine Language",
+   "url": "https://doi.org/10.1109/conecct65861.2025.11306681",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-23T21:36:30Z",
+  "date": "2026-12-24",
+  "run_id": "DISC-2026-12-24-20798b",
+  "status": "published"
+ },
+ {
+  "id": "UPD-f272328793e5",
+  "idea_id": "IDEA-phishing",
+  "kind": "reference",
+  "text": "New related paper: A Trust-Aware Hybrid Explainable AI Framework for Intelligent Phishing Detection",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (phishing).",
+  "quote": "",
+  "source": {
+   "id": "PAP-2653a700a9d7",
+   "title": "A Trust-Aware Hybrid Explainable AI Framework for Intelligent Phishing Detection",
+   "url": "https://doi.org/10.13052/jmm1550-4646.2263",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-23T21:36:30Z",
+  "date": "2026-12-24",
+  "run_id": "DISC-2026-12-24-20798b",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7561cf8359d0",
+  "idea_id": "IDEA-transit",
+  "kind": "reference",
+  "text": "New related paper: Real-Time Fleet Tracking and Diagnostic System Using CAN Bus and GPS",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (transit).",
+  "quote": "",
+  "source": {
+   "id": "PAP-47477892a7c0",
+   "title": "Real-Time Fleet Tracking and Diagnostic System Using CAN Bus and GPS",
+   "url": "https://doi.org/10.71097/ijsat.v16.i3.6895",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-23T21:36:30Z",
+  "date": "2026-12-24",
+  "run_id": "DISC-2026-12-24-20798b",
+  "status": "published"
  }
 ]

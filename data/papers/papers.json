@@ -1,5 +1,302 @@
 [
  {
+  "title": "ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers",
+  "authors": [
+   "Sudhamsu Mouli",
+   "Nithin Raj K",
+   "Ananay Gupta",
+   "Tejal Dahake",
+   "Anushka Pandit",
+   "Riya Gandhi",
+   "Sahir Shahryar",
+   "Anuja Pinge",
+   "Muskan Shaikh",
+   "William C Neubauer",
+   "Celeste Mason",
+   "Ken Takaki",
+   "Swaroop Joshi",
+   "Sravan Danda",
+   "Surjya Ghosh",
+   "Thad Starner",
+   "Sougata Sen"
+  ],
+  "publication_date": "2026-12-20",
+  "abstract": "Large-scale video datasets that capture real-world variability across users and environments are essential for building robust sign language recognition systems, particularly for mobile applications used on the move. However, large-scale datasets for Indian Sign Language (ISL) remain limited, especially in free-living conditions. To address this gap, we introduce ISL-Connect, a large-scale video dataset of isolated ISL words collected from 15 Deaf signers using commodity tablets in unconstrained environments. It comprises over 86,000 videos spanning 500 concepts (approximately 174 repetitions per concept), capturing variability in backgrounds, lighting conditions, and signing styles. We benchmark three recognition pipelines, PopSign ASL v1.0, MASA and an I3D-based model, under signer-dependent and leave-one-signer-out settings across 489 classes, obtained by merging synonyms and homonyms within the 500-concept vocabulary. Under leave-one-signer-out evaluation, they reach Top-1 accuracies of 90.53%, 86.63%, and 88.02%, respectively. We also analyze signer count, vocabulary size, frame rate, error sources, and transfer to other ISL datasets. Trained on ISL-Connect, a model achieves 62.89% and 72.87% Top-1 accuracy on INCLUDE and FDMSE-ISL datasets for signs with matching forms across datasets. ISL-Connect provides a sign language recognition benchmark for ubiquitous computing and accessibility applications and is released under a CC-BY 4.0 license.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.32802",
+  "venue": "arXiv preprint",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.32802",
+  "id": "PAP-d04eea772e8e",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this gap, we introduce ISL-Connect, a large-scale video dataset of isolated ISL words collected from 15 Deaf signers using commodity tablets in unconstrained environments.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-23T21:27:36Z"
+  }
+ },
+ {
+  "title": "A Trust-Aware Hybrid Explainable AI Framework for Intelligent Phishing Detection",
+  "authors": [
+   "J. Vaishnavi Devi",
+   "S. Sekar"
+  ],
+  "publication_date": "2026-12-20",
+  "abstract": "Phishing is one of the most costly and challenging cybercrimes to fight as it involves tricking people into sharing their most sensitive data – passwords and bank account information. Even if threats are known, they will be filtered through blacklist and static rules but attackers could easily circumvent the filters by simply changing the URL or rephrasing a message. The authors suggest the application of such a trust-aware hybrid explainable AI (XAI) system comprising three detectors: a random forest (RF) model, a bidirectional long short-term memory (BiLSTM) network (which extracts the features of the message and uses the contextual information for phishing detection), and a rule-based engine (which compares the content and headers of the message with known phishing rules). The framework does not rely on each detector acting as a form of voting but rather combines the output of the detectors in a weighted score combination and attaches a trust score as well as explanations (SHAP/LIME style) with each contribution by the individual detector in a module. The final product is messages that are grouped into three classes: legitimate, spam, and phishing. The user at the analyst’s side can take an immediate response with regard to the risk level, which is defined as the confidence level. The random forest and BiLSTM components were evaluated independently on their respective binary phishing-versus-legitimate test sets: BiLSTM obtained 99.46% accuracy (precision 99.36%, recall 99.34%, F1-score 99.35%, ROC-AUC 0.9995) while random forest achieved 97% accuracy. In joint availability we obtained a fused hybrid model using 460 samples and its accuracy was 94.13% (precision was 92.62%, recall was 99.01%, and F1-score was 95.71%). We designed and published the entire three-class pipeline as an interactive online tool and assessed the effectiveness of the whole pipeline for real, spam, and phishing samples. This is followed by statistical robustness checks (Section 5.6) and SHAP/LIME faithfulness analysis (Section 6). Section 5.5 reports a formal three-class evaluation on an independently labelled message corpus (n=10,191; ham, smishing, and spam), achieving 97.45% accuracy with a macro F1-score of 97.44%; separately, hybrid fusion was evaluated on 460 paired URL-and-text instances, achieving 94.13% accuracy.",
+  "doi": "10.13052/jmm1550-4646.2263",
+  "url": "https://doi.org/10.13052/jmm1550-4646.2263",
+  "venue": "Journal of Mobile Multimedia",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-2653a700a9d7",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "random forest"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-23T21:27:37Z"
+  }
+ },
+ {
+  "title": "CropGuard-Net: A Convolutional Neural Network Framework for Smartphone-Based Crop Disease Detection Among Smallholder Farmers in Nigeria",
+  "authors": [
+   "Faith Oluwatobiloba Olaoye",
+   "Morayomi Deborah Oloruntola",
+   "Boluwatife Amoss Omoloye",
+   "Olanrewaju Stanley Shobowale",
+   "Oluwole Ayegbusi",
+   "Olusola Olajide Ajayi"
+  ],
+  "publication_date": "2026-12-18",
+  "abstract": "Crop diseases are one of the biggest threats to smallholder agriculture in Nigeria, and a shortage of agricultural extension workers means diagnosis is often delayed until yield losses are already underway. This paper presents CropGuard-Net, a lightweight, MobileNetV2-based convolutional neural network for smartphone-oriented crop disease detection, built around PlantDoc, a public dataset of real-world, field-photographed leaf images, together with a checkpointed, resumable training pipeline that tolerates the session interruptions typical of free-tier cloud notebooks. PlantDoc's released train and test partitions used inconsistent class-folder names, so these were first reconciled into a unified, class-stratified corpus of 2,578 images across 28 disease and healthy leaf categories spanning 13 plant species. A two-phase transfer-learning protocol trained a lightweight classification head on a frozen MobileNetV2 backbone, then fine-tuned the top 30 backbone layers to adapt the learned features to field- condition imagery. On a held-out test set, CropGuard-Net reached 58.5% accuracy and a weighted F1-score of 0.59, clearly ahead of VGG16 (44.3% accuracy, F1 = 0.41) and ResNet50 (8.8% accuracy, F1 = 0.04) baselines trained under an equivalent frozen-backbone budget. The final model exports to a 2.75 MB TensorFlow Lite artefact, comfortably within the storage limits of entry-level Android smartphones common among Nigerian farmers. Taken together, the results show that transfer learning on compact backbones is a workable route to on- device crop disease diagnosis under real field conditions, and that accuracy on uncontrolled field imagery is noticeably lower than on curated laboratory benchmarks, a gap that deployment-focused agricultural AI research does not always report. ECAT 2026 – 1st International Conference on Emerging Computing Applications and Technologies ECAT 2026 | School of Computing, Federal University of Technology, Akure, Nigeria 116",
+  "doi": "10.5281/zenodo.25390658",
+  "url": "https://doi.org/10.5281/zenodo.25390658",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-972a14330adb",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents CropGuard-Net, a lightweight, MobileNetV2-based convolutional neural network for smartphone-oriented crop disease detection, built around PlantDoc, a public dataset of real-world, field-photographed leaf images, together with a checkpointed, resumable training pipeline that tolerates the session interruptions typical of free-tier cloud notebooks.",
+  "methodology": [
+   "convolutional neural network",
+   "transfer learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-23T21:27:28Z"
+  }
+ },
+ {
+  "title": "Uncertainty-Aware Semi-Supervised Framework with Supervised Contrastive Learning for Sugarcane Leaf Disease Detection",
+  "authors": [
+   "Shalini Dangi",
+   "Divya Teja",
+   "Omkar Kabde",
+   "Shahid Shafi Dar",
+   "Nagendra Kumar"
+  ],
+  "publication_date": "2026-10-13",
+  "abstract": "Sugarcane leaf diseases severely impact crop yield and quality, making accurate and timely detection critical for sustainable agriculture. Conventional deep learning models for plant disease detection depend on large annotated datasets, which are expensive to obtain and challenging to prepare due to challenges commonly observed across crop disease detection tasks, including (i) high intra-class variation caused by diverse symptom expressions across growth stages, (ii) subtle inter-class similarities between diseased and healthy tissues, and (iii) the risk of noisy labels degrading model reliability. To handle these challenges, we presented an Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network (U-SSDNet) that leverages unlabeled data while maintaining robustness. First, discrete wavelet transform preprocessing is applied to enhance lesion visibility and reduce intra- class variation. Subsequently, the KL divergence is employed to refine the pseudo-labels and reduce the impact of confirmation bias. At the same time, supervised contrastive learning is applied to make the features more distin- guishable and improve the separation among different classes. Experimental evaluations on sugarcane leaf disease datasets, considered a representative case study, demonstrate that the proposed approach achieves performance close to that of fully supervised models while requiring far fewer annotated samples and consistently outperforms state-of-the-art supervised and semi-supervised approaches.",
+  "doi": "10.1016/j.isprsjprs.2026.06.005",
+  "url": "https://arxiv.org/abs/2610.17996",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2610.17996",
+  "id": "PAP-e3a107627143",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "To handle these challenges, we presented an Uncertainty-aware Mean-Teacher based Semi-Supervised Learning Disease Detection Network (U-SSDNet) that leverages unlabeled data while maintaining robustness.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-23T21:27:27Z"
+  }
+ },
+ {
+  "title": "The use of prequestion method to improve students reading comprehension",
+  "authors": [
+   "Syamsia Syamsia",
+   "Nafisa Umaternate"
+  ],
+  "publication_date": "2025-10-31",
+  "abstract": "The aim of this research was to know about how the students’ reading comprehension can be improve by using pre questioning method at the second grade students of SMP Negeri 1 Mangoli. In fact, based on the result of pre observation, the students of SMP Negeri 1 Mangoli have some problems in reading. They got lacks in vocabulary mastery, missed understanding, and they still translate word by word. The setting of this research was SMP Negeri 1 Mangoli. It consist six classes, each classes consist of 22 students. So the total number of population are 138 students. The subject of this research were the second grade students of SMP Negeri 1 Mangoli, they were 22 students. this research used classroom action research. Based on the result of the implementation of pre questioning technique to improve students’ reading comprehension in the second grade students at SMP Negeri 1 Mangoli, the researcher concluded that the use of pre questioning technique can improve the students’ reading comprehension. The students’ result in cycle I, it was showed that just 5 students reach the result were success or in other word just 5 of 22 students pass the passing grade (70). While there were 17 of 22 students got the score under the passing grade. While, the students’ result in cycle II, there were 20 of 22 students reached the result were success or in other word 20 students pass the passing grade (70). While just two students got the score under the passing grade.",
+  "doi": "10.24114/jalu.v14i4.66033",
+  "url": "https://doi.org/10.24114/jalu.v14i4.66033",
+  "venue": "LINGUISTICA",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-927339721d35",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "The aim of this research was to know about how the students’ reading comprehension can be improve by using pre questioning method at the second grade students of SMP Negeri 1 Mangoli.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-23T21:27:36Z"
+  }
+ },
+ {
+  "title": "Indian Sign Language Recognition System Using Machine Language",
+  "authors": [
+   "Y R Thulasi Prasad"
+  ],
+  "publication_date": "2025-07-10",
+  "abstract": "This paper presents a machine learning-based system designed to recognize Indian Sign Language (ISL) gestures and convert them into text, enabling effective communication for individuals with hearing and speech impairments. The proposed approach utilizes computer vision techniques and a standard webcam for gesture recognition, eliminating the need for specialized external sensors. A deep learning model is trained on a diverse ISL dataset to achieve real-time recognition with high accuracy. The system is evaluated through extensive testing, demonstrating its ability to accurately interpret various ISL signs. By offering a cost-effective and accessible solution, this work promotes inclusivity and enhances communication for the Deaf community. Future improvements will focus on expanding gesture coverage, enhancing model robustness, and integrating multilingual capabilities to support a wider user base.",
+  "doi": "10.1109/conecct65861.2025.11306681",
+  "url": "https://doi.org/10.1109/conecct65861.2025.11306681",
+  "venue": "IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT)",
+  "domain": "Accessibility Technology",
+  "topic_ids": [
+   "sign-access"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f910514d376b",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a machine learning-based system designed to recognize Indian Sign Language (ISL) gestures and convert them into text, enabling effective communication for individuals with hearing and speech impairments.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-23T21:27:37Z"
+  }
+ },
+ {
+  "title": "Real-Time Fleet Tracking and Diagnostic System Using CAN Bus and GPS",
+  "authors": [
+   "NagaLakshmi Singaraju"
+  ],
+  "publication_date": "2025-07-08",
+  "abstract": "With the advancement of telematics and intelligent transportation systems, the need for real-time monitoring of vehicle performance and location has become increasingly critical, particularly for large fleet operations. This paper presents the design and implementation of a real-time fleet tracking and diagnostic system that integrates Controller Area Network (CAN) bus communication with Global Positioning System (GPS) technology. The proposed system acquires essential vehicular parameters—including engine speed (RPM), coolant temperature, vehicle speed, fuel level, and diagnostic trouble codes—directly from the vehicle’s electronic control units via the CAN protocol. Concurrently, GPS data provides continuous location updates. All information is transmitted to a centralized server using wireless communication (e.g., GSM/4G) for real-time visualization and analysis via a web-based dashboard.",
+  "doi": "10.71097/ijsat.v16.i3.6895",
+  "url": "https://doi.org/10.71097/ijsat.v16.i3.6895",
+  "venue": "International Journal on Science and Technology",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "transit"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-47477892a7c0",
+  "first_seen": "2026-12-24",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents the design and implementation of a real-time fleet tracking and diagnostic system that integrates Controller Area Network (CAN) bus communication with Global Positioning System (GPS) technology.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-23T21:27:39Z"
+  }
+ },
+ {
   "title": "A Unified Classification of Waste Plastic Chemical Recycling: Pyrolysis, Gasification, Depolymerization, and Dissolution",
   "authors": [
    "Joo‐Sik Kim"
@@ -238,7 +535,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:12:25Z"
+   "checked_at": "2026-12-23T21:28:03Z"
   }
  },
  {
@@ -2276,7 +2573,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:25Z"
+   "checked_at": "2026-12-23T21:27:53Z"
   }
  },
  {
@@ -2453,7 +2750,7 @@
     "doi": true,
     "registry_match": false
    },
-   "checked_at": "2026-12-20T20:14:27Z"
+   "checked_at": "2026-12-23T21:27:54Z"
   }
  },
  {
@@ -2656,7 +2953,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:24Z"
+   "checked_at": "2026-12-23T21:27:52Z"
   }
  },
  {
@@ -6992,7 +7289,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-20T20:14:12Z"
+   "checked_at": "2026-12-23T21:27:40Z"
   }
  },
  {
@@ -7158,7 +7455,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:15Z"
+   "checked_at": "2026-12-23T21:27:44Z"
   }
  },
  {
@@ -7244,7 +7541,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:15Z"
+   "checked_at": "2026-12-23T21:27:44Z"
   }
  },
  {
@@ -7291,7 +7588,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:17Z"
+   "checked_at": "2026-12-23T21:27:46Z"
   }
  },
  {
@@ -7840,7 +8137,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:16Z"
+   "checked_at": "2026-12-23T21:27:44Z"
   }
  },
  {
@@ -8005,7 +8302,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:14Z"
+   "checked_at": "2026-12-23T21:27:42Z"
   }
  },
  {
@@ -16605,7 +16902,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:27Z"
+   "checked_at": "2026-12-23T21:27:54Z"
   }
  },
  {
@@ -16685,7 +16982,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:19Z"
+   "checked_at": "2026-12-23T21:27:47Z"
   }
  },
  {
@@ -17256,7 +17553,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:31Z"
+   "checked_at": "2026-12-23T21:27:58Z"
   }
  },
  {
@@ -17792,7 +18089,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:33Z"
+   "checked_at": "2026-12-23T21:28:00Z"
   }
  },
  {
@@ -18038,7 +18335,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:13:40Z"
+   "checked_at": "2026-12-23T21:28:05Z"
   }
  },
  {
@@ -18588,7 +18885,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:29Z"
+   "checked_at": "2026-12-23T21:27:56Z"
   }
  },
  {
@@ -18999,7 +19296,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-20T20:14:20Z"
+   "checked_at": "2026-12-23T21:27:48Z"
   }
  },
  {
@@ -19184,7 +19481,7 @@
   ],
   "publication_date": "2026-03-03",
   "abstract": "Mobile devices are frequent targets of eCrime threat actors through SMS spearphishing (smishing) links that leverage Domain Generation Algorithms (DGA) to rotate hostile infrastructure, avoid individual domain blocks, and bypass perimeter enterprise defenses. Despite this, DGA research and evaluation largely emphasize malware C2 and email phishing datasets, leaving limited evidence on how well detectors generalize to smishing-driven domain tactics outside enterprise perimeters. This work addresses that gap by evaluating traditional and machine-learning DGA detectors against Gravity Falls, a new dataset derived from smishing links delivered between 2022 and 2025. Gravity Falls captures a single threat actor's evolution across four technique clusters, shifting from short randomized strings to dictionary concatenation and themed combo-squatting variants used for credential theft and fee/fine fraud. Two string-analysis approaches (Shannon entropy and Exp0se) and two ML-based detectors (an LSTM classifier and COSSAS DGAD) are assessed using Top-1M domains as benign baselines. Results are strongly tactic-dependent: performance is highest on randomized-string domains but drops on dictionary concatenation and themed combo-squatting, with generally low recall across multiple tool/cluster pairings. Overall, both traditional heuristics and some common ML detection methods are ill-suited for consistently evolving DGA tactics observed in Gravity Falls, motivating more context-aware approaches and providing a reproducible benchmark for future evaluation.",
-  "doi": "",
+  "doi": "10.1109/cars70730.2026.11826651",
   "url": "https://arxiv.org/abs/2603.03270",
   "venue": "arXiv preprint",
   "domain": "Cybersecurity",
@@ -20106,7 +20403,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:28Z"
+   "checked_at": "2026-12-23T21:27:55Z"
   }
  },
  {
@@ -20445,7 +20742,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:30Z"
+   "checked_at": "2026-12-23T21:27:58Z"
   }
  },
  {
@@ -20938,7 +21235,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-20T20:14:34Z"
+   "checked_at": "2026-12-23T21:28:01Z"
   }
  },
  {
