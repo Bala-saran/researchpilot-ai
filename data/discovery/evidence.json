@@ -4036,10 +4036,10 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-f31f52b43e29",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-33cd15074c22",
@@ -4052,10 +4052,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-39e8e4d87f5a",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-d239d2a46e7f",
@@ -4068,10 +4068,10 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-a58182ad4291",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-d64648a3d357",
@@ -4084,10 +4084,10 @@
   "topic_ids": [
    "open-data-quality"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-a366b7b1724f",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-9bae280da0dd",
@@ -4100,10 +4100,10 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-233f84566655",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-6b12c19ca949",
@@ -4116,10 +4116,10 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-09de491f9a96",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-f9c43855c6ee",
@@ -4132,10 +4132,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-5d90c94c6d80",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-f09d8bb93038",
@@ -4148,10 +4148,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-2661196f46de",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-f4ba6446ac62",
@@ -4164,10 +4164,10 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-18T20:55:32Z",
+  "collected_at": "2026-12-24T21:34:21Z",
   "license": "cc-by-4.0",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-a011dbf4916b",
@@ -4180,10 +4180,10 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-18T20:55:32Z",
+  "collected_at": "2026-12-24T21:34:21Z",
   "license": "",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-45b679e2f843",
@@ -4212,10 +4212,10 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-18T20:55:36Z",
+  "collected_at": "2026-12-24T21:34:27Z",
   "license": "cc-by-4.0",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-fb7aeaef3f85",
@@ -4989,10 +4989,10 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-c50ccb6c425b",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-aa8f20870e30",
@@ -5005,10 +5005,10 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-b34db780ab25",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-74cf18657170",
@@ -5021,10 +5021,10 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-3b5c7734315e",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-110461b9b7af",
@@ -5858,10 +5858,10 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-43a7ecac3657",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-fc9d23bd8565",
@@ -5874,10 +5874,10 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-9332447e139c",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-207343cacdba",
@@ -7057,10 +7057,10 @@
   "topic_ids": [
    "api-security"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-779fb980530a",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-e8e5cda2ef68",
@@ -8090,10 +8090,10 @@
   "topic_ids": [
    "cold-chain"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-1395cf44a08e",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-22d5101fbee7",
@@ -8106,10 +8106,10 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-ec5a2697c051",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-cf577dc2da5f",
@@ -8122,10 +8122,10 @@
   "topic_ids": [
    "cold-chain"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-92f3a7930a34",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-5e4b903f2061",
@@ -8138,10 +8138,10 @@
   "topic_ids": [
    "cold-chain"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-0ce019026ce2",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-d830f6dfd102",
@@ -8522,10 +8522,10 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-acaa3f83860f",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-eeae525fd472",
@@ -8538,10 +8538,10 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-4b96ad070670",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-3f72446dc00e",
@@ -8554,10 +8554,10 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-c568ba5870c7",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-2f65132cc137",
@@ -9290,10 +9290,10 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-0409862c30d1",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-ae233a335608",
@@ -9306,10 +9306,10 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-f61163eb687e",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-cb5450dc5511",
@@ -9322,10 +9322,10 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-bb71151afb50",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-7eb705561671",
@@ -9338,10 +9338,10 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-12e346d9e8a8",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-5899978ff2a7",
@@ -9354,10 +9354,10 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-18T20:55:32Z",
+  "collected_at": "2026-12-24T21:34:21Z",
   "license": "cc-by-4.0",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-fa72770d9794",
@@ -9468,10 +9468,10 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-fa72770d9794",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-9a5d16ee084c",
@@ -9484,10 +9484,10 @@
   "topic_ids": [
    "water-leak"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-a105c84349f6",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-71dfa53f9cb6",
@@ -9500,10 +9500,10 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-1ad2ef2416d1",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-c2ae32c76466",
@@ -9516,10 +9516,10 @@
   "topic_ids": [
    "cloud-cost"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-0a45898821fa",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-053f6f0bc0c6",
@@ -9532,10 +9532,10 @@
   "topic_ids": [
    "grievance"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-bb0026f40dc8",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c1e9342fbf28",
@@ -9548,13 +9548,13 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Bagas Setyawan",
    "Ikrimach"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-01c89e26240f",
@@ -9567,12 +9567,12 @@
   "topic_ids": [
    "scholarship-finder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Dr.Sumathi P."
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-7c79bb0a781a",
@@ -9585,12 +9585,12 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Dr.Mahesh A"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0167bc771fa5",
@@ -9603,13 +9603,13 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Maeidah Rahman Jafrin",
    "Mahfuzul Hoq Chowdhury"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-f7fbc85d9499",
@@ -9622,12 +9622,12 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Chandrashekhar Kharche"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-6501ed5e8be4",
@@ -9640,12 +9640,12 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Omkar Manohar Ghag"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0f4c907bd336",
@@ -9658,12 +9658,12 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Rishabh Singh"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-60c79e2bdb83",
@@ -9676,12 +9676,12 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Raylen Mintarya"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-10e7dbceb1fc",
@@ -9694,14 +9694,14 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Gabriela Leal",
    "Denini Silva",
    "Leopoldo Teixeira"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-5bfb6d23d179",
@@ -9714,14 +9714,14 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Nugraha Nugraha",
    "Somantri Somantri",
    "Ahmad Rofiqi"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-983ff4ebddeb",
@@ -9734,13 +9734,13 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Sanne de Vries",
    "Felipe Rocha"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-8548e58f3cc3",
@@ -9753,14 +9753,14 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "A'isatul Iza",
    "Mohammad Humam",
    "Bayu Aji Santoso"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0e12de2d7bf6",
@@ -9773,12 +9773,12 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Svetlana Ivanova"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-290ef8b3284b",
@@ -9791,13 +9791,13 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Moshood Sorinola",
    "Kehinde Hamed"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c413ab2afd4a",
@@ -9810,12 +9810,12 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Arun Morampudi"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-afb5a97df687",
@@ -9828,7 +9828,7 @@
   "topic_ids": [
    "scholarship-finder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Nurul Qomariyah",
    "Eka Desiana Putri",
@@ -9836,7 +9836,7 @@
    "Suqiyah Musafa'ah"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-19e2e541d45c",
@@ -9849,7 +9849,7 @@
   "topic_ids": [
    "scholarship-finder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Bunmi Janet Bambi",
    "Olusegun Lala",
@@ -9858,7 +9858,7 @@
    "Anozie Onyezewe"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-566feb6dd253",
@@ -9871,7 +9871,7 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Peng Dai",
    "Xiaoqin Ma",
@@ -9879,7 +9879,7 @@
    "Yunzhan Gong"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-6dd4a4e2bb65",
@@ -9892,7 +9892,7 @@
   "topic_ids": [
    "scholarship-finder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Yuvashri C",
    "Aryan",
@@ -9901,7 +9901,7 @@
    "Soumya"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-1ea651ca5773",
@@ -9914,12 +9914,12 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "B. Suryanarayana Murthy ADABALA RAJU"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-01aad99384c2",
@@ -9932,14 +9932,14 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Kato Namuene",
    "Emmanuel Njuma",
    "Arrey-Tabot Nena"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-05c2c0572a8a",
@@ -9952,13 +9952,13 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "State University of Moldova",
    "Iurie Caprian"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-3775c6bc8dc4",
@@ -9971,7 +9971,7 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Ivan Dwi Fibrian",
    "Teguh Priyo Utomo",
@@ -9979,7 +9979,7 @@
    "Zainal Muttaqin"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-9482670ffdcb",
@@ -9992,12 +9992,12 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Martin Cooper"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c0a5340fffb2",
@@ -10010,7 +10010,7 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Martin Gruber",
    "Wing Lam",
@@ -10018,7 +10018,7 @@
    "August Shi"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-ef108aac0844",
@@ -10031,14 +10031,14 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Shanto Rahman",
    "Saikat Dutta",
    "August Shi"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-bb8b0eba0c2d",
@@ -10051,12 +10051,12 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Masrul Hasan"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-84be9ced6496",
@@ -10069,13 +10069,13 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Savi Grover",
    "Sanjay Kumar Das"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-c1c905a168fa",
@@ -10088,10 +10088,10 @@
   "topic_ids": [
    "scholarship-finder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-01c89e26240f",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-5974b98b483a",
@@ -10104,10 +10104,10 @@
   "topic_ids": [
    "pwa-campus"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-7c79bb0a781a",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-953671d9c7b0",
@@ -10120,10 +10120,10 @@
   "topic_ids": [
    "flaky-tests"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-6501ed5e8be4",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-6c0b469d92e4",
@@ -10184,12 +10184,12 @@
   "topic_ids": [
    "password-habits"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Yaqi Zhan"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-ea4ae674e647",
@@ -10202,7 +10202,7 @@
   "topic_ids": [
    "code-review-aid"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Uli Rizki",
    "Arini Rosa Sinensis",
@@ -10211,7 +10211,7 @@
    "Miftakhul Rahman"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-492a3cb62224",
@@ -10224,7 +10224,7 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Mohit Ameta",
    "Kapil Sharma",
@@ -10232,7 +10232,7 @@
    "Akhil Pandey"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c27360cc9da2",
@@ -10245,14 +10245,14 @@
   "topic_ids": [
    "password-habits"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Xiangwei Meng",
    "Weiping Wang",
    "Hong Song"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c33552826fb2",
@@ -10265,12 +10265,12 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Arif Irfan Muhammad"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-f3ba9454ebba",
@@ -10283,12 +10283,12 @@
   "topic_ids": [
    "code-review-aid"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Guoyang Liu"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-8332746039d1",
@@ -10301,7 +10301,7 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Marco Savino Piscitelli",
    "Giacomo Buscemi",
@@ -10310,7 +10310,7 @@
    "Giovanna Pallotta"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-b4288e36cf1f",
@@ -10323,14 +10323,14 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Christina Betzold",
    "Sebastian Hummel",
    "Arno Dentel"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-ff2b0e19fff8",
@@ -10343,7 +10343,7 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Chidi Ukamaka Betrand",
    "Chinwe Gilean Onukwugha",
@@ -10352,7 +10352,7 @@
    "Douglas Allswell Kelechi"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c5716a3587e1",
@@ -10365,13 +10365,13 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Mykola Vasylenko",
    "Olena Zahorna"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-748db77bed7c",
@@ -10384,14 +10384,14 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Yuanyu Cai",
    "Dan Liao",
    "Bin Liu"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-f162097edaee",
@@ -10404,7 +10404,7 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Yichen Liu",
    "Imam Akintomiwa Akinlade",
@@ -10413,7 +10413,7 @@
    "Shiqi Yang"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-b87bf3de7f9c",
@@ -10426,12 +10426,12 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Shreyansh Sharma"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-57089e112c7a",
@@ -10444,13 +10444,13 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Σταύρος Χαύτης Νικήτας",
    "Stavros Chaftis Nikitas"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-1d11f2b51c50",
@@ -10463,14 +10463,14 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Ebtehal Akeel Hamed",
    "Ahmed Mahdi Abdulkadium",
    "Enas Faris Yahya"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-8c3108767ad4",
@@ -10483,7 +10483,7 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Julio Joffre Barzola Monteses",
    "Franklin Parrales–Bravo",
@@ -10492,7 +10492,7 @@
    "Madelyne Orobio Vásquez"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-6500218b1f94",
@@ -10505,12 +10505,12 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Rui Nie"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-732e8bff409c",
@@ -10523,7 +10523,7 @@
   "topic_ids": [
    "code-review-aid"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Semih Yazıcı",
    "Seza Dursun",
@@ -10532,7 +10532,7 @@
    "Sedat Çelik"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-d059c0530248",
@@ -10545,7 +10545,7 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Chidi Ukamaka Betrand",
    "Chinwe Gilean Onukwugha",
@@ -10554,7 +10554,7 @@
    "Christopher Ofoegbu"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-ab8e358e775e",
@@ -10567,14 +10567,14 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Mohammed Abdul Rahman",
    "Dr. Abdul Quawi",
    "Ms. Bhavana Molugu3"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0c52a1d85dbf",
@@ -10587,14 +10587,14 @@
   "topic_ids": [
    "password-habits"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Philipp Christian Arnold",
    "Philipp Jakubeit",
    "Andreas Peter"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-fe042a1153d2",
@@ -10607,7 +10607,7 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Faeze Hodavand",
    "Issa Ramaji",
@@ -10615,7 +10615,7 @@
    "Sarmad Zandi Goharrizi"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-09b867860096",
@@ -10628,12 +10628,12 @@
   "topic_ids": [
    "api-security"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Vasdev Gullapalli"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-887dba46fb4f",
@@ -10646,12 +10646,12 @@
   "topic_ids": [
    "password-habits"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Bryan Christ"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-e0f4b01625f7",
@@ -10664,10 +10664,10 @@
   "topic_ids": [
    "code-review-aid"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-ea4ae674e647",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-6aa4a358e24c",
@@ -10680,10 +10680,10 @@
   "topic_ids": [
    "web-vitals"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-c33552826fb2",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-1486df965019",
@@ -10696,7 +10696,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Bharathi S",
    "Indumathi SS",
@@ -10705,7 +10705,7 @@
    "Rubadevi G"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-58439073379b",
@@ -10718,14 +10718,14 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Suparman Saragih",
    "Chelsea Renata Saragih",
    "Liharman Saragih"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-e06efd6b272f",
@@ -10738,7 +10738,7 @@
   "topic_ids": [
    "cold-chain"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Lakshmanan Muthusamy",
    "Saravanakumar Sengottaiyan",
@@ -10746,7 +10746,7 @@
    "Sriramkumar R"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-e55b625e397c",
@@ -10759,13 +10759,13 @@
   "topic_ids": [
    "cold-chain"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Italo Lon-Kan",
    "Carlos Lon-Kan"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-2085b5abb948",
@@ -10778,14 +10778,14 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Mohammad M. Al-Ahmad",
    "Sawsan Shanableh",
    "Muaed Jamal Alomar"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-b38d0c22bcc7",
@@ -10798,13 +10798,13 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "E.A. Adegunloye",
    "B.C. Ubochi"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-cfacb1c6a41f",
@@ -10817,7 +10817,7 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Dhel Mark L. Montejo",
    "Jer Leonard D. Luengo",
@@ -10825,7 +10825,7 @@
    "Cornelio Jr. R. Monteroso"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-a229b89c108c",
@@ -10838,14 +10838,14 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Kanyapha Chanjiragitti",
    "Natthakorn Pongsettakul",
    "Thunyarat Anothaisintawee"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-4a1dbb8e4fd7",
@@ -10858,7 +10858,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Preya Sanghvi",
    "Mitrajsinh Jadeja",
@@ -10866,7 +10866,7 @@
    "Dhara Joshi"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-c5bcf0153d90",
@@ -10879,14 +10879,14 @@
   "topic_ids": [
    "cold-chain"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Jirapat Wanitwattanakosol",
    "Grerg Suriyamanee",
    "Nadthawat Muenmanee"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-7caa5c8183e0",
@@ -10899,12 +10899,12 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Omotola Ogunsola"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-34c791d8f16b",
@@ -10917,7 +10917,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Farjallah Alassaad",
    "Houssam Affan",
@@ -10926,7 +10926,7 @@
    "Bechara Haddad"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-dbf9784977c7",
@@ -10939,7 +10939,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Lasmedi Afuan",
    "Agus Darmawan",
@@ -10947,7 +10947,7 @@
    "Putranto Surya Wijanarko"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-47fe26e40388",
@@ -10960,14 +10960,14 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Ana Mufidah",
    "Kamila Nur Afifah",
    "Sumani Sumani"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-130ba7eacc15",
@@ -10980,12 +10980,12 @@
   "topic_ids": [
    "lecture-captions"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Saddam Fathurrachman"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-11f5db2ee4af",
@@ -10998,13 +10998,13 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Pınar Kaya",
    "Sevilay Erden"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-3e2fcddf34ca",
@@ -11017,12 +11017,12 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Bartosz Dabrowski"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-34f4d0ae38e7",
@@ -11035,7 +11035,7 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Yee Yee Thane",
    "Zin Ko Ko",
@@ -11043,7 +11043,7 @@
    "Yin Ko Ko"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-675f05f97b04",
@@ -11056,7 +11056,7 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "E Tauro",
    "A Gorini",
@@ -11065,7 +11065,7 @@
    "M Pengo"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-9e2e02703b54",
@@ -11078,7 +11078,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "G Bhavana",
    "V Venu Priya",
@@ -11087,7 +11087,7 @@
    "J Sruthi"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-66597b4514bb",
@@ -11100,12 +11100,12 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Boyang Ren"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-f0510c0e1b66",
@@ -11118,12 +11118,12 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Eko Budi Santoso"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-e34288ddd321",
@@ -11136,13 +11136,13 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Eduardo Adán",
    "Antonio Adán"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-5a0ed84859a3",
@@ -11155,7 +11155,7 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Koko Bustami",
    "Najwa Fauziah",
@@ -11163,7 +11163,7 @@
    "Murni Murni"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-64ed68ec057a",
@@ -11176,13 +11176,13 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Prima William Adiputra",
    "Harlina Meidiaswati"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0bebacf9c8cb",
@@ -11195,13 +11195,13 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Virginia Melantika Melanu",
    "Edy Suryadi"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-dfb72076f254",
@@ -11214,14 +11214,14 @@
   "topic_ids": [
    "expense-sense"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Ni Made Ary Diana Pradnya Swari",
    "Agus Wahyudi Salasa Gama",
    "Ni Putu Yeni Astiti"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-481d631a6d5c",
@@ -11234,7 +11234,7 @@
   "topic_ids": [
    "lecture-captions"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Ambra Fastelli",
    "Giulia Clignon",
@@ -11242,7 +11242,7 @@
    "Eva Orzan"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-11fade028a4c",
@@ -11255,7 +11255,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Dishant Mewada",
    "Eoin Martino Grua",
@@ -11264,7 +11264,7 @@
    "Pepijn Van de Ven"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-85f3aa062e89",
@@ -11277,10 +11277,10 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-a229b89c108c",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-af20c0a2c85a",
@@ -11293,14 +11293,14 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Asep Saepurokhman",
    "Ece Sukmana",
    "Deden Dicky Dermawan"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-23f1d4b6df6f",
@@ -11313,14 +11313,14 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Seyed Mohammad Sanjari",
    "Mir Mehedi A. Pritom",
    "Cori Faklaris"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-107fe2c2d318",
@@ -11333,7 +11333,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Minyu Shen",
    "Yuxin Tian",
@@ -11342,7 +11342,7 @@
    "Weihua Gu"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-954cb8f37b73",
@@ -11355,7 +11355,7 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Beiyu Song",
    "Changlin Li",
@@ -11363,7 +11363,7 @@
    "Hongbo Ye"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0c599eaada3d",
@@ -11376,13 +11376,13 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "G.GIRISHMA",
    "Dr.J.MAHESWAR REDDY"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0c29339b2c8b",
@@ -11395,7 +11395,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Anand Kumar",
    "Harminder Pal Monga",
@@ -11404,7 +11404,7 @@
    "Navas Sherif"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-3feb089a9104",
@@ -11417,10 +11417,10 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-23f1d4b6df6f",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-f3840542371a",
@@ -11433,7 +11433,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Jianbo Gao",
    "Zhenbo Sun",
@@ -11442,7 +11442,7 @@
    "Zhenxing Yao"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-2df81d8bb3ca",
@@ -11455,7 +11455,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Régis Désiré Philippe De Bel",
    "Paulo Eduardo Palma Baptista",
@@ -11464,7 +11464,7 @@
    "Victor Israel Anchieta de Medeiros"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-378a54727cfc",
@@ -11477,12 +11477,12 @@
   "topic_ids": [
    "web-a11y"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Dhivya Bharathi.P"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-cb5310d233fc",
@@ -11495,7 +11495,7 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Kumbirayi Nyachionjeka",
    "Nametsegang Monei",
@@ -11504,7 +11504,7 @@
    "Monageng Kgwadi"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-9b802e0c73e9",
@@ -11517,13 +11517,13 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Çağdaş Ateş",
    "Tuğçe Bal"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0f3e7c1d4a50",
@@ -11536,7 +11536,7 @@
   "topic_ids": [
    "air-quality"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Nurdaulet Tasmurzayev",
    "Bibars Amangeldy",
@@ -11545,7 +11545,7 @@
    "Aigerim Imash"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-f0f5d0cc08a2",
@@ -11558,10 +11558,10 @@
   "topic_ids": [
    "road-damage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-f3840542371a",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-616963f2a4b4",
@@ -11574,13 +11574,13 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Widya Rahmawati",
    "Rizka Dinari"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-207748289df0",
@@ -11593,10 +11593,10 @@
   "topic_ids": [
    "rural-triage"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-616963f2a4b4",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-3b2ae64a6a70",
@@ -11609,10 +11609,10 @@
   "topic_ids": [
    "msme-inventory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-9b802e0c73e9",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-8b4f429d3008",
@@ -11625,10 +11625,10 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-7caa5c8183e0",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-64e32b452b9b",
@@ -11641,13 +11641,13 @@
   "topic_ids": [
    "txn-anomaly"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Rachid Chelouah",
    "Prince Nwaekwu"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-2f05ac5c7ea1",
@@ -11660,13 +11660,13 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Taras V. Panchenko",
    "Nikita D. Piatygorskiy"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-b2ae78d44184",
@@ -11679,13 +11679,13 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Almas Anjum",
    "Sidra Kaleem"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-0bd2db76acb2",
@@ -11698,12 +11698,12 @@
   "topic_ids": [
    "password-habits"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Ifeanyi Charles Okafor"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-a7741098f745",
@@ -11716,7 +11716,7 @@
   "topic_ids": [
    "api-security"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Fengyu Liu",
    "Yuan Zhang",
@@ -11725,7 +11725,7 @@
    "Youkun Shi"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-aba55effec81",
@@ -11738,12 +11738,12 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Joo‐Sik Kim"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-db223dd3a56f",
@@ -11756,7 +11756,7 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Holger Neumann",
    "Marc Krech",
@@ -11765,7 +11765,7 @@
    "Christian Vogel"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-cd54bc04117e",
@@ -11778,14 +11778,14 @@
   "topic_ids": [
    "medical-reminder"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Obar Obar",
    "Yopi Nugraha",
    "Sifa Fauziah"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-41b118af69cc",
@@ -11798,10 +11798,10 @@
   "topic_ids": [
    "waste-sorting"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-db223dd3a56f",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-10e7cef539a1",
@@ -11814,10 +11814,10 @@
   "topic_ids": [
    "energy-monitor"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-b2ae78d44184",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-04347d50298b",
@@ -11830,10 +11830,10 @@
   "topic_ids": [
    "password-habits"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-0bd2db76acb2",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-d04eea772e8e",
@@ -11846,7 +11846,7 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Sudhamsu Mouli",
    "Nithin Raj K",
@@ -11855,7 +11855,7 @@
    "Anushka Pandit"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-2653a700a9d7",
@@ -11868,13 +11868,13 @@
   "topic_ids": [
    "phishing"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "J. Vaishnavi Devi",
    "S. Sekar"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-972a14330adb",
@@ -11887,7 +11887,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Faith Oluwatobiloba Olaoye",
    "Morayomi Deborah Oloruntola",
@@ -11896,7 +11896,7 @@
    "Oluwole Ayegbusi"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-e3a107627143",
@@ -11909,7 +11909,7 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Shalini Dangi",
    "Divya Teja",
@@ -11918,7 +11918,7 @@
    "Nagendra Kumar"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-927339721d35",
@@ -11931,13 +11931,13 @@
   "topic_ids": [
    "indic-learning"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Syamsia Syamsia",
    "Nafisa Umaternate"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-f910514d376b",
@@ -11950,12 +11950,12 @@
   "topic_ids": [
    "sign-access"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "Y R Thulasi Prasad"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "PAP-47477892a7c0",
@@ -11968,12 +11968,12 @@
   "topic_ids": [
    "transit"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "authors": [
    "NagaLakshmi Singaraju"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "EV-5a52c1ab7231",
@@ -11986,9 +11986,101 @@
   "topic_ids": [
    "crop-advisory"
   ],
-  "collected_at": "2026-12-23T21:35:44Z",
+  "collected_at": "2026-12-24T21:33:49Z",
   "paper_id": "PAP-972a14330adb",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "PAP-af18ebe88eed",
+  "kind": "paper",
+  "title": "Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
+  "url": "https://doi.org/10.1051/ro/2026133",
+  "summary": "The present study develops inventory policies for start-up e-retailers by examining the effects of competitive selling price and time-dependent demand on inventory decisions for perishable products. Unlike existing EOQ models that commonly consider pricing, deterioration, holding costs, quantity discounts, or shortages separately, the proposed framework integrates price--time-dependent demand, preservation-controlled Weibull deterioration, time-varying holding costs, all-unit quantity discounts, and waiting-time-dependent partial backordering within a unified inventory structure. Two EOQ models are formulated: Model~1 without shortages and Model~2 with partially backordered shortages. The selling price and other operational parameters are treated as exogenous inputs, whereas the replenishment cycle length is optimized in Model~1 and the positive-inventory period together with the replenishment cycle length is optimized in Model~2. To tackle the inherent complexities within the proposed models, this study frames a variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) that provides the optimal solution numerically. Current results indicate that the minimum total a",
+  "source": "Crossref",
+  "published": "2026-12-23",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "collected_at": "2026-12-24T21:33:49Z",
+  "authors": [
+   "Zhouding Liu",
+   "Sagnic Naskar",
+   "Santanu Saha",
+   "Kajal De",
+   "Arindam Garai"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "PAP-25436f76ea62",
+  "kind": "paper",
+  "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
+  "url": "https://arxiv.org/abs/2612.30111",
+  "summary": "Smartphones can be used to report potholes, street damage, waste and faulty infrastructure. However, authorities must validate reports and filter false or unrelated complaints. CiviTrace AI is a web and Android based application using multi-step evidence verification. It detects faces and screens in reported images. A CLIP-based scene gate identifies report categories, and issue specific YOLOv8 models detect reported issues. Evidence scores assess prediction confidence. Reports requiring manual investigation are flagged using trust scores based on 7 visual and contextual pieces of evidence. SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue. CIVIA is an AI based civic chatbot using intent recognition and retrieval-augmented generation (RAG) to provide city information. Intent recognition was evaluated with 42 questions in a fresh test and 60 in a test set across 16 distinct intents. Correct responses were given for 67% and 68% of questions, respectively. CIVIA identified 7 out of 8 off topic questions in the fresh test and 10 of 10 in the test set. In 20 RAG queries, the most relevant passage was ranked first 87% of the",
+  "source": "arXiv",
+  "published": "2026-12-18",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "collected_at": "2026-12-24T21:33:49Z",
+  "authors": [
+   "Mariatherasa V",
+   "Reshmi G",
+   "Mohamed Nifras S S",
+   "Poovarasan K",
+   "Punith Kumar K"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "EV-76396d5f39a9",
+  "kind": "limitation",
+  "title": "Limitation reported in: CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
+  "url": "https://arxiv.org/abs/2612.30111",
+  "summary": "More extensive testing in civic environments is required.",
+  "source": "arXiv",
+  "published": "2026-12-18",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "collected_at": "2026-12-24T21:33:49Z",
+  "paper_id": "PAP-25436f76ea62",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "EV-1d4853e1124b",
+  "kind": "limitation",
+  "title": "Limitation reported in: Exploring the Use of AI-Based Speech Recognition Platforms to Support Elementary Students’ Speaking Skills in Distance Learning",
+  "url": "https://doi.org/10.35905/inspiring.v9i1.16462",
+  "summary": "However, the implementation revealed technical and pedagogical challenges, particularly regarding unequal device access, internet connectivity issues, and the necessity for clear instructional design.",
+  "source": "Crossref",
+  "published": "2026-04-10",
+  "topic_ids": [
+   "lecture-captions"
+  ],
+  "collected_at": "2026-12-24T21:33:49Z",
+  "paper_id": "PAP-130ba7eacc15",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "EV-98d2b498b5ce",
+  "kind": "limitation",
+  "title": "Limitation reported in: Pilot usability study of a personalized mobile application to monitor medication adherence in hypertense patients",
+  "url": "https://doi.org/10.1093/ehjdh/ztaf143.080",
+  "summary": "personalized messages being identified as useful and interesting, even though the information was usually already known to patients.",
+  "source": "Crossref",
+  "published": "2026-01-01",
+  "topic_ids": [
+   "medical-reminder"
+  ],
+  "collected_at": "2026-12-24T21:33:49Z",
+  "paper_id": "PAP-675f05f97b04",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
  }
 ]

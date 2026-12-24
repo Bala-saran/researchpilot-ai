@@ -1132,5 +1132,57 @@
    "status": "Per-run request limit reached",
    "pending": 410
   }
+ },
+ {
+  "id": "RUN-2026-12-24T21:23:43Z-1fd676",
+  "date": "2026-12-25",
+  "started_at": "2026-12-24T21:23:43Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "msme-inventory",
+   "air-quality",
+   "grievance",
+   "road-damage",
+   "web-a11y"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-24T21:25:44Z",
+  "new_papers": 2,
+  "duplicates_skipped": 94,
+  "new_gaps": 0,
+  "new_projects": 0,
+  "report": "reports/daily/2026-12-25.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "Per-run request limit reached",
+   "pending": 404
+  }
  }
 ]

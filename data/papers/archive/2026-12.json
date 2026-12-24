@@ -1,5 +1,92 @@
 [
  {
+  "title": "Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
+  "authors": [
+   "Zhouding Liu",
+   "Sagnic Naskar",
+   "Santanu Saha",
+   "Kajal De",
+   "Arindam Garai"
+  ],
+  "publication_date": "2026-12-23",
+  "abstract": "The present study develops inventory policies for start-up e-retailers by examining the effects of competitive selling price and time-dependent demand on inventory decisions for perishable products. Unlike existing EOQ models that commonly consider pricing, deterioration, holding costs, quantity discounts, or shortages separately, the proposed framework integrates price--time-dependent demand, preservation-controlled Weibull deterioration, time-varying holding costs, all-unit quantity discounts, and waiting-time-dependent partial backordering within a unified inventory structure. Two EOQ models are formulated: Model~1 without shortages and Model~2 with partially backordered shortages. The selling price and other operational parameters are treated as exogenous inputs, whereas the replenishment cycle length is optimized in Model~1 and the positive-inventory period together with the replenishment cycle length is optimized in Model~2. To tackle the inherent complexities within the proposed models, this study frames a variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) that provides the optimal solution numerically. Current results indicate that the minimum total average cost per unit time under shortages of Model~2 is $2.54\\%$ lower relative to the no-shortage model Model~1. Also, sensitivity analysis identifies that a half-way increase in the sale-price parameter raises the optimal replenishment cycle from $0.570$ to $0.638$ year in Model~1 and from $0.689$ to $0.776$ year in Model~2. Also, similar changes in demand improve the minimum total average cost per unit time by $64.68\\%$ and $65.67\\%$, respectively. Moreover, start-up e-retailers need to coordinate replenishment timing, procurement quantities, preservation, and shortage management under price-sensitive and evolving demand conditions. They can exploit all-unit quantity discounts through strategically planned bulk purchases, control inventory-related expenses through appropriate time-dependent holding-cost structures, and make systematic investments in preservation technologies to mitigate product deterioration. Also, adopting waiting-time-dependent partial backordering should provide a flexible mechanism for managing temporary shortages, thereby supporting customer retention while improving overall operational efficiency. Besides, computational validation shows that VIVEKA reproduces essentially identical optimal solutions to the genetic algorithm and particle swarm optimization, while requiring fewer iterations.",
+  "doi": "10.1051/ro/2026133",
+  "url": "https://doi.org/10.1051/ro/2026133",
+  "venue": "RAIRO - Operations Research",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "msme-inventory"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-af18ebe88eed",
+  "first_seen": "2026-12-25",
+  "analysis_basis": "abstract-only",
+  "objective": "To tackle the inherent complexities within the proposed models, this study frames a variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) that provides the optimal solution numerically.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-24T21:24:13Z"
+  }
+ },
+ {
+  "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
+  "authors": [
+   "Mariatherasa V",
+   "Reshmi G",
+   "Mohamed Nifras S S",
+   "Poovarasan K",
+   "Punith Kumar K",
+   "Pragatheesvar A"
+  ],
+  "publication_date": "2026-12-18",
+  "abstract": "Smartphones can be used to report potholes, street damage, waste and faulty infrastructure. However, authorities must validate reports and filter false or unrelated complaints. CiviTrace AI is a web and Android based application using multi-step evidence verification. It detects faces and screens in reported images. A CLIP-based scene gate identifies report categories, and issue specific YOLOv8 models detect reported issues. Evidence scores assess prediction confidence. Reports requiring manual investigation are flagged using trust scores based on 7 visual and contextual pieces of evidence. SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue. CIVIA is an AI based civic chatbot using intent recognition and retrieval-augmented generation (RAG) to provide city information. Intent recognition was evaluated with 42 questions in a fresh test and 60 in a test set across 16 distinct intents. Correct responses were given for 67% and 68% of questions, respectively. CIVIA identified 7 out of 8 off topic questions in the fresh test and 10 of 10 in the test set. In 20 RAG queries, the most relevant passage was ranked first 87% of the time and in the top 3 in all cases, with a mean reciprocal rank of 0.93. No passage was retrieved for out of scope topics. Using public datasets, vision model mAP50 scores were 0.895 for manholes, 0.839 for flooding, 0.835 for water leaks and 0.830 for waste. The broken traffic lights model had a mAP50 of 0.566. Road damage scores varied from 0.248 to 0.627. For road cracks, precision was 0.862 and recall was 0.065. Finetuning the manhole model with 640 input resolution increased its mAP50 from 0.822 to 0.895. These results show an end-to-end system composed of computer vision, evidence verification, civic chatbot and retrieval models. More extensive testing in civic environments is required.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.30111",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.30111",
+  "id": "PAP-25436f76ea62",
+  "first_seen": "2026-12-25",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-24T21:24:13Z"
+  }
+ },
+ {
   "title": "ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers",
   "authors": [
    "Sudhamsu Mouli",
@@ -664,7 +751,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:22:15Z"
+   "checked_at": "2026-12-24T21:24:38Z"
   }
  },
  {
@@ -1215,7 +1302,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:21:17Z"
+   "checked_at": "2026-12-24T21:24:32Z"
   }
  },
  {
@@ -4536,7 +4623,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:14:34Z"
+   "checked_at": "2026-12-24T21:24:18Z"
   }
  },
  {
@@ -9225,7 +9312,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:17:11Z"
+   "checked_at": "2026-12-24T21:24:22Z"
   }
  },
  {
@@ -9391,7 +9478,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:17:13Z"
+   "checked_at": "2026-12-24T21:24:23Z"
   }
  },
  {
@@ -9640,7 +9727,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:18:23Z"
+   "checked_at": "2026-12-24T21:24:26Z"
   }
  },
  {
@@ -9805,7 +9892,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:17:52Z"
+   "checked_at": "2026-12-24T21:24:25Z"
   }
  },
  {
@@ -9845,7 +9932,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:16:10Z"
+   "checked_at": "2026-12-24T21:24:20Z"
   }
  },
  {
@@ -11055,7 +11142,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:21:19Z"
+   "checked_at": "2026-12-24T21:24:34Z"
   }
  },
  {
@@ -11503,7 +11590,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:22:14Z"
+   "checked_at": "2026-12-24T21:24:37Z"
   }
  },
  {
@@ -11585,7 +11672,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:20:56Z"
+   "checked_at": "2026-12-24T21:24:31Z"
   }
  },
  {
@@ -11863,16 +11950,14 @@
   "verification": {
    "status": "Partially verified",
    "confidence": "Medium",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:23:27Z"
+   "checked_at": "2026-12-24T21:24:40Z"
   }
  },
  {
@@ -11961,7 +12046,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:21:45Z"
+   "checked_at": "2026-12-24T21:24:35Z"
   }
  },
  {
@@ -12040,7 +12125,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:22:15Z"
+   "checked_at": "2026-12-24T21:24:39Z"
   }
  },
  {
@@ -12586,7 +12671,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-22T21:38:59Z"
+   "checked_at": "2026-12-24T21:24:41Z"
   }
  },
  {
@@ -15429,6 +15514,7 @@
    "air-quality"
   ],
   "sources": [
+   "Crossref",
    "OpenAlex"
   ],
   "arxiv_id": "",
@@ -17677,7 +17763,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:14:13Z"
+   "checked_at": "2026-12-24T21:24:15Z"
   }
  },
  {
@@ -19814,7 +19900,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:14:33Z"
+   "checked_at": "2026-12-24T21:24:17Z"
   }
  },
  {
@@ -20813,18 +20899,16 @@
   "methodology": [],
   "limitations": [],
   "verification": {
-   "status": "Requires manual verification",
-   "confidence": "Low",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:19:29Z"
+   "checked_at": "2026-12-24T21:24:29Z"
   }
  },
  {
@@ -21743,7 +21827,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:18:23Z"
+   "checked_at": "2026-12-24T21:24:27Z"
   }
  },
  {
@@ -21870,7 +21954,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-21T23:18:24Z"
+   "checked_at": "2026-12-24T21:24:28Z"
   }
  },
  {

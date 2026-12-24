@@ -156,8 +156,8 @@
   "problem": "Small shops often track stock by memory or paper, leading to stock-outs and expired goods.",
   "priority_area": "Small businesses",
   "first_seen": "2026-12-07",
-  "last_searched": "2026-12-19",
-  "paper_count": 21
+  "last_searched": "2026-12-25",
+  "paper_count": 22
  },
  {
   "id": "air-quality",
@@ -166,7 +166,7 @@
   "problem": "Official air monitors are sparse, and cheap sensors drift without calibration.",
   "priority_area": "Environment",
   "first_seen": "2026-12-07",
-  "last_searched": "2026-12-19",
+  "last_searched": "2026-12-25",
   "paper_count": 21
  },
  {
@@ -176,7 +176,7 @@
   "problem": "Civic complaints written in mixed languages are often misrouted or duplicated, delaying action.",
   "priority_area": "Public services",
   "first_seen": "2026-12-07",
-  "last_searched": "2026-12-19",
+  "last_searched": "2026-12-25",
   "paper_count": 16
  },
  {
@@ -186,8 +186,8 @@
   "problem": "Damaged roads cause accidents, and surveys are infrequent.",
   "priority_area": "Transportation",
   "first_seen": "2026-12-07",
-  "last_searched": "2026-12-19",
-  "paper_count": 19
+  "last_searched": "2026-12-25",
+  "paper_count": 20
  },
  {
   "id": "transit",
@@ -206,7 +206,7 @@
   "problem": "Public-service forms can be hard to complete for people with low digital literacy or disabilities.",
   "priority_area": "Public services",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-19",
+  "last_searched": "2026-12-25",
   "paper_count": 21
  },
  {

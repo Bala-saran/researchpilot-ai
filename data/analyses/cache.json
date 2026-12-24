@@ -10075,5 +10075,530 @@
    "input_tokens": 1111,
    "output_tokens": 3276
   }
+ },
+ "47284a9257b0": {
+  "data": {
+   "objective": {
+    "text": "The study aims to develop inventory policies for start-up e-retailers considering competitive selling prices and time-dependent demand for perishable products.",
+    "quote": "develops inventory policies for start-up e-retailers by examining the effects of competitive selling price and time-dependent demand on inventory decisions for perishable products"
+   },
+   "problem": {
+    "text": "Existing EOQ models treat factors like pricing, deterioration, holding costs, quantity discounts, and shortages separately rather than integrating them into a unified structure.",
+    "quote": "Unlike existing EOQ models that commonly consider pricing, deterioration, holding costs, quantity discounts, or shortages separately, the proposed framework integrates price--time-dependent demand, preservation-controlled Weibull deterioration, time-varying holding costs, all-unit quantity discounts, and waiting-time-dependent partial backordering within a unified inventory structure."
+   },
+   "methodology": [
+    {
+     "text": "Formulated two EOQ models: Model 1 without shortages and Model 2 with partially backordered shortages.",
+     "quote": "Two EOQ models are formulated: Model~1 without shortages and Model~2 with partially backordered shortages."
+    },
+    {
+     "text": "Developed the variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) to numerically find optimal solutions for the complex inventory models.",
+     "quote": "this study frames a variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) that provides the optimal solution numerically."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The minimum total average cost per unit time under shortages in Model 2 is 2.54% lower than in Model 1 without shortages.",
+     "quote": "the minimum total average cost per unit time under shortages of Model~2 is $2.54\\%$ lower relative to the no-shortage model Model~1."
+    },
+    {
+     "text": "A half-way increase in the sale-price parameter raises the optimal replenishment cycle from 0.570 to 0.638 year in Model 1 and from 0.689 to 0.776 year in Model 2.",
+     "quote": "a half-way increase in the sale-price parameter raises the optimal replenishment cycle from $0.570$ to $0.638$ year in Model~1 and from $0.689$ to $0.776$ year in Model~2."
+    },
+    {
+     "text": "Similar demand changes improve the minimum total average cost per unit time by 64.68% for Model 1 and 65.67% for Model 2.",
+     "quote": "similar changes in demand improve the minimum total average cost per unit time by $64.68\\%$ and $65.67\\%$, respectively."
+    },
+    {
+     "text": "VIVEKA achieves identical optimal solutions to genetic algorithms and particle swarm optimization while using fewer iterations.",
+     "quote": "VIVEKA reproduces essentially identical optimal solutions to the genetic algorithm and particle swarm optimization, while requiring fewer iterations."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Variable-interval versatile efficient knowledge-guided algorithm (VIVEKA)",
+     "quote": "variable-interval versatile efficient knowledge-guided algorithm (VIVEKA)"
+    },
+    {
+     "text": "Genetic Algorithm",
+     "quote": "genetic algorithm"
+    },
+    {
+     "text": "Particle Swarm Optimization",
+     "quote": "particle swarm optimization"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:28:24Z",
+   "prompt_version": "1",
+   "input_tokens": 612,
+   "output_tokens": 2564
+  }
+ },
+ "379d714fc552": {
+  "data": {
+   "objective": {
+    "text": "To present CiviTrace AI, a web and Android application using multi-step evidence verification to validate citizen-reported civic issues such as potholes, street damage, and faulty infrastructure.",
+    "quote": "CiviTrace AI is a web and Android based application using multi-step evidence verification."
+   },
+   "problem": {
+    "text": "Authorities face challenges in validating civic reports and filtering out false or unrelated complaints submitted by citizens.",
+    "quote": "authorities must validate reports and filter false or unrelated complaints."
+   },
+   "methodology": [
+    {
+     "text": "Uses face and screen detection, a CLIP-based scene gate for identifying report categories, and issue-specific YOLOv8 models to detect reported issues.",
+     "quote": "It detects faces and screens in reported images. A CLIP-based scene gate identifies report categories, and issue specific YOLOv8 models detect reported issues."
+    },
+    {
+     "text": "Flagged reports requiring manual investigation using trust scores based on 7 visual and contextual pieces of evidence, while employing SHA-256, perceptual hashing, SIFT, and RANSAC for duplicate and image verification.",
+     "quote": "Reports requiring manual investigation are flagged using trust scores based on 7 visual and contextual pieces of evidence. SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue."
+    },
+    {
+     "text": "Employs CIVIA, an AI civic chatbot leveraging intent recognition and retrieval-augmented generation (RAG) to provide city information.",
+     "quote": "CIVIA is an AI based civic chatbot using intent recognition and retrieval-augmented generation (RAG) to provide city information."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Public datasets were used to evaluate vision models.",
+     "quote": "Using public datasets"
+    }
+   ],
+   "results": [
+    {
+     "text": "Intent recognition achieved 67% correct responses on a fresh test of 42 questions and 68% on a test set of 60 questions across 16 intents, while identifying off-topic questions in 7/8 fresh test cases and 10/10 test set cases.",
+     "quote": "Intent recognition was evaluated with 42 questions in a fresh test and 60 in a test set across 16 distinct intents. Correct responses were given for 67% and 68% of questions, respectively. CIVIA identified 7 out of 8 off topic questions in the fresh test and 10 of 10 in the test set."
+    },
+    {
+     "text": "For RAG queries, the most relevant passage was ranked first 87% of the time with a mean reciprocal rank of 0.93.",
+     "quote": "In 20 RAG queries, the most relevant passage was ranked first 87% of the time and in the top 3 in all cases, with a mean reciprocal rank of 0.93."
+    },
+    {
+     "text": "Vision model mAP50 scores were 0.895 for manholes, 0.839 for flooding, 0.835 for water leaks, 0.830 for waste, and 0.566 for broken traffic lights. Road damage mAP50 scores ranged from 0.248 to 0.627, while road cracks achieved 0.862 precision and 0.065 recall.",
+     "quote": "Using public datasets, vision model mAP50 scores were 0.895 for manholes, 0.839 for flooding, 0.835 for water leaks and 0.830 for waste. The broken traffic lights model had a mAP50 of 0.566. Road damage scores varied from 0.248 to 0.627. For road cracks, precision was 0.862 and recall was 0.065."
+    },
+    {
+     "text": "Finetuning the manhole model at 640 input resolution increased its mAP50 from 0.822 to 0.895.",
+     "quote": "Finetuning the manhole model with 640 input resolution increased its mAP50 from 0.822 to 0.895."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The system requires more extensive testing in real-world civic environments.",
+     "quote": "More extensive testing in civic environments is required."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "CLIP",
+     "quote": "CLIP-based scene gate"
+    },
+    {
+     "text": "YOLOv8",
+     "quote": "YOLOv8 models"
+    },
+    {
+     "text": "SHA-256",
+     "quote": "SHA-256"
+    },
+    {
+     "text": "Perceptual hashing",
+     "quote": "perceptual hashing"
+    },
+    {
+     "text": "SIFT",
+     "quote": "SIFT"
+    },
+    {
+     "text": "RANSAC",
+     "quote": "RANSAC"
+    },
+    {
+     "text": "Retrieval-Augmented Generation (RAG)",
+     "quote": "retrieval-augmented generation (RAG)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:29:05Z",
+   "prompt_version": "1",
+   "input_tokens": 588,
+   "output_tokens": 4105
+  }
+ },
+ "5bd918b628e0": {
+  "data": {
+   "objective": {
+    "text": "The study aims to determine if digital financial inclusion mediates the relationship between financial technology and personal financial management.",
+    "quote": "this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management."
+   },
+   "problem": {
+    "text": "Having access to digital financial services through financial technology is not sufficient on its own to ensure good financial management practices.",
+    "quote": "Although financial technology has increased university students’ opportunity to use digital financial services, differences in their financial management behavior show that access alone does cannot guarantee good financial management."
+   },
+   "methodology": [
+    {
+     "text": "The study collected responses from 370 individuals and analyzed the data using Partial Least Squares Structural Equation Modeling (PLS-SEM).",
+     "quote": "The sample for this research was 370 respondents. Data were analyzed using PLS-SEM."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Survey responses collected from a sample of 370 participants.",
+     "quote": "The sample for this research was 370 respondents."
+    }
+   ],
+   "results": [
+    {
+     "text": "Financial technology has a direct effect on digital financial inclusion as well as personal financial management.",
+     "quote": "According to the outcomes of the study, there is an effect between financial technology on digital financial inclusion and personal financial management."
+    },
+    {
+     "text": "Digital financial inclusion significantly affects personal financial management and acts as a mediator between financial technology and personal financial management.",
+     "quote": "Digital financial inclusion contributes substantially to personal financial management. Furthermore, digital financial inclusion has been shown to facilitate the relationship between connection between financial technology and personal financial management."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Financial technology platforms and digital financial services.",
+     "quote": "financial technology has increased university students’ opportunity to use digital financial services"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:29:38Z",
+   "prompt_version": "1",
+   "input_tokens": 320,
+   "output_tokens": 1310
+  }
+ },
+ "3f13e810a841": {
+  "data": {
+   "objective": {
+    "text": "The study aims to investigate the application of Google Assistant as an AI-driven speech recognition tool for improving elementary students' speaking skills within a distance learning environment.",
+    "quote": "This study explored the use of Google Assistant as an AI-based speech recognition tool to support elementary students’ speaking skills in distance learning."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "A descriptive qualitative study was conducted with 30 sixth-grade students, 5 teachers, and 2 parents across two primary schools in Indonesia from June to July 2025.",
+     "quote": "The study employed a descriptive qualitative approach involving 30 sixth-grade students, 5 teachers, and 2 parents from two primary schools in Indonesia during June–July 2025."
+    },
+    {
+     "text": "Data collection included classroom observations, semi-structured interviews, and documentation, followed by thematic analysis using Braun and Clarke's framework.",
+     "quote": "The data were collected through classroom observations, semi-structured interviews, and documentation, and were analyzed thematically using Braun and Clarke’s framework to identify patterns in students’ speaking practice, perceptions, and the challenges encountered during implementation."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Google Assistant acted as an interactive digital scaffold that gave students flexible options for repeated speaking practice.",
+     "quote": "The findings demonstrated that Google Assistant functioned as an interactive digital scaffold, providing students with flexible opportunities for repeated oral practice."
+    },
+    {
+     "text": "Students generally viewed the tool as supportive, low-pressure, and enjoyable, which improved their confidence in speaking.",
+     "quote": "Furthermore, students predominantly perceived the platform as a supportive, low-pressure, and enjoyable tool that significantly boosted their speaking confidence."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Implementation faced challenges such as unequal access to devices, poor internet connection, and a need for clear instructional structure.",
+     "quote": "However, the implementation revealed technical and pedagogical challenges, particularly regarding unequal device access, internet connectivity issues, and the necessity for clear instructional design."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Google Assistant",
+     "quote": "Google Assistant as an AI-based speech recognition tool"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:30:08Z",
+   "prompt_version": "1",
+   "input_tokens": 351,
+   "output_tokens": 1677
+  }
+ },
+ "11a817d20eea": {
+  "data": {
+   "objective": {
+    "text": "The study aimed to evaluate the impact of using a reminder mobile application on medication adherence in patients who had undergone total thyroidectomy.",
+    "quote": "This study aimed to investigate the effect of using a reminder-based mobile application on medication adherence in patients who underwent total thyroidectomy."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "A randomized controlled trial following CONSORT guidelines was conducted with 63 post-total thyroidectomy patients (31 in the intervention group using a reminder app for 8 weeks, 32 in the control group receiving standard care). Data were collected at weeks 1, 4, and 8 using personal information forms, follow-up forms, and the Morisky 8-item medication adherence scale (MMAS-8), analyzed via chi-square, t-test, ANOVA, Mann–Whitney U, and Friedman tests.",
+     "quote": "This randomized controlled trial followed CONSORT guidelines and included 63 patients who underwent total thyroidectomy at a university and a state hospital. The intervention group ( n = 31) used a reminder mobile application for 8 weeks, while the control group ( n = 32) received standard care. Data were collected at weeks 1, 4, and 8 using a personal information form, follow-up form, and Morisky eight-item medication adherence scale. Statistical analyses included chi-square, t -test, ANOVA, Mann–Whitney U , and Friedman tests."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Mean MMAS-8 scores were significantly higher in the intervention group compared to the control group at week 4 (6.58 vs. 5.71, p = 0.016), and a significant difference in medication adherence levels was observed at week 8 based on MMAS-8 cutoff categories (chi-square = 9.6, p = 0.008).",
+     "quote": "At week 4, the intervention group demonstrated significantly higher mean MMAS-8 scores compared to the control group (6.58 vs. 5.71, p = 0.016). Furthermore, at week 8, a statistically significant difference was observed between groups in terms of medication adherence levels based on MMAS-8 cutoff categories ( χ 2 = 9.6, p = 0.008)."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "A reminder-based mobile application for health monitoring and medication adherence.",
+     "quote": "reminder mobile application"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:30:57Z",
+   "prompt_version": "1",
+   "input_tokens": 488,
+   "output_tokens": 2353
+  }
+ },
+ "20976e9913dc": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to introduce a fully automated classification and fiber recovery system for waste textiles using advanced computer vision.",
+    "quote": "this paper will introduce a fully automated classification and fiber recovery system based on advanced computer vision technology."
+   },
+   "problem": {
+    "text": "The continuous growth of post-industrial textile waste creates an urgent environmental need for accurate and efficient classification.",
+    "quote": "Due to the intensification of globalization in production and consumption, the continuous growth of post-industrial textile waste has become an environmental issue."
+   },
+   "methodology": [
+    {
+     "text": "The system incorporates high-resolution color near-infrared (RGB-NIR) imaging, multi-stage feature extraction, and an embedded module classifier network tailored for industrial use.",
+     "quote": "High-resolution color near-infrared (RGB-NIR) imaging, multi-stage feature extraction, and an embedded module classifier network optimized for large-scale industrial applications are components of the designed system."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset of over 19,000 textile samples representing different fiber types.",
+     "quote": "a dataset containing over 19,000 textile samples, which included various types of fibers, to simulate real-world environmental pollution around the globe."
+    }
+   ],
+   "results": [
+    {
+     "text": "The automated sorting system achieved over 96% classification accuracy and over 80% fiber recovery rate.",
+     "quote": "the intelligent sorting system has excelled with a classification accuracy of over 96% and a fiber recovery rate of over 80%."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "High-resolution RGB-NIR imaging",
+     "quote": "High-resolution color near-infrared (RGB-NIR) imaging"
+    },
+    {
+     "text": "Computer vision sorting algorithms",
+     "quote": "advanced computer vision technology"
+    },
+    {
+     "text": "Embedded module classifier network",
+     "quote": "embedded module classifier network"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:31:27Z",
+   "prompt_version": "1",
+   "input_tokens": 372,
+   "output_tokens": 1744
+  }
+ },
+ "3e47a15c8418": {
+  "data": {
+   "objective": {
+    "text": "The study aims to investigate the relationship between financial literacy and personal income management among employees at MYTH Myanmar Legal Services Co., Ltd.",
+    "quote": "This study explores the relationship between financial literacy and employee personal income management at MYTH Myanmar Legal Services Co., Ltd."
+   },
+   "problem": {
+    "text": "Financial literacy, which covers budgeting, saving, investing, and managing debt, is essential for maintaining individual financial stability and workplace productivity.",
+    "quote": "Financial literacy encompassing budgeting, saving, investing, and managing debt is vital for promoting individual financial stability and workplace productivity."
+   },
+   "methodology": [
+    {
+     "text": "The study utilized a descriptive mixed-method approach to analyze how financial knowledge affects employees' income management.",
+     "quote": "Using a descriptive mixed-method approach, the research examines how employees’ financial knowledge shapes their ability to manage income effectively."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Most employees possess strong habits in budgeting and saving, but they lack engagement in investment and long-term financial planning.",
+     "quote": "Findings reveal that most employees possess strong budgeting and saving habits but show limited engagement in investment and long-term financial planning."
+    },
+    {
+     "text": "Employees showed positive attitudes toward financial education, and improved financial literacy was found to boost job satisfaction and workplace performance.",
+     "quote": "Respondents also expressed positive attitudes toward financial education, recognizing its role in improving decision-making and reducing financial stress. Moreover, enhanced financial literacy was found to contribute to higher job satisfaction and better performance."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:32:16Z",
+   "prompt_version": "1",
+   "input_tokens": 288,
+   "output_tokens": 1931
+  }
+ },
+ "1e996a39c2c6": {
+  "data": {
+   "objective": {
+    "text": "To develop and evaluate the usability of a personalized mobile application as part of the InTakeCare platform for monitoring medication adherence in chronic patients.",
+    "quote": "The aim of this study was to develop and evaluate the usability of a personalized mobile application as part of the InTakeCare platform to monitor medication adherence in chronic patients."
+   },
+   "problem": {
+    "text": "Low medication adherence leads to higher morbidity and mortality in hypertense patients, while existing mobile adherence apps rely on generic solutions that fail to address individual user needs.",
+    "quote": "The World Health Organization identifies low medication adherence as one of the main issues for increased morbidity and mortality rates among hypertense patients. Mobile applications aimed at monitoring medication adherence adopt a one-fits-all solution that is not tailored towards the needs and requirements of the final users."
+   },
+   "methodology": [
+    {
+     "text": "Designed the InTakeCare platform consisting of an Android app, cloud database, web dashboard for physicians, and an online server.",
+     "quote": "InTakeCare is a modular and scalable platform composed by a cloud database, an online server, a mobile application developed for Android devices, and a web dashboard that enabled physicians’ access and management of the therapies of their patients."
+    },
+    {
+     "text": "Assigned participants personalized patient Personas using sociodemographic surveys and the IT-eHEALS literacy scale.",
+     "quote": "Enrolled participants to the pilot study were requested to complete a survey containing information about their sociodemographic characteristics and the eHealth Literacy Scale (IT-eHEALS) questionnaire, that was used to assign them the corresponding Persona."
+    },
+    {
+     "text": "Provided medication reminders at designated times and 55 minutes later, allowing a 120-minute window for confirming intake, followed by a SUS usability questionnaire and interview after seven days.",
+     "quote": "For the duration of the study, participants received reminders at the defined time and 55 minutes later, with a 120 minute interval around the time set to confirm medicine intake."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The study achieved a high median System Usability Scale (SUS) score of 82.5 among 15 participants with a median age of 61.",
+     "quote": "Post-experiment SUS questionnaire resulted in median score of 82.5 (61.25; 95.625)."
+    },
+    {
+     "text": "Participants demonstrated strong interest and valued the personalized messaging and involvement of their physician in maintaining therapy engagement.",
+     "quote": "Semi-structured interview reported high interest and perceived innovation, with personalized messages being identified as useful and interesting, even though the information was usually already known to patients."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The personalized message information was frequently already familiar to the patients.",
+     "quote": "personalized messages being identified as useful and interesting, even though the information was usually already known to patients."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Evaluate the platform over longer periods with larger patient cohorts to judge sustained behavioral changes.",
+     "quote": "Further studies are required to asses the capabilities of the proposed solution on a broader population, with a longer use period to evaluate long term retention of positive behavioral changes"
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Android mobile application, cloud database, online server, and physician web dashboard.",
+     "quote": "InTakeCare is a modular and scalable platform composed by a cloud database, an online server, a mobile application developed for Android devices, and a web dashboard"
+    },
+    {
+     "text": "System Usability Scale (SUS) and Italian eHealth Literacy Scale (IT-eHEALS).",
+     "quote": "eHealth Literacy Scale (IT-eHEALS) questionnaire"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:32:57Z",
+   "prompt_version": "1",
+   "input_tokens": 682,
+   "output_tokens": 3460
+  }
+ },
+ "21b977d4be28": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Direct Integration of Detection Accuracy Evaluation with Psychological Feature Analysis",
+     "not_addressed": "Current psychological technique mapping frameworks for scam messages explicitly exclude smishing detection performance and accuracy evaluation from their scope.",
+     "why_it_matters": "For first-time digital users, combining psychological factor identification with validated threat detection accuracy is critical to provide both reliable warning systems and context on scam tactics.",
+     "evidence": [
+      {
+       "paper_id": "PAP-23f1d4b6df6f",
+       "quote": "It is important to note that smishing detection and evaluating their accuracy are outside the scope of this paper."
+      }
+     ]
+    },
+    {
+     "title": "On-Device Smartphone Evaluation and Calibration for Mobile Decision Support",
+     "not_addressed": "Smishing detection systems lack empirical testing directly on mobile smartphones along with probability calibration and external validation.",
+     "why_it_matters": "First-time digital users rely on mobile interfaces where real-time operational effectiveness, calibrated risk probabilities, and understandable explanations directly influence security decisions.",
+     "evidence": [
+      {
+       "paper_id": "PAP-2661196f46de",
+       "quote": "for operational effectiveness and the usefulness of explanations, external validation, probability calibration, and SMS testing with smartphones are still required."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Tree-based classifiers suffer from low stability and lower performance when applied to SMS text classification compared to other machine learning architectures.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "There are conflicting reported test accuracy figures for K-Nearest Neighbors (KNN) using sentence embeddings on datasets of annotated messages.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "The K-Nearest Neighbors classifier followed closely at 90.27%."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-24T21:33:47Z",
+   "prompt_version": "1",
+   "input_tokens": 2404,
+   "output_tokens": 2502
+  }
  }
 }

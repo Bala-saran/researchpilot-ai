@@ -77,12 +77,13 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-23T21:35:04Z"
+  "analysed_at": "2026-12-24T21:32:57Z"
  },
  {
   "id": "phishing",
   "name": "Scam message detection for first-time digital users",
   "papers_compared": [
+   "PAP-2653a700a9d7",
    "PAP-fcf1b7bbc793",
    "PAP-23f1d4b6df6f",
    "PAP-39e8e4d87f5a",
@@ -91,7 +92,7 @@
   ],
   "recurring_limitations": [
    {
-    "summary": "Decision tree classifiers demonstrate lower performance and stability compared to other machine learning models across both TF-IDF and sentence embedding representations.",
+    "summary": "Tree-based classifiers suffer from low stability and lower performance when applied to SMS text classification compared to other machine learning architectures.",
     "evidence": [
      {
       "paper_id": "PAP-39e8e4d87f5a",
@@ -106,33 +107,26 @@
   ],
   "possible_conflicts": [
    {
-    "summary": "Disagreement on whether the training-to-test performance gap of Support Vector Classifiers under TF-IDF representation signifies controlled generalization or a generalization gap.",
+    "summary": "There are conflicting reported test accuracy figures for K-Nearest Neighbors (KNN) using sentence embeddings on datasets of annotated messages.",
     "evidence": [
      {
       "paper_id": "PAP-39e8e4d87f5a",
-      "quote": "Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization."
+      "quote": "The K-Nearest Neighbors classifier followed closely at 90.27%."
      },
      {
       "paper_id": "PAP-5d90c94c6d80",
-      "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap."
-     }
-    ]
-   },
-   {
-    "summary": "Conflicting reported test accuracies for Decision Tree classifiers across TF-IDF and sentence embedding representations.",
-    "evidence": [
-     {
-      "paper_id": "PAP-39e8e4d87f5a",
-      "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
-     },
-     {
-      "paper_id": "PAP-5d90c94c6d80",
-      "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
      }
     ]
    }
   ],
   "dataset_coverage": {
+   "An independently labelled message corpus containing 10,191 ham, smishing, and spam instances.": [
+    "PAP-2653a700a9d7"
+   ],
+   "A dataset of 460 paired URL-and-text instances used for hybrid fusion evaluation.": [
+    "PAP-2653a700a9d7"
+   ],
    "A dataset consisting of 2,107 SMS messages in a near-balanced distribution.": [
     "PAP-fcf1b7bbc793"
    ],
@@ -150,7 +144,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-22T21:45:41Z"
+  "analysed_at": "2026-12-24T21:33:47Z"
  },
  {
   "id": "open-data-quality",
@@ -541,6 +535,6 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-23T21:35:42Z"
+  "analysed_at": "2026-12-24T21:32:57Z"
  }
 ]

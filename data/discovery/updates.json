@@ -2418,5 +2418,25 @@
   "date": "2026-12-24",
   "run_id": "DISC-2026-12-24-20798b",
   "status": "published"
+ },
+ {
+  "id": "UPD-020233e3b728",
+  "idea_id": "IDEA-msme-inventory",
+  "kind": "reference",
+  "text": "New related paper: Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (msme-inventory).",
+  "quote": "",
+  "source": {
+   "id": "PAP-af18ebe88eed",
+   "title": "Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
+   "url": "https://doi.org/10.1051/ro/2026133",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-24T21:34:34Z",
+  "date": "2026-12-25",
+  "run_id": "DISC-2026-12-25-a6a73d",
+  "status": "published"
  }
 ]

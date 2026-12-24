@@ -696,6 +696,11 @@
   "evidence_label": "Partly supported by statements in abstracts",
   "existing_research": [
    {
+    "paper_id": "PAP-af18ebe88eed",
+    "title": "Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
+    "statement": "To tackle the inherent complexities within the proposed models, this study frames a variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) that provides the optimal solution numerically."
+   },
+   {
     "paper_id": "PAP-47db9fec57e9",
     "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
     "statement": "We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction."
@@ -719,11 +724,6 @@
     "paper_id": "PAP-914db6ebebde",
     "title": "Scalable Dynamic Pricing of Substitutable Products through Structure-Guided Policy Learning",
     "statement": "Problem definition: We study dynamic pricing of substitutable products with finite, product-specific inventories."
-   },
-   {
-    "paper_id": "PAP-5dba3a52827d",
-    "title": "Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation",
-    "statement": "To resolve this unlabeled-data dilemma, we develop a multi-agent semi-supervised inference framework that reframes the label-scarcity problem as a structured, collaborative task distributed across specialized agents."
    }
   ],
   "documented_limitations": [
@@ -733,7 +733,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "1 of 21 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 22 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -741,12 +741,12 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 1,
    "search_phrase": "inventory management small offline",
    "openalex_matches": 74,
    "repositories": {
-    "count": 126,
+    "count": 127,
     "query": "inventory management small offline",
     "examples": [
      {
@@ -777,7 +777,7 @@
     ]
    },
    "datasets": {
-    "count": 51,
+    "count": 52,
     "query": "inventory AND management AND small",
     "examples": [
      {
@@ -802,19 +802,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-18T20:43:24Z"
+   "checked_at": "2026-12-24T21:24:43Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-af18ebe88eed",
    "PAP-47db9fec57e9",
    "PAP-385a8fafb9ab",
    "PAP-2ea08078f282",
    "PAP-f61163eb687e",
-   "PAP-914db6ebebde",
-   "PAP-5dba3a52827d"
+   "PAP-914db6ebebde"
   ],
   "first_seen": "2026-12-13",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-25e95ef33a16",
@@ -885,14 +885,14 @@
    "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "low-cost air quality privacy",
-   "openalex_matches": 119,
+   "openalex_matches": 124,
    "repositories": {
     "count": 0,
     "query": "low-cost air quality privacy",
     "examples": []
    },
    "datasets": {
-    "count": 170,
+    "count": 171,
     "query": "low-cost AND air AND quality",
     "examples": [
      {
@@ -917,7 +917,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-18T20:43:44Z"
+   "checked_at": "2026-12-24T21:25:03Z"
   },
   "similar_projects": [
    "PRJ-8b1daaed2d0b"
@@ -931,7 +931,7 @@
    "PAP-c357409589e5"
   ],
   "first_seen": "2026-12-13",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-904d95a5af61",
@@ -4762,6 +4762,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-af18ebe88eed",
+    "title": "Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
+    "statement": "To tackle the inherent complexities within the proposed models, this study frames a variable-interval versatile efficient knowledge-guided algorithm (VIVEKA) that provides the optimal solution numerically."
+   },
+   {
     "paper_id": "PAP-47db9fec57e9",
     "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
     "statement": "We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction."
@@ -4785,11 +4790,6 @@
     "paper_id": "PAP-914db6ebebde",
     "title": "Scalable Dynamic Pricing of Substitutable Products through Structure-Guided Policy Learning",
     "statement": "Problem definition: We study dynamic pricing of substitutable products with finite, product-specific inventories."
-   },
-   {
-    "paper_id": "PAP-5dba3a52827d",
-    "title": "Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation",
-    "statement": "To resolve this unlabeled-data dilemma, we develop a multi-agent semi-supervised inference framework that reframes the label-scarcity problem as a structured, collaborative task distributed across specialized agents."
    }
   ],
   "documented_limitations": [
@@ -4807,7 +4807,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4815,10 +4815,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "inventory management small field study",
-   "openalex_matches": 1110,
+   "openalex_matches": 1122,
    "repositories": {
     "count": 1,
     "query": "inventory management small field study",
@@ -4831,7 +4831,7 @@
     ]
    },
    "datasets": {
-    "count": 51,
+    "count": 52,
     "query": "inventory AND management AND small",
     "examples": [
      {
@@ -4856,19 +4856,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-18T20:43:31Z"
+   "checked_at": "2026-12-24T21:24:50Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-af18ebe88eed",
    "PAP-47db9fec57e9",
    "PAP-385a8fafb9ab",
    "PAP-2ea08078f282",
    "PAP-f61163eb687e",
-   "PAP-914db6ebebde",
-   "PAP-5dba3a52827d"
+   "PAP-914db6ebebde"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-72f1c599f9a1",
@@ -5178,14 +5178,14 @@
    "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "low-cost air quality offline",
-   "openalex_matches": 75,
+   "openalex_matches": 76,
    "repositories": {
     "count": 0,
     "query": "low-cost air quality offline",
     "examples": []
    },
    "datasets": {
-    "count": 170,
+    "count": 171,
     "query": "low-cost AND air AND quality",
     "examples": [
      {
@@ -5210,7 +5210,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-18T20:43:37Z"
+   "checked_at": "2026-12-24T21:24:56Z"
   },
   "similar_projects": [
    "PRJ-8b1daaed2d0b"
@@ -5224,7 +5224,7 @@
    "PAP-c357409589e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-0aa037ce8d29",
@@ -5282,7 +5282,7 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "citizen complaint classification explainable",
-   "openalex_matches": 28,
+   "openalex_matches": 29,
    "repositories": {
     "count": 2,
     "query": "citizen complaint classification explainable",
@@ -5304,7 +5304,7 @@
     "query": "citizen AND complaint AND classification",
     "examples": []
    },
-   "checked_at": "2026-12-18T20:43:51Z"
+   "checked_at": "2026-12-24T21:25:10Z"
   },
   "similar_projects": [
    "PRJ-0aa037ce8d29"
@@ -5318,7 +5318,7 @@
    "PAP-f192578ff4e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-c723b8f2fe58",
@@ -5387,7 +5387,7 @@
     "query": "citizen AND complaint AND classification",
     "examples": []
    },
-   "checked_at": "2026-12-18T20:43:58Z"
+   "checked_at": "2026-12-24T21:25:17Z"
   },
   "similar_projects": [
    "PRJ-0aa037ce8d29"
@@ -5401,7 +5401,7 @@
    "PAP-f192578ff4e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-5ca67c882c3b",
@@ -5415,6 +5415,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-25436f76ea62",
+    "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-f3840542371a",
     "title": "A Nighttime Road Pothole Detection Algorithm Based on EALC-YOLO11s",
@@ -5439,11 +5444,6 @@
     "paper_id": "PAP-170f9f9dd1cd",
     "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-b2930e1eff24",
-    "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
-    "statement": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement."
    }
   ],
   "documented_limitations": [
@@ -5461,7 +5461,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5469,7 +5469,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "road damage pothole explainable",
    "openalex_matches": 24,
@@ -5505,46 +5505,46 @@
     ]
    },
    "datasets": {
-    "count": 21,
+    "count": 24,
     "query": "road AND damage AND pothole",
     "examples": [
      {
-      "name": "Urban Community Issues Object Detection Dataset",
-      "url": "https://zenodo.org/records/18871460"
-     },
-     {
       "name": "NYC Pothole Claims — Roadway-Defect Claims Filed by Year, Borough and Month, and FY2023 Payouts (FY2016–FY2023)",
       "url": "https://zenodo.org/records/23275540"
+     },
+     {
+      "name": "Urban Community Issues Object Detection Dataset",
+      "url": "https://zenodo.org/records/18871460"
      },
      {
       "name": "BR-RoadDefects-GoPro: annotated action-camera images of potholes, patches and cracking on Brazilian highways",
       "url": "https://zenodo.org/records/24990106"
      },
      {
-      "name": "CAMBER Dataset – Road Survey Video #32",
-      "url": "https://zenodo.org/records/23421884"
-     },
-     {
       "name": "CAMBER Dataset – Road Survey Video #74",
       "url": "https://zenodo.org/records/23667114"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #75",
+      "url": "https://zenodo.org/records/23667464"
      }
     ]
    },
-   "checked_at": "2026-12-18T20:44:05Z"
+   "checked_at": "2026-12-24T21:25:23Z"
   },
   "similar_projects": [
    "PRJ-5ca67c882c3b"
   ],
   "references": [
+   "PAP-25436f76ea62",
    "PAP-f3840542371a",
    "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
    "PAP-74c89434ec4e",
-   "PAP-170f9f9dd1cd",
-   "PAP-b2930e1eff24"
+   "PAP-170f9f9dd1cd"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-e5e3aac9a7b7",
@@ -5558,6 +5558,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-25436f76ea62",
+    "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-f3840542371a",
     "title": "A Nighttime Road Pothole Detection Algorithm Based on EALC-YOLO11s",
@@ -5582,11 +5587,6 @@
     "paper_id": "PAP-170f9f9dd1cd",
     "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-b2930e1eff24",
-    "title": "Depth-Aware Pothole Detection Using YOLO and RT-DETR at the Edge",
-    "statement": "In this paper, we present a depthaware pothole detection framework and then compare five architectures: YOLOv8n, YOLOv8nSeg, YOLOv9t, RTDETRL, and RTDETRX for RGB-D sensor fusion-based detection and automated depth measurement."
    }
   ],
   "documented_limitations": [
@@ -5604,7 +5604,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5612,56 +5612,56 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "road damage pothole privacy",
-   "openalex_matches": 21,
+   "openalex_matches": 24,
    "repositories": {
     "count": 0,
     "query": "road damage pothole privacy",
     "examples": []
    },
    "datasets": {
-    "count": 21,
+    "count": 24,
     "query": "road AND damage AND pothole",
     "examples": [
      {
-      "name": "Urban Community Issues Object Detection Dataset",
-      "url": "https://zenodo.org/records/18871460"
-     },
-     {
       "name": "NYC Pothole Claims — Roadway-Defect Claims Filed by Year, Borough and Month, and FY2023 Payouts (FY2016–FY2023)",
       "url": "https://zenodo.org/records/23275540"
+     },
+     {
+      "name": "Urban Community Issues Object Detection Dataset",
+      "url": "https://zenodo.org/records/18871460"
      },
      {
       "name": "BR-RoadDefects-GoPro: annotated action-camera images of potholes, patches and cracking on Brazilian highways",
       "url": "https://zenodo.org/records/24990106"
      },
      {
-      "name": "CAMBER Dataset – Road Survey Video #32",
-      "url": "https://zenodo.org/records/23421884"
-     },
-     {
       "name": "CAMBER Dataset – Road Survey Video #74",
       "url": "https://zenodo.org/records/23667114"
+     },
+     {
+      "name": "CAMBER Dataset – Road Survey Video #75",
+      "url": "https://zenodo.org/records/23667464"
      }
     ]
    },
-   "checked_at": "2026-12-18T20:44:12Z"
+   "checked_at": "2026-12-24T21:25:30Z"
   },
   "similar_projects": [
    "PRJ-5ca67c882c3b"
   ],
   "references": [
+   "PAP-25436f76ea62",
    "PAP-f3840542371a",
    "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
    "PAP-74c89434ec4e",
-   "PAP-170f9f9dd1cd",
-   "PAP-b2930e1eff24"
+   "PAP-170f9f9dd1cd"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-de56a5a513fc",
@@ -6155,20 +6155,20 @@
    "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government explainable",
-   "openalex_matches": 884,
+   "openalex_matches": 896,
    "repositories": {
     "count": 2,
     "query": "accessibility evaluation government explainable",
     "examples": [
      {
-      "name": "SallowJacob/Pharmaceutical-Aseptic-Fill-Finish-CMO-Market-Size-Share-Trend-Volume-Key-Players-Production-",
-      "url": "https://github.com/SallowJacob/Pharmaceutical-Aseptic-Fill-Finish-CMO-Market-Size-Share-Trend-Volume-Key-Players-Production-",
+      "name": "SallowJacob/Logic-Test-Probe-Card-Market-Size-Latest-COVID19-Impact-Analysis-Future-Demand-Growth-Share-T",
+      "url": "https://github.com/SallowJacob/Logic-Test-Probe-Card-Market-Size-Latest-COVID19-Impact-Analysis-Future-Demand-Growth-Share-T",
       "stars": 2
      },
      {
-      "name": "SallowJacob/Logic-Test-Probe-Card-Market-Size-Latest-COVID19-Impact-Analysis-Future-Demand-Growth-Share-T",
-      "url": "https://github.com/SallowJacob/Logic-Test-Probe-Card-Market-Size-Latest-COVID19-Impact-Analysis-Future-Demand-Growth-Share-T",
-      "stars": 1
+      "name": "SallowJacob/Pharmaceutical-Aseptic-Fill-Finish-CMO-Market-Size-Share-Trend-Volume-Key-Players-Production-",
+      "url": "https://github.com/SallowJacob/Pharmaceutical-Aseptic-Fill-Finish-CMO-Market-Size-Share-Trend-Volume-Key-Players-Production-",
+      "stars": 2
      }
     ]
    },
@@ -6198,7 +6198,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-18T20:44:19Z"
+   "checked_at": "2026-12-24T21:25:37Z"
   },
   "similar_projects": [],
   "references": [
@@ -6210,7 +6210,7 @@
    "PAP-12e346d9e8a8"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-d7b6844e5a34",
@@ -6281,7 +6281,7 @@
    "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government field study",
-   "openalex_matches": 1471,
+   "openalex_matches": 1505,
    "repositories": {
     "count": 0,
     "query": "accessibility evaluation government field study",
@@ -6313,7 +6313,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-18T20:44:26Z"
+   "checked_at": "2026-12-24T21:25:44Z"
   },
   "similar_projects": [],
   "references": [
@@ -6325,7 +6325,7 @@
    "PAP-12e346d9e8a8"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-19"
+  "last_assessed": "2026-12-25"
  },
  {
   "id": "GAP-cbe255206f65",
