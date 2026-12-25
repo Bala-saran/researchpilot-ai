@@ -2438,5 +2438,65 @@
   "date": "2026-12-25",
   "run_id": "DISC-2026-12-25-a6a73d",
   "status": "published"
+ },
+ {
+  "id": "UPD-567fca817355",
+  "idea_id": "IDEA-deep-compress",
+  "kind": "reference",
+  "text": "New related paper: The impact of Quantization-Aware Distillation on adversarial robustness and safety alignment of LLMs",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (deep-compress).",
+  "quote": "",
+  "source": {
+   "id": "PAP-474fc56899cb",
+   "title": "The impact of Quantization-Aware Distillation on adversarial robustness and safety alignment of LLMs",
+   "url": "https://doi.org/10.20535/2411-1031.2026.14.2.380936",
+   "kind": "paper",
+   "origin": "Crossref"
+  },
+  "created_at": "2026-12-25T21:37:04Z",
+  "date": "2026-12-26",
+  "run_id": "DISC-2026-12-26-4a8c17",
+  "status": "published"
+ },
+ {
+  "id": "UPD-709aeae8f6bb",
+  "idea_id": "IDEA-deep-compress",
+  "kind": "reference",
+  "text": "New related paper: Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (deep-compress).",
+  "quote": "",
+  "source": {
+   "id": "PAP-d6f9122baf67",
+   "title": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+   "url": "https://www.semanticscholar.org/paper/c091a42d408d7dc8ca69147e8dbcce443d2f7b0a",
+   "kind": "paper",
+   "origin": "Semantic Scholar"
+  },
+  "created_at": "2026-12-25T21:37:04Z",
+  "date": "2026-12-26",
+  "run_id": "DISC-2026-12-26-4a8c17",
+  "status": "published"
+ },
+ {
+  "id": "UPD-cc91154cd910",
+  "idea_id": "IDEA-deep-compress",
+  "kind": "reference",
+  "text": "New related paper: Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (deep-compress).",
+  "quote": "",
+  "source": {
+   "id": "PAP-3de9a307c7ed",
+   "title": "Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
+   "url": "https://www.semanticscholar.org/paper/54ab7975a9afe9f9e00db2acc23252d92b387f4a",
+   "kind": "paper",
+   "origin": "Semantic Scholar"
+  },
+  "created_at": "2026-12-25T21:37:04Z",
+  "date": "2026-12-26",
+  "run_id": "DISC-2026-12-26-4a8c17",
+  "status": "published"
  }
 ]

@@ -1,15 +1,16 @@
 {
  "last_status": "success",
  "totals": {
-  "papers": 544,
+  "papers": 550,
   "projects": 23,
-  "gaps": 79,
+  "gaps": 81,
   "topics": 30
  },
  "paper_shards": [
   "data/papers/archive/2026-12.json"
  ],
  "daily_reports": [
+  "reports/daily/2026-12-26.md",
   "reports/daily/2026-12-25.md",
   "reports/daily/2026-12-24.md",
   "reports/daily/2026-12-23.md",
@@ -45,6 +46,8 @@
   "reports/weekly/2026-12-07-weekly.pdf"
  ],
  "literature_reviews": [
+  "literature-reviews/2026-12-26-focus-privacy.md",
+  "literature-reviews/2026-12-26-deep-compress.md",
   "literature-reviews/2026-12-25-road-damage.md",
   "literature-reviews/2026-12-25-msme-inventory.md",
   "literature-reviews/2026-12-24-transit.md",
@@ -136,8 +139,8 @@
   "literature-reviews/2026-12-05-crop-advisory-run2.md",
   "literature-reviews/2026-12-05-cloud-cost.md"
  ],
- "last_attempt": "2026-12-24T21:25:44Z",
- "last_success": "2026-12-24T21:25:44Z",
+ "last_attempt": "2026-12-25T21:29:58Z",
+ "last_success": "2026-12-25T21:29:58Z",
  "analysis_shards": [
   "data/analyses/2026-12.json"
  ],

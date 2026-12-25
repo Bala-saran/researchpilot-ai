@@ -77,7 +77,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-24T21:32:57Z"
+  "analysed_at": "2026-12-25T21:33:09Z"
  },
  {
   "id": "phishing",
@@ -144,7 +144,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-24T21:33:47Z"
+  "analysed_at": "2026-12-25T21:33:09Z"
  },
  {
   "id": "open-data-quality",
@@ -179,15 +179,16 @@
    "PAP-e04789c0c6fd",
    "PAP-24390c4e0086",
    "PAP-5f396967a9d2",
-   "PAP-954cb8f37b73"
+   "PAP-954cb8f37b73",
+   "PAP-47477892a7c0"
   ],
   "recurring_limitations": [
    {
-    "summary": "Models are frequently evaluated on single bus routes or conceptual architectures without multi-route and real-world system validation.",
+    "summary": "Lack of evaluation across diverse routes and real-world implementations.",
     "evidence": [
      {
       "paper_id": "PAP-acaa3f83860f",
-      "quote": "Implementation and real-world evaluation remain necessary to establish the effectiveness of the proposed system"
+      "quote": "No original experimental results or measured prediction improvements are claimed in this study."
      },
      {
       "paper_id": "PAP-4b96ad070670",
@@ -198,15 +199,15 @@
   ],
   "possible_conflicts": [
    {
-    "summary": "Studies disagree on the significance of weather data in short-term bus arrival time prediction frameworks.",
+    "summary": "Conflicting findings on the significance of weather data in short-term bus arrival time predictions.",
     "evidence": [
      {
       "paper_id": "PAP-24390c4e0086",
       "quote": "Variable importance analysis highlighted instantaneous speed and recent travel history as dominant predictors, while weather showed minimal short-term impact."
      },
      {
-      "paper_id": "PAP-e04789c0c6fd",
-      "quote": "This paper proposes HYB(nm), an adaptive hybrid ensemble framework that dynamically fuses five complementary models - a historical baseline (MST-AV), periodical temporal pattern analysis (GDRN-DFT), Koopman Neural Operators for nonlinear dynamics (KOOP-NET), weather-integrated feature-engineered neural networks (FENN), and real-time graph convolutional networks (MGCN) - via a meta-learner attuned to real-time context."
+      "paper_id": "PAP-5f396967a9d2",
+      "quote": "They also remain stable under disturbances such as peak hours and extreme weather."
      }
     ]
    }
@@ -232,7 +233,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-22T21:45:41Z"
+  "analysed_at": "2026-12-25T21:35:44Z"
  },
  {
   "id": "water-leak",
@@ -535,6 +536,6 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-24T21:32:57Z"
+  "analysed_at": "2026-12-25T21:33:09Z"
  }
 ]

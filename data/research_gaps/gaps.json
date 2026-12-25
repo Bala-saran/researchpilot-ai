@@ -1,5 +1,111 @@
 [
  {
+  "id": "GAP-d3a7f339318a",
+  "origin": "ai",
+  "topic_id": "transit",
+  "aspect_id": "ai",
+  "domain": "Interdisciplinary",
+  "title": "Data Imputation for Sparse Telemetry in Real-Time Prediction Platforms",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "AI interpretation of quotes from 2 papers",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "existing_research": [
+   {
+    "paper_id": "PAP-36aa9fb4090b",
+    "title": "Real-time bus arrival prediction and bus bunching prevention using a multi-agent LSTM approach",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "quote": "with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+   },
+   {
+    "paper_id": "PAP-36aa9fb4090b",
+    "quote": "introduces a forward-looking target-imputation mechanism to address data sparsity while retaining more than 90% of the original telemetry."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "Many arrival prediction systems suffer from missing vehicle position data and sparse updates, yet real-world framework architectures often lack integrated telemetry imputation techniques.",
+  "why_it_matters": "Active target imputation allows systems to retain critical operational data despite sparse vehicle tracking, preventing prediction failures in low-coverage areas.",
+  "further_research": [
+   "Read the full text of the cited papers.",
+   "Search for work that already addresses this."
+  ],
+  "evidence": {
+   "papers_screened": 9,
+   "papers_mentioning": 2,
+   "model": "gemini-3.5-flash",
+   "checked_at": "2026-12-25T21:35:44Z"
+  },
+  "references": [
+   "PAP-36aa9fb4090b",
+   "PAP-acaa3f83860f"
+  ],
+  "first_seen": "2026-12-26",
+  "last_assessed": "2026-12-26"
+ },
+ {
+  "id": "GAP-e109e94a7804",
+  "origin": "ai",
+  "topic_id": "transit",
+  "aspect_id": "ai",
+  "domain": "Interdisciplinary",
+  "title": "Uncertainty Quantification in Real-Time Bus Arrival Estimations",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "AI interpretation of quotes from 2 papers",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "existing_research": [
+   {
+    "paper_id": "PAP-954cb8f37b73",
+    "title": "Balancing confidence and precision in real-time bus arrival time prediction with uncertainty quantification",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "title": "SmartTransit AI: Design of an Intelligent Public Bus Transportation Platform Using Arrival-Time and Delay Prediction",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-acaa3f83860f",
+    "quote": "with particular attention to data quality, prediction uncertainty, missing vehicle information, and the limitations of real-world transportation data."
+   },
+   {
+    "paper_id": "PAP-954cb8f37b73",
+    "quote": "The model incorporates conformalized quantile regression and a grouping calibration mechanism to address challenges posed by data skewness and variability, ensuring an optimal balance between prediction confidence and precision."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "Standard bus arrival systems focus primarily on point predictions without providing explicit uncertainty bounds or calibrated confidence intervals.",
+  "why_it_matters": "Quantifying prediction uncertainty helps passengers and operators gauge prediction reliability under skewed and variable traffic conditions.",
+  "further_research": [
+   "Read the full text of the cited papers.",
+   "Search for work that already addresses this."
+  ],
+  "evidence": {
+   "papers_screened": 9,
+   "papers_mentioning": 2,
+   "model": "gemini-3.5-flash",
+   "checked_at": "2026-12-25T21:35:44Z"
+  },
+  "references": [
+   "PAP-954cb8f37b73",
+   "PAP-acaa3f83860f"
+  ],
+  "first_seen": "2026-12-26",
+  "last_assessed": "2026-12-26"
+ },
+ {
   "id": "GAP-2a8436a8392b",
   "topic_id": "transit",
   "aspect_id": "offline",
@@ -4560,7 +4666,7 @@
    "papers_screened": 11,
    "papers_mentioning": 1,
    "search_phrase": "community health worker explainable",
-   "openalex_matches": 4372,
+   "openalex_matches": 3838,
    "repositories": {
     "count": 9,
     "query": "community health worker explainable",
@@ -4593,7 +4699,7 @@
     ]
    },
    "datasets": {
-    "count": 26,
+    "count": 27,
     "query": "community AND health AND worker",
     "examples": [
      {
@@ -4618,7 +4724,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T20:00:37Z"
+   "checked_at": "2026-12-25T21:29:51Z"
   },
   "similar_projects": [],
   "references": [
@@ -4630,7 +4736,7 @@
    "PAP-db408a0d5abb"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-f6cb5be9a21c",
@@ -4697,7 +4803,7 @@
    "papers_screened": 11,
    "papers_mentioning": 1,
    "search_phrase": "community health worker field study",
-   "openalex_matches": 6331,
+   "openalex_matches": 5596,
    "repositories": {
     "count": 1,
     "query": "community health worker field study",
@@ -4705,12 +4811,12 @@
      {
       "name": "danderfer/Comp_Sci_Sem_2",
       "url": "https://github.com/danderfer/Comp_Sci_Sem_2",
-      "stars": 237
+      "stars": 242
      }
     ]
    },
    "datasets": {
-    "count": 26,
+    "count": 27,
     "query": "community AND health AND worker",
     "examples": [
      {
@@ -4735,7 +4841,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T20:00:44Z"
+   "checked_at": "2026-12-25T21:29:58Z"
   },
   "similar_projects": [],
   "references": [
@@ -4747,7 +4853,7 @@
    "PAP-db408a0d5abb"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-c29018223fc1",
@@ -6340,6 +6446,16 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-474fc56899cb",
+    "title": "The impact of Quantization-Aware Distillation on adversarial robustness and safety alignment of LLMs",
+    "statement": "This work comprehensively investigates QAD's impact on LLM adversarial robustness and quantifies the trade-off between computational efficiency, generation quality, and safety alignment after low-bit compression."
+   },
+   {
+    "paper_id": "PAP-d6f9122baf67",
+    "title": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-5453bfcb3a32",
     "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
     "statement": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities."
@@ -6350,24 +6466,14 @@
     "statement": "This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy."
    },
    {
+    "paper_id": "PAP-3de9a307c7ed",
+    "title": "Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
+    "statement": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training."
+   },
+   {
     "paper_id": "PAP-1bd95d90c874",
     "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
     "statement": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD)."
-   },
-   {
-    "paper_id": "PAP-2e3cc53ff257",
-    "title": "QuantFT-VL: Harmonizing Quantization and LoRA for Efficient Mobile Vision–Language Model Fine-Tuning",
-    "statement": "This paper revisits that mismatch in the context of MobileVLM1.7B and presents QuantFT-VL, a novel initialization strategy following the quantization phase to seamlessly align with the LoRA technique."
-   },
-   {
-    "paper_id": "PAP-b50f46f73790",
-    "title": "Understanding vision transformer quantization robustness through the lens of out-of-distribution detection",
-    "statement": "We investigate the behaviour of quantized small-variant popular vision transformers (DeiT, DeiT3, and ViT) using common OOD datasets such as OpenImage-O and iNaturalist."
-   },
-   {
-    "paper_id": "PAP-458d4413e371",
-    "title": "SQ-LoRA: Memory-Efficient Language Model Compression Through Stable-Rank-Guided Quantization for Edge Computing Applications",
-    "statement": "We introduce SQ-LoRA (Stable-rank Quantized Low-Rank Adaptation), a theoretically grounded compression framework that achieves unprecedented efficiency through the synergistic integration of adaptive low-rank decomposition, hardware-accelerated structured sparsity, and intelligent hybrid quantization."
    }
   ],
   "documented_limitations": [
@@ -6381,7 +6487,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 15 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6389,17 +6495,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 15,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "model compression quantization explainable",
-   "openalex_matches": 209,
+   "openalex_matches": 216,
    "repositories": {
     "count": 0,
     "query": "model compression quantization explainable",
     "examples": []
    },
    "datasets": {
-    "count": 32,
+    "count": 35,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -6407,12 +6513,12 @@
       "url": "https://zenodo.org/records/24269294"
      },
      {
-      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
-      "url": "https://zenodo.org/records/23361332"
-     },
-     {
       "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
       "url": "https://zenodo.org/records/13790575"
+     },
+     {
+      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+      "url": "https://zenodo.org/records/23361332"
      },
      {
       "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
@@ -6424,21 +6530,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T19:59:36Z"
+   "checked_at": "2026-12-25T21:28:57Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
   ],
   "references": [
+   "PAP-474fc56899cb",
+   "PAP-d6f9122baf67",
    "PAP-5453bfcb3a32",
    "PAP-46e41d1218a8",
-   "PAP-1bd95d90c874",
-   "PAP-2e3cc53ff257",
-   "PAP-b50f46f73790",
-   "PAP-458d4413e371"
+   "PAP-3de9a307c7ed",
+   "PAP-1bd95d90c874"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-af937a41edda",
@@ -6453,6 +6559,16 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-474fc56899cb",
+    "title": "The impact of Quantization-Aware Distillation on adversarial robustness and safety alignment of LLMs",
+    "statement": "This work comprehensively investigates QAD's impact on LLM adversarial robustness and quantifies the trade-off between computational efficiency, generation quality, and safety alignment after low-bit compression."
+   },
+   {
+    "paper_id": "PAP-d6f9122baf67",
+    "title": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-5453bfcb3a32",
     "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
     "statement": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities."
@@ -6463,24 +6579,14 @@
     "statement": "This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy."
    },
    {
+    "paper_id": "PAP-3de9a307c7ed",
+    "title": "Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
+    "statement": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training."
+   },
+   {
     "paper_id": "PAP-1bd95d90c874",
     "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
     "statement": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD)."
-   },
-   {
-    "paper_id": "PAP-2e3cc53ff257",
-    "title": "QuantFT-VL: Harmonizing Quantization and LoRA for Efficient Mobile Vision–Language Model Fine-Tuning",
-    "statement": "This paper revisits that mismatch in the context of MobileVLM1.7B and presents QuantFT-VL, a novel initialization strategy following the quantization phase to seamlessly align with the LoRA technique."
-   },
-   {
-    "paper_id": "PAP-b50f46f73790",
-    "title": "Understanding vision transformer quantization robustness through the lens of out-of-distribution detection",
-    "statement": "We investigate the behaviour of quantized small-variant popular vision transformers (DeiT, DeiT3, and ViT) using common OOD datasets such as OpenImage-O and iNaturalist."
-   },
-   {
-    "paper_id": "PAP-458d4413e371",
-    "title": "SQ-LoRA: Memory-Efficient Language Model Compression Through Stable-Rank-Guided Quantization for Edge Computing Applications",
-    "statement": "We introduce SQ-LoRA (Stable-rank Quantized Low-Rank Adaptation), a theoretically grounded compression framework that achieves unprecedented efficiency through the synergistic integration of adaptive low-rank decomposition, hardware-accelerated structured sparsity, and intelligent hybrid quantization."
    }
   ],
   "documented_limitations": [
@@ -6494,7 +6600,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 15 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6502,7 +6608,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 15,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "model compression quantization india",
    "openalex_matches": 10,
@@ -6512,7 +6618,7 @@
     "examples": []
    },
    "datasets": {
-    "count": 32,
+    "count": 35,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -6520,12 +6626,12 @@
       "url": "https://zenodo.org/records/24269294"
      },
      {
-      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
-      "url": "https://zenodo.org/records/23361332"
-     },
-     {
       "name": "Resource-Efficient Speech Quality Prediction through Quantization Aware Training and Binary Activation Maps",
       "url": "https://zenodo.org/records/13790575"
+     },
+     {
+      "name": "DIGITAL AUDIO AND VIDEO TECHNOLOGIES: SIGNAL PROCESSING, COMPRESSION, AND APPLICATION IN MULTIMEDIA SYSTEMS",
+      "url": "https://zenodo.org/records/23361332"
      },
      {
       "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
@@ -6537,21 +6643,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T19:59:42Z"
+   "checked_at": "2026-12-25T21:29:03Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
   ],
   "references": [
+   "PAP-474fc56899cb",
+   "PAP-d6f9122baf67",
    "PAP-5453bfcb3a32",
    "PAP-46e41d1218a8",
-   "PAP-1bd95d90c874",
-   "PAP-2e3cc53ff257",
-   "PAP-b50f46f73790",
-   "PAP-458d4413e371"
+   "PAP-3de9a307c7ed",
+   "PAP-1bd95d90c874"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-04093876a896",
@@ -6614,14 +6720,14 @@
    "papers_screened": 22,
    "papers_mentioning": 2,
    "search_phrase": "water leak detection field study",
-   "openalex_matches": 489,
+   "openalex_matches": 486,
    "repositories": {
     "count": 0,
     "query": "water leak detection field study",
     "examples": []
    },
    "datasets": {
-    "count": 32,
+    "count": 33,
     "query": "water AND leak AND detection",
     "examples": [
      {
@@ -6646,7 +6752,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T19:59:51Z"
+   "checked_at": "2026-12-25T21:29:10Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
@@ -6660,7 +6766,7 @@
    "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-a5201fb1c14e",
@@ -6731,20 +6837,15 @@
    "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "water leak detection india",
-   "openalex_matches": 49,
+   "openalex_matches": 48,
    "repositories": {
-    "count": 4,
+    "count": 3,
     "query": "water leak detection india",
     "examples": [
      {
       "name": "Mausam5055/SIH-2025",
       "url": "https://github.com/Mausam5055/SIH-2025",
       "stars": 12
-     },
-     {
-      "name": "AaravGupta17/AcousticLeakNet",
-      "url": "https://github.com/AaravGupta17/AcousticLeakNet",
-      "stars": 0
      },
      {
       "name": "adityadubeyyy87-droid/AquaAlert",
@@ -6759,7 +6860,7 @@
     ]
    },
    "datasets": {
-    "count": 32,
+    "count": 33,
     "query": "water AND leak AND detection",
     "examples": [
      {
@@ -6784,7 +6885,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T19:59:58Z"
+   "checked_at": "2026-12-25T21:29:17Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
@@ -6798,7 +6899,7 @@
    "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-64ed7635b80f",
@@ -6812,6 +6913,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-c8fab37510a6",
+    "title": "SMARTPHONE DISTRACTION AND SELF-REGULATION AS PERCEIVED ACADEMIC DISRUPTION AMONG UNIVERSITY STUDENTS",
+    "statement": "The findings of this study help shed light on the link between digital behaviour, students' self-regulatory practices, and academic experiences."
+   },
    {
     "paper_id": "PAP-35fa4302f635",
     "title": "Smartphone Distraction in Reading Activities: An Analysis of 10 Types and 12 Contributing Factors among EFL Students",
@@ -6836,11 +6942,6 @@
     "paper_id": "PAP-e4c9fe0777b1",
     "title": "Attention Crisis in Learning: Declining Student Focus in the Digital Distraction Era",
     "statement": "This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings."
-   },
-   {
-    "paper_id": "PAP-22daa55a3334",
-    "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
-    "statement": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice."
    }
   ],
   "documented_limitations": [
@@ -6850,7 +6951,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6858,10 +6959,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students explainable",
-   "openalex_matches": 45,
+   "openalex_matches": 47,
    "repositories": {
     "count": 0,
     "query": "smartphone distraction students explainable",
@@ -6881,21 +6982,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T20:00:10Z"
+   "checked_at": "2026-12-25T21:29:24Z"
   },
   "similar_projects": [
    "PRJ-64ed7635b80f"
   ],
   "references": [
+   "PAP-c8fab37510a6",
    "PAP-35fa4302f635",
    "PAP-a63d7c5964f8",
    "PAP-ea69ae505580",
    "PAP-a483911b2f59",
-   "PAP-e4c9fe0777b1",
-   "PAP-22daa55a3334"
+   "PAP-e4c9fe0777b1"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-cd8d192eb263",
@@ -6909,6 +7010,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-c8fab37510a6",
+    "title": "SMARTPHONE DISTRACTION AND SELF-REGULATION AS PERCEIVED ACADEMIC DISRUPTION AMONG UNIVERSITY STUDENTS",
+    "statement": "The findings of this study help shed light on the link between digital behaviour, students' self-regulatory practices, and academic experiences."
+   },
    {
     "paper_id": "PAP-35fa4302f635",
     "title": "Smartphone Distraction in Reading Activities: An Analysis of 10 Types and 12 Contributing Factors among EFL Students",
@@ -6933,11 +7039,6 @@
     "paper_id": "PAP-e4c9fe0777b1",
     "title": "Attention Crisis in Learning: Declining Student Focus in the Digital Distraction Era",
     "statement": "This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings."
-   },
-   {
-    "paper_id": "PAP-22daa55a3334",
-    "title": "Smartphone Use and Students’ Learning Concentration: Examining the Impact of Digital Distraction",
-    "statement": "This study aims to examine the effect of smartphone usage on students’ learning concentration and identify its implications for educational practice."
    }
   ],
   "documented_limitations": [
@@ -6947,7 +7048,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6955,10 +7056,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students field study",
-   "openalex_matches": 47,
+   "openalex_matches": 44,
    "repositories": {
     "count": 0,
     "query": "smartphone distraction students field study",
@@ -6978,21 +7079,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T20:00:17Z"
+   "checked_at": "2026-12-25T21:29:30Z"
   },
   "similar_projects": [
    "PRJ-64ed7635b80f"
   ],
   "references": [
+   "PAP-c8fab37510a6",
    "PAP-35fa4302f635",
    "PAP-a63d7c5964f8",
    "PAP-ea69ae505580",
    "PAP-a483911b2f59",
-   "PAP-e4c9fe0777b1",
-   "PAP-22daa55a3334"
+   "PAP-e4c9fe0777b1"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-623c8d29e61b",
@@ -7083,7 +7184,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T20:00:23Z"
+   "checked_at": "2026-12-25T21:29:37Z"
   },
   "similar_projects": [
    "PRJ-623c8d29e61b"
@@ -7097,7 +7198,7 @@
    "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-c8ce6c65857f",
@@ -7199,7 +7300,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-19T20:00:30Z"
+   "checked_at": "2026-12-25T21:29:44Z"
   },
   "similar_projects": [
    "PRJ-623c8d29e61b"
@@ -7213,7 +7314,7 @@
    "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-20"
+  "last_assessed": "2026-12-26"
  },
  {
   "id": "GAP-e674d8c7db32",

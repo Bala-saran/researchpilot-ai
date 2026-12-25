@@ -1184,5 +1184,57 @@
    "status": "Per-run request limit reached",
    "pending": 404
   }
+ },
+ {
+  "id": "RUN-2026-12-25T21:26:32Z-d07773",
+  "date": "2026-12-26",
+  "started_at": "2026-12-25T21:26:32Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "deep-compress",
+   "water-leak",
+   "focus-privacy",
+   "cloud-cost",
+   "rural-triage"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 1,
+    "failed": 4,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-25T21:29:58Z",
+  "new_papers": 6,
+  "duplicates_skipped": 84,
+  "new_gaps": 2,
+  "new_projects": 0,
+  "report": "reports/daily/2026-12-26.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 2,
+   "projects": 0,
+   "status": "Per-run request limit reached",
+   "pending": 402
+  }
  }
 ]

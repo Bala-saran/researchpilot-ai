@@ -1,5 +1,261 @@
 [
  {
+  "title": "SMARTPHONE DISTRACTION AND SELF-REGULATION AS PERCEIVED ACADEMIC DISRUPTION AMONG UNIVERSITY STUDENTS",
+  "authors": [
+   "Saira Ahsan",
+   "Saira Ijaz",
+   "Hafsah Khanum"
+  ],
+  "publication_date": "2026-12-21",
+  "abstract": "As smartphones are increasingly becoming a daily part of university students' lives, a growing concern has emerged about the potential impact of these devices on academic engagement, focus, and self-regulated behaviours. The current study focuses on the association between Smartphone Distraction, Self-Regulation and Academic Disturbance among University Students. The research design used was quantitative correlational design to study the relationship between the study variables. The data were collected using a structured questionnaire and analysed applying descriptive and inferential statistical techniques such as correlation, multiple regression and independent-samples comparisons. The results showed that there was a positive and statistically significant relationship between smartphone distraction and perceived academic disruption, meaning that the more the students are distracted by using their smartphones, the more they feel that their academic work is disrupted. Likewise, self-regulation was found to be positively linked to perceived academic disruption, reflecting the intricacy of behavioural control in students' digital and academic contexts. Additionally, using regression analysis, the study showed that both smartphone distraction and self-regulation were found to be significant factors in predicting variance in perceived academic disruption, and that self-regulation, being the relatively weaker predictor, was unable to account for more variance in the model. The findings of this study help shed light on the link between digital behaviour, students' self-regulatory practices, and academic experiences. The study underscores the need to educate students responsibly about the use of their smartphones, establish good self-regulation techniques, and foster positive classroom culture to reduce the distractions of technology and increase students' academic engagement.",
+  "doi": "10.84066/ljllrv5i10i202649",
+  "url": "https://doi.org/10.84066/ljllrv5i10i202649",
+  "venue": "Liberal Journal of Language and Literature Review",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "Crossref",
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-c8fab37510a6",
+  "first_seen": "2026-12-26",
+  "analysis_basis": "abstract-only",
+  "objective": "The findings of this study help shed light on the link between digital behaviour, students' self-regulatory practices, and academic experiences.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-25T21:27:10Z"
+  }
+ },
+ {
+  "title": "The impact of Quantization-Aware Distillation on adversarial robustness and safety alignment of LLMs",
+  "authors": [
+   "Tatiana Fesenko",
+   "Yuliia Kalashnikova"
+  ],
+  "publication_date": "2026-11-30",
+  "abstract": "The rapid proliferation of large language models (LLMs) has brought the problem of reducing their computational complexity without losing functional and safety characteristics to the forefront. One promising optimization direction is Quantization-Aware Distillation (QAD), which combines low-bit quantization and knowledge distillation. At the same time, the impact of QAD on model safety alignment and their robustness to modern adversarial attacks remains insufficiently studied. This work comprehensively investigates QAD's impact on LLM adversarial robustness and quantifies the trade-off between computational efficiency, generation quality, and safety alignment after low-bit compression. A reproducible experimental pipeline was developed for models from the Llama-3 and Qwen-2.5 families (FP16, INT6, INT4 configurations) using standardized Jailbreak and Prompt Injection attack scenarios. The experimental results show that 6-bit quantization provides the best balance between performance, generation quality, and adversarial robustness, whereas 4-bit compression is accompanied by a more substantial degradation of safety alignment characteristics than a decrease in language quality. The results indicate that cybersecurity criteria should be integral to evaluating modern compression methods for large language models. The SA-QAD concept is proposed, which integrates cybersecurity criteria into the compression loss function.",
+  "doi": "10.20535/2411-1031.2026.14.2.380936",
+  "url": "https://doi.org/10.20535/2411-1031.2026.14.2.380936",
+  "venue": "Collection \"Information Technology and Security\"",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-474fc56899cb",
+  "first_seen": "2026-12-26",
+  "analysis_basis": "abstract-only",
+  "objective": "This work comprehensively investigates QAD's impact on LLM adversarial robustness and quantifies the trade-off between computational efficiency, generation quality, and safety alignment after low-bit compression.",
+  "methodology": [
+   "large language model",
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-25T21:27:07Z"
+  }
+ },
+ {
+  "title": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+  "authors": [
+   "Muhammad Haroon",
+   "Abdul Rehman Antall",
+   "Muhammad Ali Hadi",
+   "Danyal Farhat"
+  ],
+  "publication_date": "2026-11-30",
+  "abstract": "Classifiers on cameras, drones and other edge devices are almost always compressed before deployment, and the most practical physical attack on them is an adversarial patch. Certified defenses such as PatchCleanser can guarantee that no patch of a given size changes a prediction, but no study has checked whether that guarantee survives compression of the classifier underneath it. We answer this with a controlled study of 148 trained models. We train a certifiable ResNet-18 on CIFAR-10 and compress it at 2x, 4x and 8x with quantization (FP16, post-training INT8, quantization-aware INT4), unstructured magnitude pruning and knowledge distillation. A dense network of the same size trained from scratch serves as a capacity control. Every configuration is trained with three seeds and compared with paired confidence intervals, and the 4x configurations are repeated on GTSRB, MobileNetV2 and ImageNette (ResNet-50). Compression that keeps the trained weights keeps the certificate: every quantized and pruned model stays within 1.5 pp of the baseline's 71.6% certified accuracy against a patch covering 2.4% of the image, even at 8x. Retraining a smaller network does not: the matched dense model loses 10.4 pp at 8x, about six points of certified accuracy for every point of clean accuracy, while a pruned model with the same number of non-zero weights certifies 9.0 pp more. The loss comes from capacity, not sparsity. Weight-preserving compression also keeps the full model's attack surface, so quantization offers no protection against patches made on the public full-precision model. Finally, accuracy under a single random occluder predicts certified accuracy far better than clean accuracy (Spearman $\\rho$ = +0.84 vs. +0.50), an attack-free check before deployment. ImageNette, where the full ResNet-50 is over-parameterized for its data, is the one setting in which smaller models certify more.",
+  "doi": "",
+  "url": "https://www.semanticscholar.org/paper/c091a42d408d7dc8ca69147e8dbcce443d2f7b0a",
+  "venue": "",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-d6f9122baf67",
+  "first_seen": "2026-12-26",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-25T21:27:08Z"
+  }
+ },
+ {
+  "title": "Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
+  "authors": [
+   "Peihong Li"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training. A lightweight gate network is designed to enable adaptive dynamic pruning of inputs and automatically allocate computing resources according to expression image complexity. A teacher-student architecture is employed for bidirectional knowledge distillation to compensate for accuracy loss caused by model compression. INT8 quantization-aware training is integrated to further reduce model size and inference latency, while Focal Loss and label smoothing loss are utilized to enhance robustness on imbalanced datasets. Experiments on the FER2013 dataset demonstrate that the proposed method achieves over 50% reduction in parameter and computational costs, 65% model size reduction, and 2.3-fold inference speed improvement with only 0.8% accuracy degradation. Outperforming mainstream lightweight networks in accuracy-efficiency balance, this approach provides an efficient lightweight solution for edge-based facial expression recognition.",
+  "doi": "10.62517/jike.202604218",
+  "url": "https://www.semanticscholar.org/paper/54ab7975a9afe9f9e00db2acc23252d92b387f4a",
+  "venue": "Journal of Intelligence and Knowledge Engineering",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3de9a307c7ed",
+  "first_seen": "2026-12-26",
+  "analysis_basis": "abstract-only",
+  "objective": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training.",
+  "methodology": [
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-25T21:27:08Z"
+  }
+ },
+ {
+  "title": "Lightweight Neural Architecture Search for On-Device Computer Vision Deployment",
+  "authors": [
+   "Sandeep Gupta",
+   "A. Taneja",
+   "Nidhi",
+   "Khushbu Garg",
+   "Anita Mudgal",
+   "Ankur Raj"
+  ],
+  "publication_date": "2026-03-12",
+  "abstract": "A Lightweight, hardware-aware Neural Architecture Search (NAS) framework is presented for automated discovery of compact, high-performance models tailored to on-device vision. The proposed pipeline combines a one-shot weight-sharing supernet with a learned latency predictor and a two-stage search (differentiable supernet training followed by evolutionary Pareto refinement) to jointly optimize accuracy, latency, and model size. Compression readiness is enforced during search by integrating LAMPinspired pruning-robustness estimation and channel-wise distillation (CWD) proxies, producing architectures that retain accuracy after pruning and quantization. Validation was performed on a cultural-heritage damage segmentation benchmark and standard vision datasets (COCO, Pascal VOC) using representative Android device profiles. Compared with a manually designed YOLOv8n-Ghost+LAMP+CWD baseline and other mobile networks (MobileNetV3, EfficientNet-Lite, FBNet, MnasNet), the searched models achieved a superior accuracy-efficiency Pareto front: models under $\\mathbf{3 ~ M B}$, sustained real-time operation (>200 FPS) on high-end devices, and up to $\\approx 3 \\% \\text{mAP}$ improvement over the compact baseline at comparable model sizes. The framework enables scalable, reproducible on-device deployment of compression-resilient architectures.",
+  "doi": "10.1109/iatmsi68868.2026.11465403",
+  "url": "https://www.semanticscholar.org/paper/681a4aba75411a54e9f5b225cc132dee2fa8c3b1",
+  "venue": "2026 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4be603c033d6",
+  "first_seen": "2026-12-26",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-25T21:27:08Z"
+  }
+ },
+ {
+  "title": "Model Compression vs. Adversarial Robustness: An Empirical Study on Language Models for Code",
+  "authors": [
+   "M. Awal",
+   "Mrigank Rochan",
+   "Chanchal K. Roy"
+  ],
+  "publication_date": "2025-08-05",
+  "abstract": "Transformer-based language models for code have shown remarkable performance in various software analytics tasks, but their adoption is hindered by high computational costs, slow inference speeds, and substantial environmental impact. Model compression techniques such as pruning, quantization, and knowledge distillation have gained traction in addressing these challenges. However, the impact of these strategies on the robustness of compressed language models for code in adversarial scenarios remains poorly understood. Understanding how these compressed models behave under adversarial attacks is essential for their safe and effective deployment in real-world applications. To bridge this knowledge gap, we conduct a comprehensive evaluation of how common compression strategies affect the adversarial robustness of compressed models. We assess the robustness of compressed versions of three widely used language models for code across three software analytics tasks, using six evaluation metrics and four commonly used classical adversarial attacks. Our findings indicate that compressed models generally maintain comparable performance to their uncompressed counterparts. However, when subjected to adversarial attacks, compressed models exhibit significantly reduced robustness. These results reveal a trade-off between model size reduction and adversarial robustness, underscoring the need for careful consideration when deploying compressed models in security-critical software applications. Our study highlights the need for further research into compression strategies that strike a balance between computational efficiency and adversarial robustness, which is essential for deploying reliable language models for code in real-world software applications.",
+  "doi": "10.48550/arxiv.2508.03949",
+  "url": "https://www.semanticscholar.org/paper/20cd4344bc4a426bbc0b71e237be1cf6f15be13f",
+  "venue": "arXiv.org",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "Semantic Scholar"
+  ],
+  "arxiv_id": "2508.03949",
+  "id": "PAP-82a913b79f56",
+  "first_seen": "2026-12-26",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer",
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-25T21:27:08Z"
+  }
+ },
+ {
   "title": "Integrated inventory management for e-retailers: Price-time dependent demand with time-sensitive holding, shortage costs under volume discount for perishables",
   "authors": [
    "Zhouding Liu",
@@ -223,7 +479,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:28Z"
+   "checked_at": "2026-12-25T21:28:55Z"
   }
  },
  {
@@ -3804,7 +4060,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:29Z"
+   "checked_at": "2026-12-25T21:27:27Z"
   }
  },
  {
@@ -4245,18 +4501,16 @@
   ],
   "limitations": [],
   "verification": {
-   "status": "Requires manual verification",
-   "confidence": "Low",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:28Z"
+   "checked_at": "2026-12-25T21:27:25Z"
   }
  },
  {
@@ -5259,7 +5513,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:44Z"
+   "checked_at": "2026-12-25T21:28:52Z"
   }
  },
  {
@@ -6063,16 +6317,18 @@
    "To overcome these limitations, Machine Learning (ML) and deep learning approaches have gained significant interest (Villanueva et al., 2023)."
   ],
   "verification": {
-   "status": "Partially verified",
-   "confidence": "Medium",
-   "flags": [],
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:42Z"
+   "checked_at": "2026-12-25T21:28:51Z"
   }
  },
  {
@@ -7171,7 +7427,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:41Z"
+   "checked_at": "2026-12-25T21:27:45Z"
   }
  },
  {
@@ -7415,7 +7671,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:45Z"
+   "checked_at": "2026-12-25T21:28:54Z"
   }
  },
  {
@@ -8101,7 +8357,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-22T21:39:38Z"
+   "checked_at": "2026-12-25T21:27:40Z"
   }
  },
  {
@@ -8143,7 +8399,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:39Z"
+   "checked_at": "2026-12-25T21:27:43Z"
   }
  },
  {
@@ -8185,7 +8441,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:45Z"
+   "checked_at": "2026-12-25T21:28:54Z"
   }
  },
  {
@@ -11300,7 +11556,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:12Z"
+   "checked_at": "2026-12-25T21:27:13Z"
   }
  },
  {
@@ -12164,7 +12420,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:01Z"
+   "checked_at": "2026-12-25T21:27:11Z"
   }
  },
  {
@@ -12792,7 +13048,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:16Z"
+   "checked_at": "2026-12-25T21:27:16Z"
   }
  },
  {
@@ -12878,7 +13134,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:15Z"
+   "checked_at": "2026-12-25T21:27:15Z"
   }
  },
  {
@@ -13823,7 +14079,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:30Z"
+   "checked_at": "2026-12-25T21:27:28Z"
   }
  },
  {
@@ -14036,7 +14292,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:18Z"
+   "checked_at": "2026-12-25T21:27:18Z"
   }
  },
  {
@@ -14993,7 +15249,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:33Z"
+   "checked_at": "2026-12-25T21:27:31Z"
   }
  },
  {
@@ -15748,7 +16004,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:31Z"
+   "checked_at": "2026-12-25T21:27:29Z"
   }
  },
  {
@@ -20450,7 +20706,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:36Z"
+   "checked_at": "2026-12-25T21:27:36Z"
   }
  },
  {
@@ -21073,7 +21329,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-22T21:39:35Z"
+   "checked_at": "2026-12-25T21:27:33Z"
   }
  },
  {

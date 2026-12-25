@@ -9285,5 +9285,591 @@
   "input_tokens": 682,
   "output_tokens": 3460,
   "first_seen": "2026-12-25"
+ },
+ {
+  "id": "ANA-7e494c7a50ad",
+  "paper_id": "PAP-c8fab37510a6",
+  "relevance": "medium",
+  "content_hash": "ffd868d9e45e",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study investigates the relationship between smartphone distraction, self-regulation, and perceived academic disruption in university students.",
+    "quote": "The current study focuses on the association between Smartphone Distraction, Self-Regulation and Academic Disturbance among University Students."
+   },
+   "problem": {
+    "text": "Smartphones may negatively affect university students' focus, academic engagement, and self-regulated behaviors.",
+    "quote": "a growing concern has emerged about the potential impact of these devices on academic engagement, focus, and self-regulated behaviours."
+   },
+   "methodology": [
+    {
+     "text": "A quantitative correlational study design was employed using data gathered from structured questionnaires.",
+     "quote": "The research design used was quantitative correlational design to study the relationship between the study variables."
+    },
+    {
+     "text": "Descriptive and inferential statistical techniques were applied, including correlation, multiple regression, and independent-samples comparisons.",
+     "quote": "The data were collected using a structured questionnaire and analysed applying descriptive and inferential statistical techniques such as correlation, multiple regression and independent-samples comparisons."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Smartphone distraction has a positive and statistically significant relationship with perceived academic disruption.",
+     "quote": "The results showed that there was a positive and statistically significant relationship between smartphone distraction and perceived academic disruption, meaning that the more the students are distracted by using their smartphones, the more they feel that their academic work is disrupted."
+    },
+    {
+     "text": "Both smartphone distraction and self-regulation significantly predict perceived academic disruption, with self-regulation serving as a weaker predictor.",
+     "quote": "Additionally, using regression analysis, the study showed that both smartphone distraction and self-regulation were found to be significant factors in predicting variance in perceived academic disruption, and that self-regulation, being the relatively weaker predictor, was unable to account for more variance in the model."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "The study emphasizes educating students on responsible smartphone use, establishing self-regulation strategies, and creating positive classroom environments.",
+     "quote": "The study underscores the need to educate students responsibly about the use of their smartphones, establish good self-regulation techniques, and foster positive classroom culture to reduce the distractions of technology and increase students' academic engagement."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Smartphones",
+     "quote": "smartphones"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:30:12Z",
+  "input_tokens": 438,
+  "output_tokens": 1884,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-a2298f8078cf",
+  "paper_id": "PAP-474fc56899cb",
+  "relevance": "low",
+  "content_hash": "7351643896e3",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Investigate the impact of Quantization-Aware Distillation on LLM adversarial robustness and quantify the trade-offs between computational efficiency, generation quality, and safety alignment following low-bit compression.",
+    "quote": "This work comprehensively investigates QAD's impact on LLM adversarial robustness and quantifies the trade-off between computational efficiency, generation quality, and safety alignment after low-bit compression."
+   },
+   "problem": {
+    "text": "The impact of Quantization-Aware Distillation on the safety alignment and adversarial robustness of large language models is currently insufficiently studied.",
+    "quote": "At the same time, the impact of QAD on model safety alignment and their robustness to modern adversarial attacks remains insufficiently studied."
+   },
+   "methodology": [
+    {
+     "text": "Created a reproducible evaluation pipeline for Llama-3 and Qwen-2.5 model families across FP16, INT6, and INT4 settings using standardized Jailbreak and Prompt Injection attack scenarios.",
+     "quote": "A reproducible experimental pipeline was developed for models from the Llama-3 and Qwen-2.5 families (FP16, INT6, INT4 configurations) using standardized Jailbreak and Prompt Injection attack scenarios."
+    },
+    {
+     "text": "Introduced the SA-QAD concept to integrate cybersecurity criteria into the loss function used during compression.",
+     "quote": "The SA-QAD concept is proposed, which integrates cybersecurity criteria into the compression loss function."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "6-bit quantization achieves the optimal balance between computational performance, text generation quality, and adversarial robustness, whereas 4-bit compression degrades safety alignment more severely than language quality.",
+     "quote": "The experimental results show that 6-bit quantization provides the best balance between performance, generation quality, and adversarial robustness, whereas 4-bit compression is accompanied by a more substantial degradation of safety alignment characteristics than a decrease in language quality."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Quantization-Aware Distillation (QAD)",
+     "quote": "Quantization-Aware Distillation (QAD)"
+    },
+    {
+     "text": "Llama-3",
+     "quote": "Llama-3"
+    },
+    {
+     "text": "Qwen-2.5",
+     "quote": "Qwen-2.5"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:30:38Z",
+  "input_tokens": 377,
+  "output_tokens": 2086,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-4288125bb820",
+  "paper_id": "PAP-d6f9122baf67",
+  "relevance": "low",
+  "content_hash": "493d5eb41711",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To investigate whether certified adversarial patch robustness guarantees survive various model compression techniques.",
+    "quote": "no study has checked whether that guarantee survives compression of the classifier underneath it. We answer this with a controlled study of 148 trained models."
+   },
+   "problem": {
+    "text": "Edge device classifiers are routinely compressed before deployment, but it is unknown whether certified defenses against physical adversarial patches remain effective after compression.",
+    "quote": "Classifiers on cameras, drones and other edge devices are almost always compressed before deployment, and the most practical physical attack on them is an adversarial patch. Certified defenses such as PatchCleanser can guarantee that no patch of a given size changes a prediction, but no study has checked whether that guarantee survives compression of the classifier underneath it."
+   },
+   "methodology": [
+    {
+     "text": "Evaluated 148 trained models by training a certifiable ResNet-18 on CIFAR-10 and compressing it at 2x, 4x, and 8x using FP16, post-training INT8, quantization-aware INT4, unstructured magnitude pruning, and knowledge distillation, with dense networks trained from scratch as capacity controls.",
+     "quote": "We train a certifiable ResNet-18 on CIFAR-10 and compress it at 2x, 4x and 8x with quantization (FP16, post-training INT8, quantization-aware INT4), unstructured magnitude pruning and knowledge distillation. A dense network of the same size trained from scratch serves as a capacity control."
+    },
+    {
+     "text": "Repeated 4x compression evaluations on GTSRB, MobileNetV2, and ImageNette (ResNet-50) using three seeds per configuration with paired confidence intervals.",
+     "quote": "Every configuration is trained with three seeds and compared with paired confidence intervals, and the 4x configurations are repeated on GTSRB, MobileNetV2 and ImageNette (ResNet-50)."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "CIFAR-10",
+     "quote": "CIFAR-10"
+    },
+    {
+     "text": "GTSRB",
+     "quote": "GTSRB"
+    },
+    {
+     "text": "ImageNette",
+     "quote": "ImageNette"
+    }
+   ],
+   "results": [
+    {
+     "text": "Weight-preserving compression techniques like quantization and pruning maintain certified accuracy within 1.5 percentage points of baseline across ratios up to 8x.",
+     "quote": "Compression that keeps the trained weights keeps the certificate: every quantized and pruned model stays within 1.5 pp of the baseline's 71.6% certified accuracy against a patch covering 2.4% of the image, even at 8x."
+    },
+    {
+     "text": "Retraining smaller dense networks leads to significant certified accuracy drops compared to pruned models with equal capacity.",
+     "quote": "Retraining a smaller network does not: the matched dense model loses 10.4 pp at 8x, about six points of certified accuracy for every point of clean accuracy, while a pruned model with the same number of non-zero weights certifies 9.0 pp more."
+    },
+    {
+     "text": "Quantization preserves the original full model's attack surface and provides no added protection against adversarial patches crafted on full-precision models.",
+     "quote": "Weight-preserving compression also keeps the full model's attack surface, so quantization offers no protection against patches made on the public full-precision model."
+    },
+    {
+     "text": "Accuracy measured under a single random occluder serves as a strong deployment predictor for certified accuracy without running attacks.",
+     "quote": "Finally, accuracy under a single random occluder predicts certified accuracy far better than clean accuracy (Spearman $\\rho$ = +0.84 vs. +0.50), an attack-free check before deployment."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "PatchCleanser",
+     "quote": "PatchCleanser"
+    },
+    {
+     "text": "ResNet-18",
+     "quote": "ResNet-18"
+    },
+    {
+     "text": "FP16",
+     "quote": "FP16"
+    },
+    {
+     "text": "INT8",
+     "quote": "INT8"
+    },
+    {
+     "text": "INT4",
+     "quote": "INT4"
+    },
+    {
+     "text": "MobileNetV2",
+     "quote": "MobileNetV2"
+    },
+    {
+     "text": "ResNet-50",
+     "quote": "ResNet-50"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:31:01Z",
+  "input_tokens": 561,
+  "output_tokens": 2965,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-74fd9a2c1e41",
+  "paper_id": "PAP-3de9a307c7ed",
+  "relevance": "low",
+  "content_hash": "d033d9a2a29f",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Develop a collaborative optimization method based on MobileNetV3 using dynamic pruning, knowledge distillation, and quantization-aware training for real-time facial expression recognition on mobile and edge devices.",
+    "quote": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training."
+   },
+   "problem": {
+    "text": "Real-time facial expression recognition on mobile and edge devices requires meeting lightweight requirements without compromising model accuracy.",
+    "quote": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices"
+   },
+   "methodology": [
+    {
+     "text": "Designed a lightweight gate network to dynamically prune inputs adaptively and allocate computing resources according to image complexity.",
+     "quote": "A lightweight gate network is designed to enable adaptive dynamic pruning of inputs and automatically allocate computing resources according to expression image complexity."
+    },
+    {
+     "text": "Employed a teacher-student architecture for bidirectional knowledge distillation to recover accuracy lost during model compression.",
+     "quote": "A teacher-student architecture is employed for bidirectional knowledge distillation to compensate for accuracy loss caused by model compression."
+    },
+    {
+     "text": "Integrated INT8 quantization-aware training along with Focal Loss and label smoothing loss to diminish model size and inference latency while handling imbalanced datasets.",
+     "quote": "INT8 quantization-aware training is integrated to further reduce model size and inference latency, while Focal Loss and label smoothing loss are utilized to enhance robustness on imbalanced datasets."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "FER2013 dataset",
+     "quote": "FER2013 dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "Achieved over 50% reduction in parameter and computational costs, a 65% model size reduction, and a 2.3-fold inference speedup with only 0.8% accuracy degradation.",
+     "quote": "the proposed method achieves over 50% reduction in parameter and computational costs, 65% model size reduction, and 2.3-fold inference speed improvement with only 0.8% accuracy degradation."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "MobileNetV3",
+     "quote": "MobileNetV3"
+    },
+    {
+     "text": "Dynamic pruning",
+     "quote": "dynamic pruning"
+    },
+    {
+     "text": "Knowledge distillation",
+     "quote": "knowledge distillation"
+    },
+    {
+     "text": "INT8 quantization-aware training",
+     "quote": "INT8 quantization-aware training"
+    },
+    {
+     "text": "Focal Loss",
+     "quote": "Focal Loss"
+    },
+    {
+     "text": "Label smoothing loss",
+     "quote": "label smoothing loss"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:31:29Z",
+  "input_tokens": 335,
+  "output_tokens": 2759,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-ee49180b1029",
+  "paper_id": "PAP-4be603c033d6",
+  "relevance": "low",
+  "content_hash": "c3a5101cb2fb",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective is to present a lightweight, hardware-aware Neural Architecture Search (NAS) framework for automatically discovering compact, high-performance vision models optimized for on-device deployment.",
+    "quote": "A Lightweight, hardware-aware Neural Architecture Search (NAS) framework is presented for automated discovery of compact, high-performance models tailored to on-device vision."
+   },
+   "problem": {
+    "text": "Jointly optimizing model accuracy, latency, and model size while ensuring architectures retain accuracy following pruning and quantization.",
+    "quote": "to jointly optimize accuracy, latency, and model size. Compression readiness is enforced during search by integrating LAMPinspired pruning-robustness estimation and channel-wise distillation (CWD) proxies, producing architectures that retain accuracy after pruning and quantization."
+   },
+   "methodology": [
+    {
+     "text": "The framework uses a one-shot weight-sharing supernet paired with a learned latency predictor and a two-stage search process involving differentiable supernet training and evolutionary Pareto refinement.",
+     "quote": "The proposed pipeline combines a one-shot weight-sharing supernet with a learned latency predictor and a two-stage search (differentiable supernet training followed by evolutionary Pareto refinement) to jointly optimize accuracy, latency, and model size."
+    },
+    {
+     "text": "Compression readiness is built into the search via LAMP-inspired pruning-robustness estimation and channel-wise distillation proxies.",
+     "quote": "Compression readiness is enforced during search by integrating LAMPinspired pruning-robustness estimation and channel-wise distillation (CWD) proxies, producing architectures that retain accuracy after pruning and quantization."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Cultural-heritage damage segmentation benchmark",
+     "quote": "cultural-heritage damage segmentation benchmark"
+    },
+    {
+     "text": "COCO dataset",
+     "quote": "COCO"
+    },
+    {
+     "text": "Pascal VOC dataset",
+     "quote": "Pascal VOC"
+    }
+   ],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Neural Architecture Search (NAS)",
+     "quote": "Neural Architecture Search (NAS)"
+    },
+    {
+     "text": "One-shot weight-sharing supernet",
+     "quote": "one-shot weight-sharing supernet"
+    },
+    {
+     "text": "Learned latency predictor",
+     "quote": "learned latency predictor"
+    },
+    {
+     "text": "Evolutionary Pareto refinement",
+     "quote": "evolutionary Pareto refinement"
+    },
+    {
+     "text": "LAMP-inspired pruning-robustness estimation",
+     "quote": "LAMPinspired pruning-robustness estimation"
+    },
+    {
+     "text": "Channel-wise distillation (CWD)",
+     "quote": "channel-wise distillation (CWD)"
+    },
+    {
+     "text": "YOLOv8n-Ghost",
+     "quote": "YOLOv8n-Ghost"
+    },
+    {
+     "text": "MobileNetV3",
+     "quote": "MobileNetV3"
+    },
+    {
+     "text": "EfficientNet-Lite",
+     "quote": "EfficientNet-Lite"
+    },
+    {
+     "text": "FBNet",
+     "quote": "FBNet"
+    },
+    {
+     "text": "MnasNet",
+     "quote": "MnasNet"
+    }
+   ]
+  },
+  "unsupported_removed": 1,
+  "quality_status": "needs_review",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:31:48Z",
+  "input_tokens": 387,
+  "output_tokens": 2322,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-08567d89582b",
+  "paper_id": "PAP-82a913b79f56",
+  "relevance": "low",
+  "content_hash": "c084df1469b6",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to conduct a comprehensive evaluation of how common model compression strategies affect the adversarial robustness of language models for code.",
+    "quote": "To bridge this knowledge gap, we conduct a comprehensive evaluation of how common compression strategies affect the adversarial robustness of compressed models."
+   },
+   "problem": {
+    "text": "The impact of compression strategies like pruning, quantization, and knowledge distillation on the adversarial robustness of language models for code is poorly understood, creating risks for real-world deployment.",
+    "quote": "However, the impact of these strategies on the robustness of compressed language models for code in adversarial scenarios remains poorly understood."
+   },
+   "methodology": [
+    {
+     "text": "Evaluated compressed versions of three language models for code across three software analytics tasks using six evaluation metrics and four classical adversarial attacks.",
+     "quote": "We assess the robustness of compressed versions of three widely used language models for code across three software analytics tasks, using six evaluation metrics and four commonly used classical adversarial attacks."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Compressed models maintain comparable standard performance to uncompressed models, but exhibit significantly reduced robustness when subjected to adversarial attacks.",
+     "quote": "Our findings indicate that compressed models generally maintain comparable performance to their uncompressed counterparts. However, when subjected to adversarial attacks, compressed models exhibit significantly reduced robustness."
+    },
+    {
+     "text": "A clear trade-off exists between model size reduction and adversarial robustness in language models for code.",
+     "quote": "These results reveal a trade-off between model size reduction and adversarial robustness, underscoring the need for careful consideration when deploying compressed models in security-critical software applications."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Research into novel compression strategies that balance computational efficiency with adversarial robustness.",
+     "quote": "Our study highlights the need for further research into compression strategies that strike a balance between computational efficiency and adversarial robustness, which is essential for deploying reliable language models for code in real-world software applications."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Transformer-based language models for code",
+     "quote": "Transformer-based language models for code"
+    },
+    {
+     "text": "Model compression techniques including pruning, quantization, and knowledge distillation",
+     "quote": "Model compression techniques such as pruning, quantization, and knowledge distillation"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:32:17Z",
+  "input_tokens": 392,
+  "output_tokens": 1681,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-7b5255292947",
+  "paper_id": "PAP-9e2e02703b54",
+  "relevance": "high",
+  "content_hash": "c36bc64740e2",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To develop an automated waste identification system using deep learning and computer vision for real-time waste classification and automatic segregation.",
+    "quote": "This paper alleviates these drawbacks by proposing an automated system of waste identification using deep learning and computer vision methods."
+   },
+   "problem": {
+    "text": "Manual waste sorting is laborious, time-consuming, and error-prone, creating obstacles for sustainable waste processing.",
+    "quote": "hand sorting is time consuming, laborious, and error-prone."
+   },
+   "methodology": [
+    {
+     "text": "An object detection convolutional neural network model is trained to classify and detect waste types (plastic, metal, paper, glass, non-recyclable) from real-time visuals/video streams deployed on an edge computing platform.",
+     "quote": "The recommended system applies an object detection model that is convolutional neural net to classify and detect the waste materials, including plastic, metal, paper, glass, and non-recyclable trash through visual images."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Experiments demonstrated high classification accuracy alongside consistent real-time operational performance.",
+     "quote": "It has been proven by experiments that the proposed strategy has a high classification accuracy and steady real-time performance."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Integrating the system into intelligent waste bins or robotic platforms for real-time urban deployment.",
+     "quote": "Moreover, the system may be combined with intelligent bins or robotic platforms to be deployed in terms of real time in urban areas."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Deep learning and computer vision methods",
+     "quote": "deep learning and computer vision methods"
+    },
+    {
+     "text": "Convolutional neural network",
+     "quote": "convolutional neural net"
+    },
+    {
+     "text": "Edge computing platform",
+     "quote": "edge computing platform"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:32:42Z",
+  "input_tokens": 356,
+  "output_tokens": 2345,
+  "first_seen": "2026-12-26"
+ },
+ {
+  "id": "ANA-028f3451b9ae",
+  "paper_id": "PAP-66597b4514bb",
+  "relevance": "high",
+  "content_hash": "059404d0e587",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "To design an intelligent paid rubbish recycling box using computer vision technology to improve rubbish classification accuracy and recycling efficiency.",
+    "quote": "this study has designed an intelligent paid rubbish recycling box integrated with computer vision technology."
+   },
+   "problem": {
+    "text": "Rapid urbanisation has caused a significant increase in household waste alongside low efficiency in traditional recycling methods.",
+    "quote": "rapid urbanisation leading to a significant increase in household waste and the low efficiency of traditional recycling methods"
+   },
+   "methodology": [
+    {
+     "text": "Used OpenMV hardware for capturing images.",
+     "quote": "The system uses OpenMV for image acquisition"
+    },
+    {
+     "text": "Employed Convolutional Neural Networks (CNN) with data augmentation techniques for automatic waste classification.",
+     "quote": "employs convolutional neural networks (CNN) to achieve automatic rubbish classification"
+    },
+    {
+     "text": "Implemented a 3D face recognition algorithm combining rigid region matching and an exclusion algorithm to execute payment while balancing recognition speed and accuracy.",
+     "quote": "completes payment through 3D face recognition"
+    }
+   ],
+   "datasets": [
+    {
+     "text": "MNIST dataset",
+     "quote": "MNIST dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "The CNN model attained 98.5% recognition accuracy on the MNIST dataset.",
+     "quote": "CNN achieves a 98.5% recognition accuracy on the MNIST dataset"
+    },
+    {
+     "text": "The 3D face recognition algorithm achieved 98.5% accuracy, performing better than DeepFace at 97.3%.",
+     "quote": "The 3D face recognition algorithm has an accuracy rate of 98.5% which is superior to DeepFace's 97.3%"
+    },
+    {
+     "text": "Computational load was reduced by 65.1% through rigid region matching and exclusion algorithm integration.",
+     "quote": "reducing 65.1% of the computational load"
+    },
+    {
+     "text": "The point reward system successfully encouraged user participation.",
+     "quote": "The point reward mechanism of the recycling box effectively promotes user participation."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "OpenMV",
+     "quote": "OpenMV"
+    },
+    {
+     "text": "Convolutional Neural Networks (CNN)",
+     "quote": "convolutional neural networks (CNN)"
+    },
+    {
+     "text": "3D face recognition",
+     "quote": "3D face recognition"
+    },
+    {
+     "text": "DeepFace",
+     "quote": "DeepFace"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-25T21:33:09Z",
+  "input_tokens": 334,
+  "output_tokens": 2054,
+  "first_seen": "2026-12-26"
  }
 ]
