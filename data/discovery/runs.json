@@ -921,5 +921,52 @@
   "dry_run": false,
   "community_projects": 0,
   "finished_at": "2026-12-25T21:39:18Z"
+ },
+ {
+  "id": "DISC-2026-12-27-602b1c",
+  "date": "2026-12-27",
+  "started_at": "2026-12-26T20:21:22Z",
+  "status": "partial",
+  "collectors": {
+   "papers": {
+    "ok": true,
+    "count": 70,
+    "at": "2026-12-26T20:21:23Z"
+   },
+   "limitations": {
+    "ok": true,
+    "count": 59,
+    "at": "2026-12-26T20:21:23Z"
+   },
+   "repositories": {
+    "ok": true,
+    "count": 0,
+    "at": "2026-12-26T20:21:51Z"
+   },
+   "datasets": {
+    "ok": true,
+    "count": 9,
+    "at": "2026-12-26T20:22:07Z"
+   },
+   "announcements": {
+    "ok": true,
+    "count": 0,
+    "at": "2026-12-26T20:22:10Z"
+   }
+  },
+  "evidence_total": 631,
+  "new_evidence": 7,
+  "candidates": 0,
+  "published": 0,
+  "rejected": 0,
+  "converted_to_updates": 0,
+  "community_check": "ok",
+  "community_duplicates": 0,
+  "updates": 2,
+  "ai": "paused: Gemini unavailable",
+  "errors": [],
+  "dry_run": false,
+  "community_projects": 0,
+  "finished_at": "2026-12-26T20:22:58Z"
  }
 ]

@@ -1,5 +1,213 @@
 [
  {
+  "title": "Assessing Metadata Quality and Standardization in New York City Open Government Data",
+  "authors": [
+   "Sierra Pasquale",
+   "Dimaz Cahya Ardhi",
+   "Dwi Puspita Sari"
+  ],
+  "publication_date": "2026-12-24",
+  "abstract": "Open government data (OGD) has become an important component of digital government initiatives globally. The mere publication of OGD datasets does not, however, guarantee their effective use, particularly when their usability remains limited. Despite the growing availability of OGD, metadata plays an essential role in enabling its discoverability and usability, yet its quality and standardization remain inconsistent across different OGD portals (OGDPs). This paper aims to assess metadata quality and standardization in the OGDP, particularly for the U.S. city of New York City (NYC). This study uses an observational approach and a metadata quality assessment to evaluate OGD. The preliminary findings of this study show that NYC datasets yield good assessment outcomes for systematic online observation of search engine results.",
+  "doi": "10.1002/pra2.70239",
+  "url": "https://doi.org/10.1002/pra2.70239",
+  "venue": "Proceedings of the Association for Information Science and Technology",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-0748f95bf91d",
+  "first_seen": "2026-12-27",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper aims to assess metadata quality and standardization in the OGDP, particularly for the U.S. city of New York City (NYC).",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-26T20:16:13Z"
+  }
+ },
+ {
+  "title": "PROGRESSIVE WEB APPLICATION DENGAN PENDEKATAN OFFLINE FIRST DAN SERVICE WORKER UNTUK PELAPORAN PENCURIAN KELAPA SAWIT",
+  "authors": [
+   "Muardi Wijayanto",
+   "Ikrimach"
+  ],
+  "publication_date": "2026-12-16",
+  "abstract": "Tindak pencurian Tandan Buah Segar (TBS) di area perkebunan kelapa sawit seringkali sulit ditanggulangi akibat keterbatasan infrastruktur jaringan telekomunikasi atau area blank spot. Kondisi ini menyebabkan sistem pelaporan masih bersifat konvensional, rentan terhadap kehilangan data bukti digital, dan memicu keterlambatan respons dari personel keamanan lapangan. Penelitian ini bertujuan untuk merancang dan mengimplementasikan aplikasi pelaporan insiden keamanan berbasis Progressive Web Application (PWA) guna menyelesaikan permasalahan konektivitas tersebut. Sistem dikembangkan menggunakan kerangka kerja Laravel dan Vue.js, dengan mengadopsi pendekatan Offline-First secara menyeluruh. Keandalan aplikasi dalam menjaga integritas data ditopang oleh integrasi komponen Service Worker dan IndexedDB sebagai penyangga penyimpanan lokal pada gawai pelapor ketika berada di luar jangkauan internet. Selain itu, mekanisme Background Sync memfasilitasi sinkronisasi data asinkron secara otomatis sesaat setelah perangkat kembali mendeteksi sinyal jaringan. Hasil pengujian User Acceptance Testing (UAT) yang melibatkan 15 responden menunjukkan persentase kelayakan akhir sebesar 89,16 persen, yang merepresentasikan kategori sangat layak. Kesimpulannya, implementasi arsitektur Offline-First pada aplikasi terbukti mampu mendokumentasikan insiden secara terstruktur, menjamin keutuhan bukti digital tanpa risiko kehilangan data, serta meningkatkan efektivitas penanganan keamanan.",
+  "doi": "10.51401/b5wakt04",
+  "url": "https://doi.org/10.51401/b5wakt04",
+  "venue": "Jurnal Informatika Teknologi dan Sains (Jinteks)",
+  "domain": "Cloud Computing",
+  "topic_ids": [
+   "pwa-campus"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-62da25d47971",
+  "first_seen": "2026-12-27",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-26T20:16:17Z"
+  }
+ },
+ {
+  "title": "Threshold-Calibrated XGBoost with TreeSHAP Explainability for Fraud Detection in Peer-to-Peer Digital Payments",
+  "authors": [
+   "Dhaval Chandarana",
+   "Hitesh Nimbark"
+  ],
+  "publication_date": "2026-07-31",
+  "abstract": "The rapid diffusion of peer-to-peer (P2P) digital payment infrastructures has intensified the demand for fraud detection systems that are simultaneously accurate, interpretable and operationally deployable. A substantial body of recent work optimises headline accuracy while leaving decision-threshold behaviour, minority-class recall, attribution transparency and deployment readiness largely unaddressed. This paper presents an end-to-end, explainable and threshold-aware fraud detection framework and evaluates it on a banking transaction corpus of 10,000 records exhibiting a moderate class imbalance of 2.52:1 (28.38 % fraudulent). Three structurally distinct learners — K-Nearest Neighbours (KNN), a one-dimensional Convolutional Neural Network (CNN) and Extreme Gradient Boosting (XGBoost) — are trained on an identical preprocessing pipeline and an identical stratified 80/20 partition, so that observed differences are attributable to inductive bias rather than to experimental artefacts. At the conventional operating point (τ = 0.50) the CNN attains the highest accuracy (0.7170) yet a recall of only 0.0035, flagging just 2 of 568 fraudulent transactions and rendering it operationally inert despite recording the highest area under the precision–recall curve (AUPRC = 0.4813). This dissociation between ranking quality and decision quality is the central empirical finding of the study: it demonstrates that accuracy, and even threshold-free ranking metrics, can conceal complete failure at the deployed operating point. Recalibrating the XGBoost decision threshold to τ* = 0.135 raises recall from 0.3151 to 0.8451 and the F1-score from 0.3825 to 0.5215, at the cost of a 4.2-fold increase in false positives. TreeSHAP attributions identify PreviousFraud, CreditScore and TransactionAmount as the dominant drivers, in agreement with independently computed point-biserial correlations. A Gradio interface with automated PDF report generation demonstrates real-time applicability. The framework is positioned against fifteen 2025–2026 studies through a structured systematic review, and its precision–recall trade-off is critically appraised rather than presented as an unqualified improvement.",
+  "doi": "10.70917/ijcisim-2026-4041",
+  "url": "https://doi.org/10.70917/ijcisim-2026-4041",
+  "venue": "International Journal of Computer Information Systems and Industrial Management Applications",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e4ee1e3e4b6a",
+  "first_seen": "2026-12-27",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents an end-to-end, explainable and threshold-aware fraud detection framework and evaluates it on a banking transaction corpus of 10,000 records exhibiting a moderate class imbalance of 2.52:1 (28.38 % fraudulent).",
+  "methodology": [
+   "convolutional neural network",
+   "gradient boosting",
+   "XGBoost",
+   "systematic review"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-26T20:16:14Z"
+  }
+ },
+ {
+  "title": "AI-BASED ONLINE FRAUD DETECTION USING MACHINE LEARNING TECHNIQUES A Proposed Framework for Intelligent Detection of Digital Payment Fraud",
+  "authors": [
+   "Vedika Vinay Kulkarni"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "The rapid growth of digital payments, online banking, e-commerce, and internet-based financial services has increased the risk of online financial fraud. Fraudulent activities such as credit card fraud, unauthorized transactions, identity theft, and suspicious online payments can cause financial losses to individuals and organizations. Traditional rule-based systems are useful for detecting known patterns but may be less effective when fraudulent behaviour changes. This paper presents a proposed artificial intelligence (AI)-based framework for online fraud detection using supervised machine learning techniques. The framework considers Logistic Regression, Decision Tree, Random Forest, and Extreme Gradient Boosting (XGBoost) for classifying transactions as genuine or fraudulent. The Credit Card Fraud Detection dataset is considered as a benchmark dataset, and preprocessing steps include data inspection, feature scaling, stratified splitting, and class-imbalance handling. Model performance is intended to be evaluated using accuracy, precision, recall, F1-score, receiver operating characteristic area under the curve (ROCAUC), and precision-recall area under the curve (PR-AUC). Since the models have not yet been executed in this study, numerical performance results are not claimed. The paper provides a reproducible methodology for comparing machine learning approaches and outlines considerations for future real-time fraud monitoring.",
+  "doi": "10.56975/ijcrt.v14i12.404340",
+  "url": "https://doi.org/10.56975/ijcrt.v14i12.404340",
+  "venue": "International Journal of Creative Research Thoughts",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "txn-anomaly"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-da1d881e0f75",
+  "first_seen": "2026-12-27",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a proposed artificial intelligence (AI)-based framework for online fraud detection using supervised machine learning techniques.",
+  "methodology": [
+   "random forest",
+   "gradient boosting",
+   "XGBoost"
+  ],
+  "limitations": [
+   "Since the models have not yet been executed in this study, numerical performance results are not claimed."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-26T20:16:15Z"
+  }
+ },
+ {
+  "title": "JS-TOD: Detecting Order-Dependent Flaky Tests in Jest",
+  "authors": [
+   "Negar Hashemi",
+   "Amjed Tahir",
+   "Shawn Rasheed",
+   "August Shi",
+   "Rachel Blagojevic"
+  ],
+  "publication_date": "2025-08-30",
+  "abstract": "We present JS-TOD (JavaScript Test Order-dependency Detector), a tool that can extract, reorder, and rerun Jest tests to reveal possible order-dependent test flakiness. Test order dependency is one of the leading causes of test flakiness. Ideally, each test should operate in isolation and yield consistent results no matter the sequence in which tests are run. However, in practice, test outcomes can vary depending on their execution order. JS-TOD employed a systematic approach to randomising tests, test suites, and describe blocks. The tool is highly customisable, as one can set the number of orders and reruns required (the default setting is 10 reorder and 10 reruns for each test and test suite). Our evaluation using JS-TOD reveals two main causes of test order dependency flakiness: shared files and shared mocking state between tests.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2509.00466",
+  "venue": "arXiv preprint",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2509.00466",
+  "id": "PAP-a5daf1ca3965",
+  "first_seen": "2026-12-27",
+  "analysis_basis": "abstract-only",
+  "objective": "We present JS-TOD (JavaScript Test Order-dependency Detector), a tool that can extract, reorder, and rerun Jest tests to reveal possible order-dependent test flakiness.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-26T20:16:15Z"
+  }
+ },
+ {
   "title": "SMARTPHONE DISTRACTION AND SELF-REGULATION AS PERCEIVED ACADEMIC DISRUPTION AMONG UNIVERSITY STUDENTS",
   "authors": [
    "Saira Ahsan",
@@ -878,7 +1086,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:28:03Z"
+   "checked_at": "2026-12-26T20:17:24Z"
   }
  },
  {
@@ -2916,7 +3124,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:53Z"
+   "checked_at": "2026-12-26T20:16:41Z"
   }
  },
  {
@@ -3093,7 +3301,7 @@
     "doi": true,
     "registry_match": false
    },
-   "checked_at": "2026-12-23T21:27:54Z"
+   "checked_at": "2026-12-26T20:16:41Z"
   }
  },
  {
@@ -3296,7 +3504,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:52Z"
+   "checked_at": "2026-12-26T20:16:40Z"
   }
  },
  {
@@ -7632,7 +7840,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-23T21:27:40Z"
+   "checked_at": "2026-12-26T20:16:19Z"
   }
  },
  {
@@ -7798,7 +8006,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:44Z"
+   "checked_at": "2026-12-26T20:16:23Z"
   }
  },
  {
@@ -7884,7 +8092,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:44Z"
+   "checked_at": "2026-12-26T20:16:23Z"
   }
  },
  {
@@ -7931,7 +8139,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:46Z"
+   "checked_at": "2026-12-26T20:16:33Z"
   }
  },
  {
@@ -8480,7 +8688,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:44Z"
+   "checked_at": "2026-12-26T20:16:23Z"
   }
  },
  {
@@ -8645,7 +8853,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:42Z"
+   "checked_at": "2026-12-26T20:16:21Z"
   }
  },
  {
@@ -17244,7 +17452,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:54Z"
+   "checked_at": "2026-12-26T20:16:42Z"
   }
  },
  {
@@ -17324,7 +17532,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:47Z"
+   "checked_at": "2026-12-26T20:16:36Z"
   }
  },
  {
@@ -17895,7 +18103,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:58Z"
+   "checked_at": "2026-12-26T20:16:54Z"
   }
  },
  {
@@ -18431,7 +18639,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:28:00Z"
+   "checked_at": "2026-12-26T20:17:06Z"
   }
  },
  {
@@ -18677,7 +18885,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:28:05Z"
+   "checked_at": "2026-12-26T20:17:29Z"
   }
  },
  {
@@ -19227,7 +19435,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:56Z"
+   "checked_at": "2026-12-26T20:16:54Z"
   }
  },
  {
@@ -19638,7 +19846,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-23T21:27:48Z"
+   "checked_at": "2026-12-26T20:16:37Z"
   }
  },
  {
@@ -20745,7 +20953,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:55Z"
+   "checked_at": "2026-12-26T20:16:42Z"
   }
  },
  {
@@ -21084,7 +21292,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:27:58Z"
+   "checked_at": "2026-12-26T20:16:56Z"
   }
  },
  {
@@ -21575,7 +21783,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-23T21:28:01Z"
+   "checked_at": "2026-12-26T20:17:15Z"
   }
  },
  {

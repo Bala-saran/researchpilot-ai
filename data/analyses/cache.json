@@ -11232,5 +11232,202 @@
    "input_tokens": 2732,
    "output_tokens": 3643
   }
+ },
+ "5c394d24ba38": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to assess metadata quality and standardization in open government data portals, specifically for New York City.",
+    "quote": "This paper aims to assess metadata quality and standardization in the OGDP, particularly for the U.S. city of New York City (NYC)."
+   },
+   "problem": {
+    "text": "While open government data is increasingly available, metadata quality and standardization remain inconsistent across portals, limiting usability and discoverability.",
+    "quote": "Despite the growing availability of OGD, metadata plays an essential role in enabling its discoverability and usability, yet its quality and standardization remain inconsistent across different OGD portals (OGDPs)."
+   },
+   "methodology": [
+    {
+     "text": "The study uses an observational approach combined with a metadata quality assessment to evaluate open government data.",
+     "quote": "This study uses an observational approach and a metadata quality assessment to evaluate OGD."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Open government datasets from New York City.",
+     "quote": "NYC datasets"
+    }
+   ],
+   "results": [
+    {
+     "text": "Preliminary findings show that NYC datasets yield good outcomes when evaluating systematic online observation of search engine results.",
+     "quote": "The preliminary findings of this study show that NYC datasets yield good assessment outcomes for systematic online observation of search engine results."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-26T20:19:02Z",
+   "prompt_version": "1",
+   "input_tokens": 269,
+   "output_tokens": 1811
+  }
+ },
+ "c0a8916b369f": {
+  "data": {
+   "objective": {
+    "text": "This study aims to design and implement a security incident reporting application based on a Progressive Web Application (PWA) to address connectivity issues in remote areas.",
+    "quote": "Penelitian ini bertujuan untuk merancang dan mengimplementasikan aplikasi pelaporan insiden keamanan berbasis Progressive Web Application (PWA) guna menyelesaikan permasalahan konektivitas tersebut."
+   },
+   "problem": {
+    "text": "Theft of Fresh Fruit Bunches in palm oil plantations is difficult to handle due to limited telecommunications infrastructure or blank spots, leading to conventional reporting systems, digital evidence loss, and delayed responses.",
+    "quote": "Tindak pencurian Tandan Buah Segar (TBS) di area perkebunan kelapa sawit seringkali sulit ditanggulangi akibat keterbatasan infrastruktur jaringan telekomunikasi atau area blank spot."
+   },
+   "methodology": [
+    {
+     "text": "The system was developed using Laravel and Vue.js frameworks, adopting an Offline-First approach.",
+     "quote": "Sistem dikembangkan menggunakan kerangka kerja Laravel dan Vue.js, dengan mengadopsi pendekatan Offline-First secara menyeluruh."
+    },
+    {
+     "text": "Service Worker and IndexedDB were integrated as local storage buffers on the user's device when internet connection is unavailable.",
+     "quote": "Keandalan aplikasi dalam menjaga integritas data ditopang oleh integrasi komponen Service Worker dan IndexedDB sebagai penyangga penyimpanan lokal pada gawai pelapor ketika berada di luar jangkauan internet."
+    },
+    {
+     "text": "Background Sync mechanism was implemented to handle automatic asynchronous data synchronization once a network signal is detected.",
+     "quote": "Selain itu, mekanisme Background Sync memfasilitasi sinkronisasi data asinkron secara otomatis sesaat setelah perangkat kembali mendeteksi sinyal jaringan."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "User Acceptance Testing (UAT) involving 15 respondents yielded a final feasibility percentage of 89.16%, categorized as highly feasible.",
+     "quote": "Hasil pengujian User Acceptance Testing (UAT) yang melibatkan 15 responden menunjukkan persentase kelayakan akhir sebesar 89,16 persen, yang merepresentasikan kategori sangat layak."
+    },
+    {
+     "text": "The Offline-First architecture successfully documented incidents in a structured manner, guaranteed digital evidence integrity without data loss, and enhanced security handling effectiveness.",
+     "quote": "Kesimpulannya, implementasi arsitektur Offline-First pada aplikasi terbukti mampu mendokumentasikan insiden secara terstruktur, menjamin keutuhan bukti digital tanpa risiko kehilangan data, serta meningkatkan efektivitas penanganan keamanan."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Progressive Web Application (PWA)",
+     "quote": "Progressive Web Application (PWA)"
+    },
+    {
+     "text": "Laravel",
+     "quote": "Laravel"
+    },
+    {
+     "text": "Vue.js",
+     "quote": "Vue.js"
+    },
+    {
+     "text": "Service Worker",
+     "quote": "Service Worker"
+    },
+    {
+     "text": "IndexedDB",
+     "quote": "IndexedDB"
+    },
+    {
+     "text": "Background Sync",
+     "quote": "Background Sync"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-26T20:19:47Z",
+   "prompt_version": "1",
+   "input_tokens": 431,
+   "output_tokens": 2161
+  }
+ },
+ "a65784768093": {
+  "data": {
+   "objective": {
+    "text": "To present and evaluate an end-to-end, explainable, and threshold-aware fraud detection framework on a peer-to-peer digital payments dataset.",
+    "quote": "This paper presents an end-to-end, explainable and threshold-aware fraud detection framework and evaluates it on a banking transaction corpus of 10,000 records exhibiting a moderate class imbalance of 2.52:1 (28.38 % fraudulent)."
+   },
+   "problem": {
+    "text": "Recent fraud detection work focuses on headline accuracy, neglecting decision-threshold behavior, minority-class recall, attribution transparency, and deployment readiness.",
+    "quote": "A substantial body of recent work optimises headline accuracy while leaving decision-threshold behaviour, minority-class recall, attribution transparency and deployment readiness largely unaddressed."
+   },
+   "methodology": [
+    {
+     "text": "Trained KNN, 1D CNN, and XGBoost models on a unified preprocessing pipeline with a stratified 80/20 dataset partition.",
+     "quote": "Three structurally distinct learners — K-Nearest Neighbours (KNN), a one-dimensional Convolutional Neural Network (CNN) and Extreme Gradient Boosting (XGBoost) — are trained on an identical preprocessing pipeline and an identical stratified 80/20 partition"
+    },
+    {
+     "text": "Recalibrated the decision threshold for XGBoost to improve minority-class recall.",
+     "quote": "Recalibrating the XGBoost decision threshold to τ* = 0.135 raises recall from 0.3151 to 0.8451 and the F1-score from 0.3825 to 0.5215"
+    },
+    {
+     "text": "Applied TreeSHAP attributions for model explainability and built a Gradio interface with automated PDF report generation.",
+     "quote": "TreeSHAP attributions identify PreviousFraud, CreditScore and TransactionAmount as the dominant drivers, in agreement with independently computed point-biserial correlations. A Gradio interface with automated PDF report generation demonstrates real-time applicability."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A banking transaction dataset of 10,000 records with a 28.38% fraud rate (2.52:1 class imbalance).",
+     "quote": "a banking transaction corpus of 10,000 records exhibiting a moderate class imbalance of 2.52:1 (28.38 % fraudulent)."
+    }
+   ],
+   "results": [
+    {
+     "text": "The CNN model achieved 0.7170 accuracy at default threshold (τ = 0.50) but suffered from a near-zero recall of 0.0035, failing to detect almost all fraudulent cases despite a high AUPRC of 0.4813.",
+     "quote": "At the conventional operating point (τ = 0.50) the CNN attains the highest accuracy (0.7170) yet a recall of only 0.0035, flagging just 2 of 568 fraudulent transactions and rendering it operationally inert despite recording the highest area under the precision–recall curve (AUPRC = 0.4813)."
+    },
+    {
+     "text": "Adjusting the decision threshold of XGBoost to τ* = 0.135 increased recall from 0.3151 to 0.8451 and F1-score from 0.3825 to 0.5215.",
+     "quote": "Recalibrating the XGBoost decision threshold to τ* = 0.135 raises recall from 0.3151 to 0.8451 and the F1-score from 0.3825 to 0.5215"
+    },
+    {
+     "text": "TreeSHAP feature attributions revealed PreviousFraud, CreditScore, and TransactionAmount as top explanatory features.",
+     "quote": "TreeSHAP attributions identify PreviousFraud, CreditScore and TransactionAmount as the dominant drivers, in agreement with independently computed point-biserial correlations."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Lowering the decision threshold resulted in a 4.2-fold increase in false positives.",
+     "quote": "at the cost of a 4.2-fold increase in false positives."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "K-Nearest Neighbours (KNN)",
+     "quote": "K-Nearest Neighbours (KNN)"
+    },
+    {
+     "text": "One-dimensional Convolutional Neural Network (CNN)",
+     "quote": "one-dimensional Convolutional Neural Network (CNN)"
+    },
+    {
+     "text": "Extreme Gradient Boosting (XGBoost)",
+     "quote": "Extreme Gradient Boosting (XGBoost)"
+    },
+    {
+     "text": "TreeSHAP",
+     "quote": "TreeSHAP"
+    },
+    {
+     "text": "Gradio",
+     "quote": "Gradio"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-26T20:20:44Z",
+   "prompt_version": "1",
+   "input_tokens": 613,
+   "output_tokens": 3283
+  }
  }
 }

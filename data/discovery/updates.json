@@ -2498,5 +2498,45 @@
   "date": "2026-12-26",
   "run_id": "DISC-2026-12-26-4a8c17",
   "status": "published"
+ },
+ {
+  "id": "UPD-8c14e0801e0a",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Waste Management in a Changing World: A Critical Narrative Review of the Global Practices, Circular-Economy Transition and Problems in Nigeria and Other Developing Countries",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "EV-f610ae05634a",
+   "title": "Waste Management in a Changing World: A Critical Narrative Review of the Global Practices, Circular-Economy Transition and Problems in Nigeria and Other Developing Countries",
+   "url": "https://zenodo.org/records/25487042",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-26T20:22:12Z",
+  "date": "2026-12-27",
+  "run_id": "DISC-2026-12-27-602b1c",
+  "status": "published"
+ },
+ {
+  "id": "UPD-94be33ec95ac",
+  "idea_id": "IDEA-flaky-tests",
+  "kind": "reference",
+  "text": "New related paper: JS-TOD: Detecting Order-Dependent Flaky Tests in Jest",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (flaky-tests).",
+  "quote": "",
+  "source": {
+   "id": "PAP-a5daf1ca3965",
+   "title": "JS-TOD: Detecting Order-Dependent Flaky Tests in Jest",
+   "url": "https://arxiv.org/abs/2509.00466",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-26T20:22:12Z",
+  "date": "2026-12-27",
+  "run_id": "DISC-2026-12-27-602b1c",
+  "status": "published"
  }
 ]

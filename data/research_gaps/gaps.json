@@ -539,12 +539,16 @@
   ],
   "documented_limitations": [
    {
+    "paper_id": "PAP-da1d881e0f75",
+    "quote": "Since the models have not yet been executed in this study, numerical performance results are not claimed."
+   },
+   {
     "paper_id": "PAP-05c2c0572a8a",
     "quote": "The study proposes a practical framework for implementing XAI in banking fraud detection systems and highlights future research directions, such as real-time applications and the integration of XAI with adaptive and learning-based approaches."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -552,10 +556,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "payment fraud detection privacy",
-   "openalex_matches": 626,
+   "openalex_matches": 632,
    "repositories": {
     "count": 20,
     "query": "payment fraud detection privacy",
@@ -588,7 +592,7 @@
     ]
    },
    "datasets": {
-    "count": 22,
+    "count": 23,
     "query": "payment AND fraud AND detection",
     "examples": [
      {
@@ -600,20 +604,20 @@
       "url": "https://zenodo.org/records/7325032"
      },
      {
+      "name": "MACHINE-LEARNING METHODS FOR DETECTING FRAUD IN BANK CARD PAYMENTS: AN EMPIRICAL COMPARISON AND IMPLICATIONS FOR UZBEKISTAN",
+      "url": "https://zenodo.org/records/25501714"
+     },
+     {
       "name": "ARTIFICIAL INTELLIGENCE IN COMBATING FINANCIAL FRAUD: PHISHING DETECTION AND PAYMENT CARD SECURITY",
       "url": "https://zenodo.org/records/23953887"
      },
      {
       "name": "Transaction Records Dataset from a Digital Payment System",
       "url": "https://zenodo.org/records/17092322"
-     },
-     {
-      "name": "KID34K: A Dataset for Identity Card Fraud Detection",
-      "url": "https://zenodo.org/records/8034016"
      }
     ]
    },
-   "checked_at": "2026-12-20T20:14:57Z"
+   "checked_at": "2026-12-26T20:17:55Z"
   },
   "similar_projects": [
    "PRJ-c1e9516169c0",
@@ -628,7 +632,7 @@
    "PAP-60c79e2bdb83"
   ],
   "first_seen": "2026-12-15",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-5231fd511966",
@@ -3691,12 +3695,16 @@
   ],
   "documented_limitations": [
    {
+    "paper_id": "PAP-da1d881e0f75",
+    "quote": "Since the models have not yet been executed in this study, numerical performance results are not claimed."
+   },
+   {
     "paper_id": "PAP-05c2c0572a8a",
     "quote": "The study proposes a practical framework for implementing XAI in banking fraud detection systems and highlights future research directions, such as real-time applications and the integration of XAI with adaptive and learning-based approaches."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3704,12 +3712,12 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "payment fraud detection india",
-   "openalex_matches": 319,
+   "openalex_matches": 323,
    "repositories": {
-    "count": 25,
+    "count": 24,
     "query": "payment fraud detection india",
     "examples": [
      {
@@ -3740,7 +3748,7 @@
     ]
    },
    "datasets": {
-    "count": 22,
+    "count": 23,
     "query": "payment AND fraud AND detection",
     "examples": [
      {
@@ -3752,20 +3760,20 @@
       "url": "https://zenodo.org/records/7325032"
      },
      {
+      "name": "MACHINE-LEARNING METHODS FOR DETECTING FRAUD IN BANK CARD PAYMENTS: AN EMPIRICAL COMPARISON AND IMPLICATIONS FOR UZBEKISTAN",
+      "url": "https://zenodo.org/records/25501714"
+     },
+     {
       "name": "ARTIFICIAL INTELLIGENCE IN COMBATING FINANCIAL FRAUD: PHISHING DETECTION AND PAYMENT CARD SECURITY",
       "url": "https://zenodo.org/records/23953887"
      },
      {
       "name": "Transaction Records Dataset from a Digital Payment System",
       "url": "https://zenodo.org/records/17092322"
-     },
-     {
-      "name": "KID34K: A Dataset for Identity Card Fraud Detection",
-      "url": "https://zenodo.org/records/8034016"
      }
     ]
    },
-   "checked_at": "2026-12-20T20:14:50Z"
+   "checked_at": "2026-12-26T20:17:48Z"
   },
   "similar_projects": [
    "PRJ-c1e9516169c0",
@@ -3780,7 +3788,7 @@
    "PAP-60c79e2bdb83"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-2b2026feaa20",
@@ -3964,7 +3972,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 18 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3972,10 +3980,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 18,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "flaky test detection field study",
-   "openalex_matches": 14,
+   "openalex_matches": 13,
    "repositories": {
     "count": 0,
     "query": "flaky test detection field study",
@@ -4007,7 +4015,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-20T20:15:04Z"
+   "checked_at": "2026-12-26T20:18:02Z"
   },
   "similar_projects": [
    "PRJ-7ea0fc54bef3"
@@ -4021,7 +4029,7 @@
    "PAP-0e12de2d7bf6"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-23c3288be012",
@@ -4077,7 +4085,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 18 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4085,7 +4093,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 18,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "flaky test detection india",
    "openalex_matches": 1,
@@ -4120,7 +4128,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-20T20:15:10Z"
+   "checked_at": "2026-12-26T20:18:09Z"
   },
   "similar_projects": [
    "PRJ-7ea0fc54bef3"
@@ -4134,7 +4142,7 @@
    "PAP-0e12de2d7bf6"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-cd3f46b42c1f",
@@ -4201,7 +4209,7 @@
    "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "scholarship eligibility recommendation field study",
-   "openalex_matches": 65,
+   "openalex_matches": 58,
    "repositories": {
     "count": 1,
     "query": "scholarship eligibility recommendation field study",
@@ -4227,7 +4235,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-20T20:15:17Z"
+   "checked_at": "2026-12-26T20:18:19Z"
   },
   "similar_projects": [
    "PRJ-cd3f46b42c1f"
@@ -4241,7 +4249,7 @@
    "PAP-55240e8e8766"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-eced8f1f9b67",
@@ -4308,7 +4316,7 @@
    "papers_screened": 14,
    "papers_mentioning": 0,
    "search_phrase": "scholarship eligibility recommendation low-cost",
-   "openalex_matches": 21,
+   "openalex_matches": 17,
    "repositories": {
     "count": 0,
     "query": "scholarship eligibility recommendation low-cost",
@@ -4328,7 +4336,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-20T20:15:24Z"
+   "checked_at": "2026-12-26T20:18:26Z"
   },
   "similar_projects": [
    "PRJ-cd3f46b42c1f"
@@ -4342,7 +4350,7 @@
    "PAP-55240e8e8766"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-86500067700e",
@@ -4356,6 +4364,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-62da25d47971",
+    "title": "PROGRESSIVE WEB APPLICATION DENGAN PENDEKATAN OFFLINE FIRST DAN SERVICE WORKER UNTUK PELAPORAN PENCURIAN KELAPA SAWIT",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-c1e9342fbf28",
     "title": "PROGRESSIVE WEB APPLICATION OFFLINE-FIRST MENGGUNAKAN SERVICE WORKER PADA POS WARUNG MAKAN HANA CHICKS",
@@ -4380,11 +4393,6 @@
     "paper_id": "PAP-d6fb27d9fc1e",
     "title": "A comparative performance analysis of progressive web application and native mobile applications for online learning platform",
     "statement": "In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented."
-   },
-   {
-    "paper_id": "PAP-5bfb6d23d179",
-    "title": "Implementation of an Offline-First Progressive Web App Architecture for Transactional System Resilience",
-    "statement": "This study aims to evaluate the architectural feasibility of an Offline-First Progressive Web App (PWA) strategy for preserving write-heavy POS transaction queues during controlled network failure scenarios."
    }
   ],
   "documented_limitations": [
@@ -4402,7 +4410,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 16 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 17 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4410,10 +4418,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 17,
    "papers_mentioning": 0,
    "search_phrase": "progressive web application explainable",
-   "openalex_matches": 258,
+   "openalex_matches": 222,
    "repositories": {
     "count": 4,
     "query": "progressive web application explainable",
@@ -4466,19 +4474,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-20T20:15:31Z"
+   "checked_at": "2026-12-26T20:18:33Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-62da25d47971",
    "PAP-c1e9342fbf28",
    "PAP-7c79bb0a781a",
    "PAP-43a7ecac3657",
    "PAP-9332447e139c",
-   "PAP-d6fb27d9fc1e",
-   "PAP-5bfb6d23d179"
+   "PAP-d6fb27d9fc1e"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-ef825169cba3",
@@ -4492,6 +4500,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-62da25d47971",
+    "title": "PROGRESSIVE WEB APPLICATION DENGAN PENDEKATAN OFFLINE FIRST DAN SERVICE WORKER UNTUK PELAPORAN PENCURIAN KELAPA SAWIT",
+    "statement": ""
+   },
    {
     "paper_id": "PAP-c1e9342fbf28",
     "title": "PROGRESSIVE WEB APPLICATION OFFLINE-FIRST MENGGUNAKAN SERVICE WORKER PADA POS WARUNG MAKAN HANA CHICKS",
@@ -4516,11 +4529,6 @@
     "paper_id": "PAP-d6fb27d9fc1e",
     "title": "A comparative performance analysis of progressive web application and native mobile applications for online learning platform",
     "statement": "In this study, the comparative assessment of Progressive Web Applications and native mobile applications with respect to their performance in online learning environments shall be presented."
-   },
-   {
-    "paper_id": "PAP-5bfb6d23d179",
-    "title": "Implementation of an Offline-First Progressive Web App Architecture for Transactional System Resilience",
-    "statement": "This study aims to evaluate the architectural feasibility of an Offline-First Progressive Web App (PWA) strategy for preserving write-heavy POS transaction queues during controlled network failure scenarios."
    }
   ],
   "documented_limitations": [
@@ -4538,7 +4546,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 16 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 17 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4546,10 +4554,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 17,
    "papers_mentioning": 0,
    "search_phrase": "progressive web application field study",
-   "openalex_matches": 481,
+   "openalex_matches": 429,
    "repositories": {
     "count": 1,
     "query": "progressive web application field study",
@@ -4587,19 +4595,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-20T20:15:37Z"
+   "checked_at": "2026-12-26T20:18:40Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-62da25d47971",
    "PAP-c1e9342fbf28",
    "PAP-7c79bb0a781a",
    "PAP-43a7ecac3657",
    "PAP-9332447e139c",
-   "PAP-d6fb27d9fc1e",
-   "PAP-5bfb6d23d179"
+   "PAP-d6fb27d9fc1e"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-f5c005bf9f3c",
@@ -7329,6 +7337,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-0748f95bf91d",
+    "title": "Assessing Metadata Quality and Standardization in New York City Open Government Data",
+    "statement": "This paper aims to assess metadata quality and standardization in the OGDP, particularly for the U.S. city of New York City (NYC)."
+   },
+   {
     "paper_id": "PAP-f31f52b43e29",
     "title": "Data Quality Enhancement and Open Government Data Outcomes: Evidence from Commissioned Research and Open Data Practices in Taiwan",
     "statement": ""
@@ -7352,11 +7365,6 @@
     "paper_id": "PAP-cd70ece19f3b",
     "title": "Assessing the Impact of Quality-by-Design on Knowledge Graph Construction from Open Government Data",
     "statement": "This article investigates the impact of incorporating Quality by Design (QbD) principles during the construction of knowledge graphs from open government data."
-   },
-   {
-    "paper_id": "PAP-772ebb85ca36",
-    "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -7366,7 +7374,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7374,12 +7382,12 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "open government data explainable",
-   "openalex_matches": 4498,
+   "openalex_matches": 4182,
    "repositories": {
-    "count": 14,
+    "count": 15,
     "query": "open government data explainable",
     "examples": [
      {
@@ -7398,19 +7406,19 @@
       "stars": 0
      },
      {
-      "name": "Viraj-Vataria/sme-distress-app",
-      "url": "https://github.com/Viraj-Vataria/sme-distress-app",
-      "stars": 0
+      "name": "tateitavaristch/precos-publicos-radar",
+      "url": "https://github.com/tateitavaristch/precos-publicos-radar",
+      "stars": 1
      },
      {
-      "name": "Zosmano/federal-contract-change-orders",
-      "url": "https://github.com/Zosmano/federal-contract-change-orders",
+      "name": "Viraj-Vataria/sme-distress-app",
+      "url": "https://github.com/Viraj-Vataria/sme-distress-app",
       "stars": 0
      }
     ]
    },
    "datasets": {
-    "count": 1513,
+    "count": 1572,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -7426,28 +7434,28 @@
       "url": "https://zenodo.org/records/23659898"
      },
      {
-      "name": "UNESCO–ISC CODATA Survey on the Implementation of the \"Data Policies for Times of Crisis Facilitated by Open Science\" (DPTC) Resources – anonymised public-release dataset",
-      "url": "https://zenodo.org/records/23157204"
-     },
-     {
       "name": "Data Set on Local Government Indicators in Chile",
       "url": "https://zenodo.org/records/7747171"
+     },
+     {
+      "name": "Open surface water gauging stations, Queensland",
+      "url": "https://zenodo.org/records/23678875"
      }
     ]
    },
-   "checked_at": "2026-12-20T20:14:36Z"
+   "checked_at": "2026-12-26T20:17:35Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-0748f95bf91d",
    "PAP-f31f52b43e29",
    "PAP-a366b7b1724f",
    "PAP-d3d0c5cbfdbe",
    "PAP-d277cc6c4c29",
-   "PAP-cd70ece19f3b",
-   "PAP-772ebb85ca36"
+   "PAP-cd70ece19f3b"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-d5d606c95ffa",
@@ -7461,6 +7469,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-0748f95bf91d",
+    "title": "Assessing Metadata Quality and Standardization in New York City Open Government Data",
+    "statement": "This paper aims to assess metadata quality and standardization in the OGDP, particularly for the U.S. city of New York City (NYC)."
+   },
    {
     "paper_id": "PAP-f31f52b43e29",
     "title": "Data Quality Enhancement and Open Government Data Outcomes: Evidence from Commissioned Research and Open Data Practices in Taiwan",
@@ -7485,11 +7498,6 @@
     "paper_id": "PAP-cd70ece19f3b",
     "title": "Assessing the Impact of Quality-by-Design on Knowledge Graph Construction from Open Government Data",
     "statement": "This article investigates the impact of incorporating Quality by Design (QbD) principles during the construction of knowledge graphs from open government data."
-   },
-   {
-    "paper_id": "PAP-772ebb85ca36",
-    "title": "Unlocking Government Open Data: Harnessing Open-Source LLMs for Rapid Insights and Beyond",
-    "statement": ""
    }
   ],
   "documented_limitations": [
@@ -7499,7 +7507,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7507,17 +7515,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "open government data field study",
-   "openalex_matches": 5945,
+   "openalex_matches": 5447,
    "repositories": {
     "count": 0,
     "query": "open government data field study",
     "examples": []
    },
    "datasets": {
-    "count": 1513,
+    "count": 1572,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -7533,28 +7541,28 @@
       "url": "https://zenodo.org/records/23659898"
      },
      {
-      "name": "UNESCO–ISC CODATA Survey on the Implementation of the \"Data Policies for Times of Crisis Facilitated by Open Science\" (DPTC) Resources – anonymised public-release dataset",
-      "url": "https://zenodo.org/records/23157204"
-     },
-     {
       "name": "Data Set on Local Government Indicators in Chile",
       "url": "https://zenodo.org/records/7747171"
+     },
+     {
+      "name": "Open surface water gauging stations, Queensland",
+      "url": "https://zenodo.org/records/23678875"
      }
     ]
    },
-   "checked_at": "2026-12-20T20:14:43Z"
+   "checked_at": "2026-12-26T20:17:41Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-0748f95bf91d",
    "PAP-f31f52b43e29",
    "PAP-a366b7b1724f",
    "PAP-d3d0c5cbfdbe",
    "PAP-d277cc6c4c29",
-   "PAP-cd70ece19f3b",
-   "PAP-772ebb85ca36"
+   "PAP-cd70ece19f3b"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-21"
+  "last_assessed": "2026-12-27"
  },
  {
   "id": "GAP-e1c25aea5cea",
