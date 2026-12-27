@@ -1,5 +1,83 @@
 [
  {
+  "title": "Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications",
+  "authors": [
+   "Siqi Lin",
+   "Qianheng Cheng",
+   "Yiping Mao"
+  ],
+  "publication_date": "2026-10-31",
+  "abstract": "Broken object-level authorization (BOLA) remains difficult to detect in black-box Web applications because external runtime monitors generally lack access to source code, authorization policies, and object-ownership records. This paper proposes a cross-evidence authorization-state learning method that reconstructs subject--resource--object--action relations from request--response transactions. The method represents authorization relations with confidence-aware states, aggregates positive and negative evidence while accounting for provenance independence, and applies contamination-gated promotion, evidence quarantine and rollback, expiration, and revocation. A Python prototype is evaluated using a deterministic synthetic benchmark comprising 64,400 requests across five independent random seeds. In this benchmark, the proposed method achieves 100.00% recall, an F1-score of 56.63%, and a false-positive rate of 33.65%, while the measured unauthorized-relation pollution rate is 0.00%. Ablation experiments show that removing provenance independence or evidence quarantine increases the pollution rate to 100.00%. The experiments provide an initial evaluation under controlled synthetic conditions.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2611.00738",
+  "venue": "arXiv preprint",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "api-security"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2611.00738",
+  "id": "PAP-9d5aeda40f0d",
+  "first_seen": "2026-12-28",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a cross-evidence authorization-state learning method that reconstructs subject--resource--object--action relations from request--response transactions.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-27T20:52:36Z"
+  }
+ },
+ {
+  "title": "CYBER SAFETY AWARENESS AMONG SCHOOL STUDENTS: A STUDY ON PASSWORD SECURITY AND ONLINE FRAUD",
+  "authors": [
+   "Amit Singla Ritisha Singla"
+  ],
+  "publication_date": "2025-07-09",
+  "abstract": "Abstract: The rapid growth of digital technology, online education, social networking, and internet-based communication has significantly increased the exposure of school students to cyber threats. Password insecurity, phishing, fraudulent links, fake online offers, identity theft, and misuse of personal information are among the major challenges affecting young internet users. Cyber safety awareness is therefore essential for protecting students from online fraud and promoting responsible digital behaviour. This research paper examines the importance of cyber safety awareness among school students, with particular emphasis on password security and the identification and prevention of online fraud. It discusses common cyber risks, factors influencing students’ online behaviour, and the role of schools, parents, and educational institutions in promoting cybersecurity education. The paper also presents a proposed framework for assessing students’ awareness of cyber safety practices. A descriptive and analytical approach is adopted, supported by a summary table of essential cyber safety practices. The study emphasizes that regular awareness programmes, practical training, strong password habits, and effective reporting mechanisms can contribute to a safer digital environment for school students. Keywords: Cyber Safety, School Students, Password Security, Online Fraud, Cybercrime Awareness, Digital Literacy, Internet Safety.",
+  "doi": "",
+  "url": "https://ajeee.co.in/index.php/ajeee/article/download/6758/5491",
+  "venue": "ACCENT JOURNAL OF ECONOMICS ECOLOGY & ENGINEERING",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "password-habits"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-50dce96ab35a",
+  "first_seen": "2026-12-28",
+  "analysis_basis": "abstract-only",
+  "objective": "This research paper examines the importance of cyber safety awareness among school students, with particular emphasis on password security and the identification and prevention of online fraud.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-27T20:52:36Z"
+  }
+ },
+ {
   "title": "Assessing Metadata Quality and Standardization in New York City Open Government Data",
   "authors": [
    "Sierra Pasquale",
@@ -1215,7 +1293,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:38Z"
+   "checked_at": "2026-12-27T20:53:06Z"
   }
  },
  {
@@ -1766,7 +1844,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:32Z"
+   "checked_at": "2026-12-27T20:52:58Z"
   }
  },
  {
@@ -5085,7 +5163,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:18Z"
+   "checked_at": "2026-12-27T20:52:42Z"
   }
  },
  {
@@ -9776,7 +9854,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:22Z"
+   "checked_at": "2026-12-27T20:52:48Z"
   }
  },
  {
@@ -9942,7 +10020,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:23Z"
+   "checked_at": "2026-12-27T20:52:49Z"
   }
  },
  {
@@ -10191,7 +10269,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:26Z"
+   "checked_at": "2026-12-27T20:52:52Z"
   }
  },
  {
@@ -10356,7 +10434,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:25Z"
+   "checked_at": "2026-12-27T20:52:50Z"
   }
  },
  {
@@ -10396,7 +10474,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:20Z"
+   "checked_at": "2026-12-27T20:52:46Z"
   }
  },
  {
@@ -11606,7 +11684,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:34Z"
+   "checked_at": "2026-12-27T20:52:59Z"
   }
  },
  {
@@ -12054,7 +12132,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:37Z"
+   "checked_at": "2026-12-27T20:53:05Z"
   }
  },
  {
@@ -12136,7 +12214,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:31Z"
+   "checked_at": "2026-12-27T20:52:56Z"
   }
  },
  {
@@ -12421,7 +12499,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:40Z"
+   "checked_at": "2026-12-27T20:53:09Z"
   }
  },
  {
@@ -12510,7 +12588,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:35Z"
+   "checked_at": "2026-12-27T20:53:04Z"
   }
  },
  {
@@ -12589,7 +12667,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:39Z"
+   "checked_at": "2026-12-27T20:53:07Z"
   }
  },
  {
@@ -13135,7 +13213,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-24T21:24:41Z"
+   "checked_at": "2026-12-27T20:53:09Z"
   }
  },
  {
@@ -18227,7 +18305,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:15Z"
+   "checked_at": "2026-12-27T20:52:39Z"
   }
  },
  {
@@ -20364,7 +20442,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:17Z"
+   "checked_at": "2026-12-27T20:52:41Z"
   }
  },
  {
@@ -21372,7 +21450,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:29Z"
+   "checked_at": "2026-12-27T20:52:55Z"
   }
  },
  {
@@ -22291,7 +22369,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:27Z"
+   "checked_at": "2026-12-27T20:52:52Z"
   }
  },
  {
@@ -22418,7 +22496,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-24T21:24:28Z"
+   "checked_at": "2026-12-27T20:52:54Z"
   }
  },
  {

@@ -11429,5 +11429,538 @@
    "input_tokens": 613,
    "output_tokens": 3283
   }
+ },
+ "b171a4c7301e": {
+  "data": {
+   "objective": {
+    "text": "The paper proposes a cross-evidence authorization-state learning method that reconstructs subject-resource-object-action relations from request-response transactions to detect BOLA.",
+    "quote": "This paper proposes a cross-evidence authorization-state learning method that reconstructs subject--resource--object--action relations from request--response transactions."
+   },
+   "problem": {
+    "text": "Broken object-level authorization (BOLA) is difficult to detect in black-box Web applications because runtime monitors lack access to source code, authorization policies, and object-ownership records.",
+    "quote": "Broken object-level authorization (BOLA) remains difficult to detect in black-box Web applications because external runtime monitors generally lack access to source code, authorization policies, and object-ownership records."
+   },
+   "methodology": [
+    {
+     "text": "The method represents authorization relations using confidence-aware states, aggregates positive and negative evidence while maintaining provenance independence, and applies contamination-gated promotion, evidence quarantine/rollback, expiration, and revocation.",
+     "quote": "The method represents authorization relations with confidence-aware states, aggregates positive and negative evidence while accounting for provenance independence, and applies contamination-gated promotion, evidence quarantine and rollback, expiration, and revocation."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A deterministic synthetic benchmark consisting of 64,400 requests across five independent random seeds.",
+     "quote": "a deterministic synthetic benchmark comprising 64,400 requests across five independent random seeds."
+    }
+   ],
+   "results": [
+    {
+     "text": "The approach achieved 100.00% recall, an F1-score of 56.63%, a false-positive rate of 33.65%, and a 0.00% unauthorized-relation pollution rate.",
+     "quote": "In this benchmark, the proposed method achieves 100.00% recall, an F1-score of 56.63%, and a false-positive rate of 33.65%, while the measured unauthorized-relation pollution rate is 0.00%."
+    },
+    {
+     "text": "Removing evidence quarantine or provenance independence in ablation experiments increased the pollution rate to 100.00%.",
+     "quote": "Ablation experiments show that removing provenance independence or evidence quarantine increases the pollution rate to 100.00%."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The evaluation is currently limited to initial testing under controlled synthetic conditions.",
+     "quote": "The experiments provide an initial evaluation under controlled synthetic conditions."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Python",
+     "quote": "A Python prototype is evaluated"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:55:21Z",
+   "prompt_version": "1",
+   "input_tokens": 356,
+   "output_tokens": 2347
+  }
+ },
+ "b8b2e1158c81": {
+  "data": {
+   "objective": {
+    "text": "The research paper aims to examine the importance of cyber safety awareness among school students, focusing on password security as well as identifying and preventing online fraud.",
+    "quote": "This research paper examines the importance of cyber safety awareness among school students, with particular emphasis on password security and the identification and prevention of online fraud."
+   },
+   "problem": {
+    "text": "Young internet users face major challenges including password insecurity, phishing, identity theft, and online fraud due to increased exposure to digital threats.",
+    "quote": "Password insecurity, phishing, fraudulent links, fake online offers, identity theft, and misuse of personal information are among the major challenges affecting young internet users."
+   },
+   "methodology": [
+    {
+     "text": "The paper uses a descriptive and analytical approach, accompanied by a framework for assessing student cyber safety awareness and a summary table of core cyber safety practices.",
+     "quote": "A descriptive and analytical approach is adopted, supported by a summary table of essential cyber safety practices."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Establishing regular awareness programmes, practical training, strong password habits, and reporting mechanisms helps create a safer digital environment for school students.",
+     "quote": "The study emphasizes that regular awareness programmes, practical training, strong password habits, and effective reporting mechanisms can contribute to a safer digital environment for school students."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:56:00Z",
+   "prompt_version": "1",
+   "input_tokens": 353,
+   "output_tokens": 1438
+  }
+ },
+ "57156a555222": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to present an AI-based framework for online fraud detection using supervised machine learning techniques.",
+    "quote": "This paper presents a proposed artificial intelligence (AI)-based framework for online fraud detection using supervised machine learning techniques."
+   },
+   "problem": {
+    "text": "Traditional rule-based fraud detection systems may become ineffective when patterns of fraudulent behavior change.",
+    "quote": "Traditional rule-based systems are useful for detecting known patterns but may be less effective when fraudulent behaviour changes."
+   },
+   "methodology": [
+    {
+     "text": "The framework considers Logistic Regression, Decision Tree, Random Forest, and XGBoost models to classify transactions as genuine or fraudulent.",
+     "quote": "The framework considers Logistic Regression, Decision Tree, Random Forest, and Extreme Gradient Boosting (XGBoost) for classifying transactions as genuine or fraudulent."
+    },
+    {
+     "text": "Preprocessing consists of data inspection, feature scaling, stratified splitting, and addressing class imbalance.",
+     "quote": "preprocessing steps include data inspection, feature scaling, stratified splitting, and class-imbalance handling."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Credit Card Fraud Detection dataset used as a benchmark dataset.",
+     "quote": "The Credit Card Fraud Detection dataset is considered as a benchmark dataset"
+    }
+   ],
+   "results": [],
+   "limitations": [
+    {
+     "text": "The proposed models have not yet been executed, so no numerical performance results are claimed.",
+     "quote": "Since the models have not yet been executed in this study, numerical performance results are not claimed."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Outlining considerations for real-time fraud monitoring in the future.",
+     "quote": "outlines considerations for future real-time fraud monitoring."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Logistic Regression",
+     "quote": "Logistic Regression"
+    },
+    {
+     "text": "Decision Tree",
+     "quote": "Decision Tree"
+    },
+    {
+     "text": "Random Forest",
+     "quote": "Random Forest"
+    },
+    {
+     "text": "Extreme Gradient Boosting (XGBoost)",
+     "quote": "Extreme Gradient Boosting (XGBoost)"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:56:23Z",
+   "prompt_version": "1",
+   "input_tokens": 379,
+   "output_tokens": 2615
+  }
+ },
+ "e36b7608ff23": {
+  "data": {
+   "objective": {
+    "text": "The paper presents JS-TOD, a tool designed to extract, reorder, and rerun Jest tests in order to identify potential order-dependent test flakiness.",
+    "quote": "We present JS-TOD (JavaScript Test Order-dependency Detector), a tool that can extract, reorder, and rerun Jest tests to reveal possible order-dependent test flakiness."
+   },
+   "problem": {
+    "text": "Test order dependency causes test flakiness because test outcomes change depending on the execution sequence rather than running in isolation.",
+    "quote": "Test order dependency is one of the leading causes of test flakiness. Ideally, each test should operate in isolation and yield consistent results no matter the sequence in which tests are run. However, in practice, test outcomes can vary depending on their execution order."
+   },
+   "methodology": [
+    {
+     "text": "JS-TOD systematically randomizes tests, test suites, and describe blocks with configurable settings for reruns and reordering counts.",
+     "quote": "JS-TOD employed a systematic approach to randomising tests, test suites, and describe blocks. The tool is highly customisable, as one can set the number of orders and reruns required (the default setting is 10 reorder and 10 reruns for each test and test suite)."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Evaluation identified two primary causes of test order dependency flakiness: shared files and shared mocking state between tests.",
+     "quote": "Our evaluation using JS-TOD reveals two main causes of test order dependency flakiness: shared files and shared mocking state between tests."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "JS-TOD",
+     "quote": "JS-TOD (JavaScript Test Order-dependency Detector)"
+    },
+    {
+     "text": "Jest",
+     "quote": "Jest"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:56:59Z",
+   "prompt_version": "1",
+   "input_tokens": 300,
+   "output_tokens": 1469
+  }
+ },
+ "2e5a9bc32490": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to create and evaluate a mobile application prototype called Adherence Tracker to increase adherence to ARV therapy.",
+    "quote": "This study aims to develop and analyze a mobile application prototype called Adherence Tracker as an effort to enhance adherence to ARV treatment."
+   },
+   "problem": {
+    "text": "Maintaining adherence to ARV treatment is a major difficulty for PLWHA in Surabaya.",
+    "quote": "Adherence to Antiretroviral (ARV) therapy remains a major challenge for People Living with HIV/AIDS (PLWHA) in Surabaya."
+   },
+   "methodology": [
+    {
+     "text": "The researchers used a qualitative case study methodology, gathering data via interviews, observations, and documentation from PLWHA and healthcare providers, and analyzed it using the Miles and Huberman model.",
+     "quote": "Employing a qualitative case study approach, data were collected through interviews, observations, and documentation involving PLWHA and healthcare professionals."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The application enhanced medication consistency through reminders, automated logging, and personalized motivation, achieving adherence rates above 85%.",
+     "quote": "The findings reveal that the application significantly improves medication consistency through reminder features, automated recording, and personalized motivational messages."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Adherence Tracker (a mobile application prototype)",
+     "quote": "mobile application prototype called Adherence Tracker"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:57:23Z",
+   "prompt_version": "1",
+   "input_tokens": 312,
+   "output_tokens": 1368
+  }
+ },
+ "1a78d4e2f199": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to review technologies involved in the collection and separation of glass waste and present the main technologies and computer vision sensors used in managing it.",
+    "quote": "The primary aim of this review is to examine the technologies specifically involved in the collection and separation stages of waste in which glass represents a major or exclusive fraction. The second objective is to present the main technologies and computer vision sensors currently used in managing glass waste."
+   },
+   "problem": {
+    "text": "Waste collection and recycling face challenges, with glass frequently grouped alongside other multi-class waste types that require segregation and classification.",
+    "quote": "addressing the challenges of waste collection and recycling across various sectors, including municipal, industrial, construction, and agricultural domains."
+   },
+   "methodology": [
+    {
+     "text": "The paper reviews literature covering laboratory developments, experiments on standard datasets, projects, patents, and real-world implementations.",
+     "quote": "This study not only references laboratory developments or experiments on standard datasets, but also includes projects, patents, and real-world implementations that are already delivering measurable results."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "The review includes experiments conducted on standard datasets.",
+     "quote": "experiments on standard datasets"
+    }
+   ],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Computer vision sensors and related collection and separation technologies for glass waste management.",
+     "quote": "computer vision sensors currently used in managing glass waste"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:57:59Z",
+   "prompt_version": "1",
+   "input_tokens": 302,
+   "output_tokens": 1920
+  }
+ },
+ "9c2732af8df8": {
+  "data": {
+   "objective": {
+    "text": "The study aims to determine the impact of financial literacy, financial attitude, and income on the personal financial management behavior of millennials in Lhokseumawe City.",
+    "quote": "This study aims to determine the influence of financial literacy, financial attitude, and income on personal financial management behavior of the millennial generation in Lhokseumawe City."
+   },
+   "problem": {
+    "text": "Millennials experience substantial economic pressures, rendering effective personal financial management critical.",
+    "quote": "As a productive demographic, millennials face significant economic pressures, making effective financial management crucial."
+   },
+   "methodology": [
+    {
+     "text": "A quantitative survey method was conducted using questionnaires administered to 100 randomly sampled millennial respondents.",
+     "quote": "The approach used in this study was quantitative, employing a survey method by distributing questionnaires to 100 respondents selected through simple random sampling techniques."
+    },
+    {
+     "text": "Multiple linear regression analysis was applied to test partial and simultaneous relationships between independent and dependent variables.",
+     "quote": "Data analysis was carried out using multiple linear regression to test the partial and simultaneous effects of the independent variables on the dependent variable."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Financial attitude partially has a significant effect on personal financial management behavior, whereas financial literacy and income do not have significant partial effects.",
+     "quote": "The results of the study indicate that, partially, financial attitude has a significant effect on personal financial management behavior, while financial literacy and income do not have a significant partial effect."
+    },
+    {
+     "text": "Simultaneously, financial literacy, financial attitude, and income significantly affect personal financial management behavior.",
+     "quote": "However, simultaneously, the three variables have a significant effect on the personal financial management behavior of the millennial generation in Lhokseumawe City."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:58:15Z",
+   "prompt_version": "1",
+   "input_tokens": 413,
+   "output_tokens": 1407
+  }
+ },
+ "99dd997aa508": {
+  "data": {
+   "objective": {
+    "text": "This study aims to examine the factors that can influence the financial management behavior of gamers who engage in lootbox transactions in the game Genshin Impact.",
+    "quote": "Penelitian ini bertujuan untuk meneliti faktor-faktor yang dapat memengaruhi financial management behavior gamers yang melakukan transaksi lootbox pada game Genshin Impact."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "Quantitative approach using primary data collected from 176 respondents through questionnaires.",
+     "quote": "Penelitian ini menggunakan pendekatan kuantitatif dengan data bersumber pada data primer yang didapatkan dari 176 responden yang dikumpulkan melalui penyebaran kuesioner."
+    },
+    {
+     "text": "Data analysis was performed using SEM-PLS (Structural Equation Modelling-Partial Least Square) technique.",
+     "quote": "Data yang telah terkumpul diolah menggunakan teknik analisis SEM-PLS (Structural Equation Modelling-Partial Least Square) dengan bantuan software SmartPLS 4."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Primary data from 176 respondents who are gamers with income who have made transactions in Genshin Impact.",
+     "quote": "data primer yang didapatkan dari 176 responden yang dikumpulkan melalui penyebaran kuesioner. Karakteristik responden pada penelitian ini adalah gamers yang memiliki income, dan pernah melakukan transaksi pada game Genshin Impact."
+    }
+   ],
+   "results": [
+    {
+     "text": "Financial attitude and locus of control have a significant effect on financial management behavior.",
+     "quote": "Hasil penelitian ini menunjukkan bahwa variabel financial attitude dan locus of control berpengaruh signifikan terhadap financial management behavior."
+    },
+    {
+     "text": "Income and financial literacy do not have an effect on financial management behavior.",
+     "quote": "Sedangkan variabel income dan financial literacy tidak berpengaruh terhadap financial management behavior."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "SmartPLS 4",
+     "quote": "SmartPLS 4"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T20:58:37Z",
+   "prompt_version": "1",
+   "input_tokens": 284,
+   "output_tokens": 1231
+  }
+ },
+ "94b5f7d87de3": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Integrating Vehicle Telemetry with Visual Data for Hazard Risk Assessment",
+     "not_addressed": "Most road damage mapping solutions rely exclusively on visual bounding boxes or distance sensing, without incorporating real-time dynamic vehicle telemetry to assess physical hazard impact.",
+     "why_it_matters": "Combining image-based pothole detection with accelerometer and GPS sensors enables mapping systems to quantify the actual severity of road damage and its potential dynamic risk to driving vehicles.",
+     "evidence": [
+      {
+       "paper_id": "PAP-b8a94edeb8d9",
+       "quote": "In addition to pothole bounding-box annotations, it provides accelerometer and GPS signals to characterize the vehicle dynamics during operation which might help identifying hazard severity and the potential risk to the vehicle."
+      }
+     ]
+    },
+    {
+     "title": "Automated Evidence Verification and Duplicate Detection in Civic Reporting",
+     "not_addressed": "Standard object detection pipelines flag issues in single images but lack mechanisms to verify whether multiple crowdsourced submissions represent the exact same physical road defect.",
+     "why_it_matters": "Incorporating perceptual hashing and feature matching algorithms allows municipalities to eliminate duplicate reports and filter unverified citizen submissions automatically before dispatching repair crews.",
+     "evidence": [
+      {
+       "paper_id": "PAP-25436f76ea62",
+       "quote": "SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Evaluation of detection models is often constrained to controlled environments or lacks evaluation against real-world normal road conditions, leaving unconstrained performance and false-alarm rates unmeasured.",
+     "evidence": [
+      {
+       "paper_id": "PAP-25436f76ea62",
+       "quote": "More extensive testing in civic environments is required."
+      },
+      {
+       "paper_id": "PAP-0409862c30d1",
+       "quote": "Because no normal-road cases were recorded, false-alarm performance remains unmeasured."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Studies report conflicting outcomes regarding the ease and accuracy of detecting road cracks compared to other damage types.",
+     "evidence": [
+      {
+       "paper_id": "PAP-25436f76ea62",
+       "quote": "For road cracks, precision was 0.862 and recall was 0.065."
+      },
+      {
+       "paper_id": "PAP-a58002d4cf18",
+       "quote": "Class-specific analysis showed that longitudinal cracks achieved the highest F1-score of 85.5%, whereas alligator cracks recorded the lowest at 79.7%, with the largest classification confusion occurring between potholes and alligator cracks."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T21:00:14Z",
+   "prompt_version": "1",
+   "input_tokens": 2644,
+   "output_tokens": 5234
+  }
+ },
+ "ac7c42b2d0d2": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Empirical Validation of Web Design Interventions for Usability and Technophobia",
+     "not_addressed": "The direct empirical connection between specific website-level design interventions and improvements in usability or reductions in technophobia has not been sufficiently evaluated.",
+     "why_it_matters": "Empirically testing design interventions ensures that public service websites effectively lower adoption barriers for users with limited digital literacy rather than relying solely on theoretical design guidelines.",
+     "evidence": [
+      {
+       "paper_id": "PAP-12e346d9e8a8",
+       "quote": "However, the connection between the above-mentioned design interventions and website-level usability and technophobia has not been sufficiently researched empirically."
+      }
+     ]
+    },
+    {
+     "title": "Integration of Cognitive and Communication Disabilities into Digital Accessibility Standards",
+     "not_addressed": "Standard accessibility guidelines often fail to fully incorporate or address the specific needs of individuals with cognitive and communication impairments, such as aphasia.",
+     "why_it_matters": "Expanding regulatory and digital accessibility standards to cover cognitive and communication disabilities ensures public web services are inclusive of broader user demographics.",
+     "evidence": [
+      {
+       "paper_id": "PAP-0c56686817ae",
+       "quote": "improving inclusive practices, strengthening regulatory compliances, and integrating cognitive and communication disabilities into digital accessibility standards."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": []
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T21:00:59Z",
+   "prompt_version": "1",
+   "input_tokens": 956,
+   "output_tokens": 2755
+  }
+ },
+ "9bdaffe48a0d": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Educating Students on Responsible Smartphone Usage and Self-Regulation",
+     "not_addressed": "Developing and evaluating targeted educational interventions to foster student self-regulation and positive classroom culture around smartphone use.",
+     "why_it_matters": "While self-regulation is a significant predictor of perceived academic disruption, it remains a weaker predictor on its own and requires structured educational frameworks to effectively mitigate tech-based distractions during study.",
+     "evidence": [
+      {
+       "paper_id": "PAP-c8fab37510a6",
+       "quote": "The study underscores the need to educate students responsibly about the use of their smartphones, establish good self-regulation techniques, and foster positive classroom culture to reduce the distractions of technology and increase students' academic engagement."
+      }
+     ]
+    },
+    {
+     "title": "Modularizing Digital Learning Materials and Implementing Notification-Free Sessions",
+     "not_addressed": "Structuring digital reading materials into smaller chunks paired with scheduled notification-free periods to manage student focus.",
+     "why_it_matters": "Digital reading environments introduce substantial cognitive load and frequent smartphone audio distractions; structuring content and enforcing quiet periods addresses both external triggers and internal attentional impulsiveness.",
+     "evidence": [
+      {
+       "paper_id": "PAP-35fa4302f635",
+       "quote": "Lecturers can divide digital texts into smaller sections to reduce cognitive load and allocate a specific “notification-free” period at the start of the session."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [],
+   "conflicts": [
+    {
+     "summary": "There are conflicting findings regarding whether self/emotional regulation plays a significant statistical role in relation to smartphone distraction and academic impact.",
+     "evidence": [
+      {
+       "paper_id": "PAP-c8fab37510a6",
+       "quote": "Additionally, using regression analysis, the study showed that both smartphone distraction and self-regulation were found to be significant factors in predicting variance in perceived academic disruption, and that self-regulation, being the relatively weaker predictor, was unable to account for more variance in the model."
+      },
+      {
+       "paper_id": "PAP-35fa4302f635",
+       "quote": "Emotional regulation and learning motivation did not show a significant correlation."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-27T21:01:28Z",
+   "prompt_version": "1",
+   "input_tokens": 1144,
+   "output_tokens": 2847
+  }
  }
 }

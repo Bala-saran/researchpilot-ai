@@ -420,9 +420,9 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "web performance optimization india",
-   "openalex_matches": 180,
+   "openalex_matches": 162,
    "repositories": {
-    "count": 19,
+    "count": 20,
     "query": "web performance optimization india",
     "examples": [
      {
@@ -441,13 +441,13 @@
       "stars": 0
      },
      {
-      "name": "Rajkumarsh11/Finance-Tool-India",
-      "url": "https://github.com/Rajkumarsh11/Finance-Tool-India",
+      "name": "Anuj4628/SUNMARG-INDIA-OFFICIAL-WEB",
+      "url": "https://github.com/Anuj4628/SUNMARG-INDIA-OFFICIAL-WEB",
       "stars": 0
      },
      {
-      "name": "zvinvb-code/Outpro-India-Website",
-      "url": "https://github.com/zvinvb-code/Outpro-India-Website",
+      "name": "Rajkumarsh11/Finance-Tool-India",
+      "url": "https://github.com/Rajkumarsh11/Finance-Tool-India",
       "stars": 0
      }
     ]
@@ -478,7 +478,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:23:42Z"
+   "checked_at": "2026-12-27T20:53:19Z"
   },
   "similar_projects": [
    "PRJ-6ce0589d5d01"
@@ -492,7 +492,7 @@
    "PAP-b87bf3de7f9c"
   ],
   "first_seen": "2026-12-16",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-7666e3294b83",
@@ -2575,7 +2575,7 @@
    "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "web performance optimization explainable",
-   "openalex_matches": 861,
+   "openalex_matches": 800,
    "repositories": {
     "count": 11,
     "query": "web performance optimization explainable",
@@ -2633,7 +2633,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:23:35Z"
+   "checked_at": "2026-12-27T20:53:12Z"
   },
   "similar_projects": [
    "PRJ-6ce0589d5d01"
@@ -2647,7 +2647,7 @@
    "PAP-b87bf3de7f9c"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-4836d1588df9",
@@ -2812,7 +2812,7 @@
    "papers_screened": 13,
    "papers_mentioning": 1,
    "search_phrase": "automated code review privacy",
-   "openalex_matches": 517,
+   "openalex_matches": 466,
    "repositories": {
     "count": 14,
     "query": "automated code review privacy",
@@ -2845,7 +2845,7 @@
     ]
    },
    "datasets": {
-    "count": 268,
+    "count": 282,
     "query": "automated AND code AND review",
     "examples": [
      {
@@ -2870,7 +2870,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:23:51Z"
+   "checked_at": "2026-12-27T20:53:26Z"
   },
   "similar_projects": [],
   "references": [
@@ -2882,7 +2882,7 @@
    "PAP-71773c7a10c3"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-5e2dbe897790",
@@ -2949,9 +2949,9 @@
    "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "automated code review explainable",
-   "openalex_matches": 830,
+   "openalex_matches": 723,
    "repositories": {
-    "count": 15,
+    "count": 17,
     "query": "automated code review explainable",
     "examples": [
      {
@@ -2982,7 +2982,7 @@
     ]
    },
    "datasets": {
-    "count": 268,
+    "count": 282,
     "query": "automated AND code AND review",
     "examples": [
      {
@@ -3007,7 +3007,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:23:58Z"
+   "checked_at": "2026-12-27T20:53:33Z"
   },
   "similar_projects": [],
   "references": [
@@ -3019,7 +3019,7 @@
    "PAP-71773c7a10c3"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-549fcbbc1a49",
@@ -3027,7 +3027,7 @@
   "aspect_id": "explain",
   "domain": "Cybersecurity",
   "title": "Authorisation mistakes in web APIs: limited attention to explanations and uncertainty shown to users",
-  "classification": "Existing research is crowded",
+  "classification": "Hypothesis requiring further validation",
   "origin": "rules",
   "confidence": "Low",
   "validation_status": "Not manually validated",
@@ -3054,14 +3054,14 @@
     "statement": "This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications."
    },
    {
+    "paper_id": "PAP-9d5aeda40f0d",
+    "title": "Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications",
+    "statement": "This paper proposes a cross-evidence authorization-state learning method that reconstructs subject--resource--object--action relations from request--response transactions."
+   },
+   {
     "paper_id": "PAP-9b6c1beb81d2",
     "title": "Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-8fe6015eb5f3",
-    "title": "ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications",
-    "statement": "We present ABSENTIA, a security scaffolding that turns general LLM agents into systematic vulnerability detectors for the backend of web applications, run as an audit by the developers and security engineers who maintain the code."
    }
   ],
   "documented_limitations": [
@@ -3071,7 +3071,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 12 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 13 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3079,10 +3079,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 12,
+   "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "broken access control explainable",
-   "openalex_matches": 350,
+   "openalex_matches": 165,
    "repositories": {
     "count": 1,
     "query": "broken access control explainable",
@@ -3094,8 +3094,33 @@
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-21T23:25:04Z"
+   "datasets": {
+    "count": 23,
+    "query": "broken AND access AND control",
+    "examples": [
+     {
+      "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
+      "url": "https://zenodo.org/records/25552891"
+     },
+     {
+      "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
+      "url": "https://zenodo.org/records/21627535"
+     },
+     {
+      "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
+      "url": "https://zenodo.org/records/24331042"
+     },
+     {
+      "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
+      "url": "https://zenodo.org/records/23058750"
+     },
+     {
+      "name": "CaughtOffside Football News Corpus",
+      "url": "https://zenodo.org/records/23400299"
+     }
+    ]
+   },
+   "checked_at": "2026-12-27T20:53:46Z"
   },
   "similar_projects": [
    "PRJ-b9d32d09a653"
@@ -3105,11 +3130,11 @@
    "PAP-779fb980530a",
    "PAP-15f1b0563949",
    "PAP-d2a89e10a0c0",
-   "PAP-9b6c1beb81d2",
-   "PAP-8fe6015eb5f3"
+   "PAP-9d5aeda40f0d",
+   "PAP-9b6c1beb81d2"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-b9d32d09a653",
@@ -3144,14 +3169,14 @@
     "statement": "This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications."
    },
    {
+    "paper_id": "PAP-9d5aeda40f0d",
+    "title": "Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications",
+    "statement": "This paper proposes a cross-evidence authorization-state learning method that reconstructs subject--resource--object--action relations from request--response transactions."
+   },
+   {
     "paper_id": "PAP-9b6c1beb81d2",
     "title": "Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study",
     "statement": ""
-   },
-   {
-    "paper_id": "PAP-8fe6015eb5f3",
-    "title": "ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications",
-    "statement": "We present ABSENTIA, a security scaffolding that turns general LLM agents into systematic vulnerability detectors for the backend of web applications, run as an audit by the developers and security engineers who maintain the code."
    }
   ],
   "documented_limitations": [
@@ -3161,7 +3186,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 12 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 13 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3169,10 +3194,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 12,
+   "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "broken access control india",
-   "openalex_matches": 100,
+   "openalex_matches": 50,
    "repositories": {
     "count": 1,
     "query": "broken access control india",
@@ -3180,12 +3205,37 @@
      {
       "name": "zszszszsz/.config",
       "url": "https://github.com/zszszszsz/.config",
-      "stars": 380
+      "stars": 381
      }
     ]
    },
-   "datasets": null,
-   "checked_at": "2026-12-21T23:25:11Z"
+   "datasets": {
+    "count": 23,
+    "query": "broken AND access AND control",
+    "examples": [
+     {
+      "name": "Replication package: state-aware authorization testing of the SINTESA academic information system",
+      "url": "https://zenodo.org/records/25552891"
+     },
+     {
+      "name": "WISP-1108: A WordPress Plugin Vulnerability Benchmark, with a 325-plugin untouched test set and a 100-CVE Wordfence external-validation set",
+      "url": "https://zenodo.org/records/21627535"
+     },
+     {
+      "name": "Bunshi: Dataset for the Shielding study for the Hospital de Valdecilla in Santander, Spain. Supplement: calculation spreadsheet for the 40 points",
+      "url": "https://zenodo.org/records/24331042"
+     },
+     {
+      "name": "Bans that never blocked: data and analysis code for measuring silent enforcement failure",
+      "url": "https://zenodo.org/records/23058750"
+     },
+     {
+      "name": "CaughtOffside Football News Corpus",
+      "url": "https://zenodo.org/records/23400299"
+     }
+    ]
+   },
+   "checked_at": "2026-12-27T20:53:52Z"
   },
   "similar_projects": [
    "PRJ-b9d32d09a653"
@@ -3195,11 +3245,11 @@
    "PAP-779fb980530a",
    "PAP-15f1b0563949",
    "PAP-d2a89e10a0c0",
-   "PAP-9b6c1beb81d2",
-   "PAP-8fe6015eb5f3"
+   "PAP-9d5aeda40f0d",
+   "PAP-9b6c1beb81d2"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-c5441070aae2",
@@ -3259,7 +3309,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 15 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 16 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3267,7 +3317,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 15,
+   "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "password security behaviour field study",
    "openalex_matches": 28,
@@ -3290,7 +3340,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:25:22Z"
+   "checked_at": "2026-12-27T20:53:59Z"
   },
   "similar_projects": [
    "PRJ-c5441070aae2"
@@ -3304,7 +3354,7 @@
    "PAP-b0bdfeb3fe58"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-614632d8c242",
@@ -3364,7 +3414,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 15 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 16 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -3372,10 +3422,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 15,
+   "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "password security behaviour india",
-   "openalex_matches": 12,
+   "openalex_matches": 13,
    "repositories": {
     "count": 0,
     "query": "password security behaviour india",
@@ -3395,7 +3445,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:25:29Z"
+   "checked_at": "2026-12-27T20:54:06Z"
   },
   "similar_projects": [
    "PRJ-c5441070aae2"
@@ -3409,7 +3459,7 @@
    "PAP-b0bdfeb3fe58"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-a0044366c776",
@@ -3472,7 +3522,7 @@
    "papers_screened": 22,
    "papers_mentioning": 2,
    "search_phrase": "energy consumption monitoring field study",
-   "openalex_matches": 3444,
+   "openalex_matches": 3226,
    "repositories": {
     "count": 1,
     "query": "energy consumption monitoring field study",
@@ -3485,7 +3535,7 @@
     ]
    },
    "datasets": {
-    "count": 178,
+    "count": 180,
     "query": "energy AND consumption AND monitoring",
     "examples": [
      {
@@ -3493,12 +3543,12 @@
       "url": "https://zenodo.org/records/1284446"
      },
      {
-      "name": "Sustainability and Performance Trustworthiness of IoT Monitoring Software Architectures in the Edge",
-      "url": "https://zenodo.org/records/18429310"
-     },
-     {
       "name": "DATA-DRIVEN ENERGY EFFICIENCY IN INJECTION MOLDING: IDENTIFYING HIDDEN ENERGY LOSSES VIA PRODUCTION AND ENERGY DATA FUSION",
       "url": "https://zenodo.org/records/20338544"
+     },
+     {
+      "name": "Sustainability and Performance Trustworthiness of IoT Monitoring Software Architectures in the Edge",
+      "url": "https://zenodo.org/records/18429310"
      },
      {
       "name": "Energy Consumption of IoT Monitoring Software Architectures in the Edge",
@@ -3510,7 +3560,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:25:37Z"
+   "checked_at": "2026-12-27T20:54:13Z"
   },
   "similar_projects": [],
   "references": [
@@ -3522,7 +3572,7 @@
    "PAP-ff2b0e19fff8"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-88883fc6f7dd",
@@ -3593,7 +3643,7 @@
    "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "energy consumption monitoring india",
-   "openalex_matches": 701,
+   "openalex_matches": 644,
    "repositories": {
     "count": 2,
     "query": "energy consumption monitoring india",
@@ -3611,7 +3661,7 @@
     ]
    },
    "datasets": {
-    "count": 178,
+    "count": 180,
     "query": "energy AND consumption AND monitoring",
     "examples": [
      {
@@ -3619,12 +3669,12 @@
       "url": "https://zenodo.org/records/1284446"
      },
      {
-      "name": "Sustainability and Performance Trustworthiness of IoT Monitoring Software Architectures in the Edge",
-      "url": "https://zenodo.org/records/18429310"
-     },
-     {
       "name": "DATA-DRIVEN ENERGY EFFICIENCY IN INJECTION MOLDING: IDENTIFYING HIDDEN ENERGY LOSSES VIA PRODUCTION AND ENERGY DATA FUSION",
       "url": "https://zenodo.org/records/20338544"
+     },
+     {
+      "name": "Sustainability and Performance Trustworthiness of IoT Monitoring Software Architectures in the Edge",
+      "url": "https://zenodo.org/records/18429310"
      },
      {
       "name": "Energy Consumption of IoT Monitoring Software Architectures in the Edge",
@@ -3636,7 +3686,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-21T23:25:44Z"
+   "checked_at": "2026-12-27T20:54:19Z"
   },
   "similar_projects": [],
   "references": [
@@ -3648,7 +3698,7 @@
    "PAP-ff2b0e19fff8"
   ],
   "first_seen": "2026-12-10",
-  "last_assessed": "2026-12-22"
+  "last_assessed": "2026-12-28"
  },
  {
   "id": "GAP-0743f82d7f8d",

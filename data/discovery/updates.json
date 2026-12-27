@@ -2538,5 +2538,45 @@
   "date": "2026-12-27",
   "run_id": "DISC-2026-12-27-602b1c",
   "status": "published"
+ },
+ {
+  "id": "UPD-65e9ec0cd96d",
+  "idea_id": "IDEA-code-review-aid",
+  "kind": "dataset",
+  "text": "Public dataset to evaluate (check the licence): Project Zion",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (code-review-aid).",
+  "quote": "",
+  "source": {
+   "id": "EV-e5a0a7209930",
+   "title": "Project Zion",
+   "url": "https://zenodo.org/records/25674397",
+   "kind": "dataset",
+   "origin": "Zenodo"
+  },
+  "created_at": "2026-12-27T21:04:31Z",
+  "date": "2026-12-28",
+  "run_id": "DISC-2026-12-28-b27b76",
+  "status": "published"
+ },
+ {
+  "id": "UPD-7be8b8e3672d",
+  "idea_id": "IDEA-password-habits",
+  "kind": "reference",
+  "text": "New related paper: CYBER SAFETY AWARENESS AMONG SCHOOL STUDENTS: A STUDY ON PASSWORD SECURITY AND ONLINE FRAUD",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (password-habits).",
+  "quote": "",
+  "source": {
+   "id": "PAP-50dce96ab35a",
+   "title": "CYBER SAFETY AWARENESS AMONG SCHOOL STUDENTS: A STUDY ON PASSWORD SECURITY AND ONLINE FRAUD",
+   "url": "https://ajeee.co.in/index.php/ajeee/article/download/6758/5491",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-27T21:04:31Z",
+  "date": "2026-12-28",
+  "run_id": "DISC-2026-12-28-b27b76",
+  "status": "published"
  }
 ]

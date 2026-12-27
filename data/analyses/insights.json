@@ -77,7 +77,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-25T21:33:09Z"
+  "analysed_at": "2026-12-27T20:58:37Z"
  },
  {
   "id": "phishing",
@@ -144,7 +144,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-25T21:33:09Z"
+  "analysed_at": "2026-12-27T20:58:37Z"
  },
  {
   "id": "open-data-quality",
@@ -233,7 +233,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-25T21:35:44Z"
+  "analysed_at": "2026-12-27T20:58:37Z"
  },
  {
   "id": "water-leak",
@@ -294,7 +294,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-27T21:00:59Z"
  },
  {
   "id": "cloud-cost",
@@ -312,7 +312,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-27T21:01:28Z"
  },
  {
   "id": "scholarship-finder",
@@ -404,14 +404,55 @@
   "id": "road-damage",
   "name": "Road damage mapping from phones",
   "papers_compared": [
+   "PAP-25436f76ea62",
+   "PAP-f3840542371a",
+   "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
    "PAP-741d984b9fbb",
    "PAP-b8a94edeb8d9",
-   "PAP-a58002d4cf18"
+   "PAP-a58002d4cf18",
+   "PAP-cb5310d233fc"
   ],
-  "recurring_limitations": [],
-  "possible_conflicts": [],
+  "recurring_limitations": [
+   {
+    "summary": "Evaluation of detection models is often constrained to controlled environments or lacks evaluation against real-world normal road conditions, leaving unconstrained performance and false-alarm rates unmeasured.",
+    "evidence": [
+     {
+      "paper_id": "PAP-25436f76ea62",
+      "quote": "More extensive testing in civic environments is required."
+     },
+     {
+      "paper_id": "PAP-0409862c30d1",
+      "quote": "Because no normal-road cases were recorded, false-alarm performance remains unmeasured."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "Studies report conflicting outcomes regarding the ease and accuracy of detecting road cracks compared to other damage types.",
+    "evidence": [
+     {
+      "paper_id": "PAP-25436f76ea62",
+      "quote": "For road cracks, precision was 0.862 and recall was 0.065."
+     },
+     {
+      "paper_id": "PAP-a58002d4cf18",
+      "quote": "Class-specific analysis showed that longitudinal cracks achieved the highest F1-score of 85.5%, whereas alligator cracks recorded the lowest at 79.7%, with the largest classification confusion occurring between potholes and alligator cracks."
+     }
+    ]
+   }
+  ],
   "dataset_coverage": {
+   "Public datasets were used to evaluate vision models.": [
+    "PAP-25436f76ea62"
+   ],
+   "NPD dataset used for testing pothole detection performance.": [
+    "PAP-f3840542371a"
+   ],
+   "A dataset composed of action-camera highway survey images split into nested subsets (500 to 34,316 images) and a test set of 41 held-out kilometers.": [
+    "PAP-2df81d8bb3ca"
+   ],
    "Road pole dataset": [
     "PAP-741d984b9fbb"
    ],
@@ -420,10 +461,13 @@
    ],
    "The RDD2022 dataset, which includes 55,007 annotated damage instances.": [
     "PAP-a58002d4cf18"
+   ],
+   "A comprehensive dataset consisting of annotated pothole images and standard road surfaces.": [
+    "PAP-cb5310d233fc"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-27T21:00:14Z"
  },
  {
   "id": "txn-anomaly",
@@ -536,6 +580,62 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-25T21:33:09Z"
+  "analysed_at": "2026-12-27T20:58:37Z"
+ },
+ {
+  "id": "web-a11y",
+  "name": "Usable public-service web forms",
+  "papers_compared": [
+   "PAP-378a54727cfc",
+   "PAP-0c56686817ae",
+   "PAP-12e346d9e8a8"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "A dataset composed of 10 public websites evaluated for accessibility barriers.": [
+    "PAP-378a54727cfc"
+   ],
+   "Eleven high-use Australian healthcare and government websites, including each homepage and one internal webpage.": [
+    "PAP-0c56686817ae"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-27T21:00:59Z"
+ },
+ {
+  "id": "focus-privacy",
+  "name": "Private study-time and distraction support",
+  "papers_compared": [
+   "PAP-c8fab37510a6",
+   "PAP-d10e192d0f44",
+   "PAP-35fa4302f635"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [
+   {
+    "summary": "There are conflicting findings regarding whether self/emotional regulation plays a significant statistical role in relation to smartphone distraction and academic impact.",
+    "evidence": [
+     {
+      "paper_id": "PAP-c8fab37510a6",
+      "quote": "Additionally, using regression analysis, the study showed that both smartphone distraction and self-regulation were found to be significant factors in predicting variance in perceived academic disruption, and that self-regulation, being the relatively weaker predictor, was unable to account for more variance in the model."
+     },
+     {
+      "paper_id": "PAP-35fa4302f635",
+      "quote": "Emotional regulation and learning motivation did not show a significant correlation."
+     }
+    ]
+   }
+  ],
+  "dataset_coverage": {
+   "Synthetic dataset containing 5,760 ground-truth poses.": [
+    "PAP-d10e192d0f44"
+   ],
+   "Responses to a 66-item questionnaire gathered from first-year English Study Program students.": [
+    "PAP-35fa4302f635"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-27T21:01:28Z"
  }
 ]
