@@ -10488,5 +10488,429 @@
   "input_tokens": 284,
   "output_tokens": 1231,
   "first_seen": "2026-12-28"
+ },
+ {
+  "id": "ANA-0f1c9b09fa2c",
+  "paper_id": "PAP-21378b7571ee",
+  "relevance": "medium",
+  "content_hash": "843e341fda3f",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The book aims to examine financial literacy in the hotel industry with respect to employees' personal financial management and financial resilience.",
+    "quote": "This book examines financial literacy in the hotel industry in relation to employees’ personal financial management and financial resilience."
+   },
+   "problem": {
+    "text": "Managing finances is challenging for hotel employees due to income fluctuations and seasonal employment.",
+    "quote": "For hotel employees, these decisions can be particularly challenging due to seasonal employment, fluctuations in working hours, and variations in earnings from tips, service charges, bonuses, and overtime payments."
+   },
+   "methodology": [
+    {
+     "text": "The study uses empirical survey data gathered from hotel employees in Ayvalık, Türkiye, analyzing differences based on seasonal vs. year-round employment and previous financial education.",
+     "quote": "The empirical component of the book draws on survey data collected from 220 hotel employees in Ayvalık, Türkiye."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Survey data collected from 220 hotel employees in Ayvalık, Türkiye.",
+     "quote": "survey data collected from 220 hotel employees in Ayvalık, Türkiye"
+    }
+   ],
+   "results": [],
+   "limitations": [],
+   "future_work": [],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:45:23Z",
+  "input_tokens": 403,
+  "output_tokens": 1157,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-07646676eb16",
+  "paper_id": "PAP-4eb8c414c234",
+  "relevance": "low",
+  "content_hash": "fba5ade24a9d",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "This study aims to examine how FinTech usage enhances financial discipline among working professionals in Bengaluru.",
+    "quote": "This study examines the role of FinTech usage in enhancing financial discipline among 200 working professionals in Bengaluru"
+   },
+   "problem": {
+    "text": "Many working professionals with stable incomes struggle with budgeting, saving, and paying bills on time due to limited financial literacy and irregular financial review habits.",
+    "quote": "many working professionals with stable incomes continue to struggle with budgeting, timely bill payment, and consistent saving because of limited financial literacy and irregular financial review habits."
+   },
+   "methodology": [
+    {
+     "text": "The study analyzed responses from a structured questionnaire using descriptive statistics, correlation, regression, and Chi-Square tests.",
+     "quote": "using a structured questionnaire analyzed through descriptive statistics, correlation, regression, and Chi-Square tests."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Data was collected from 200 working professionals in Bengaluru via a structured questionnaire.",
+     "quote": "200 working professionals in Bengaluru, using a structured questionnaire"
+    }
+   ],
+   "results": [
+    {
+     "text": "Difficulty adhering to a monthly budget is moderately correlated with missed payments.",
+     "quote": "difficulty adhering to a monthly budget is moderately correlated with missed payments (r = .323, p < .001)"
+    },
+    {
+     "text": "FinTech usage significantly predicts the achievement of monthly savings targets.",
+     "quote": "FinTech usage significantly predicts achievement of monthly savings targets (F = 45.442, p < .001)"
+    },
+    {
+     "text": "Regular FinTech use is significantly associated with responsible personal financial management.",
+     "quote": "regular FinTech use is significantly associated with more responsible personal financial management (χ² = 53.446, df = 12, p < .001)"
+    },
+    {
+     "text": "FinTech tools meaningfully support budgeting, saving, and debt management, though investment and lending tool adoption remains low.",
+     "quote": "The study concludes that FinTech tools meaningfully support budgeting, saving, and debt management, although adoption of investment and lending tools remains comparatively low."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": []
+  },
+  "unsupported_removed": 1,
+  "quality_status": "needs_review",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:46:19Z",
+  "input_tokens": 381,
+  "output_tokens": 2110,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-6d3df06af409",
+  "paper_id": "PAP-7c56c0bcf69a",
+  "relevance": "low",
+  "content_hash": "a1f28b7012ed",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to investigate how structured financial planning assists individuals in managing savings, investments, and risks, as well as how goal classification influences financial behaviour.",
+    "quote": "This study explores how structured financial planning supports individuals in managing savings, investments, and risks effectively."
+   },
+   "problem": {
+    "text": "Limited financial awareness, income uncertainty, and behavioural biases act as barriers to effective financial planning.",
+    "quote": "However, factors such as limited financial awareness, income uncertainty, and behavioural biases act as significant barriers to effective planning."
+   },
+   "methodology": [
+    {
+     "text": "The paper uses secondary data extracted from academic sources, financial reports, and theoretical frameworks.",
+     "quote": "The research is based on secondary data collected from academic sources, financial reports, and existing theoretical frameworks."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Individuals with clear financial goals demonstrate stronger financial discipline, consistent saving habits, and more strategic investment choices.",
+     "quote": "The findings reveal that individuals with well-defined financial goals tend to exhibit greater financial discipline, consistent saving habits, and more strategic investment decisions."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:46:54Z",
+  "input_tokens": 314,
+  "output_tokens": 1927,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-7203eb67c616",
+  "paper_id": "PAP-cec202fd5bc3",
+  "relevance": "high",
+  "content_hash": "d7435c2c720a",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to develop AI-driven algorithms tailored for waste classification, route optimization, and recycling process enhancement.",
+    "quote": "This paper proposes the development of Artificial Intelligence (AI)-driven algorithms tailored for waste classification, route optimization, and recycling process enhancement."
+   },
+   "problem": {
+    "text": "Efficient waste management and recycling pose critical challenges in urban sustainability and environmental protection.",
+    "quote": "Efficient waste management and recycling are critical challenges in urban sustainability and environmental protection."
+   },
+   "methodology": [
+    {
+     "text": "Combining machine learning, computer vision, and predictive analytics to classify waste materials, predict generation patterns, and optimize collection schedules.",
+     "quote": "Using a combination of machine learning, computer vision, and predictive analytics, the system intelligently classifies waste materials, predicts waste generation patterns, and optimizes collection schedules."
+    },
+    {
+     "text": "Using a custom convolutional neural network (CNN) for real-time waste image classification.",
+     "quote": "A custom convolutional neural network (CNN) is used for real-time waste image classification"
+    },
+    {
+     "text": "Applying reinforcement learning to optimize collection routes.",
+     "quote": "reinforcement learning is applied for optimizing collection routes."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Real-world datasets were used for experimental testing.",
+     "quote": "real-world datasets"
+    }
+   ],
+   "results": [
+    {
+     "text": "Experiments demonstrated significant improvements in classification accuracy and operational efficiency.",
+     "quote": "Experimental results using real-world datasets demonstrate significant improvements in classification accuracy and operational efficiency."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Artificial Intelligence (AI)",
+     "quote": "Artificial Intelligence (AI)"
+    },
+    {
+     "text": "Machine learning",
+     "quote": "machine learning"
+    },
+    {
+     "text": "Computer vision",
+     "quote": "computer vision"
+    },
+    {
+     "text": "Predictive analytics",
+     "quote": "predictive analytics"
+    },
+    {
+     "text": "Convolutional neural network (CNN)",
+     "quote": "convolutional neural network (CNN)"
+    },
+    {
+     "text": "Reinforcement learning",
+     "quote": "reinforcement learning"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:49:48Z",
+  "input_tokens": 263,
+  "output_tokens": 2275,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-20d784d3a738",
+  "paper_id": "PAP-63bfbca887b5",
+  "relevance": "medium",
+  "content_hash": "cbd78165bd6c",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective of the paper is to examine the financial literacy of PNP personnel in Dagupan City, focusing on how irregular income and high-stress conditions impact their financial decision-making, and to guide future financial literacy programs for military officers.",
+    "quote": "The purpose is to guide future financial literacy programs for military officers, benefiting individuals, their families, coworkers, and the community."
+   },
+   "problem": {
+    "text": "PNP personnel suffer from a significant lack of financial management skills and struggle with budgeting, saving, and investing due to the absence of formal finance education in PNP training curricula and demanding work conditions.",
+    "quote": "Findings revealed a significant lack of financial management skills attributed to the absence of formal finance education in PNP training curricula and the demanding nature of police work."
+   },
+   "methodology": [
+    {
+     "text": "The study utilized a mixed-methods approach to gather data via surveys and interviews with PNP personnel.",
+     "quote": "Using a mixed-methods approach, the study collected data through surveys and interviews with PNP personnel."
+    },
+    {
+     "text": "The researchers performed quantitative analysis of survey data alongside qualitative insights from interviews, focus groups, and case studies.",
+     "quote": "combining quantitative analysis of survey data with qualitative insights from interviews, focus groups, and case studies."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Mid-level officers, specifically Police Staff Sergeants, were the most engaged participants, indicating that officers with extended financial responsibilities seek financial education more.",
+     "quote": "The study found that mid-level officers, particularly Police Staff Sergeants (PSSG), were the most engaged participants, suggesting that officers with extended financial responsibilities are more likely to seek financial education."
+    },
+    {
+     "text": "While a few officers exhibited adequate financial knowledge, the majority struggled with basic financial tasks including budgeting, saving, and investing.",
+     "quote": "While some officers demonstrated adequate financial knowledge, most struggled with budgeting, saving, and investing."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Integrating comprehensive financial literacy programs into PNP training curricula and fostering collaboration with financial institutions.",
+     "quote": "Recommendations highlighted the need for integrating financial literacy programs into PNP training to address these gaps."
+    }
+   ],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:50:21Z",
+  "input_tokens": 424,
+  "output_tokens": 2316,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-570cace4ed41",
+  "paper_id": "PAP-0bebacf9c8cb",
+  "relevance": "low",
+  "content_hash": "db57b180099e",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Analyze the influence of income, financial literacy, financial behavior, and lifestyle on the personal financial management of employees at RSUD Pemangkat.",
+    "quote": "This study aims to analyze the influence of income, financial literacy, financial behavior, and lifestyle on the personal financial management of employees at RSUD Pemangkat."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "Associative quantitative approach using questionnaires distributed to civil servants, evaluated with multiple linear regression, instrument testing, and classical assumption tests.",
+     "quote": "The research uses an associative quantitative approach with data collected through questionnaires distributed to 188 civil servants as respondents. The data analysis technique applies multiple linear regression along with instrument testing and classical assumption tests."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Questionnaire data from 188 civil servant respondents at RSUD Pemangkat.",
+     "quote": "data collected through questionnaires distributed to 188 civil servants as respondents"
+    }
+   ],
+   "results": [
+    {
+     "text": "The independent variables explain 59.2% of the variation in personal financial management (R = 0.769). Together, income, financial literacy, financial behavior, and lifestyle have a significant positive effect. Individually, income, financial literacy, and financial behavior have a positive significant effect, while lifestyle has a negative significant effect.",
+     "quote": "The correlation coefficient (R) of 0.769 and the coefficient of determination (R²) of 59.2% indicate that the independent variables can explain the variation in personal financial management. The F-test results show that income, financial literacy, financial behavior, and lifestyle simultaneously have a positive and significant effect on financial management. The t-test results indicate that income, financial literacy, and financial behavior have a positive and significant effect, while lifestyle has a negative and significant effect on financial management."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Investigate external factors like social pressure and macroeconomic conditions, and perform comparative studies across various institutions.",
+     "quote": "Future research is recommended to examine other external factors such as social pressure and macroeconomic conditions, as well as to conduct comparative studies across different institutions to enrich the findings."
+    }
+   ],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:52:03Z",
+  "input_tokens": 387,
+  "output_tokens": 1767,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-2b42010cc97e",
+  "paper_id": "PAP-dfb72076f254",
+  "relevance": "low",
+  "content_hash": "50efa5c0f362",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to determine the influence of financial literacy, income, and lifestyle on financial management among young workers.",
+    "quote": "This study aims to determine the influence of financial literacy, income, and lifestyle on financial management."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "A quantitative research method was conducted with a sample of 100 young workers in Denpasar City.",
+     "quote": "The research method used is quantitative. The population consists of young workers in Denpasar City, and the sample size is 100 people."
+    },
+    {
+     "text": "The study applied several statistical data analysis techniques.",
+     "quote": "Data analysis techniques include Validity Test, Reliability Test, Classical Assumption Test, Multiple Linear Regression Analysis, Multiple Correlation Test, Determination Coefficient, F-Test, and t-Test."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Financial literacy, income, and lifestyle all have a positive and significant effect on financial management.",
+     "quote": "The results of the study show that financial literacy has a positive and significant effect on financial management, income has a positive and significant effect on financial management, and lifestyle has a positive and significant effect on financial management."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "The researcher suggests that young workers focus on wise money management, family support, lifestyle control, and participating in financial management courses.",
+     "quote": "The researcher's suggestion is that young workers in Denpasar should always use their money wisely, set aside money that can be used to help their families, always manage their lifestyle well, and always be active and focused in taking courses that discuss financial management."
+    }
+   ],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:52:35Z",
+  "input_tokens": 331,
+  "output_tokens": 1707,
+  "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-0a9d5b3271c0",
+  "paper_id": "PAP-481d631a6d5c",
+  "relevance": "medium",
+  "content_hash": "fa9c60f79d9f",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aimed to evaluate the strengths and limitations of implementing speech-to-text captioning systems in schools using a structured strategic analysis.",
+    "quote": "This study aimed to evaluate the strengths and limitations of implementing such systems in schools through a structured strategic analysis."
+   },
+   "problem": {
+    "text": "Poor classroom acoustics and inadequate digital environments create communication, academic, and social inclusion barriers, particularly for students with hearing difficulties.",
+    "quote": "Poor classroom acoustics and inadequate digital environments in educational settings can pose an additional barrier for students, especially those with special needs, such as students with hearing difficulties."
+   },
+   "methodology": [
+    {
+     "text": "A SWOT analysis was conducted using survey data gathered by an interdisciplinary team.",
+     "quote": "A SWOT (Strengths, Weaknesses, Opportunities, Threats) analysis was performed on data from a survey compiled by an interdisciplinary team."
+    },
+    {
+     "text": "A TOWS analysis was performed to develop strategic recommendations by comparing internal and external factors.",
+     "quote": "A subsequent TOWS analysis was used to develop strategic recommendations by cross-referencing internal and external factors."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Data gathered from a survey compiled by an interdisciplinary team.",
+     "quote": "data from a survey compiled by an interdisciplinary team"
+    }
+   ],
+   "results": [
+    {
+     "text": "The SWOT analysis identified strengths such as improved communication and adaptability, alongside weaknesses, opportunities, and threats.",
+     "quote": "The analysis highlighted key strengths, including improved communication, support for inclusive practices, and adaptability to diverse learning needs."
+    },
+    {
+     "text": "The analysis produced 17 recommendations aimed at enhancing the usability and customization of captioning tools.",
+     "quote": "The analysis yielded 17 recommendations to improve the usability and customization of the tool."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "System implementation weaknesses included cognitive load, synchronization delays, and variability in student profiles.",
+     "quote": "Identified weaknesses included cognitive load, synchronization delays, and variability in student profiles."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Speech-to-text captioning systems",
+     "quote": "Speech-to-text captioning systems offer a promising assistive tool to support education."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:53:11Z",
+  "input_tokens": 454,
+  "output_tokens": 3115,
+  "first_seen": "2026-12-29"
  }
 ]

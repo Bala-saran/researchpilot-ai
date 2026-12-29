@@ -77,7 +77,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T20:58:37Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "phishing",
@@ -144,20 +144,56 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T20:58:37Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "open-data-quality",
   "name": "Quality problems in public open data",
   "papers_compared": [
+   "PAP-0748f95bf91d",
    "PAP-f31f52b43e29",
    "PAP-a366b7b1724f",
    "PAP-d3d0c5cbfdbe",
    "PAP-d277cc6c4c29"
   ],
-  "recurring_limitations": [],
-  "possible_conflicts": [],
+  "recurring_limitations": [
+   {
+    "summary": "Data quality and open data evaluations are constrained by institutional boundaries or preliminary non-empirical protocol stages.",
+    "evidence": [
+     {
+      "paper_id": "PAP-f31f52b43e29",
+      "quote": "these effects should be interpreted within the institutional limits of each ministry."
+     },
+     {
+      "paper_id": "PAP-a366b7b1724f",
+      "quote": "The work remains at the protocol stage; no completed screening, synthesized findings, or measured improvements are reported."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "Assessments differ on the state of open data quality, with specific urban dataset evaluations showing good search outcomes while broader implementation reviews report widespread quality deficits and uneven progress.",
+    "evidence": [
+     {
+      "paper_id": "PAP-0748f95bf91d",
+      "quote": "The preliminary findings of this study show that NYC datasets yield good assessment outcomes for systematic online observation of search engine results."
+     },
+     {
+      "paper_id": "PAP-d3d0c5cbfdbe",
+      "quote": "However, progress has been uneven across several dimensions, including portal maturity, performance, and sustainability; data quality; usability; and data utilization and value creation."
+     },
+     {
+      "paper_id": "PAP-f31f52b43e29",
+      "quote": "whereas low-quality datasets reflect shortcomings in accessibility and traceability."
+     }
+    ]
+   }
+  ],
   "dataset_coverage": {
+   "Open government datasets from New York City.": [
+    "PAP-0748f95bf91d"
+   ],
    "Commissioned research projects retrieved from the Government Research Bulletin.": [
     "PAP-f31f52b43e29"
    ],
@@ -166,7 +202,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-29T00:53:41Z"
  },
  {
   "id": "transit",
@@ -233,7 +269,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T20:58:37Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "water-leak",
@@ -294,7 +330,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T21:00:59Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "cloud-cost",
@@ -312,7 +348,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T21:01:28Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "scholarship-finder",
@@ -327,7 +363,7 @@
   "possible_conflicts": [],
   "dataset_coverage": {},
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-29T00:55:02Z"
  },
  {
   "id": "api-security",
@@ -467,7 +503,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T21:00:14Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "txn-anomaly",
@@ -475,20 +511,52 @@
   "papers_compared": [
    "PAP-23e8f248d198",
    "PAP-f7fbc85d9499",
-   "PAP-60c79e2bdb83"
+   "PAP-60c79e2bdb83",
+   "PAP-e4ee1e3e4b6a"
   ],
-  "recurring_limitations": [],
-  "possible_conflicts": [],
+  "recurring_limitations": [
+   {
+    "summary": "Optimizing fraud detection systems for higher recall or working within imbalanced payment datasets severely increases false positives or yields very low precision metrics.",
+    "evidence": [
+     {
+      "paper_id": "PAP-e4ee1e3e4b6a",
+      "quote": "at the cost of a 4.2-fold increase in false positives."
+     },
+     {
+      "paper_id": "PAP-23e8f248d198",
+      "quote": "Test AUC-PR is 0.0901. Test F2 is 0.2417. Test MCC is 0.1295."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "There is a disagreement across studies on whether a high Area Under the Precision-Recall Curve (AUPRC) guarantees effective real-time model deployment and operational fraud detection performance.",
+    "evidence": [
+     {
+      "paper_id": "PAP-e4ee1e3e4b6a",
+      "quote": "At the conventional operating point (τ = 0.50) the CNN attains the highest accuracy (0.7170) yet a recall of only 0.0035, flagging just 2 of 568 fraudulent transactions and rendering it operationally inert despite recording the highest area under the precision–recall curve (AUPRC = 0.4813)."
+     },
+     {
+      "paper_id": "PAP-60c79e2bdb83",
+      "quote": "Compared with feature-only models, the proposed explainable graph neural approach achieved the strongest discrimination and alert quality, reaching AUROC = 0.985 and AUPRC = 0.532, outperforming XGBoost (AUROC = 0.972, AUPRC = 0.418) and logistic regression (AUROC = 0.948, AUPRC = 0.312)."
+     }
+    ]
+   }
+  ],
   "dataset_coverage": {
    "A synthetic dataset of 150,000 mobile payment transactions from a Central Asian emerging market with a 3.47 percent fraud rate.": [
     "PAP-23e8f248d198"
    ],
    "Production payment system dataset characterized by severe class imbalance with a fraud prevalence under 1%.": [
     "PAP-60c79e2bdb83"
+   ],
+   "A banking transaction dataset of 10,000 records with a 28.38% fraud rate (2.52:1 class imbalance).": [
+    "PAP-e4ee1e3e4b6a"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-17T20:57:10Z"
+  "analysed_at": "2026-12-29T00:54:29Z"
  },
  {
   "id": "pwa-campus",
@@ -580,7 +648,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T20:58:37Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "web-a11y",
@@ -601,7 +669,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T21:00:59Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
  },
  {
   "id": "focus-privacy",
@@ -636,6 +704,24 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-27T21:01:28Z"
+  "analysed_at": "2026-12-29T00:53:11Z"
+ },
+ {
+  "id": "flaky-tests",
+  "name": "Finding unreliable tests in student and small-team software",
+  "papers_compared": [
+   "PAP-6501ed5e8be4",
+   "PAP-0f4c907bd336",
+   "PAP-a5daf1ca3965"
+  ],
+  "recurring_limitations": [],
+  "possible_conflicts": [],
+  "dataset_coverage": {
+   "τ-bench (specifically τ-retail)": [
+    "PAP-6501ed5e8be4"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T00:55:02Z"
  }
 ]

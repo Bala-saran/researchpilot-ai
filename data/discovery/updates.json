@@ -2578,5 +2578,65 @@
   "date": "2026-12-28",
   "run_id": "DISC-2026-12-28-b27b76",
   "status": "published"
+ },
+ {
+  "id": "UPD-a06c38caba7a",
+  "idea_id": "IDEA-expense-sense",
+  "kind": "reference",
+  "text": "New related paper: A Study on the Role of FinTech in Enhancing Financial Discipline Among Working Professionals",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (expense-sense).",
+  "quote": "",
+  "source": {
+   "id": "PAP-4eb8c414c234",
+   "title": "A Study on the Role of FinTech in Enhancing Financial Discipline Among Working Professionals",
+   "url": "https://doi.org/10.64388/irev10i2-1722440",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-29T00:55:47Z",
+  "date": "2026-12-29",
+  "run_id": "DISC-2026-12-29-4e4848",
+  "status": "published"
+ },
+ {
+  "id": "UPD-68edec97b3d2",
+  "idea_id": "IDEA-expense-sense",
+  "kind": "reference",
+  "text": "New related paper: FROM GOALS TO GROWTH: A STRATEGIC STUDY ON FINANCIAL GOAL SETTING AND WEALTH PLANNING FOR SUSTAINABLE FINANCIAL SECURITY",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (expense-sense).",
+  "quote": "",
+  "source": {
+   "id": "PAP-7c56c0bcf69a",
+   "title": "FROM GOALS TO GROWTH: A STRATEGIC STUDY ON FINANCIAL GOAL SETTING AND WEALTH PLANNING FOR SUSTAINABLE FINANCIAL SECURITY",
+   "url": "https://doi.org/10.5281/zenodo.20642723",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-29T00:55:47Z",
+  "date": "2026-12-29",
+  "run_id": "DISC-2026-12-29-4e4848",
+  "status": "published"
+ },
+ {
+  "id": "UPD-627cda143101",
+  "idea_id": "IDEA-expense-sense",
+  "kind": "reference",
+  "text": "New related paper: FINANCIAL LITERACY AMONG PHILIPPINE NATIONAL POLICE FORCE",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (expense-sense).",
+  "quote": "",
+  "source": {
+   "id": "PAP-63bfbca887b5",
+   "title": "FINANCIAL LITERACY AMONG PHILIPPINE NATIONAL POLICE FORCE",
+   "url": "https://tpmap.org/submission/index.php/tpm/article/view/2081",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-29T00:55:47Z",
+  "date": "2026-12-29",
+  "run_id": "DISC-2026-12-29-4e4848",
+  "status": "published"
  }
 ]

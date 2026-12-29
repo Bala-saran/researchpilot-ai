@@ -1,5 +1,207 @@
 [
  {
+  "title": "Financial Literacy in the Hotel Industry: Personal Financial Management and Financial Resilience",
+  "authors": [
+   "Muammer BEZİRGAN",
+   "Elif BEZİRGAN"
+  ],
+  "publication_date": "2026-12-27",
+  "abstract": "Financial literacy plays an important role in individuals’ ability to manage their income, make informed financial decisions, and cope with unexpected expenses. For hotel employees, these decisions can be particularly challenging due to seasonal employment, fluctuations in working hours, and variations in earnings from tips, service charges, bonuses, and overtime payments. This book examines financial literacy in the hotel industry in relation to employees’ personal financial management and financial resilience. It explores the connections between financial knowledge, attitudes, financial behaviour, and financial well-being, with particular attention to the employment conditions and income structure of the hotel industry. It also discusses how employees can manage household budgets, maintain savings, prepare for periods of reduced income, and meet their financial obligations when earnings fluctuate. The empirical component of the book draws on survey data collected from 220 hotel employees in Ayvalık, Türkiye. It examines employees’ financial knowledge, financial behaviour, and ability to cope with financial difficulties. Particular attention is given to differences between employees working in seasonal and year-round establishments, as well as between those with and without previous financial education. By bringing together perspectives from finance and hospitality management, this book contributes to a better understanding of hotel employees’ financial circumstances. It also identifies opportunities for financial education and workplace initiatives to strengthen employees’ financial resilience. The book is intended for researchers, academics, students, hospitality managers, and professionals interested in personal finance and employee well-being.",
+  "doi": "10.58830/ozgur.pub1779",
+  "url": "https://doi.org/10.58830/ozgur.pub1779",
+  "venue": "Özgür Yayınları eBooks",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-21378b7571ee",
+  "first_seen": "2026-12-29",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-29T00:43:22Z"
+  }
+ },
+ {
+  "title": "A Study on the Role of FinTech in Enhancing Financial Discipline Among Working Professionals",
+  "authors": [
+   "B R Vishal",
+   "Prakruthi N. Udupa"
+  ],
+  "publication_date": "2026-08-21",
+  "abstract": "Financial Technology (FinTech) innovations — including mobile payment apps, budgeting tools, robo-advisors, and digital lending platforms — have widened access to financial services beyond traditional banking. Yet many working professionals with stable incomes continue to struggle with budgeting, timely bill payment, and consistent saving because of limited financial literacy and irregular financial review habits. This study examines the role of FinTech usage in enhancing financial discipline among 200 working professionals in Bengaluru, using a structured questionnaire analyzed through descriptive statistics, correlation, regression, and Chi-Square tests. Results show that difficulty adhering to a monthly budget is moderately correlated with missed payments (r = .323, p < .001), that FinTech usage significantly predicts achievement of monthly savings targets (F = 45.442, p < .001), and that regular FinTech use is significantly associated with more responsible personal financial management (χ² = 53.446, df = 12, p < .001). The study concludes that FinTech tools meaningfully support budgeting, saving, and debt management, although adoption of investment and lending tools remains comparatively low. Recommendations include developing more accessible FinTech features, strengthening digital financial literacy, and encouraging employer-led financial wellness initiatives.",
+  "doi": "10.64388/irev10i2-1722440",
+  "url": "https://doi.org/10.64388/irev10i2-1722440",
+  "venue": "Iconic Research and Engineering Journals",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4eb8c414c234",
+  "first_seen": "2026-12-29",
+  "analysis_basis": "abstract-only",
+  "objective": "This study examines the role of FinTech usage in enhancing financial discipline among 200 working professionals in Bengaluru, using a structured questionnaire analyzed through descriptive statistics, correlation, regression, and Chi-Square tests.",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-29T00:43:23Z"
+  }
+ },
+ {
+  "title": "FROM GOALS TO GROWTH: A STRATEGIC STUDY ON FINANCIAL GOAL SETTING AND WEALTH PLANNING FOR SUSTAINABLE FINANCIAL SECURITY",
+  "authors": [
+   "Sajid Shaikh",
+   "Sajgeen Akhlaque Bade",
+   "Rida Khalil Ansari"
+  ],
+  "publication_date": "2026-06-11",
+  "abstract": "In today’s dynamic economic environment, marked by inflation, irregular income patterns, and increasing financial complexity, financial goal setting and wealth planning have become essential for long-term stability. This study explores how structured financial planning supports individuals in managing savings, investments, and risks effectively. It examines the classification of financial goals into short-term, medium-term, and long-term categories and analyzes their influence on financial behaviour. The research is based on secondary data collected from academic sources, financial reports, and existing theoretical frameworks. The findings reveal that individuals with well-defined financial goals tend to exhibit greater financial discipline, consistent saving habits, and more strategic investment decisions. However, factors such as limited financial awareness, income uncertainty, and behavioural biases act as significant barriers to effective planning. The study concludes that systematic wealth planning is vital for achieving financial independence and highlights the need for improving financial literacy to strengthen personal financial management.",
+  "doi": "10.5281/zenodo.20642723",
+  "url": "https://doi.org/10.5281/zenodo.20642723",
+  "venue": "Scholarly Research Journal for Humanity Science & English Language",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-7c56c0bcf69a",
+  "first_seen": "2026-12-29",
+  "analysis_basis": "abstract-only",
+  "objective": "This study explores how structured financial planning supports individuals in managing savings, investments, and risks effectively.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-29T00:43:21Z"
+  }
+ },
+ {
+  "title": "DEVELOPING AI ALGORITHMS FOR EFFECTIVE WASTE MANAGEMENT AND RECYCLING",
+  "authors": [],
+  "publication_date": "2026-04-08",
+  "abstract": "Efficient waste management and recycling are critical challenges in urban sustainability and environmental protection. This paper proposes the development of Artificial Intelligence (AI)-driven algorithms tailored for waste classification, route optimization, and recycling process enhancement. Using a combination of machine learning, computer vision, and predictive analytics, the system intelligently classifies waste materials, predicts waste generation patterns, and optimizes collection schedules.A custom convolutional neural network (CNN) is used for real-time waste image classification, while reinforcement learning is applied for optimizing collection routes. Experimental results using real-world datasets demonstrate significant improvements in classification accuracy and operational efficiency. This study highlights AI's potential to transform waste management from a reactive to a proactive, data-driven approach.",
+  "doi": "10.56726/irjmets80767",
+  "url": "https://doi.org/10.56726/irjmets80767",
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "waste-sorting"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-cec202fd5bc3",
+  "first_seen": "2026-12-29",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes the development of Artificial Intelligence (AI)-driven algorithms tailored for waste classification, route optimization, and recycling process enhancement.",
+  "methodology": [
+   "convolutional neural network",
+   "reinforcement learning"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Missing authors"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-29T00:43:24Z"
+  }
+ },
+ {
+  "title": "FINANCIAL LITERACY AMONG PHILIPPINE NATIONAL POLICE FORCE",
+  "authors": [
+   "ROWENA Z. HURLEY",
+   "DANIEL T. GONZALES",
+   "RALPH VERNON HURLEY",
+   "MARJORIE KATRINA P. ZARATAN"
+  ],
+  "publication_date": "2025-09-15",
+  "abstract": "Financial literacy encompasses a range of information and skills that individuals need to make accurate and informed financial decisions, including managing debt, borrowing, investing, saving, and creating a budget. The research used mixed methods. This study focused on the financial literacy of PNP personnel in Dagupan City, examining how irregular income and high-stress conditions impacted their financial decision-making and work schedules. The research emphasized that financial literacy is crucial not only for a police officer’s personal life but also for their work performance, morale, and community relations. Using a mixed-methods approach, the study collected data through surveys and interviews with PNP personnel. Findings revealed a significant lack of financial management skills attributed to the absence of formal finance education in PNP training curricula and the demanding nature of police work. Recommendations highlighted the need for integrating financial literacy programs into PNP training to address these gaps. The researchers used survey information and interpretation, combining quantitative analysis of survey data with qualitative insights from interviews, focus groups, and case studies. The study found that mid-level officers, particularly Police Staff Sergeants (PSSG), were the most engaged participants, suggesting that officers with extended financial responsibilities are more likely to seek financial education. While some officers demonstrated adequate financial knowledge, most struggled with budgeting, saving, and investing. The study suggests that comprehensive financial education can be achieved through continuous literacy programs and collaboration with financial institutions to bridge this gap. The purpose is to guide future financial literacy programs for military officers, benefiting individuals, their families, coworkers, and the community.",
+  "doi": "",
+  "url": "https://tpmap.org/submission/index.php/tpm/article/view/2081",
+  "venue": "TPM Testing, psychometrics, methodology in applied psychology",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "expense-sense"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-63bfbca887b5",
+  "first_seen": "2026-12-29",
+  "analysis_basis": "abstract-only",
+  "objective": "This study focused on the financial literacy of PNP personnel in Dagupan City, examining how irregular income and high-stress conditions impacted their financial decision-making and work schedules.",
+  "methodology": [
+   "survey",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-29T00:43:21Z"
+  }
+ },
+ {
   "title": "Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications",
   "authors": [
    "Siqi Lin",
@@ -409,7 +611,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:08Z"
+   "checked_at": "2026-12-29T00:43:24Z"
   }
  },
  {
@@ -4346,7 +4548,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:27Z"
+   "checked_at": "2026-12-29T00:43:34Z"
   }
  },
  {
@@ -4787,16 +4989,18 @@
   ],
   "limitations": [],
   "verification": {
-   "status": "Partially verified",
-   "confidence": "Medium",
-   "flags": [],
+   "status": "Requires manual verification",
+   "confidence": "Low",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": null,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:25Z"
+   "checked_at": "2026-12-29T00:43:33Z"
   }
  },
  {
@@ -5799,7 +6003,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:28:52Z"
+   "checked_at": "2026-12-29T00:43:48Z"
   }
  },
  {
@@ -6603,18 +6807,16 @@
    "To overcome these limitations, Machine Learning (ML) and deep learning approaches have gained significant interest (Villanueva et al., 2023)."
   ],
   "verification": {
-   "status": "Requires manual verification",
-   "confidence": "Low",
-   "flags": [
-    "Source URL could not be checked automatically"
-   ],
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": null,
+    "url": true,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:28:51Z"
+   "checked_at": "2026-12-29T00:43:47Z"
   }
  },
  {
@@ -7713,7 +7915,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:45Z"
+   "checked_at": "2026-12-29T00:43:46Z"
   }
  },
  {
@@ -7957,7 +8159,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:28:54Z"
+   "checked_at": "2026-12-29T00:43:49Z"
   }
  },
  {
@@ -8643,7 +8845,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-25T21:27:40Z"
+   "checked_at": "2026-12-29T00:43:43Z"
   }
  },
  {
@@ -8685,7 +8887,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:43Z"
+   "checked_at": "2026-12-29T00:43:44Z"
   }
  },
  {
@@ -8727,7 +8929,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:28:54Z"
+   "checked_at": "2026-12-29T00:43:50Z"
   }
  },
  {
@@ -11842,7 +12044,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:13Z"
+   "checked_at": "2026-12-29T00:43:27Z"
   }
  },
  {
@@ -12706,7 +12908,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:11Z"
+   "checked_at": "2026-12-29T00:43:26Z"
   }
  },
  {
@@ -13334,7 +13536,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:16Z"
+   "checked_at": "2026-12-29T00:43:30Z"
   }
  },
  {
@@ -13420,7 +13622,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:15Z"
+   "checked_at": "2026-12-29T00:43:29Z"
   }
  },
  {
@@ -14365,7 +14567,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:28Z"
+   "checked_at": "2026-12-29T00:43:35Z"
   }
  },
  {
@@ -14578,7 +14780,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:18Z"
+   "checked_at": "2026-12-29T00:43:32Z"
   }
  },
  {
@@ -15535,7 +15737,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:31Z"
+   "checked_at": "2026-12-29T00:43:38Z"
   }
  },
  {
@@ -16290,7 +16492,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:29Z"
+   "checked_at": "2026-12-29T00:43:37Z"
   }
  },
  {
@@ -20992,7 +21194,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:36Z"
+   "checked_at": "2026-12-29T00:43:41Z"
   }
  },
  {
@@ -21615,7 +21817,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:27:33Z"
+   "checked_at": "2026-12-29T00:43:40Z"
   }
  },
  {

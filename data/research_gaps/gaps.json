@@ -1,5 +1,195 @@
 [
  {
+  "id": "GAP-ad608d119a36",
+  "topic_id": "expense-sense",
+  "aspect_id": "indic",
+  "domain": "AI/ML",
+  "title": "Making sense of irregular household income: limited attention to Indian languages and Indian context",
+  "classification": "Existing research is crowded",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-21378b7571ee",
+    "title": "Financial Literacy in the Hotel Industry: Personal Financial Management and Financial Resilience",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-58439073379b",
+    "title": "Monetization And Financial Management: Personal Branding for Nano - Influencer",
+    "statement": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media."
+   },
+   {
+    "paper_id": "PAP-cfacb1c6a41f",
+    "title": "Financial Literacy and Income Management Practices of Fishermen in Samal District",
+    "statement": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal."
+   },
+   {
+    "paper_id": "PAP-4eb8c414c234",
+    "title": "A Study on the Role of FinTech in Enhancing Financial Discipline Among Working Professionals",
+    "statement": "This study examines the role of FinTech usage in enhancing financial discipline among 200 working professionals in Bengaluru, using a structured questionnaire analyzed through descriptive statistics, correlation, regression, and Chi-Square tests."
+   },
+   {
+    "paper_id": "PAP-7c56c0bcf69a",
+    "title": "FROM GOALS TO GROWTH: A STRATEGIC STUDY ON FINANCIAL GOAL SETTING AND WEALTH PLANNING FOR SUSTAINABLE FINANCIAL SECURITY",
+    "statement": "This study explores how structured financial planning supports individuals in managing savings, investments, and risks effectively."
+   },
+   {
+    "paper_id": "PAP-47fe26e40388",
+    "title": "Financial technology and personal financial management: The mediating role of digital financial inclusion",
+    "statement": "Therefore, this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management."
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-4b0b125cc8e8",
+    "quote": "Research limitation: This study is limited to students at a single institution, which may affect the generalizability of the findings."
+   },
+   {
+    "paper_id": "PAP-0bebacf9c8cb",
+    "quote": "Future research is recommended to examine other external factors such as social pressure and macroeconomic conditions, as well as to conduct comparative studies across different institutions to enrich the findings."
+   }
+  ],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'personal financial management india'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 22,
+   "papers_mentioning": 0,
+   "search_phrase": "personal financial management india",
+   "openalex_matches": 715,
+   "repositories": {
+    "count": 9,
+    "query": "personal financial management india",
+    "examples": [
+     {
+      "name": "adirajsngh/Personal-Finance-Management-Wealth-Prediction-for-Indian-Households",
+      "url": "https://github.com/adirajsngh/Personal-Finance-Management-Wealth-Prediction-for-Indian-Households",
+      "stars": 0
+     },
+     {
+      "name": "AkashDeep2303/FinOS-Personal-Finance-Platform",
+      "url": "https://github.com/AkashDeep2303/FinOS-Personal-Finance-Platform",
+      "stars": 0
+     },
+     {
+      "name": "eshikaatreya/fin-lit",
+      "url": "https://github.com/eshikaatreya/fin-lit",
+      "stars": 0
+     },
+     {
+      "name": "Vishal00-kissy/paiapilot-india",
+      "url": "https://github.com/Vishal00-kissy/paiapilot-india",
+      "stars": 0
+     },
+     {
+      "name": "rogerdemello/FinanceFlow",
+      "url": "https://github.com/rogerdemello/FinanceFlow",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 70,
+    "query": "personal AND financial AND management",
+    "examples": [
+     {
+      "name": "IMPACT OF AI IN BANKING: ROBO-ADVICE FOR FINANCIAL MANAGEMENT",
+      "url": "https://zenodo.org/records/14677481"
+     },
+     {
+      "name": "DIFFERENTIAL APPROACH TO TEACHING ENGLISH THROUGH ADAPTIVE LEARNING MODELS",
+      "url": "https://zenodo.org/records/19749444"
+     },
+     {
+      "name": "Financial Literacy among Teenagers in Uzbekistan: Knowledge, Behavior and Attitudes",
+      "url": "https://zenodo.org/records/24708955"
+     },
+     {
+      "name": "Quantifying the Relationship Between Climatic Conditions and Personal Financial and Health Wellbeing",
+      "url": "https://zenodo.org/records/17288036"
+     },
+     {
+      "name": "THE RELATIONSHIP BETWEEN FINANCIAL LITERACY AND PERSONAL FINANCIAL DECISION-MAKING AMONG YOUNG ADULTS IN UZBEKISTAN",
+      "url": "https://zenodo.org/records/24185383"
+     }
+    ]
+   },
+   "checked_at": "2026-12-29T00:44:26Z"
+  },
+  "similar_projects": [],
+  "references": [
+   "PAP-21378b7571ee",
+   "PAP-58439073379b",
+   "PAP-cfacb1c6a41f",
+   "PAP-4eb8c414c234",
+   "PAP-7c56c0bcf69a",
+   "PAP-47fe26e40388"
+  ],
+  "first_seen": "2026-12-29",
+  "last_assessed": "2026-12-29"
+ },
+ {
+  "id": "GAP-f7a3f409f4eb",
+  "origin": "ai",
+  "topic_id": "txn-anomaly",
+  "aspect_id": "ai",
+  "domain": "AI/ML",
+  "title": "Designing and Evaluating Understandable Fraud Explanations for End-User Payment Customers",
+  "classification": "Hypothesis requiring further validation",
+  "evidence_label": "AI interpretation of quotes from 2 papers",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "existing_research": [
+   {
+    "paper_id": "PAP-60c79e2bdb83",
+    "title": "Explainable Graph Neural Fraud Detection for Real-Time Digital Payment Networks Using Temporal Neighborhood Inference",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-f7fbc85d9499",
+    "title": "Trusted GenAI-Enhanced Explainable Fraud Detection Framework for Commercial Payment Systems",
+    "statement": ""
+   }
+  ],
+  "documented_limitations": [
+   {
+    "paper_id": "PAP-f7fbc85d9499",
+    "quote": "decreases the number of false positives and significantly increases the productivity of analysts, in real-time fraud prevention and governance by using trustworthy AI in commercial payment systems."
+   },
+   {
+    "paper_id": "PAP-60c79e2bdb83",
+    "quote": "Explainability outputs (subgraph rationales and ranked feature drivers) enabled analysts to trace alerts to recent high-salience counterparties, burst-transfer patterns, and device/session inconsistencies, improving triage readiness and audit defensibility."
+   }
+  ],
+  "limitations_relate_to_gap": true,
+  "not_addressed": "Existing explainability frameworks focus on generating technical feature attributions, graph rationales, and governance reports for fraud analysts and system auditors, but do not design or evaluate user-friendly alerts for consumer payment account holders.",
+  "why_it_matters": "If end-user payment customers receive overly technical explanations (such as feature importances or subgraph rationales) during real-time transaction flags, they may misinterpret alerts, leading to security risks or unnecessary transaction abandonment.",
+  "further_research": [
+   "Read the full text of the cited papers.",
+   "Search for work that already addresses this."
+  ],
+  "evidence": {
+   "papers_screened": 4,
+   "papers_mentioning": 2,
+   "model": "gemini-3.5-flash",
+   "checked_at": "2026-12-29T00:54:29Z"
+  },
+  "references": [
+   "PAP-60c79e2bdb83",
+   "PAP-f7fbc85d9499"
+  ],
+  "first_seen": "2026-12-29",
+  "last_assessed": "2026-12-29"
+ },
+ {
   "id": "GAP-d3a7f339318a",
   "origin": "ai",
   "topic_id": "transit",
@@ -1333,7 +1523,7 @@
    "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "cold chain temperature india",
-   "openalex_matches": 281,
+   "openalex_matches": 259,
    "repositories": {
     "count": 5,
     "query": "cold chain temperature india",
@@ -1341,7 +1531,7 @@
      {
       "name": "Santhosh-zeta/ColdGuard",
       "url": "https://github.com/Santhosh-zeta/ColdGuard",
-      "stars": 4
+      "stars": 6
      },
      {
       "name": "jiteshdoshi268/Strengthening-India-s-Temperature-Controlled-Supply-Chain-with-Advanced-Cold-Chain-Logistics",
@@ -1366,7 +1556,7 @@
     ]
    },
    "datasets": {
-    "count": 39,
+    "count": 41,
     "query": "cold AND chain AND temperature",
     "examples": [
      {
@@ -1391,7 +1581,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-22T21:39:48Z"
+   "checked_at": "2026-12-29T00:43:52Z"
   },
   "similar_projects": [
    "PRJ-728fabc30abd",
@@ -1406,7 +1596,7 @@
    "PAP-f841c52502a7"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-53b416e5ac68",
@@ -1477,7 +1667,7 @@
    "papers_screened": 13,
    "papers_mentioning": 0,
    "search_phrase": "cold chain temperature offline",
-   "openalex_matches": 24,
+   "openalex_matches": 25,
    "repositories": {
     "count": 9,
     "query": "cold chain temperature offline",
@@ -1485,7 +1675,7 @@
      {
       "name": "Santhosh-zeta/ColdGuard",
       "url": "https://github.com/Santhosh-zeta/ColdGuard",
-      "stars": 4
+      "stars": 6
      },
      {
       "name": "Sreenivas-Sadhu-Prabhakara/cold-chain-temperature-log-excursion",
@@ -1510,7 +1700,7 @@
     ]
    },
    "datasets": {
-    "count": 39,
+    "count": 41,
     "query": "cold AND chain AND temperature",
     "examples": [
      {
@@ -1535,7 +1725,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-22T21:39:55Z"
+   "checked_at": "2026-12-29T00:43:59Z"
   },
   "similar_projects": [
    "PRJ-728fabc30abd",
@@ -1550,7 +1740,7 @@
    "PAP-f841c52502a7"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-806c766df1a6",
@@ -1617,7 +1807,7 @@
    "papers_screened": 17,
    "papers_mentioning": 1,
    "search_phrase": "medication adherence mobile india",
-   "openalex_matches": 125,
+   "openalex_matches": 112,
    "repositories": {
     "count": 1,
     "query": "medication adherence mobile india",
@@ -1647,7 +1837,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:02Z"
+   "checked_at": "2026-12-29T00:44:06Z"
   },
   "similar_projects": [
    "PRJ-806c766df1a6"
@@ -1661,7 +1851,7 @@
    "PAP-cd54bc04117e"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-7c645f64e129",
@@ -1728,7 +1918,7 @@
    "papers_screened": 17,
    "papers_mentioning": 1,
    "search_phrase": "medication adherence mobile low-cost",
-   "openalex_matches": 285,
+   "openalex_matches": 224,
    "repositories": {
     "count": 0,
     "query": "medication adherence mobile low-cost",
@@ -1752,7 +1942,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:09Z"
+   "checked_at": "2026-12-29T00:44:13Z"
   },
   "similar_projects": [
    "PRJ-806c766df1a6"
@@ -1766,7 +1956,7 @@
    "PAP-cd54bc04117e"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-2bd2e8c5a417",
@@ -1908,6 +2098,11 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-21378b7571ee",
+    "title": "Financial Literacy in the Hotel Industry: Personal Financial Management and Financial Resilience",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-58439073379b",
     "title": "Monetization And Financial Management: Personal Branding for Nano - Influencer",
     "statement": "This study aims to understand how nano-influencer manage their finances after achieving monetization on social media."
@@ -1918,24 +2113,19 @@
     "statement": "This study examined the financial literacy and income management practices of fishermen in the Samal District of the Island Garden City of Samal."
    },
    {
+    "paper_id": "PAP-4eb8c414c234",
+    "title": "A Study on the Role of FinTech in Enhancing Financial Discipline Among Working Professionals",
+    "statement": "This study examines the role of FinTech usage in enhancing financial discipline among 200 working professionals in Bengaluru, using a structured questionnaire analyzed through descriptive statistics, correlation, regression, and Chi-Square tests."
+   },
+   {
+    "paper_id": "PAP-7c56c0bcf69a",
+    "title": "FROM GOALS TO GROWTH: A STRATEGIC STUDY ON FINANCIAL GOAL SETTING AND WEALTH PLANNING FOR SUSTAINABLE FINANCIAL SECURITY",
+    "statement": "This study explores how structured financial planning supports individuals in managing savings, investments, and risks effectively."
+   },
+   {
     "paper_id": "PAP-47fe26e40388",
     "title": "Financial technology and personal financial management: The mediating role of digital financial inclusion",
     "statement": "Therefore, this study examines whether digital financial inclusion plays a mediating role in association between financial technology and personal financial management."
-   },
-   {
-    "paper_id": "PAP-60169718bb3b",
-    "title": "FinBoardBench: Benchmarking Dynamic Wealth Management and Strategic Financial Reasoning of LLMs via Board Game Simulations",
-    "statement": "To bridge this gap, we present FinBoardBench, an evaluation suite based on three classic financial board games: Cashflow, Acquire, and Monopoly."
-   },
-   {
-    "paper_id": "PAP-4b0b125cc8e8",
-    "title": "The Effect of Self-Control and Income Level on The Personal Financial Management of Students at Itebis Pgri Dewantara Jombang",
-    "statement": "Research aim: This study aims to analyze the influence of self-control and income level on the personal financial management of working students at ITEBIS PGRI Dewantara Jombang Design/Methode/Approach: This research employs a quantitative approach with an explanatory design using a verificative method."
-   },
-   {
-    "paper_id": "PAP-4db205c76442",
-    "title": "Analysis of Personal Data Exposure in Thailand",
-    "statement": "This study examines the risks associated with the online exposure of the Thai National Identification Number, a key element of identity verification in both governmental and commercial transactions."
    }
   ],
   "documented_limitations": [
@@ -1949,7 +2139,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 18 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -1957,17 +2147,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 18,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "personal financial management field study",
-   "openalex_matches": 2445,
+   "openalex_matches": 1730,
    "repositories": {
     "count": 0,
     "query": "personal financial management field study",
     "examples": []
    },
    "datasets": {
-    "count": 67,
+    "count": 70,
     "query": "personal AND financial AND management",
     "examples": [
      {
@@ -1983,28 +2173,28 @@
       "url": "https://zenodo.org/records/24708955"
      },
      {
-      "name": "THE RELATIONSHIP BETWEEN FINANCIAL LITERACY AND PERSONAL FINANCIAL DECISION-MAKING AMONG YOUNG ADULTS IN UZBEKISTAN",
-      "url": "https://zenodo.org/records/24185383"
-     },
-     {
       "name": "Quantifying the Relationship Between Climatic Conditions and Personal Financial and Health Wellbeing",
       "url": "https://zenodo.org/records/17288036"
+     },
+     {
+      "name": "THE RELATIONSHIP BETWEEN FINANCIAL LITERACY AND PERSONAL FINANCIAL DECISION-MAKING AMONG YOUNG ADULTS IN UZBEKISTAN",
+      "url": "https://zenodo.org/records/24185383"
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:22Z"
+   "checked_at": "2026-12-29T00:44:19Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-21378b7571ee",
    "PAP-58439073379b",
    "PAP-cfacb1c6a41f",
-   "PAP-47fe26e40388",
-   "PAP-60169718bb3b",
-   "PAP-4b0b125cc8e8",
-   "PAP-4db205c76442"
+   "PAP-4eb8c414c234",
+   "PAP-7c56c0bcf69a",
+   "PAP-47fe26e40388"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-ab8085389310",
@@ -2071,7 +2261,7 @@
    "papers_screened": 12,
    "papers_mentioning": 0,
    "search_phrase": "lecture speech recognition field study",
-   "openalex_matches": 149,
+   "openalex_matches": 67,
    "repositories": {
     "count": 1,
     "query": "lecture speech recognition field study",
@@ -2079,7 +2269,7 @@
      {
       "name": "Aryia-Behroziuan/References",
       "url": "https://github.com/Aryia-Behroziuan/References",
-      "stars": 81
+      "stars": 82
      }
     ]
    },
@@ -2097,7 +2287,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:29Z"
+   "checked_at": "2026-12-29T00:44:33Z"
   },
   "similar_projects": [
    "PRJ-ab8085389310"
@@ -2111,7 +2301,7 @@
    "PAP-8cd7934ed334"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-b2686f90a968",
@@ -2178,7 +2368,7 @@
    "papers_screened": 12,
    "papers_mentioning": 0,
    "search_phrase": "lecture speech recognition india",
-   "openalex_matches": 39,
+   "openalex_matches": 18,
    "repositories": {
     "count": 1,
     "query": "lecture speech recognition india",
@@ -2204,7 +2394,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:36Z"
+   "checked_at": "2026-12-29T00:44:40Z"
   },
   "similar_projects": [
    "PRJ-ab8085389310"
@@ -2218,7 +2408,7 @@
    "PAP-8cd7934ed334"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-973980e077a9",
@@ -2278,7 +2468,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2286,10 +2476,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 22,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "waste classification computer india",
-   "openalex_matches": 37,
+   "openalex_matches": 35,
    "repositories": {
     "count": 1,
     "query": "waste classification computer india",
@@ -2302,7 +2492,7 @@
     ]
    },
    "datasets": {
-    "count": 15,
+    "count": 18,
     "query": "waste AND classification AND computer",
     "examples": [
      {
@@ -2318,16 +2508,16 @@
       "url": "https://zenodo.org/records/7638775"
      },
      {
-      "name": "The Brazilian Soil Spectral Library (VIS-NIR-SWIR-MIR) Database: Open Access",
-      "url": "https://zenodo.org/records/8361419"
+      "name": "Gaia DR4 dip candidate catalogue, release v2.1.0",
+      "url": "https://zenodo.org/records/25637048"
      },
      {
-      "name": "The Six Nobel Confusion: A Forensic Audit of the Brewer/CollectiveOS Anomalies",
-      "url": "https://zenodo.org/records/19519174"
+      "name": "The Brazilian Soil Spectral Library (VIS-NIR-SWIR-MIR) Database: Open Access",
+      "url": "https://zenodo.org/records/8361419"
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:43Z"
+   "checked_at": "2026-12-29T00:44:47Z"
   },
   "similar_projects": [
    "PRJ-973980e077a9"
@@ -2341,7 +2531,7 @@
    "PAP-0904effe60d5"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-a7de8f7030a8",
@@ -2401,7 +2591,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 22 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -2409,7 +2599,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 22,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "waste classification computer offline",
    "openalex_matches": 10,
@@ -2425,7 +2615,7 @@
     ]
    },
    "datasets": {
-    "count": 15,
+    "count": 18,
     "query": "waste AND classification AND computer",
     "examples": [
      {
@@ -2441,16 +2631,16 @@
       "url": "https://zenodo.org/records/7638775"
      },
      {
-      "name": "The Brazilian Soil Spectral Library (VIS-NIR-SWIR-MIR) Database: Open Access",
-      "url": "https://zenodo.org/records/8361419"
+      "name": "Gaia DR4 dip candidate catalogue, release v2.1.0",
+      "url": "https://zenodo.org/records/25637048"
      },
      {
-      "name": "The Six Nobel Confusion: A Forensic Audit of the Brewer/CollectiveOS Anomalies",
-      "url": "https://zenodo.org/records/19519174"
+      "name": "The Brazilian Soil Spectral Library (VIS-NIR-SWIR-MIR) Database: Open Access",
+      "url": "https://zenodo.org/records/8361419"
      }
     ]
    },
-   "checked_at": "2026-12-22T21:40:50Z"
+   "checked_at": "2026-12-29T00:44:53Z"
   },
   "similar_projects": [
    "PRJ-973980e077a9"
@@ -2464,7 +2654,7 @@
    "PAP-0904effe60d5"
   ],
   "first_seen": "2026-12-11",
-  "last_assessed": "2026-12-23"
+  "last_assessed": "2026-12-29"
  },
  {
   "id": "GAP-a6a5feebc490",
