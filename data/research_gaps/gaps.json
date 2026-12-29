@@ -1347,7 +1347,7 @@
    "papers_screened": 20,
    "papers_mentioning": 4,
    "search_phrase": "bus arrival time explainable",
-   "openalex_matches": 102,
+   "openalex_matches": 69,
    "repositories": {
     "count": 1,
     "query": "bus arrival time explainable",
@@ -1385,7 +1385,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:29:02Z"
+   "checked_at": "2026-12-29T22:20:34Z"
   },
   "similar_projects": [
    "PRJ-0511b48dbdbf"
@@ -1399,7 +1399,7 @@
    "PAP-36aa9fb4090b"
   ],
   "first_seen": "2026-12-12",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-9db538518b7f",
@@ -6078,15 +6078,20 @@
    "papers_screened": 22,
    "papers_mentioning": 4,
    "search_phrase": "Indian sign language low-cost",
-   "openalex_matches": 75,
+   "openalex_matches": 54,
    "repositories": {
-    "count": 5,
+    "count": 6,
     "query": "Indian sign language low-cost",
     "examples": [
      {
       "name": "DRG-X/SilentBridge",
       "url": "https://github.com/DRG-X/SilentBridge",
       "stars": 3
+     },
+     {
+      "name": "fahishanoora/isl-smart-glove",
+      "url": "https://github.com/fahishanoora/isl-smart-glove",
+      "stars": 0
      },
      {
       "name": "suhasinileo/Sign-Language-Interpreter-for-Hearing-Impaired",
@@ -6101,11 +6106,6 @@
      {
       "name": "kumaribulbul/signlanguageAI",
       "url": "https://github.com/kumaribulbul/signlanguageAI",
-      "stars": 0
-     },
-     {
-      "name": "SohelyDas/BengaliSignBridge",
-      "url": "https://github.com/SohelyDas/BengaliSignBridge",
       "stars": 0
      }
     ]
@@ -6127,16 +6127,16 @@
       "url": "https://zenodo.org/records/24517454"
      },
      {
-      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
-      "url": "https://zenodo.org/records/23004815"
-     },
-     {
       "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
       "url": "https://zenodo.org/records/4010759"
+     },
+     {
+      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+      "url": "https://zenodo.org/records/23004815"
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:35Z"
+   "checked_at": "2026-12-29T22:20:07Z"
   },
   "similar_projects": [
    "PRJ-de56a5a513fc"
@@ -6150,7 +6150,7 @@
    "PAP-f875429a17ca"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-0c8fe90e629a",
@@ -6313,7 +6313,7 @@
    "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "bus arrival time india",
-   "openalex_matches": 87,
+   "openalex_matches": 73,
    "repositories": {
     "count": 6,
     "query": "bus arrival time india",
@@ -6371,7 +6371,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:29:09Z"
+   "checked_at": "2026-12-29T22:20:41Z"
   },
   "similar_projects": [
    "PRJ-0511b48dbdbf"
@@ -6385,7 +6385,7 @@
    "PAP-36aa9fb4090b"
   ],
   "first_seen": "2026-12-06",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-561a202f2734",
@@ -8108,7 +8108,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 22 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8116,10 +8116,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 22,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support explainable",
-   "openalex_matches": 1238,
+   "openalex_matches": 1119,
    "repositories": {
     "count": 1,
     "query": "reading comprehension support explainable",
@@ -8132,7 +8132,7 @@
     ]
    },
    "datasets": {
-    "count": 47,
+    "count": 48,
     "query": "reading AND comprehension AND support",
     "examples": [
      {
@@ -8157,7 +8157,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:21Z"
+   "checked_at": "2026-12-29T22:19:53Z"
   },
   "similar_projects": [],
   "references": [
@@ -8169,7 +8169,7 @@
    "PAP-ddb2f1daca88"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-84c2b2632daf",
@@ -8229,7 +8229,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8237,17 +8237,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 22,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "reading comprehension support field study",
-   "openalex_matches": 1115,
+   "openalex_matches": 1005,
    "repositories": {
     "count": 0,
     "query": "reading comprehension support field study",
     "examples": []
    },
    "datasets": {
-    "count": 47,
+    "count": 48,
     "query": "reading AND comprehension AND support",
     "examples": [
      {
@@ -8272,7 +8272,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:28Z"
+   "checked_at": "2026-12-29T22:19:59Z"
   },
   "similar_projects": [],
   "references": [
@@ -8284,7 +8284,7 @@
    "PAP-ddb2f1daca88"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-ba6388f67839",
@@ -8292,7 +8292,7 @@
   "aspect_id": "explain",
   "domain": "Accessibility Technology",
   "title": "Service-counter communication for deaf users: limited attention to explanations and uncertainty shown to users",
-  "classification": "Existing research is crowded",
+  "classification": "Hypothesis requiring further validation",
   "origin": "rules",
   "confidence": "Low",
   "validation_status": "Not manually validated",
@@ -8355,7 +8355,7 @@
    "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "Indian sign language explainable",
-   "openalex_matches": 299,
+   "openalex_matches": 151,
    "repositories": {
     "count": 8,
     "query": "Indian sign language explainable",
@@ -8404,16 +8404,16 @@
       "url": "https://zenodo.org/records/24517454"
      },
      {
-      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
-      "url": "https://zenodo.org/records/23004815"
-     },
-     {
       "name": "INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition",
       "url": "https://zenodo.org/records/4010759"
+     },
+     {
+      "name": "Vāksetu ISL Feature Dataset (v1.0) : 300-Class Indian Sign Language Sequences with Adapter and Phase-2 Refinement Splits",
+      "url": "https://zenodo.org/records/23004815"
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:42Z"
+   "checked_at": "2026-12-29T22:20:14Z"
   },
   "similar_projects": [
    "PRJ-de56a5a513fc"
@@ -8427,7 +8427,7 @@
    "PAP-f875429a17ca"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-3aa597b0dcbe",
@@ -8594,7 +8594,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8602,7 +8602,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection field study",
    "openalex_matches": 2,
@@ -8629,7 +8629,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:49Z"
+   "checked_at": "2026-12-29T22:20:20Z"
   },
   "similar_projects": [
    "PRJ-a301f6d52db6"
@@ -8643,7 +8643,7 @@
    "PAP-2661196f46de"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-5df735137e6b",
@@ -8695,7 +8695,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8703,7 +8703,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "phishing smishing detection low-cost",
    "openalex_matches": 2,
@@ -8730,7 +8730,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:56Z"
+   "checked_at": "2026-12-29T22:20:27Z"
   },
   "similar_projects": [
    "PRJ-a301f6d52db6"
@@ -8744,7 +8744,7 @@
    "PAP-2661196f46de"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-5efaa2cfda21",
@@ -8791,7 +8791,7 @@
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 31 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 32 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8799,12 +8799,12 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 31,
+   "papers_screened": 32,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection india",
-   "openalex_matches": 1903,
+   "openalex_matches": 1885,
    "repositories": {
-    "count": 64,
+    "count": 67,
     "query": "crop disease detection india",
     "examples": [
      {
@@ -8828,14 +8828,14 @@
       "stars": 0
      },
      {
-      "name": "Madhumasa84/cropdr",
-      "url": "https://github.com/Madhumasa84/cropdr",
-      "stars": 0
+      "name": "atharva557/AGRISMART_AI",
+      "url": "https://github.com/atharva557/AGRISMART_AI",
+      "stars": 2
      }
     ]
    },
    "datasets": {
-    "count": 53,
+    "count": 55,
     "query": "crop AND disease AND detection",
     "examples": [
      {
@@ -8843,16 +8843,16 @@
       "url": "https://zenodo.org/records/10628735"
      },
      {
-      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
-      "url": "https://zenodo.org/records/23941775"
+      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
+      "url": "https://zenodo.org/records/24455348"
      },
      {
       "name": "Bacterial Grain Rot Dataset",
       "url": "https://zenodo.org/records/10805462"
      },
      {
-      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
-      "url": "https://zenodo.org/records/24455348"
+      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+      "url": "https://zenodo.org/records/23941775"
      },
      {
       "name": "SegPPD-101",
@@ -8860,7 +8860,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:08Z"
+   "checked_at": "2026-12-29T22:19:39Z"
   },
   "similar_projects": [
    "PRJ-16f598be668c"
@@ -8874,7 +8874,7 @@
    "PAP-e3a107627143"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-f88c09479d71",
@@ -8921,7 +8921,7 @@
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "2 of 31 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 32 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -8929,10 +8929,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 31,
+   "papers_screened": 32,
    "papers_mentioning": 2,
    "search_phrase": "crop disease detection privacy",
-   "openalex_matches": 312,
+   "openalex_matches": 305,
    "repositories": {
     "count": 11,
     "query": "crop disease detection privacy",
@@ -8958,14 +8958,14 @@
       "stars": 1
      },
      {
-      "name": "kartikey1232/FedAgri-Privacy-Preserving-Crop-Disease-Detection-using-Federated-Learning-and-TinyML",
-      "url": "https://github.com/kartikey1232/FedAgri-Privacy-Preserving-Crop-Disease-Detection-using-Federated-Learning-and-TinyML",
+      "name": "CodeBySushant/MinorProject",
+      "url": "https://github.com/CodeBySushant/MinorProject",
       "stars": 0
      }
     ]
    },
    "datasets": {
-    "count": 53,
+    "count": 55,
     "query": "crop AND disease AND detection",
     "examples": [
      {
@@ -8973,16 +8973,16 @@
       "url": "https://zenodo.org/records/10628735"
      },
      {
-      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
-      "url": "https://zenodo.org/records/23941775"
+      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
+      "url": "https://zenodo.org/records/24455348"
      },
      {
       "name": "Bacterial Grain Rot Dataset",
       "url": "https://zenodo.org/records/10805462"
      },
      {
-      "name": "FRDI Dataset - Focused Rust Disease Images Dataset",
-      "url": "https://zenodo.org/records/24455348"
+      "name": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+      "url": "https://zenodo.org/records/23941775"
      },
      {
       "name": "SegPPD-101",
@@ -8990,7 +8990,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-23T21:28:15Z"
+   "checked_at": "2026-12-29T22:19:46Z"
   },
   "similar_projects": [
    "PRJ-16f598be668c"
@@ -9004,7 +9004,7 @@
    "PAP-e3a107627143"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-24"
+  "last_assessed": "2026-12-30"
  },
  {
   "id": "GAP-73adf4cd0ab1",

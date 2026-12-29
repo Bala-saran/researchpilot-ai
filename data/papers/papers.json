@@ -1,5 +1,130 @@
 [
  {
+  "title": "Pixel-Precise Explainable Stress Indexing: A Semantic Segmentation Framework for Disease Severity Quantification in Field Crops",
+  "authors": [
+   "Raunak Kumar",
+   "Soumyashree Kar"
+  ],
+  "publication_date": "2026-07-05",
+  "abstract": "Plant diseases, resulting from both biotic and abiotic stresses, cause an estimated 20-40% loss in global agricultural yield annually, resulting in economic damages exceeding USD 220 billion. Accurate and scalable stress quantification is essential for precision agriculture, yet traditional manual assessments are labour-intensive and subjective. This paper proposes a unified deep learning pipeline integrating semantic segmentation, regression-based severity estimation, and disease classification. Stress severity is categorised into four levels (Low to Very High) based on the proportion of infected leaf area. Experiments on the Apple Tree Leaf Disease Segmentation dataset (1,641 samples, six classes) evaluate four models: U-Net (MobileNetV2), SegFormer, FCN, and PSPNet. U-Net with MobileNetV2 achieves the best performance with 98.20% pixel accuracy, 0.70 mIoU, and 99.41% detection accuracy at 14.7 ms per image, making it suitable for real-time use. SegFormer performs competitively (mIoU 0.66), while FCN and PSPNet show lower spatial accuracy (approximately 0.49 mIoU). The computed severity index strongly correlates with expert annotations (r = 0.968, R^2 = 0.937), demonstrating the system's reliability for automated crop monitoring and decision support.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2607.06585",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "crop-advisory"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2607.06585",
+  "id": "PAP-c288be9b8e50",
+  "first_seen": "2026-12-30",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper proposes a unified deep learning pipeline integrating semantic segmentation, regression-based severity estimation, and disease classification.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-29T22:19:06Z"
+  }
+ },
+ {
+  "title": "Use of Indian Poetry in Enhancing English Learning: A Quasi-Experimental Study",
+  "authors": [
+   "Snehal Godfrey Andrades",
+   "Pyarelal Singh"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "The paper will consider the use of Indian poetry in English-language teaching (ELT) in a structured manner to improve vocabulary, reading comprehension, speaking fluency, pronunciation awareness, and motivation of the learners. Poetry is also being viewed as a resource that is language-rich, culturally significant and can support focus-on-form reading, interpretive reading and communicative reading. The research is in the form of a quasi-experimental design conducted in a classroom setting involving two groups whereby an experimental group would be taught using poetry in the form of Indian poems (Indian English poetry and translated Indian poems used in English) and a control group would be taught using prose instruction. The success of learners was assessed in the form of a vocabulary test, a reading comprehension test, a speaking rubric, and a motivation questionnaire during the pre-test and the post-test. Findings (representative classroom data) indicate that poetry-based instruction enhanced better vocabulary memory, interpretive reading, oral confidence, and student motivation as compared to the traditional instruction. The result indicates that Indian poetry, in terms of rhythm, imagery, and cultural applicability, and usage of a concise language, can be used as an effective pedagogical tool in building linguistic competence as well as interest to learn the language among the learners in the ESL/EFL setting of India. The discussion is made on implications to curriculum design, teacher training and assessment.\\\\n\\\\n",
+  "doi": "10.5281/zenodo.18655824",
+  "url": "https://doi.org/10.5281/zenodo.18655824",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domain": "NLP",
+  "topic_ids": [
+   "indic-learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-b48d5004c35e",
+  "first_seen": "2026-12-30",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "questionnaire"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-29T22:19:07Z"
+  }
+ },
+ {
+  "title": "An Explainable Hybrid Transformer-Based Feature Fusion Approach for Smishing Detection in Cybersecurity",
+  "authors": [
+   "Md. Alif Hossen Prince",
+   "G.M. Sakhawat Hossain",
+   "Tanjim Mahmud",
+   "Md Akash Rahman",
+   "Mohammad Shahadat Hossain",
+   "Karl Andersson"
+  ],
+  "publication_date": "2026-01-01",
+  "abstract": "Smishing (SMS phishing) is a form of social engineering attack in which adversaries exploit mobile messaging platforms to deceive users into disclosing sensitive information, installing malicious content, or initiating fraudulent transactions. Unlike traditional cyberattacks that target software vulnerabilities, smishing primarily exploits human trust, making it difficult to detect using conventional rule-based or signature-driven security mechanisms. With the rapid growth of mobile communication and digital financial services, smishing has emerged as a significant cybersecurity threat affecting individuals, enterprises, and communication infrastructures. To address this challenge, this paper proposes a cybersecurity-oriented hybrid fusion framework for smishing detection that integrates advanced feature engineering with deep learning and transformer-based language models. The proposed approach combines semantic embeddings from Sentence-BERT, statistical TF–IDF representations, and SMS-specific security features capturing URL behavior, phone number patterns, sentiment manipulation, linguistic anomalies, and named entity indicators commonly associated with phishing attacks. These heterogeneous features are fused through a multilayer feed-forward neural network, enabling the detection of both known and previously unseen smishing strategies. The framework is evaluated on six publicly available SMS datasets containing English and Bangla messages, ranging from 2,772 to 16,572 samples after preprocessing and class balancing. Experiments follow a stratified train–validation–test split (70%–15%–15%) with 5-fold cross-validation and Optuna-based hyperparameter optimization. The proposed model achieves a peak validation accuracy of 99.67%, an average cross-validation accuracy of 99.38%, and a test accuracy of up to 96.54%, with ROC–AUC values exceeding 98%. The results demonstrate that the proposed approach outperforms traditional machine learning, deep learning, and standalone transformer-based models. To enhance model transparency, Local Interpretable Model-agnostic Explanations (LIME) are incorporated to provide interpretable insights into feature-level decision behavior, demonstrating the effectiveness of the proposed framework for real-world smishing detection in multilingual mobile communication environments.",
+  "doi": "10.1109/access.2026.3712173",
+  "url": "https://doi.org/10.1109/access.2026.3712173",
+  "venue": "IEEE Access",
+  "domain": "Cybersecurity",
+  "topic_ids": [
+   "phishing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-aaa769667691",
+  "first_seen": "2026-12-30",
+  "analysis_basis": "abstract-only",
+  "objective": "To address this challenge, this paper proposes a cybersecurity-oriented hybrid fusion framework for smishing detection that integrates advanced feature engineering with deep learning and transformer-based language models.",
+  "methodology": [
+   "transformer",
+   "BERT"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-29T22:19:08Z"
+  }
+ },
+ {
   "title": "Financial Literacy in the Hotel Industry: Personal Financial Management and Financial Resilience",
   "authors": [
    "Muammer BEZİRGAN",
@@ -967,7 +1092,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-25T21:28:55Z"
+   "checked_at": "2026-12-29T22:19:10Z"
   }
  },
  {
@@ -1366,7 +1491,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:17:24Z"
+   "checked_at": "2026-12-29T22:19:35Z"
   }
  },
  {
@@ -3404,7 +3529,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:41Z"
+   "checked_at": "2026-12-29T22:19:25Z"
   }
  },
  {
@@ -3581,7 +3706,7 @@
     "doi": true,
     "registry_match": false
    },
-   "checked_at": "2026-12-26T20:16:41Z"
+   "checked_at": "2026-12-29T22:19:25Z"
   }
  },
  {
@@ -3784,7 +3909,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:40Z"
+   "checked_at": "2026-12-29T22:19:24Z"
   }
  },
  {
@@ -8120,7 +8245,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-26T20:16:19Z"
+   "checked_at": "2026-12-29T22:19:12Z"
   }
  },
  {
@@ -8286,7 +8411,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:23Z"
+   "checked_at": "2026-12-29T22:19:15Z"
   }
  },
  {
@@ -8372,7 +8497,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:23Z"
+   "checked_at": "2026-12-29T22:19:15Z"
   }
  },
  {
@@ -8419,7 +8544,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:33Z"
+   "checked_at": "2026-12-29T22:19:17Z"
   }
  },
  {
@@ -8968,7 +9093,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:23Z"
+   "checked_at": "2026-12-29T22:19:15Z"
   }
  },
  {
@@ -9133,7 +9258,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:21Z"
+   "checked_at": "2026-12-29T22:19:13Z"
   }
  },
  {
@@ -17732,7 +17857,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:42Z"
+   "checked_at": "2026-12-29T22:19:26Z"
   }
  },
  {
@@ -17812,7 +17937,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:36Z"
+   "checked_at": "2026-12-29T22:19:18Z"
   }
  },
  {
@@ -18383,7 +18508,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:54Z"
+   "checked_at": "2026-12-29T22:19:27Z"
   }
  },
  {
@@ -18485,6 +18610,7 @@
    "crop-advisory"
   ],
   "sources": [
+   "Crossref",
    "OpenAlex"
   ],
   "arxiv_id": "",
@@ -18919,7 +19045,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:17:06Z"
+   "checked_at": "2026-12-29T22:19:32Z"
   }
  },
  {
@@ -19715,7 +19841,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:54Z"
+   "checked_at": "2026-12-29T22:19:29Z"
   }
  },
  {
@@ -20126,7 +20252,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-26T20:16:37Z"
+   "checked_at": "2026-12-29T22:19:19Z"
   }
  },
  {
@@ -21233,7 +21359,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:42Z"
+   "checked_at": "2026-12-29T22:19:26Z"
   }
  },
  {
@@ -21572,7 +21698,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:16:56Z"
+   "checked_at": "2026-12-29T22:19:31Z"
   }
  },
  {
@@ -22063,7 +22189,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:17:15Z"
+   "checked_at": "2026-12-29T22:19:34Z"
   }
  },
  {

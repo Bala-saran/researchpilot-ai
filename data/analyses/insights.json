@@ -9,6 +9,7 @@
    "PAP-a58182ad4291",
    "PAP-bab5290cfa36",
    "PAP-e3a107627143",
+   "PAP-c288be9b8e50",
    "PAP-e7aea5551327",
    "PAP-007a88e9a2ae",
    "PAP-0c599eaada3d",
@@ -16,7 +17,7 @@
   ],
   "recurring_limitations": [
    {
-    "summary": "Model accuracy degrades when evaluating on real-world, uncontrolled field imagery compared to curated laboratory benchmark datasets.",
+    "summary": "Model accuracy degrades substantially when transitioning from curated laboratory benchmarks to real-world, uncontrolled field imagery.",
     "evidence": [
      {
       "paper_id": "PAP-972a14330adb",
@@ -31,15 +32,15 @@
   ],
   "possible_conflicts": [
    {
-    "summary": "Studies conflict on whether deployment-focused AI frameworks achieve near-perfect classification performance or suffer significant accuracy degradation on field-photographed imagery.",
+    "summary": "Papers conflict on the reliability of feature attribution maps (such as Grad-CAM) for inspectable decision-making versus their actual dependence on image structure and low lesion localization accuracy.",
     "evidence": [
      {
       "paper_id": "PAP-3b7f69eeddbe",
-      "quote": "The proposed model reaches an accuracy of 98.9% and an F1-score of 98.7%, outperforming ResNet-50 and MobileNetV2 baselines, while remaining compact enough for on-device inference."
+      "quote": "A transfer learned convolutional neural network (CNN) classifies the crop and disease, estimates severity, and produces a Grad-CAM heat map so the decision can be inspected."
      },
      {
-      "paper_id": "PAP-972a14330adb",
-      "quote": "accuracy on uncontrolled field imagery is noticeably lower than on curated laboratory benchmarks, a gap that deployment-focused agricultural AI research does not always report."
+      "paper_id": "PAP-a58182ad4291",
+      "quote": "Agreement decreased as heterogeneity increased, lesion localization was only modestly above chance, and a model-randomization test indicated that SmoothGrad maps depended substantially on image structure rather than learned parameters."
      }
     ]
    }
@@ -66,6 +67,9 @@
    "Sugarcane leaf disease datasets used as a representative case study.": [
     "PAP-e3a107627143"
    ],
+   "Apple Tree Leaf Disease Segmentation dataset consisting of 1,641 samples across six classes.": [
+    "PAP-c288be9b8e50"
+   ],
    "The PlantVillage benchmark dataset containing 87,000 images across 38 classes and 14 species.": [
     "PAP-e7aea5551327"
    ],
@@ -77,7 +81,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-29T00:53:11Z"
+  "analysed_at": "2026-12-29T22:27:27Z"
  },
  {
   "id": "phishing",
@@ -648,7 +652,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-29T00:53:11Z"
+  "analysed_at": "2026-12-29T22:27:27Z"
  },
  {
   "id": "web-a11y",

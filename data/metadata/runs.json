@@ -1392,5 +1392,57 @@
    "status": "Per-run request limit reached",
    "pending": 395
   }
+ },
+ {
+  "id": "RUN-2026-12-29T22:18:44Z-b3833a",
+  "date": "2026-12-30",
+  "started_at": "2026-12-29T22:18:44Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "crop-advisory",
+   "indic-learning",
+   "sign-access",
+   "phishing",
+   "transit"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2026-12-29T22:20:41Z",
+  "new_papers": 3,
+  "duplicates_skipped": 100,
+  "new_gaps": 0,
+  "new_projects": 0,
+  "report": "reports/daily/2026-12-30.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 8,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "Per-run request limit reached",
+   "pending": 390
+  }
  }
 ]

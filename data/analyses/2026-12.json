@@ -10912,5 +10912,485 @@
   "input_tokens": 454,
   "output_tokens": 3115,
   "first_seen": "2026-12-29"
+ },
+ {
+  "id": "ANA-348bd5e9a5e8",
+  "paper_id": "PAP-c288be9b8e50",
+  "relevance": "high",
+  "content_hash": "dab675dde812",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to propose a unified deep learning pipeline that combines semantic segmentation, regression-based severity estimation, and disease classification for crop disease severity quantification.",
+    "quote": "This paper proposes a unified deep learning pipeline integrating semantic segmentation, regression-based severity estimation, and disease classification."
+   },
+   "problem": {
+    "text": "Traditional manual crop stress assessments are subjective and labor-intensive, while plant diseases cause severe annual global yield losses and economic damage.",
+    "quote": "Accurate and scalable stress quantification is essential for precision agriculture, yet traditional manual assessments are labour-intensive and subjective."
+   },
+   "methodology": [
+    {
+     "text": "Categorized stress severity into four levels (Low to Very High) according to the proportion of infected leaf area.",
+     "quote": "Stress severity is categorised into four levels (Low to Very High) based on the proportion of infected leaf area."
+    },
+    {
+     "text": "Evaluated four deep learning architectures—U-Net (MobileNetV2), SegFormer, FCN, and PSPNet—for semantic segmentation and stress quantification.",
+     "quote": "Experiments on the Apple Tree Leaf Disease Segmentation dataset (1,641 samples, six classes) evaluate four models: U-Net (MobileNetV2), SegFormer, FCN, and PSPNet."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Apple Tree Leaf Disease Segmentation dataset consisting of 1,641 samples across six classes.",
+     "quote": "Apple Tree Leaf Disease Segmentation dataset (1,641 samples, six classes)"
+    }
+   ],
+   "results": [
+    {
+     "text": "U-Net with MobileNetV2 attained the highest performance with 98.20% pixel accuracy, 0.70 mIoU, and 99.41% detection accuracy, processing images in 14.7 ms.",
+     "quote": "U-Net with MobileNetV2 achieves the best performance with 98.20% pixel accuracy, 0.70 mIoU, and 99.41% detection accuracy at 14.7 ms per image, making it suitable for real-time use."
+    },
+    {
+     "text": "SegFormer showed competitive performance with an mIoU of 0.66, whereas FCN and PSPNet had lower spatial accuracy of around 0.49 mIoU.",
+     "quote": "SegFormer performs competitively (mIoU 0.66), while FCN and PSPNet show lower spatial accuracy (approximately 0.49 mIoU)."
+    },
+    {
+     "text": "The calculated severity index strongly correlated with expert annotations (r = 0.968, R^2 = 0.937).",
+     "quote": "The computed severity index strongly correlates with expert annotations (r = 0.968, R^2 = 0.937), demonstrating the system's reliability for automated crop monitoring and decision support."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "U-Net (MobileNetV2)",
+     "quote": "U-Net (MobileNetV2)"
+    },
+    {
+     "text": "SegFormer",
+     "quote": "SegFormer"
+    },
+    {
+     "text": "FCN",
+     "quote": "FCN"
+    },
+    {
+     "text": "PSPNet",
+     "quote": "PSPNet"
+    },
+    {
+     "text": "Semantic segmentation",
+     "quote": "semantic segmentation"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:21:17Z",
+  "input_tokens": 421,
+  "output_tokens": 2619,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-8a856ca8611c",
+  "paper_id": "PAP-b48d5004c35e",
+  "relevance": "low",
+  "content_hash": "284350241c2e",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to evaluate the structured use of Indian poetry in English-language teaching (ELT) to improve learners' vocabulary, reading comprehension, speaking fluency, pronunciation awareness, and motivation.",
+    "quote": "The paper will consider the use of Indian poetry in English-language teaching (ELT) in a structured manner to improve vocabulary, reading comprehension, speaking fluency, pronunciation awareness, and motivation of the learners."
+   },
+   "problem": null,
+   "methodology": [
+    {
+     "text": "A quasi-experimental study was conducted in a classroom setting comparing an experimental group taught with Indian poetry (Indian English poetry and translated Indian poems) against a control group taught using traditional prose instruction, evaluated using pre- and post-tests across vocabulary, reading comprehension, speaking, and motivation.",
+     "quote": "The research is in the form of a quasi-experimental design conducted in a classroom setting involving two groups whereby an experimental group would be taught using poetry in the form of Indian poems (Indian English poetry and translated Indian poems used in English) and a control group would be taught using prose instruction."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Poetry-based pedagogical instruction yielded superior results in vocabulary memory, interpretive reading, oral confidence, and learner motivation compared to traditional prose instruction.",
+     "quote": "Findings (representative classroom data) indicate that poetry-based instruction enhanced better vocabulary memory, interpretive reading, oral confidence, and student motivation as compared to the traditional instruction."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": []
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:22:16Z",
+  "input_tokens": 405,
+  "output_tokens": 2089,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-6d467493c92e",
+  "paper_id": "PAP-aaa769667691",
+  "relevance": "high",
+  "content_hash": "2f7339ab8744",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to introduce a cybersecurity-oriented hybrid fusion framework for smishing detection combining advanced feature engineering with deep learning and transformer-based language models.",
+    "quote": "To address this challenge, this paper proposes a cybersecurity-oriented hybrid fusion framework for smishing detection that integrates advanced feature engineering with deep learning and transformer-based language models."
+   },
+   "problem": {
+    "text": "Smishing attacks exploit mobile messaging platforms and human trust to trick users into revealing sensitive data, downloading malware, or performing financial transactions, which traditional signature-driven security cannot easily catch.",
+    "quote": "Smishing (SMS phishing) is a form of social engineering attack in which adversaries exploit mobile messaging platforms to deceive users into disclosing sensitive information, installing malicious content, or initiating fraudulent transactions. Unlike traditional cyberattacks that target software vulnerabilities, smishing primarily exploits human trust, making it difficult to detect using conventional rule-based or signature-driven security mechanisms."
+   },
+   "methodology": [
+    {
+     "text": "Heterogeneous features comprising Sentence-BERT semantic embeddings, statistical TF-IDF representations, and domain-specific security indicators are integrated using a multilayer feed-forward neural network.",
+     "quote": "The proposed approach combines semantic embeddings from Sentence-BERT, statistical TF–IDF representations, and SMS-specific security features capturing URL behavior, phone number patterns, sentiment manipulation, linguistic anomalies, and named entity indicators commonly associated with phishing attacks. These heterogeneous features are fused through a multilayer feed-forward neural network, enabling the detection of both known and previously unseen smishing strategies."
+    },
+    {
+     "text": "Hyperparameter optimization is carried out using Optuna with stratified train-validation-test splits and 5-fold cross-validation, while LIME is used to provide model explainability.",
+     "quote": "Experiments follow a stratified train–validation–test split (70%–15%–15%) with 5-fold cross-validation and Optuna-based hyperparameter optimization."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Six publicly available SMS datasets featuring English and Bangla messages, with sizes ranging from 2,772 to 16,572 samples post-preprocessing and balancing.",
+     "quote": "The framework is evaluated on six publicly available SMS datasets containing English and Bangla messages, ranging from 2,772 to 16,572 samples after preprocessing and class balancing."
+    }
+   ],
+   "results": [
+    {
+     "text": "The model achieved 99.67% peak validation accuracy, 99.38% average cross-validation accuracy, up to 96.54% test accuracy, and ROC-AUC values above 98%.",
+     "quote": "The proposed model achieves a peak validation accuracy of 99.67%, an average cross-validation accuracy of 99.38%, and a test accuracy of up to 96.54%, with ROC–AUC values exceeding 98%."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Sentence-BERT",
+     "quote": "Sentence-BERT"
+    },
+    {
+     "text": "TF-IDF",
+     "quote": "TF–IDF"
+    },
+    {
+     "text": "Multilayer Feed-Forward Neural Network",
+     "quote": "multilayer feed-forward neural network"
+    },
+    {
+     "text": "Optuna",
+     "quote": "Optuna-based hyperparameter optimization"
+    },
+    {
+     "text": "LIME",
+     "quote": "Local Interpretable Model-agnostic Explanations (LIME)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:22:55Z",
+  "input_tokens": 546,
+  "output_tokens": 2497,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-f7cea2f52e45",
+  "paper_id": "PAP-11fade028a4c",
+  "relevance": "high",
+  "content_hash": "bf7e570098c1",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The objective is to evaluate zero-shot learning using vision-language models (OWL-ViT and OpenCLIP) for waste classification.",
+    "quote": "In this study, we investigate the potential of zero-shot learning for waste classification using two vision-language models: OWL-ViT and OpenCLIP."
+   },
+   "problem": {
+    "text": "Creating annotated datasets for deep learning waste classification is labor-intensive and time-consuming, restricting scalability.",
+    "quote": "However, the annotation process is labor-intensive and time-consuming, limiting the scalability of these approaches in real-world applications."
+   },
+   "methodology": [
+    {
+     "text": "The authors applied zero-shot learning via vision-language models, utilizing textual prompts to classify municipal waste images without using labeled training examples.",
+     "quote": "These models can classify waste without direct exposure to labeled examples by leveraging textual prompts."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "TrashNet dataset containing images of six waste categories: cardboard, glass, metal, paper, plastic, and trash.",
+     "quote": "TrashNet dataset, which consists of images of municipal solid waste organized into six distinct categories: cardboard, glass, metal, paper, plastic, and trash."
+    }
+   ],
+   "results": [
+    {
+     "text": "The Open Clip ViT-L/14-336 model achieved an average classification accuracy of 76.30%.",
+     "quote": "Our experimental results yield an average classification accuracy of 76.30% with Open Clip ViT-L/14-336 model, demonstrating the feasibility of zero-shot learning for waste classification"
+    }
+   ],
+   "limitations": [
+    {
+     "text": "The approach suffers from prompt sensitivity, class imbalance, and lower accuracy compared to traditional CNN- and ViT-based models.",
+     "quote": "highlighting challenges in prompt sensitivity and class imbalance. Despite lower accuracy than CNN- and ViT-based classification models"
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "OWL-ViT",
+     "quote": "OWL-ViT"
+    },
+    {
+     "text": "OpenCLIP",
+     "quote": "OpenCLIP"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:23:41Z",
+  "input_tokens": 414,
+  "output_tokens": 2131,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-f2b6d8039c2c",
+  "paper_id": "PAP-f3ba9454ebba",
+  "relevance": "high",
+  "content_hash": "afd027cc6947",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The study aims to introduce the Guided Programming and Analysis System (GPAS), an LLM-based educational approach designed to enhance programming instruction and support autonomous learning.",
+    "quote": "Addressing these gaps, this study introduces the Guided Programming and Analysis System (GPAS), an innovative educational approach leveraging LLM-based technology to enhance programming instruction."
+   },
+   "problem": {
+    "text": "Programming education suffers from critical instructional challenges, including high failure and dropout rates, insufficient feedback, and inadequate support for independent analytical thinking.",
+    "quote": "However, critical instructional challenges such as high failure and dropout rates, insufficient feedback, and inadequate support for students’ independent analytical thinking remain prevalent."
+   },
+   "methodology": [
+    {
+     "text": "The GPAS framework supports autonomous learning by integrating multi-turn interactive thought guidance, code polishing, semantic annotation generation, and structured scoring mechanisms across multiple programming languages.",
+     "quote": "GPAS is designed to support autonomous learning processes by integrating multi-turn interactive thought guidance, code polishing, semantic annotation generation, and structured scoring mechanisms across multiple programming languages."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Correlation analysis showed significant alignment with expert evaluations, and paired-sample tests demonstrated significant improvements at both code and report levels.",
+     "quote": "Experimental results demonstrate significant effects were observed in correlation analysis with expert evaluations (r=0.668, p=6.84×10−12) and paired-sample tests on code and report-level improvements (effect sizes Cohen’s d=0.92 and 1.56, respectively, p=3.56×10−6 and p=1.64×10−10)."
+    },
+    {
+     "text": "GPAS significantly enhanced code quality, especially for lower-achieving students, capturing nuanced improvements in readability, structure, and boundary handling.",
+     "quote": "Additionally, findings revealed that the GPAS platform significantly improved code quality, particularly benefiting lower-achieving students, and effectively captured nuanced improvements in readability, structure, and boundary handling."
+    },
+    {
+     "text": "The platform offloads routine instructional feedback from educators, allowing them to focus on higher-order teaching tasks.",
+     "quote": "Moreover, GPAS emphasizes the supportive role of educators, enabling them to focus more effectively on higher-order teaching tasks while the platform handles routine instructional feedback."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Large Language Models (LLMs)",
+     "quote": "leveraging LLM-based technology to enhance programming instruction."
+    },
+    {
+     "text": "Guided Programming and Analysis System (GPAS)",
+     "quote": "this study introduces the Guided Programming and Analysis System (GPAS)"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:24:58Z",
+  "input_tokens": 419,
+  "output_tokens": 2413,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-4550cc30f841",
+  "paper_id": "PAP-8332746039d1",
+  "relevance": "low",
+  "content_hash": "aacb0a4d5ae1",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "The paper aims to introduce a data analytics methodology to detect anomalies in building energy consumption time series, providing a precise and scalable solution for energy performance monitoring.",
+    "quote": "this paper presents a novel data analytics-based methodology for detecting anomalies in building energy consumption time series, addressing the critical need for precise and scalable tools for energy performance monitoring."
+   },
+   "problem": {
+    "text": "Existing anomaly detection methods often rely on non-adaptable threshold rules or complex black-box models that lack interpretability and demand high-resolution monitoring infrastructure not available in many buildings.",
+    "quote": "many existing anomaly detection approaches either depend on rigid threshold rules lacking adaptability or employ complex black-box models that offer limited interpretability and require high-resolution monitoring infrastructures, which are often unavailable in many existing buildings."
+   },
+   "methodology": [
+    {
+     "text": "The methodology models daily load profiles by separating shape and magnitude components, clustering historical electricity data to find recurring shapes, and using contextual variables like weather and calendar data in classification, regression, and unsupervised learning to construct daily benchmark profiles for anomaly detection.",
+     "quote": "the proposed approach explicitly separates and models the shape and magnitude components of daily electrical load profiles, enabling a detailed characterization of typical consumption behaviors. Historical daily electricity data are clustered to identify recurring load shapes, serving as the groundwork for predictive models that estimate both the expected profile shape and total daily energy use based solely on readily available contextual variables, such as weather conditions and calendar information. By integrating classification and regression techniques with unsupervised learning, the framework generates synthetic daily load profile benchmarks, enabling continuous or recurrent comparisons with actual energy consumption."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Electrical energy consumption time series collected from a university campus.",
+     "quote": "Tested on a university campus energy consumption time series"
+    }
+   ],
+   "results": [
+    {
+     "text": "During a 24-week evaluation, the proposed framework identified 17 days with consumption anomalies, accounting for roughly 1400 kWh of total overconsumption.",
+     "quote": "Through validation over a 24-week testing period, the framework successfully identified 17 days exhibiting anomalous consumption patterns, corresponding to a total overconsumption of approximately 1400 kWh."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Classification, regression, and unsupervised learning algorithms (including clustering).",
+     "quote": "integrating classification and regression techniques with unsupervised learning"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:25:22Z",
+  "input_tokens": 460,
+  "output_tokens": 2037,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-72ed2aad7b9e",
+  "paper_id": "PAP-b4288e36cf1f",
+  "relevance": "low",
+  "content_hash": "fa405de9a639",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Evaluate control strategies including heat-controlled, PV-controlled, and predictive control (SPC and MPC) combined with building thermal mass activation for optimizing energy consumption in a plus-energy terraced housing complex.",
+    "quote": "The study combines long-term monitoring data, annual simulations, and hardware-in-the-loop (HiL) experiments to assess modulating heat-controlled operation (HC), PV-controlled (PVC), and predictive control strategies, including simple predictive control (SPC) and model predictive control (MPC)."
+   },
+   "problem": {
+    "text": "Balancing energy optimization, system complexity, thermal comfort, and practical control limitations in highly energy-efficient plus-energy buildings.",
+    "quote": "the added complexity of MPC must be carefully weighed against practical limitations."
+   },
+   "methodology": [
+    {
+     "text": "Combined long-term monitoring data, annual energy simulations, and hardware-in-the-loop (HiL) experiments to test multiple control strategies and thermal mass activation.",
+     "quote": "The study combines long-term monitoring data, annual simulations, and hardware-in-the-loop (HiL) experiments to assess modulating heat-controlled operation (HC), PV-controlled (PVC), and predictive control strategies, including simple predictive control (SPC) and model predictive control (MPC)."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Long-term monitoring data from a plus-energy terraced housing complex.",
+     "quote": "long-term monitoring data"
+    }
+   ],
+   "results": [
+    {
+     "text": "Baseline heat-controlled operation achieved a 65.6% load cover factor (LCF) and a heat pump seasonal performance factor (SPF) of 5.8.",
+     "quote": "The simulation results show that the baseline HC operation already achieves a high load cover factor (LCF), defined as the fraction of total electrical demand covered by local PV generation (direct use + battery discharge) of 65.6% and a seasonal performance factor (SPF) of the central heat pumps of 5.8."
+    },
+    {
+     "text": "PV-controlled operation increased LCF to 71.0% but reduced heat pump SPF to 4.8 due to elevated storage temperatures up to 5 K.",
+     "quote": "PVC increases LCF (71.0%) by shifting heat pump operation toward PV-rich periods but leads to elevated storage temperatures up to 5 K and a reduced SPF of 4.8."
+    },
+    {
+     "text": "Model predictive control (MPC) enhanced LCF by an additional 4–7 percentage points.",
+     "quote": "MPC further enhances LCF by 4–7 percentage points in simulated and HiL environments."
+    },
+    {
+     "text": "Increasing room temperature set-points by 2 K during PV availability improved LCF from 20% to 55% while maintaining thermal comfort.",
+     "quote": "Simulation and monitoring results demonstrate that moderate room temperature set-point (2 K) increases during PV availability significantly improve LCF from 20% to 55% while maintaining thermal comfort."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "MPC real-world performance is restricted by forecast quality and limited controllability of heat pump systems.",
+     "quote": "However, its real-world performance is strongly influenced by forecast quality and the limited controllability of the heat pump system."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Photovoltaic generation, modulating ground-source heat pumps, electrical and thermal energy storage systems, and building thermal mass activation.",
+     "quote": "photovoltaic generation, modulating ground-source heat pumps, electrical and thermal energy storage systems, and activation of building thermal mass."
+    },
+    {
+     "text": "Hardware-in-the-loop (HiL) experimentation and Model Predictive Control (MPC).",
+     "quote": "hardware-in-the-loop (HiL) experiments to assess modulating heat-controlled operation (HC), PV-controlled (PVC), and predictive control strategies, including simple predictive control (SPC) and model predictive control (MPC)."
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:25:59Z",
+  "input_tokens": 484,
+  "output_tokens": 2407,
+  "first_seen": "2026-12-30"
+ },
+ {
+  "id": "ANA-932361a58581",
+  "paper_id": "PAP-ff2b0e19fff8",
+  "relevance": "low",
+  "content_hash": "6266ff258d60",
+  "analysis_basis": "abstract-only",
+  "fields": {
+   "objective": {
+    "text": "Design a model capable of learning from data, identifying abnormal energy usage, and dynamically adjusting to new conditions.",
+    "quote": "objective was to design a model capable of learning from data, identifying abnormal energy usage, and dynamically adjusting to new conditions."
+   },
+   "problem": {
+    "text": "Reliance on static monitoring systems causes energy consumption inefficiencies in buildings due to an inability to detect subtle or evolving anomalies.",
+    "quote": "The growing inefficiencies in energy consumption within buildings are caused by reliance on static monitoring systems, which often failed to detect subtle or evolving anomalies."
+   },
+   "methodology": [
+    {
+     "text": "Applied Support Vector Machine (SVM) classification after dataset cleaning, feature extraction, and feature scaling.",
+     "quote": "Support Vector Machine (SVM) was applied using electricity consumption data sourced from smart meters. The dataset underwent cleaning, feature extraction, and scaling before model training and testing."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Electricity consumption data sourced from smart meters.",
+     "quote": "electricity consumption data sourced from smart meters."
+    }
+   ],
+   "results": [
+    {
+     "text": "Achieved Accuracy of 0.97, F1 Score of 0.73, Precision of 0.79, and Recall of 0.68.",
+     "quote": "The performance metrics of the model was Accuracy–0.97, F1 Score-0.73, Precision-0.79, Recall-0.68."
+    },
+    {
+     "text": "Demonstrated reduced false alarms and improved adaptability to dynamic energy use patterns.",
+     "quote": "The results showed reduced false alarms and enhanced adaptability to changes in energy use patterns."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Support Vector Machine (SVM)",
+     "quote": "Support Vector Machine (SVM)"
+    },
+    {
+     "text": "Smart meters",
+     "quote": "smart meters"
+    }
+   ]
+  },
+  "unsupported_removed": 0,
+  "quality_status": "grounded",
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-29T22:26:23Z",
+  "input_tokens": 369,
+  "output_tokens": 1907,
+  "first_seen": "2026-12-30"
  }
 ]
