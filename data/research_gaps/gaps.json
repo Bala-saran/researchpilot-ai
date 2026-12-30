@@ -1,5 +1,94 @@
 [
  {
+  "id": "GAP-49d64a82319f",
+  "topic_id": "grievance",
+  "aspect_id": "privacy",
+  "domain": "NLP",
+  "title": "Routing civic complaints to the right office: limited attention to privacy protection",
+  "classification": "Hypothesis requiring further validation",
+  "origin": "rules",
+  "confidence": "Low",
+  "validation_status": "Not manually validated",
+  "evidence_label": "Hypothesis",
+  "existing_research": [
+   {
+    "paper_id": "PAP-bb71151afb50",
+    "title": "Development and Experimental Evaluation of Models for Infrastructure-Domain Classification and Related-Complaint Retrieval in Citizen Complaints",
+    "statement": "This study investigates whether relational information can complement semantic text representations for the thematic analysis of citizen complaints."
+   },
+   {
+    "paper_id": "PAP-661630b569cf",
+    "title": "Mobile AI Chatbots for Citizen Grievance Redressal in Public Service Delivery : A Systematic Literature Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-bb0026f40dc8",
+    "title": "The Role of Grievance Redress Officer for Implementing Grievance Redress System in Bangladesh",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-dd7f40efb491",
+    "title": "Fine-Tuning of a LLM for Public Complaint Classification and Routing for Resolution",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-da340c7c9797",
+    "title": "AI-Driven Citizen Grievance Redressal System",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-f192578ff4e5",
+    "title": "AI-BASED PUBLIC COMPLAINT PRIORITIZATION SYSTEM USING NLP AND MACHINE LEARNING",
+    "statement": "This paper presents an end-to-end decision-support prototype that predicts four urgency levels (Critical, High, Medium, and Low), assigns one of 31 service categories, and maps the predicted category to a predefined department."
+   }
+  ],
+  "documented_limitations": [],
+  "limitations_relate_to_gap": false,
+  "not_addressed": "0 of 19 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
+  "further_research": [
+   "Read the full text of the closest papers.",
+   "Search further databases and patents for 'citizen complaint classification privacy'.",
+   "Confirm the need with intended users before building."
+  ],
+  "evidence": {
+   "papers_screened": 19,
+   "papers_mentioning": 0,
+   "search_phrase": "citizen complaint classification privacy",
+   "openalex_matches": 10,
+   "repositories": {
+    "count": 1,
+    "query": "citizen complaint classification privacy",
+    "examples": [
+     {
+      "name": "ananyaacodes/Sahayksetu",
+      "url": "https://github.com/ananyaacodes/Sahayksetu",
+      "stars": 0
+     }
+    ]
+   },
+   "datasets": {
+    "count": 0,
+    "query": "citizen AND complaint AND classification",
+    "examples": []
+   },
+   "checked_at": "2026-12-30T22:19:03Z"
+  },
+  "similar_projects": [
+   "PRJ-0aa037ce8d29"
+  ],
+  "references": [
+   "PAP-bb71151afb50",
+   "PAP-661630b569cf",
+   "PAP-bb0026f40dc8",
+   "PAP-dd7f40efb491",
+   "PAP-da340c7c9797",
+   "PAP-f192578ff4e5"
+  ],
+  "first_seen": "2026-12-31",
+  "last_assessed": "2026-12-31"
+ },
+ {
   "id": "GAP-ad608d119a36",
   "topic_id": "expense-sense",
   "aspect_id": "indic",
@@ -1044,9 +1133,9 @@
    "papers_screened": 22,
    "papers_mentioning": 1,
    "search_phrase": "inventory management small offline",
-   "openalex_matches": 74,
+   "openalex_matches": 72,
    "repositories": {
-    "count": 127,
+    "count": 129,
     "query": "inventory management small offline",
     "examples": [
      {
@@ -1070,9 +1159,9 @@
       "stars": 7
      },
      {
-      "name": "ameenSanabani/grocery_POS_Small",
-      "url": "https://github.com/ameenSanabani/grocery_POS_Small",
-      "stars": 1
+      "name": "mdrakibasr/bizledger",
+      "url": "https://github.com/mdrakibasr/bizledger",
+      "stars": 0
      }
     ]
    },
@@ -1102,7 +1191,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-24T21:24:43Z"
+   "checked_at": "2026-12-30T22:18:29Z"
   },
   "similar_projects": [],
   "references": [
@@ -1114,7 +1203,7 @@
    "PAP-914db6ebebde"
   ],
   "first_seen": "2026-12-13",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-25e95ef33a16",
@@ -1185,39 +1274,39 @@
    "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "low-cost air quality privacy",
-   "openalex_matches": 124,
+   "openalex_matches": 96,
    "repositories": {
     "count": 0,
     "query": "low-cost air quality privacy",
     "examples": []
    },
    "datasets": {
-    "count": 171,
+    "count": 175,
     "query": "low-cost AND air AND quality",
     "examples": [
      {
-      "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
-      "url": "https://zenodo.org/records/3691933"
-     },
-     {
       "name": "Characterisation and calibration of low-cost PM sensors at high temporal resolution to reference grade performances - dataset",
       "url": "https://zenodo.org/records/7198378"
+     },
+     {
+      "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
+      "url": "https://zenodo.org/records/3691933"
      },
      {
       "name": "DiY Sensor Dataset for Air Pollution Monitoring",
       "url": "https://zenodo.org/records/13887798"
      },
      {
-      "name": "iSCAPE Low Cost Sensor Development Data",
-      "url": "https://zenodo.org/records/3570688"
-     },
-     {
       "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
       "url": "https://zenodo.org/records/10037781"
+     },
+     {
+      "name": "iSCAPE Low Cost Sensor Development Data",
+      "url": "https://zenodo.org/records/3570688"
      }
     ]
    },
-   "checked_at": "2026-12-24T21:25:03Z"
+   "checked_at": "2026-12-30T22:18:50Z"
   },
   "similar_projects": [
    "PRJ-8b1daaed2d0b"
@@ -1231,7 +1320,7 @@
    "PAP-c357409589e5"
   ],
   "first_seen": "2026-12-13",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-904d95a5af61",
@@ -5172,7 +5261,7 @@
    "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "inventory management small field study",
-   "openalex_matches": 1122,
+   "openalex_matches": 963,
    "repositories": {
     "count": 1,
     "query": "inventory management small field study",
@@ -5210,7 +5299,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-24T21:24:50Z"
+   "checked_at": "2026-12-30T22:18:36Z"
   },
   "similar_projects": [],
   "references": [
@@ -5222,7 +5311,7 @@
    "PAP-914db6ebebde"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-72f1c599f9a1",
@@ -5532,39 +5621,39 @@
    "papers_screened": 21,
    "papers_mentioning": 0,
    "search_phrase": "low-cost air quality offline",
-   "openalex_matches": 76,
+   "openalex_matches": 71,
    "repositories": {
     "count": 0,
     "query": "low-cost air quality offline",
     "examples": []
    },
    "datasets": {
-    "count": 171,
+    "count": 175,
     "query": "low-cost AND air AND quality",
     "examples": [
      {
-      "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
-      "url": "https://zenodo.org/records/3691933"
-     },
-     {
       "name": "Characterisation and calibration of low-cost PM sensors at high temporal resolution to reference grade performances - dataset",
       "url": "https://zenodo.org/records/7198378"
+     },
+     {
+      "name": "PyonAir: An open design, open source, air quality monitor for community driven particulate matter sensing.",
+      "url": "https://zenodo.org/records/3691933"
      },
      {
       "name": "DiY Sensor Dataset for Air Pollution Monitoring",
       "url": "https://zenodo.org/records/13887798"
      },
      {
-      "name": "iSCAPE Low Cost Sensor Development Data",
-      "url": "https://zenodo.org/records/3570688"
-     },
-     {
       "name": "AirMLP - SPS30 low-cost sensors and Tecora reference station PM 2.5 data",
       "url": "https://zenodo.org/records/10037781"
+     },
+     {
+      "name": "iSCAPE Low Cost Sensor Development Data",
+      "url": "https://zenodo.org/records/3570688"
      }
     ]
    },
-   "checked_at": "2026-12-24T21:24:56Z"
+   "checked_at": "2026-12-30T22:18:43Z"
   },
   "similar_projects": [
    "PRJ-8b1daaed2d0b"
@@ -5578,7 +5667,7 @@
    "PAP-c357409589e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-0aa037ce8d29",
@@ -5719,7 +5808,7 @@
   ],
   "documented_limitations": [],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 16 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 19 screened abstracts mention offline or on-device operation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Many users have unreliable or costly connectivity, so a cloud-only system may not be usable where the problem occurs.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5727,10 +5816,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 16,
+   "papers_screened": 19,
    "papers_mentioning": 0,
    "search_phrase": "citizen complaint classification offline",
-   "openalex_matches": 2,
+   "openalex_matches": 3,
    "repositories": {
     "count": 0,
     "query": "citizen complaint classification offline",
@@ -5741,7 +5830,7 @@
     "query": "citizen AND complaint AND classification",
     "examples": []
    },
-   "checked_at": "2026-12-24T21:25:17Z"
+   "checked_at": "2026-12-30T22:18:56Z"
   },
   "similar_projects": [
    "PRJ-0aa037ce8d29"
@@ -5755,7 +5844,7 @@
    "PAP-f192578ff4e5"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-5ca67c882c3b",
@@ -5769,6 +5858,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-08d7fa0fb24c",
+    "title": "Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia",
+    "statement": "This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolocated pothole inventory, and applies it to the engineering problem of road maintenance in Zambia, with requirements drawn from interviews with two road authorities."
+   },
    {
     "paper_id": "PAP-25436f76ea62",
     "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
@@ -5793,14 +5887,13 @@
     "paper_id": "PAP-74c89434ec4e",
     "title": "A Comparative Evaluation of YOLO Architectures for Pothole Detection Using Multi-National Road Damage Datasets",
     "statement": "This paper presents a comparative evaluation of deep learning-based pothole detection using multiple YOLO object detection architectures."
-   },
-   {
-    "paper_id": "PAP-170f9f9dd1cd",
-    "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
-    "statement": ""
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-f2e987e333a7",
+    "quote": "To address these limitations, this paper presents an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model."
+   },
    {
     "paper_id": "PAP-8b41db1d44fb",
     "quote": "To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time."
@@ -5808,14 +5901,10 @@
    {
     "paper_id": "PAP-cb5310d233fc",
     "quote": "Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies."
-   },
-   {
-    "paper_id": "PAP-97d98a47eb80",
-    "quote": "However, existing smartphone-based detection methods have limitations."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5823,10 +5912,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "road damage pothole explainable",
-   "openalex_matches": 24,
+   "openalex_matches": 21,
    "repositories": {
     "count": 7,
     "query": "road damage pothole explainable",
@@ -5879,26 +5968,26 @@
       "url": "https://zenodo.org/records/23667114"
      },
      {
-      "name": "CAMBER Dataset – Road Survey Video #75",
-      "url": "https://zenodo.org/records/23667464"
+      "name": "CAMBER Dataset – Road Survey Video #32",
+      "url": "https://zenodo.org/records/23421884"
      }
     ]
    },
-   "checked_at": "2026-12-24T21:25:23Z"
+   "checked_at": "2026-12-30T22:19:10Z"
   },
   "similar_projects": [
    "PRJ-5ca67c882c3b"
   ],
   "references": [
+   "PAP-08d7fa0fb24c",
    "PAP-25436f76ea62",
    "PAP-f3840542371a",
    "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
-   "PAP-74c89434ec4e",
-   "PAP-170f9f9dd1cd"
+   "PAP-74c89434ec4e"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-e5e3aac9a7b7",
@@ -5912,6 +6001,11 @@
   "validation_status": "Not manually validated",
   "evidence_label": "Hypothesis",
   "existing_research": [
+   {
+    "paper_id": "PAP-08d7fa0fb24c",
+    "title": "Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia",
+    "statement": "This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolocated pothole inventory, and applies it to the engineering problem of road maintenance in Zambia, with requirements drawn from interviews with two road authorities."
+   },
    {
     "paper_id": "PAP-25436f76ea62",
     "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
@@ -5936,14 +6030,13 @@
     "paper_id": "PAP-74c89434ec4e",
     "title": "A Comparative Evaluation of YOLO Architectures for Pothole Detection Using Multi-National Road Damage Datasets",
     "statement": "This paper presents a comparative evaluation of deep learning-based pothole detection using multiple YOLO object detection architectures."
-   },
-   {
-    "paper_id": "PAP-170f9f9dd1cd",
-    "title": "Pothoscape: Survey of Automated Pothole Detection and Hazard Warning",
-    "statement": ""
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-f2e987e333a7",
+    "quote": "To address these limitations, this paper presents an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model."
+   },
    {
     "paper_id": "PAP-8b41db1d44fb",
     "quote": "To overcome these limitations, this paper presents a Smart Road Monitoring System based on Deep Learning for automatic pothole detection using the YOLOv8 algorithm.The proposed system utilizes road images and video streams captured through cameras or vehicle-mounted devices to identify potholes in real time."
@@ -5951,14 +6044,10 @@
    {
     "paper_id": "PAP-cb5310d233fc",
     "quote": "Existing mitigation strategies, such as pothole patching and routine maintenance, are often hindered by funding limitations and manual detection and reporting inefficiencies."
-   },
-   {
-    "paper_id": "PAP-97d98a47eb80",
-    "quote": "However, existing smartphone-based detection methods have limitations."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention privacy protection. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Sensitive personal data creates harm and legal risk if it leaves the user's control.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5966,7 +6055,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "road damage pothole privacy",
    "openalex_matches": 24,
@@ -5996,26 +6085,26 @@
       "url": "https://zenodo.org/records/23667114"
      },
      {
-      "name": "CAMBER Dataset – Road Survey Video #75",
-      "url": "https://zenodo.org/records/23667464"
+      "name": "CAMBER Dataset – Road Survey Video #32",
+      "url": "https://zenodo.org/records/23421884"
      }
     ]
    },
-   "checked_at": "2026-12-24T21:25:30Z"
+   "checked_at": "2026-12-30T22:19:17Z"
   },
   "similar_projects": [
    "PRJ-5ca67c882c3b"
   ],
   "references": [
+   "PAP-08d7fa0fb24c",
    "PAP-25436f76ea62",
    "PAP-f3840542371a",
    "PAP-2df81d8bb3ca",
    "PAP-0409862c30d1",
-   "PAP-74c89434ec4e",
-   "PAP-170f9f9dd1cd"
+   "PAP-74c89434ec4e"
   ],
   "first_seen": "2026-12-07",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-de56a5a513fc",
@@ -6498,7 +6587,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6506,10 +6595,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government explainable",
-   "openalex_matches": 896,
+   "openalex_matches": 639,
    "repositories": {
     "count": 2,
     "query": "accessibility evaluation government explainable",
@@ -6552,7 +6641,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-24T21:25:37Z"
+   "checked_at": "2026-12-30T22:19:24Z"
   },
   "similar_projects": [],
   "references": [
@@ -6564,7 +6653,7 @@
    "PAP-12e346d9e8a8"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-d7b6844e5a34",
@@ -6624,7 +6713,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 21 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6632,10 +6721,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 21,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "accessibility evaluation government field study",
-   "openalex_matches": 1505,
+   "openalex_matches": 1115,
    "repositories": {
     "count": 0,
     "query": "accessibility evaluation government field study",
@@ -6667,7 +6756,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-24T21:25:44Z"
+   "checked_at": "2026-12-30T22:19:30Z"
   },
   "similar_projects": [],
   "references": [
@@ -6679,7 +6768,7 @@
    "PAP-12e346d9e8a8"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-25"
+  "last_assessed": "2026-12-31"
  },
  {
   "id": "GAP-cbe255206f65",

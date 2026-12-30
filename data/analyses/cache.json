@@ -13060,5 +13060,624 @@
    "input_tokens": 3434,
    "output_tokens": 6323
   }
+ },
+ "d0352496e46b": {
+  "data": {
+   "objective": {
+    "text": "The objective is to create an artificial intelligence pipeline that transforms consumer dashcam footage into a geolocated pothole inventory to assist road maintenance in Zambia.",
+    "quote": "This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolocated pothole inventory, and applies it to the engineering problem of road maintenance in Zambia, with requirements drawn from interviews with two road authorities."
+   },
+   "problem": {
+    "text": "Road agencies in low-income countries rely on manual, drive-by inspections to discover potholes, which is inefficient.",
+    "quote": "Road agencies in low-income countries typically find potholes by driving and looking."
+   },
+   "methodology": [
+    {
+     "text": "Extracted vehicle positions from text overlay burned into video footage and calibrated the camera from its own footage to position potholes and merge repeated sightings.",
+     "quote": "recovery of the vehicle's position from text burned into the video; calibration of the camera from its own footage, so that potholes are positioned and repeated sightings merged"
+    },
+    {
+     "text": "Evaluated existing and fine-tuned object detectors, including a detection transformer fine-tuned on public and local images.",
+     "quote": "an evaluation, with an openly released test set, of how object detectors transfer to Zambian roads."
+    },
+    {
+     "text": "Applied a filter trained on expert judgements to reduce false positive detections on the published map.",
+     "quote": "A filter trained on such judgements hid 85% of the clearly false detections and 1% of those showing damage."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset of 294 hand-transcribed overlays used for evaluating text extraction.",
+     "quote": "294 hand-transcribed overlays"
+    },
+    {
+     "text": "An openly released test set consisting of 1,124 test frames and 596 local images.",
+     "quote": "1,124 test frames"
+    },
+    {
+     "text": "161.81 hours of video footage collected from consumer dashcams.",
+     "quote": "161.81 hours of footage"
+    },
+    {
+     "text": "900 random detections from the published map used for human verification and filter training.",
+     "quote": "900 random detections from the published map"
+    }
+   ],
+   "results": [
+    {
+     "text": "Text extraction from video overlays correctly read 94 to 98% of fields across 294 transcribed overlays.",
+     "quote": "On 294 hand-transcribed overlays, 94 to 98% of fields were read correctly."
+    },
+    {
+     "text": "Object detection models achieved low mean average precision, with the best fine-tuned transformer reaching 0.057 mAP.",
+     "quote": "On 1,124 test frames, the best published pothole detector reached a mean average precision of 0.024, a general text-prompted detector 0.046, and a detection transformer fine-tuned on public and 596 local images 0.057"
+    },
+    {
+     "text": "Merging detection instances by vehicle position within 15 m counted 64 potholes for 191, whereas bounding-box positioning counted 206.",
+     "quote": "Merging by vehicle position within 15 m counted 64 potholes for 191; positioning potholes from their boxes counted 206."
+    },
+    {
+     "text": "161.81 hours of footage were processed faster than real time using a single laptop.",
+     "quote": "In the application, 161.81 hours of footage were processed on one laptop, faster than real time."
+    },
+    {
+     "text": "Human evaluation of 900 map detections showed 23% had actual damage, and a trained filter removed 85% of false detections while missing only 1% of true damage.",
+     "quote": "An author judged 900 random detections from the published map: 23% showed road damage. A filter trained on such judgements hid 85% of the clearly false detections and 1% of those showing damage."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Current object detectors are not accurate enough for fully unsupervised pothole detection.",
+     "quote": "none is accurate enough for unsupervised use."
+    },
+    {
+     "text": "Detection models still require local labels and human verification.",
+     "quote": "whereas detection still requires local labels and human checking."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Consumer dashcam",
+     "quote": "consumer dashcam"
+    },
+    {
+     "text": "Published pothole detector",
+     "quote": "published pothole detector"
+    },
+    {
+     "text": "General text-prompted detector",
+     "quote": "general text-prompted detector"
+    },
+    {
+     "text": "Detection transformer",
+     "quote": "detection transformer"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:20:20Z",
+   "prompt_version": "1",
+   "input_tokens": 477,
+   "output_tokens": 3143
+  }
+ },
+ "94f96778a153": {
+  "data": {
+   "objective": {
+    "text": "The objective of this paper is to present an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model.",
+    "quote": "this paper presents an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model."
+   },
+   "problem": {
+    "text": "Conventional road surface inspection methods rely on manual surveys and specialized equipment, making them time-consuming, expensive, and inadequate for continuous, large-scale monitoring despite potholes causing vehicle damage and accidents.",
+    "quote": "Conventional inspection methods rely on manual surveys and specialized equipment, which are timeconsuming, expensive, and unsuitable for continuous large-scale monitoring."
+   },
+   "methodology": [
+    {
+     "text": "Images collected via smartphones and vehicle-mounted cameras are used to construct a diverse dataset across different lighting, weather, and surface conditions.",
+     "quote": "Images collected from smartphones and vehicle-mounted cameras are used to create a diverse dataset covering different lighting, weather, and road surface conditions."
+    },
+    {
+     "text": "An Extended Mask R-CNN model carries out pothole detection and pixel-level segmentation to capture pothole location, shape, and damaged area.",
+     "quote": "The proposed model performs pothole detection and pixel-level segmentation to accurately identify pothole location, shape, and damaged area."
+    },
+    {
+     "text": "Basic preprocessing and data augmentation techniques are applied to enhance generalization and model robustness.",
+     "quote": "Basic preprocessing and data augmentation techniques are applied to improve robustness and generalization."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A dataset created from smartphone and vehicle-mounted camera images spanning diverse lighting, weather, and road surface conditions.",
+     "quote": "Images collected from smartphones and vehicle-mounted cameras are used to create a diverse dataset covering different lighting, weather, and road surface conditions."
+    }
+   ],
+   "results": [
+    {
+     "text": "The system achieves high detection accuracy and improved segmentation performance over conventional detection methods.",
+     "quote": "Experimental results show that the proposed system achieves high detection accuracy and improved segmentation performance compared with conventional detection approaches."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Extended Mask R-CNN model",
+     "quote": "Extended Mask R-CNN model"
+    },
+    {
+     "text": "Smartphones and vehicle-mounted cameras",
+     "quote": "smartphones and vehicle-mounted cameras"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:21:05Z",
+   "prompt_version": "1",
+   "input_tokens": 328,
+   "output_tokens": 1728
+  }
+ },
+ "b56819348360": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to survey AI-driven grievance redressal research, identify critical research gaps, and outline future directions for building scalable, transparent, and inclusive grievance intelligence systems.",
+    "quote": "This survey identifies critical research gaps and outlines directions for building grievance intelligence systems that are scalable, transparent, and grounded in fairness and inclusivity."
+   },
+   "problem": {
+    "text": "Citizen grievance redressal systems suffer from manual triage, opaque routing, delayed resolution cycles, and unacknowledged complaints.",
+    "quote": "Citizen grievance redressal has long suffered from systemicinefficienciesrootedinmanualtriage,opaquerout-ing, and delayed resolution cycles."
+   },
+   "methodology": [
+    {
+     "text": "The authors conducted a survey reviewing 20 research papers published between 2017 and 2026 across different AI techniques for grievance management.",
+     "quote": "This survey examines 20 research papers from 2017 to 2026, tracing the full arc of AI-driven grievance management, from early Naive Bayes and SVM classifiers to transformer-based architectures, zero-shot LLM pipelines, Graph Neural Networks (GNNs) and blockchain-integrated multimodal frameworks."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Statistical models provided baseline classification capability but suffered from scalability and generalization limitations.",
+     "quote": "statistical models established baseline classification capability but ran into scalability and generalization limits;"
+    },
+    {
+     "text": "Deep learning models improved accuracy but sacrificed interpretability.",
+     "quote": "deep learning methods like CNNsandLSTMsimprovedaccuracyatthecostofinterpretabil-ity;"
+    },
+    {
+     "text": "Transformers brought complaint understanding closer to human performance.",
+     "quote": "transformer models such as BERT and RoBERTa brought complaintunderstandingfarclosertohuman-levelperformance;"
+    },
+    {
+     "text": "Graph-based and multimodal systems enhanced analysis by incorporating spatial, relational, and contextual signals.",
+     "quote": "the latest graph-based and multimodal systems have further strengthened civic complaint analysis by capturing relational, spatial, and contextual signals that text-only approaches tend to miss."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "Key limitations in the field include persistent challenges with multilingual support, a lack of standardized public benchmarks, trade-offs between interpretability and performance, and underutilized zero-shot LLMs.",
+     "quote": "Key findings include the persistent challenge of multilingual support, the absence of standardized public benchmarks, the ongoing tension between interpretability and performance, and thelargelyuntappedpotentialofLLMsinzero-shotcivic NLP."
+    }
+   ],
+   "future_work": [
+    {
+     "text": "Outlining directions for developing scalable, transparent, fair, and inclusive grievance intelligence systems.",
+     "quote": "This survey identifies critical research gaps and outlines directions for building grievance intelligence systems that are scalable, transparent, and grounded in fairness and inclusivity."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Naive Bayes and SVM classifiers",
+     "quote": "Naive Bayes and SVM classifiers"
+    },
+    {
+     "text": "CNNs and LSTMs",
+     "quote": "CNNsandLSTMs"
+    },
+    {
+     "text": "Transformers such as BERT and RoBERTa",
+     "quote": "transformer models such as BERT and RoBERTa"
+    },
+    {
+     "text": "Zero-shot LLM pipelines",
+     "quote": "zero-shot LLM pipelines"
+    },
+    {
+     "text": "Graph Neural Networks (GNNs)",
+     "quote": "Graph Neural Networks (GNNs)"
+    },
+    {
+     "text": "Blockchain-integrated multimodal frameworks",
+     "quote": "blockchain-integrated multimodal frameworks"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:21:33Z",
+   "prompt_version": "1",
+   "input_tokens": 454,
+   "output_tokens": 3572
+  }
+ },
+ "8f07da1b9ced": {
+  "data": {
+   "objective": {
+    "text": "Introduce Civic Connect, an AI-based multimodal grievance analysis and prioritization system designed to automate public complaint handling.",
+    "quote": "This project is an introduction to Civic Connect, an AI-based multimodal grievance analysis and prioritization system based on BERT- (Bidirectional Encoder Representations from Transformers) and NLP with the goal to automate the handling of the complaints."
+   },
+   "problem": {
+    "text": "Existing digital portals rely on manual classification, which slows down operations and directs complaints to inappropriate locations.",
+    "quote": "currently much of the existing digital portals in the world remain doing manual classification, a process that slows down the operations and directs a complaint to the inappropriate locations."
+   },
+   "methodology": [
+    {
+     "text": "Allow citizens to submit complaints via a free text interface, voice notes, or photos captured with a custom geo-tagged camera providing location and timestamp details.",
+     "quote": "The system allows citizens to report their complaints using a free text interface and voice notes or a custom built geo-tagged camera used to add the location and time data to the photos."
+    },
+    {
+     "text": "Automatically classify complaints into appropriate departments and priority levels using an Explainable Prioritization Engine.",
+     "quote": "On the back-end, the system intelligently classifies the complaints to either the proper departments and priorities based on an Explainable Prioritization Engine (X-PE) to make it obvious why an instance is urgent."
+    },
+    {
+     "text": "Audit for regional bias using a Grievance Fairness Audit System and forecast complaint spikes using a Proactive Grievance Hotspot Prediction module.",
+     "quote": "To maintain fairness, it also has a Grievance Fairness Audit System (GFAS) to check for bias in the region as well as a Proactive Grievance Hotspot Prediction (PGHP) module that predicts spikes in complaints using historic data."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The system improves public administration responsiveness and accountability.",
+     "quote": "and this has made public administration more answerable and responsive than never before."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "BERT and NLP",
+     "quote": "BERT- (Bidirectional Encoder Representations from Transformers) and NLP"
+    },
+    {
+     "text": "Node.js/express backend",
+     "quote": "Node.js/express backend"
+    },
+    {
+     "text": "Next.js dashboard",
+     "quote": "Next.js dashboard"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:22:40Z",
+   "prompt_version": "1",
+   "input_tokens": 384,
+   "output_tokens": 3410
+  }
+ },
+ "bc99b1b3ca80": {
+  "data": {
+   "objective": {
+    "text": "The paper presents the design, development, and evaluation of an Intelligent Grievance Categorization and Dynamic Departmental Routing System to automate the triage of citizen grievances in e-governance.",
+    "quote": "presents the design, development, and evaluation of an Intelligent Grievance Categorization and Dynamic Departmental Routing System, a comprehensive e-governance solution tailored for the linguistic and infrastructural diversity of the Indian context."
+   },
+   "problem": {
+    "text": "Traditional public complaint handling systems rely on manual categorization, static routing, and lack urgency prioritization, which makes them ineffective as urban populations expand.",
+    "quote": "the traditional mechanisms of handling public complaints—characterized by manual categorization, static routing, and lack of urgency prioritization—have proven insufficient."
+   },
+   "methodology": [
+    {
+     "text": "A multi-modal classification framework integrating NLP and Computer Vision to automate grievance triage.",
+     "quote": "The proposed system introduces a novel multi-modal classification framework that integrates Natural Language Processing (NLP) and Computer Vision (CV) to automate the triage of citizen grievances."
+    },
+    {
+     "text": "Textual processing of code-mixed and vernacular complaints using MURIL, a transformer model pre-trained on 17 Indian languages.",
+     "quote": "For textual analysis, the system employs MURIL (Multilingual Universal Representations for Information Retrieval), a state-of-the-art transformer model pre-trained on 17 Indian languages, enabling the accurate processing of code-mixed (Hinglish/Tanglish) and vernacular complaints."
+    },
+    {
+     "text": "Visual classification of civic issues and urgency assessment using EfficientNet CNN.",
+     "quote": "For visual evidence, the system utilizes EfficientNet, a highly optimized Convolutional Neural Network (CNN), to classify images of civic issues (e.g., potholes, garbage dumps, broken streetlights) and, crucially, to assess visual urgency markers (e.g., fire, accidents)."
+    },
+    {
+     "text": "Integration via a FastAPI backend, React.js frontend, and a Dynamic Routing Engine for real-time departmental routing.",
+     "quote": "These models are orchestrated via a robust FastAPI backend and a React.js frontend, culminating in a Dynamic Routing Engine that assigns complaints to departmental dashboards (Health, Road, Education, Public Infrastructure) in real-time while prioritizing high-urgency cases."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A custom dataset comprising 2,000 multi-modal samples.",
+     "quote": "a custom dataset of $\\mathbf{2, 0 0 0}$ multi-modal samples"
+    }
+   ],
+   "results": [
+    {
+     "text": " achieved classification accuracy exceeding 90%, outperforming traditional baselines.",
+     "quote": "Evaluating the system on a custom dataset of $\\mathbf{2, 0 0 0}$ multi-modal samples yielded classification accuracies exceeding 90 outperforming traditional baselines."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "MURIL",
+     "quote": "MURIL (Multilingual Universal Representations for Information Retrieval)"
+    },
+    {
+     "text": "EfficientNet CNN",
+     "quote": "EfficientNet, a highly optimized Convolutional Neural Network (CNN)"
+    },
+    {
+     "text": "FastAPI",
+     "quote": "FastAPI backend"
+    },
+    {
+     "text": "React.js",
+     "quote": "React.js frontend"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:23:14Z",
+   "prompt_version": "1",
+   "input_tokens": 527,
+   "output_tokens": 2241
+  }
+ },
+ "1aafd83a24ea": {
+  "data": {
+   "objective": {
+    "text": "This study aims to evaluate the potential of Google Sites as a user-friendly, accessible, and economical web-based digital marketing platform for MSMEs in Banjarmasin.",
+    "quote": "This study aims to examine the potential use of Google Sites as a user-friendly, accessible, and cost-effective web-based digital marketing platform for MSMEs in Banjarmasin."
+   },
+   "problem": {
+    "text": "MSMEs face limitations in competing within the digital economy due to low adoption rates of digital marketing strategies.",
+    "quote": "However, their ability to compete in the digital era remains limited due to low adoption of digital marketing strategies."
+   },
+   "methodology": [
+    {
+     "text": "The study utilized a descriptive qualitative approach based on a literature review.",
+     "quote": "This research employed a descriptive qualitative approach through literature review."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Data was gathered from prior research papers, government reports, and official documentation provided by Google.",
+     "quote": "Data was collected from previous studies, government reports, and Google’s official documentation to analyze the suitability of Google Sites features for MSME digital marketing needs."
+    }
+   ],
+   "results": [
+    {
+     "text": "Google Sites offers features such as customizable templates, media integration, mobile responsiveness, and analytics support that assist in improving MSMEs' online visibility and engagement.",
+     "quote": "The findings indicate that Google Sites provides essential functionalities—such as customizable templates, media integration, mobile responsiveness, and analytics support—that can significantly enhance MSMEs' online visibility and consumer engagement."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Google Sites",
+     "quote": "Google Sites"
+    },
+    {
+     "text": "Google Workspace ecosystem",
+     "quote": "Google Workspace ecosystem"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:23:48Z",
+   "prompt_version": "1",
+   "input_tokens": 510,
+   "output_tokens": 1964
+  }
+ },
+ "d9fb0b3f19e9": {
+  "data": {
+   "objective": {
+    "text": "Present a module for monitoring energy consumption and detecting anomalies in smart automatic irrigation systems.",
+    "quote": "This paper presents a module for monitoring energy consumption and detecting anomalies in a smart automatic irrigation system."
+   },
+   "problem": {
+    "text": "Most existing smart irrigation solutions focus on soil moisture control and environmental conditions, leaving the energy consumption behavior of irrigation equipment insufficiently analyzed.",
+    "quote": "However, most existing solutions primarily focus on soil moisture control and environmental conditions, while energy consumption behavior of irrigation equipment remains insufficiently analyzed."
+   },
+   "methodology": [
+    {
+     "text": "The system continuously measures electrical parameters and uses adaptive analysis of energy consumption patterns.",
+     "quote": "The proposed solution is based on continuous measurement of electrical parameters and adaptive analysis of energy consumption patterns."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The module allows early detection of abnormal operation, enhances energy efficiency, improves reliability, and increases operational autonomy.",
+     "quote": "The module enables early detection of abnormal operating conditions, improves energy efficiency, increases system reliability, and enhances operational autonomy."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Smart automatic irrigation systems",
+     "quote": "smart automatic irrigation system"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:25:04Z",
+   "prompt_version": "1",
+   "input_tokens": 277,
+   "output_tokens": 1292
+  }
+ },
+ "b40734dfde63": {
+  "data": {
+   "objective": {
+    "text": "The study aims to present an integrated forecasting–diagnosis framework for building energy systems to enable fine-grained energy management.",
+    "quote": "This study presents an integrated forecasting–diagnosis framework for building energy systems."
+   },
+   "problem": {
+    "text": "Smart-campus energy management requires accurate load forecasting alongside reliable and interpretable anomaly diagnosis.",
+    "quote": "Fine-grained energy management in smart-campus buildings requires accurate load forecasting together with reliable and interpretable anomaly diagnosis."
+   },
+   "methodology": [
+    {
+     "text": "Hourly energy demand is modeled using a Transformer-based sequence-to-sequence architecture with a domain-aware attention mechanism that separately represents historical dynamics, environmental influences, and temporal regularities.",
+     "quote": "Hourly energy demand is modeled using a Transformer-based sequence-to-sequence architecture, in which a domain-aware attention mechanism is introduced to separately represent historical consumption dynamics, environmental influences, and temporal regularities commonly observed in building energy use."
+    },
+    {
+     "text": "A dual-scale anomaly diagnosis strategy combines short-term anomaly detection from forecasting residuals using adaptive thresholds with long-term anomaly identification comparing residual patterns against historical baselines over a 48 h horizon.",
+     "quote": "Anomaly diagnosis is conducted through a dual-scale strategy that supports both the timely detection of abrupt abnormal events and the identification of gradual performance degradation. Short-term anomalies are detected from forecasting residuals using adaptive thresholds, while long-term anomalies are identified by comparing current residual patterns with same-season historical baselines and validating multi-window trends over a 48 h horizon."
+    },
+    {
+     "text": "SHAP-based explanations are used to interpret energy predictions and detected anomalies for operation and maintenance support.",
+     "quote": "To support practical operation and maintenance, SHAP-based explanations are provided to interpret both energy predictions and detected anomalies."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Building Data Genome Project 2 dataset focusing on two educational buildings.",
+     "quote": "Case studies on two educational buildings from the Building Data Genome Project 2"
+    }
+   ],
+   "results": [
+    {
+     "text": "The proposed framework achieved superior forecasting performance compared to conventional baselines and recent Transformer models, reaching mean absolute percentage errors of roughly 3%.",
+     "quote": "Case studies on two educational buildings from the Building Data Genome Project 2 demonstrate that the proposed framework achieves the best overall forecasting performance against both conventional baselines and stronger recent Transformer-based models, with mean absolute percentage errors of approximately 3%."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Transformer-based sequence-to-sequence architecture",
+     "quote": "Transformer-based sequence-to-sequence architecture"
+    },
+    {
+     "text": "Domain-aware attention mechanism",
+     "quote": "domain-aware attention mechanism"
+    },
+    {
+     "text": "SHAP-based explanations",
+     "quote": "SHAP-based explanations"
+    },
+    {
+     "text": "Dual-scale anomaly detection strategy",
+     "quote": "dual-scale strategy"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:25:46Z",
+   "prompt_version": "1",
+   "input_tokens": 401,
+   "output_tokens": 2235
+  }
+ },
+ "d46a397b1968": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "On-Device Smartphone Testing and External Validation",
+     "not_addressed": "Models are predominantly evaluated on offline datasets without operational validation on actual mobile smartphones or calibrated probability outputs.",
+     "why_it_matters": "Real-world mobile environment evaluation and calibrated risk scoring are required to verify the operational effectiveness and practical usefulness of scam detection systems for end users.",
+     "evidence": [
+      {
+       "paper_id": "PAP-2661196f46de",
+       "quote": "for operational effectiveness and the usefulness of explanations, external validation, probability calibration, and SMS testing with smartphones are still required."
+      }
+     ]
+    },
+    {
+     "title": "End-to-End Smishing Detection Integrated with Psychological Profiling",
+     "not_addressed": "Frameworks that map psychological techniques and factors in SMS texts do not evaluate smishing detection accuracy directly.",
+     "why_it_matters": "Combining psychological manipulation analysis directly into an end-to-end smishing classification system can provide richer explanations and better protection for target audiences.",
+     "evidence": [
+      {
+       "paper_id": "PAP-23f1d4b6df6f",
+       "quote": "It is important to note that smishing detection and evaluating their accuracy are outside the scope of this paper."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Decision tree classifiers consistently exhibit lower stability and inferior accuracy when processing SMS text representations compared to other machine learning models.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      }
+     ]
+    },
+    {
+     "summary": "Support Vector Classifiers using TF-IDF features exhibit a performance drop between training and testing accuracy, highlighting a generalization gap.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Discrepancy in reported performance for K-Nearest Neighbors using sentence embeddings on similar 27,000-message datasets.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Sentence embeddings, which capture deeper semantic context and linguistic nuance, yielded consistently superior results across all classifiers, with the Support Vector Classifier achieving 94.69% test accuracy and the tuned Multilayer Perceptron reaching 92.70%. The K-Nearest Neighbors classifier followed closely at 90.27%."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
+      }
+     ]
+    },
+    {
+     "summary": "Conflicting test accuracy results for Decision Tree Classifiers across TF-IDF and sentence embedding evaluations on the 27,000-message dataset.",
+     "evidence": [
+      {
+       "paper_id": "PAP-39e8e4d87f5a",
+       "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+      },
+      {
+       "paper_id": "PAP-5d90c94c6d80",
+       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-30T22:26:37Z",
+   "prompt_version": "1",
+   "input_tokens": 2729,
+   "output_tokens": 5038
+  }
  }
 }

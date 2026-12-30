@@ -2658,5 +2658,65 @@
   "date": "2026-12-30",
   "run_id": "DISC-2026-12-30-d03107",
   "status": "published"
+ },
+ {
+  "id": "UPD-afb1bbcf9245",
+  "idea_id": "IDEA-grievance",
+  "kind": "reference",
+  "text": "New related paper: Multimodal artificial intelligence priorities and analysis portal in citizen services",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (grievance).",
+  "quote": "",
+  "source": {
+   "id": "PAP-e1cfd87c2c91",
+   "title": "Multimodal artificial intelligence priorities and analysis portal in citizen services",
+   "url": "https://doi.org/10.30574/ijsra.2026.18.3.0473",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-30T22:27:35Z",
+  "date": "2026-12-31",
+  "run_id": "DISC-2026-12-31-8693f9",
+  "status": "published"
+ },
+ {
+  "id": "UPD-1e38ab0581b4",
+  "idea_id": "IDEA-road-damage",
+  "kind": "reference",
+  "text": "New related paper: Crowd Sourced Data and Extended Mask R-CNN for Automated Pothole Detection in Road Networks for Enhanced Safety",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (road-damage).",
+  "quote": "",
+  "source": {
+   "id": "PAP-f2e987e333a7",
+   "title": "Crowd Sourced Data and Extended Mask R-CNN for Automated Pothole Detection in Road Networks for Enhanced Safety",
+   "url": "https://doi.org/10.1109/gseact68539.2026.11620377",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-30T22:27:35Z",
+  "date": "2026-12-31",
+  "run_id": "DISC-2026-12-31-8693f9",
+  "status": "published"
+ },
+ {
+  "id": "UPD-0a052e00217d",
+  "idea_id": "IDEA-web-a11y",
+  "kind": "reference",
+  "text": "New related paper: Utilization of google sites as a web-based digital marketing platform web-based digital marketing platform for MSMEs as an innovative solution to improve competitiveness competitiveness in the digital",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (web-a11y).",
+  "quote": "",
+  "source": {
+   "id": "PAP-51dda07e2d57",
+   "title": "Utilization of google sites as a web-based digital marketing platform web-based digital marketing platform for MSMEs as an innovative solution to improve competitiveness competitiveness in the digital",
+   "url": "https://doi.org/10.61511/ecoprofit.v3i1.2025.1932",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-30T22:27:35Z",
+  "date": "2026-12-31",
+  "run_id": "DISC-2026-12-31-8693f9",
+  "status": "published"
  }
 ]

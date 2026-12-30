@@ -81,7 +81,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-29T22:27:27Z"
+  "analysed_at": "2026-12-30T22:25:46Z"
  },
  {
   "id": "phishing",
@@ -92,11 +92,12 @@
    "PAP-23f1d4b6df6f",
    "PAP-39e8e4d87f5a",
    "PAP-5d90c94c6d80",
-   "PAP-2661196f46de"
+   "PAP-2661196f46de",
+   "PAP-aaa769667691"
   ],
   "recurring_limitations": [
    {
-    "summary": "Tree-based classifiers suffer from low stability and lower performance when applied to SMS text classification compared to other machine learning architectures.",
+    "summary": "Decision tree classifiers consistently exhibit lower stability and inferior accuracy when processing SMS text representations compared to other machine learning models.",
     "evidence": [
      {
       "paper_id": "PAP-39e8e4d87f5a",
@@ -107,19 +108,45 @@
       "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
      }
     ]
+   },
+   {
+    "summary": "Support Vector Classifiers using TF-IDF features exhibit a performance drop between training and testing accuracy, highlighting a generalization gap.",
+    "evidence": [
+     {
+      "paper_id": "PAP-39e8e4d87f5a",
+      "quote": "Under TF-IDF representation, the Support Vector Classifier demonstrated reliable performance with a training accuracy of 97.87% and a test accuracy of 89.37%, indicating controlled generalization."
+     },
+     {
+      "paper_id": "PAP-5d90c94c6d80",
+      "quote": "With TF-IDF, the support vector classifier (SVC) achieved a training accuracy of 97.85% and a test accuracy of 89.37%, indicating a generalization gap."
+     }
+    ]
    }
   ],
   "possible_conflicts": [
    {
-    "summary": "There are conflicting reported test accuracy figures for K-Nearest Neighbors (KNN) using sentence embeddings on datasets of annotated messages.",
+    "summary": "Discrepancy in reported performance for K-Nearest Neighbors using sentence embeddings on similar 27,000-message datasets.",
     "evidence": [
      {
       "paper_id": "PAP-39e8e4d87f5a",
-      "quote": "The K-Nearest Neighbors classifier followed closely at 90.27%."
+      "quote": "Sentence embeddings, which capture deeper semantic context and linguistic nuance, yielded consistently superior results across all classifiers, with the Support Vector Classifier achieving 94.69% test accuracy and the tuned Multilayer Perceptron reaching 92.70%. The K-Nearest Neighbors classifier followed closely at 90.27%."
      },
      {
       "paper_id": "PAP-5d90c94c6d80",
       "quote": "Sentence embeddings showed stronger performance, with SVC achieving 94.69% test accuracy, followed by MLP at 92.70% and K-nearest neighbors (KNN) at 92.35%."
+     }
+    ]
+   },
+   {
+    "summary": "Conflicting test accuracy results for Decision Tree Classifiers across TF-IDF and sentence embedding evaluations on the 27,000-message dataset.",
+    "evidence": [
+     {
+      "paper_id": "PAP-39e8e4d87f5a",
+      "quote": "Tree-based models exhibited comparatively lower stability, with the Decision Tree Classifier achieving only 81.41% with TF-IDF and 73.10% with sentence embeddings."
+     },
+     {
+      "paper_id": "PAP-5d90c94c6d80",
+      "quote": "The decision tree classifier showed comparatively lower performance, with test accuracies of 78.04% using TF-IDF and 64.04% using sentence embeddings."
      }
     ]
    }
@@ -145,10 +172,13 @@
    ],
    "A public dataset of 5,971 legitimate, spam, and smishing messages.": [
     "PAP-2661196f46de"
+   ],
+   "Six publicly available SMS datasets featuring English and Bangla messages, with sizes ranging from 2,772 to 16,572 samples post-preprocessing and balancing.": [
+    "PAP-aaa769667691"
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-29T00:53:11Z"
+  "analysed_at": "2026-12-30T22:26:37Z"
  },
  {
   "id": "open-data-quality",
@@ -273,7 +303,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-29T00:53:11Z"
+  "analysed_at": "2026-12-30T22:26:37Z"
  },
  {
   "id": "water-leak",
@@ -652,7 +682,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-29T22:27:27Z"
+  "analysed_at": "2026-12-30T22:25:46Z"
  },
  {
   "id": "web-a11y",

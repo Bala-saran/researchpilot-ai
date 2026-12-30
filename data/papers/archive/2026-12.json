@@ -1,5 +1,268 @@
 [
  {
+  "title": "Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia",
+  "authors": [
+   "Lighton Phiri",
+   "Peter Daka",
+   "Lloyd Hangoma",
+   "Harris Shikapande",
+   "David Tembo"
+  ],
+  "publication_date": "2026-12-23",
+  "abstract": "Road agencies in low-income countries typically find potholes by driving and looking. This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolocated pothole inventory, and applies it to the engineering problem of road maintenance in Zambia, with requirements drawn from interviews with two road authorities. The contributions to artificial intelligence are: recovery of the vehicle's position from text burned into the video; calibration of the camera from its own footage, so that potholes are positioned and repeated sightings merged; and an evaluation, with an openly released test set, of how object detectors transfer to Zambian roads. On 294 hand-transcribed overlays, 94 to 98% of fields were read correctly. On 1,124 test frames, the best published pothole detector reached a mean average precision of 0.024, a general text-prompted detector 0.046, and a detection transformer fine-tuned on public and 596 local images 0.057; none is accurate enough for unsupervised use. Merging by vehicle position within 15 m counted 64 potholes for 191; positioning potholes from their boxes counted 206. In the application, 161.81 hours of footage were processed on one laptop, faster than real time. An author judged 900 random detections from the published map: 23% showed road damage. A filter trained on such judgements hid 85% of the clearly false detections and 1% of those showing damage. Low-cost hardware is therefore sufficient for processing and publication, whereas detection still requires local labels and human checking.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.43206",
+  "venue": "arXiv preprint",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2612.43206",
+  "id": "PAP-08d7fa0fb24c",
+  "first_seen": "2026-12-31",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolocated pothole inventory, and applies it to the engineering problem of road maintenance in Zambia, with requirements drawn from interviews with two road authorities.",
+  "methodology": [
+   "transformer",
+   "interview"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-30T22:17:59Z"
+  }
+ },
+ {
+  "title": "Crowd Sourced Data and Extended Mask R-CNN for Automated Pothole Detection in Road Networks for Enhanced Safety",
+  "authors": [
+   "K.Niranjan Reddy",
+   "D. Vaibhav",
+   "C Ramakrishna",
+   "D. Puneeth",
+   "U. Harshith",
+   "Karthik Kumar Vaigandla"
+  ],
+  "publication_date": "2026-06-01",
+  "abstract": "Road surface defects such as potholes are a major cause of vehicle damage, traffic disruption, and road accidents, particularly in rapidly developing urban and rural transportation networks. Conventional inspection methods rely on manual surveys and specialized equipment, which are timeconsuming, expensive, and unsuitable for continuous large-scale monitoring. To address these limitations, this paper presents an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model. Images collected from smartphones and vehicle-mounted cameras are used to create a diverse dataset covering different lighting, weather, and road surface conditions. The proposed model performs pothole detection and pixel-level segmentation to accurately identify pothole location, shape, and damaged area. Basic preprocessing and data augmentation techniques are applied to improve robustness and generalization. Experimental results show that the proposed system achieves high detection accuracy and improved segmentation performance compared with conventional detection approaches. The framework offers a scalable, cost-effective, and practical solution for intelligent road condition monitoring, timely maintenance planning, and enhanced transportation safety",
+  "doi": "10.1109/gseact68539.2026.11620377",
+  "url": "https://doi.org/10.1109/gseact68539.2026.11620377",
+  "venue": "IEEE Global Symposium on Emerging and Communication Technologies (GSEACT)",
+  "domain": "Computer Vision",
+  "topic_ids": [
+   "road-damage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f2e987e333a7",
+  "first_seen": "2026-12-31",
+  "analysis_basis": "abstract-only",
+  "objective": "To address these limitations, this paper presents an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model.",
+  "methodology": [
+   "survey"
+  ],
+  "limitations": [
+   "To address these limitations, this paper presents an automated pothole detection framework using crowdsourced road images and an Extended Mask R-CNN model."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-30T22:17:59Z"
+  }
+ },
+ {
+  "title": "Towards Intelligent Government Grievance Redressal Systems: A Survey of Computational Methods and System Architectures",
+  "authors": [
+   "Navanidhi D J"
+  ],
+  "publication_date": "2026-05-31",
+  "abstract": "Citizen grievance redressal has long suffered from systemicinefficienciesrootedinmanualtriage,opaquerout-ing, and delayed resolution cycles. Citizens routinely encounter portals where complaints go unacknowledged, routing decisions remain invisible, and resolution timelines stretch indefinitely, erodingpublictrustingovernanceitself. Asgovernmentsincreas-ingly deal with large volumes of structured and unstructured complaint data, the demand for intelligent automated processing has become hard to ignore. This survey examines 20 research papers from 2017 to 2026, tracing the full arc of AI-driven grievance management, from early Naive Bayes and SVM classifiers to transformer-based architectures, zero-shot LLM pipelines, Graph Neural Networks (GNNs) and blockchain-integrated multimodal frameworks. The analysis reveals a clear technological progression: statistical models established baseline classification capability but ran into scalability and generalization limits; deep learning methods like CNNsandLSTMsimprovedaccuracyatthecostofinterpretabil-ity; transformer models such as BERT and RoBERTa brought complaintunderstandingfarclosertohuman-levelperformance; and the latest graph-based and multimodal systems have further strengthened civic complaint analysis by capturing relational, spatial, and contextual signals that text-only approaches tend to miss. Key findings include the persistent challenge of multilingual support, the absence of standardized public benchmarks, the ongoing tension between interpretability and performance, and thelargelyuntappedpotentialofLLMsinzero-shotcivic NLP. This survey identifies critical research gaps and outlines directions for building grievance intelligence systems that are scalable, transparent, and grounded in fairness and inclusivity.",
+  "doi": "10.22214/ijraset.2026.82085",
+  "url": "https://doi.org/10.22214/ijraset.2026.82085",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-131a8711009a",
+  "first_seen": "2026-12-31",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer",
+   "graph neural network",
+   "survey",
+   "BERT"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-30T22:17:58Z"
+  }
+ },
+ {
+  "title": "Multimodal artificial intelligence priorities and analysis portal in citizen services",
+  "authors": [
+   "S. Mohan Lakshman",
+   "alekhya A.",
+   "pardhasaradhi K.",
+   "Srinivas D. J. phani",
+   "Chittibabulu S."
+  ],
+  "publication_date": "2026-03-31",
+  "abstract": "Transparent governance means a lot to public grievance management, yet currently much of the existing digital portals in the world remain doing manual classification, a process that slows down the operations and directs a complaint to the inappropriate locations. This project is an introduction to Civic Connect, an AI-based multimodal grievance analysis and prioritization system based on BERT- (Bidirectional Encoder Representations from Transformers) and NLP with the goal to automate the handling of the complaints. The system allows citizens to report their complaints using a free text interface and voice notes or a custom built geo-tagged camera used to add the location and time data to the photos. On the back-end, the system intelligently classifies the complaints to either the proper departments and priorities based on an Explainable Prioritization Engine (X-PE) to make it obvious why an instance is urgent. To maintain fairness, it also has a Grievance Fairness Audit System (GFAS) to check for bias in the region as well as a Proactive Grievance Hotspot Prediction (PGHP) module that predicts spikes in complaints using historic data. It can be used as a web app with a Node.js/express backend and a Next.js dashboard to provide admins with real-time insights and visualizations, and this has made public administration more answerable and responsive than never before.",
+  "doi": "10.30574/ijsra.2026.18.3.0473",
+  "url": "https://doi.org/10.30574/ijsra.2026.18.3.0473",
+  "venue": "International Journal of Science and Research Archive",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-e1cfd87c2c91",
+  "first_seen": "2026-12-31",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "transformer",
+   "BERT"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-30T22:17:57Z"
+  }
+ },
+ {
+  "title": "Intelligent Grievance Categorization and Dynamic Departmental Routing: A Multi-Modal E-Governance Framework",
+  "authors": [
+   "Jeyalakshmi",
+   "V. Harshath",
+   "Yenumula Siva Sandeep"
+  ],
+  "publication_date": "2026-02-19",
+  "abstract": "In the contemporary landscape of urban administration, the paradigm of “Smart Cities” demands a transition from reactive, manual grievance redressal to proactive, intelligent systems. As urban populations swell and civic infrastructure becomes increasingly complex, the traditional mechanisms of handling public complaints—characterized by manual categorization, static routing, and lack of urgency prioritization—have proven insufficient. This research report presents the design, development, and evaluation of an Intelligent Grievance Categorization and Dynamic Departmental Routing System, a comprehensive e-governance solution tailored for the linguistic and infrastructural diversity of the Indian context. The proposed system introduces a novel multi-modal classification framework that integrates Natural Language Processing (NLP) and Computer Vision (CV) to automate the triage of citizen grievances. For textual analysis, the system employs MURIL (Multilingual Universal Representations for Information Retrieval), a state-of-the-art transformer model pre-trained on 17 Indian languages, enabling the accurate processing of code-mixed (Hinglish/Tanglish) and vernacular complaints. For visual evidence, the system utilizes EfficientNet, a highly optimized Convolutional Neural Network (CNN), to classify images of civic issues (e.g., potholes, garbage dumps, broken streetlights) and, crucially, to assess visual urgency markers (e.g., fire, accidents). These models are orchestrated via a robust FastAPI backend and a React.js frontend, culminating in a Dynamic Routing Engine that assigns complaints to departmental dashboards (Health, Road, Education, Public Infrastructure) in real-time while prioritizing high-urgency cases. Evaluating the system on a custom dataset of $\\mathbf{2, 0 0 0}$ multi-modal samples yielded classification accuracies exceeding 90 outperforming traditional baselines. This report further contextualizes the study within a comprehensive survey of 15 recent research papers (2022-2025), highlighting the system's contribution to reducing administrative latency and enhancing citizen satisfaction in digital governance.",
+  "doi": "10.1109/iciptm69057.2026.11465593",
+  "url": "https://doi.org/10.1109/iciptm69057.2026.11465593",
+  "venue": "International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+  "domain": "NLP",
+  "topic_ids": [
+   "grievance"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-68d4f82822e8",
+  "first_seen": "2026-12-31",
+  "analysis_basis": "abstract-only",
+  "objective": "This research report presents the design, development, and evaluation of an Intelligent Grievance Categorization and Dynamic Departmental Routing System, a comprehensive e-governance solution tailored for the linguistic and infrastructural diversity of the Indian context.",
+  "methodology": [
+   "convolutional neural network",
+   "transformer",
+   "survey"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-30T22:17:59Z"
+  }
+ },
+ {
+  "title": "Utilization of google sites as a web-based digital marketing platform web-based digital marketing platform for MSMEs as an innovative solution to improve competitiveness competitiveness in the digital era",
+  "authors": [
+   "Hadirat Berkat Zalukhu",
+   "Try Sepakat Zalukhu",
+   "Firdaus Sibohou Zega",
+   "Four Steven Lase"
+  ],
+  "publication_date": "2025-07-31",
+  "abstract": "Background: Micro, Small, and Medium Enterprises (MSMEs) play a crucial role in Indonesia’s economic development, particularly in urban areas like Banjarmasin. However, their ability to compete in the digital era remains limited due to low adoption of digital marketing strategies. This study aims to examine the potential use of Google Sites as a user-friendly, accessible, and cost-effective web-based digital marketing platform for MSMEs in Banjarmasin. Prior studies have shown that the lack of technical skills and digital literacy are major barriers for MSMEs in leveraging more complex technologies. Google Sites, as part of the Google Workspace ecosystem, offers simplified tools for website creation that can address these barriers. Method: This research employed a descriptive qualitative approach through literature review. Data was collected from previous studies, government reports, and Google’s official documentation to analyze the suitability of Google Sites features for MSME digital marketing needs. Findings: The findings indicate that Google Sites provides essential functionalities—such as customizable templates, media integration, mobile responsiveness, and analytics support—that can significantly enhance MSMEs' online visibility and consumer engagement. These features align with the theoretical expectations regarding the adoption of low-barrier digital tools in small-scale enterprises. Conclusion: In conclusion, Google Sites is a feasible and innovative solution for improving the competitiveness of MSMEs in the digital economy. This study offers a contextual analysis of Google Sites specifically for MSMEs in Banjarmasin, which has not been explored extensively in prior literature. Novelty/Oriignality of this Article: The novelty of this study lies in providing a focused evaluation of Google Sites as a digital marketing tool tailored to the specific challenges of MSMEs in Banjarmasin. Unlike prior research, it connects technical platform features with local business needs using a literature-based, non-interventionist approach.",
+  "doi": "10.61511/ecoprofit.v3i1.2025.1932",
+  "url": "https://doi.org/10.61511/ecoprofit.v3i1.2025.1932",
+  "venue": "EcoProfit: Sustainable and Environment Business",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "web-a11y"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-51dda07e2d57",
+  "first_seen": "2026-12-31",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to examine the potential use of Google Sites as a user-friendly, accessible, and cost-effective web-based digital marketing platform for MSMEs in Banjarmasin.",
+  "methodology": [],
+  "limitations": [
+   "This study offers a contextual analysis of Google Sites specifically for MSMEs in Banjarmasin, which has not been explored extensively in prior literature."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-30T22:18:00Z"
+  }
+ },
+ {
   "title": "Pixel-Precise Explainable Stress Indexing: A Semantic Segmentation Framework for Disease Severity Quantification in Field Crops",
   "authors": [
    "Raunak Kumar",
@@ -401,7 +664,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:36Z"
+   "checked_at": "2026-12-30T22:18:03Z"
   }
  },
  {
@@ -1620,7 +1883,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:53:06Z"
+   "checked_at": "2026-12-30T22:18:27Z"
   }
  },
  {
@@ -2171,7 +2434,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:58Z"
+   "checked_at": "2026-12-30T22:18:21Z"
   }
  },
  {
@@ -5492,7 +5755,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:42Z"
+   "checked_at": "2026-12-30T22:18:07Z"
   }
  },
  {
@@ -10181,7 +10444,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:48Z"
+   "checked_at": "2026-12-30T22:18:10Z"
   }
  },
  {
@@ -10347,7 +10610,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:49Z"
+   "checked_at": "2026-12-30T22:18:12Z"
   }
  },
  {
@@ -10596,7 +10859,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:52Z"
+   "checked_at": "2026-12-30T22:18:14Z"
   }
  },
  {
@@ -10761,7 +11024,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:50Z"
+   "checked_at": "2026-12-30T22:18:13Z"
   }
  },
  {
@@ -10801,7 +11064,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:46Z"
+   "checked_at": "2026-12-30T22:18:09Z"
   }
  },
  {
@@ -12011,7 +12274,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:59Z"
+   "checked_at": "2026-12-30T22:18:22Z"
   }
  },
  {
@@ -12459,7 +12722,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:53:05Z"
+   "checked_at": "2026-12-30T22:18:26Z"
   }
  },
  {
@@ -12541,7 +12804,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:56Z"
+   "checked_at": "2026-12-30T22:18:19Z"
   }
  },
  {
@@ -12915,7 +13178,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:53:04Z"
+   "checked_at": "2026-12-30T22:18:24Z"
   }
  },
  {
@@ -12994,7 +13257,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:53:07Z"
+   "checked_at": "2026-12-30T22:18:27Z"
   }
  },
  {
@@ -18633,7 +18896,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:39Z"
+   "checked_at": "2026-12-30T22:18:04Z"
   }
  },
  {
@@ -19291,7 +19554,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-26T20:17:29Z"
+   "checked_at": "2026-12-30T22:18:02Z"
   }
  },
  {
@@ -20770,7 +21033,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:41Z"
+   "checked_at": "2026-12-30T22:18:06Z"
   }
  },
  {
@@ -21778,7 +22041,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:55Z"
+   "checked_at": "2026-12-30T22:18:18Z"
   }
  },
  {
@@ -22697,7 +22960,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:52Z"
+   "checked_at": "2026-12-30T22:18:15Z"
   }
  },
  {
@@ -22815,16 +23078,18 @@
   ],
   "limitations": [],
   "verification": {
-   "status": "Partially verified",
-   "confidence": "Medium",
-   "flags": [],
+   "status": "Source unavailable",
+   "confidence": "Low",
+   "flags": [
+    "Source URL not found"
+   ],
    "method": "DOI lookup and URL request",
    "checks": {
-    "url": true,
+    "url": false,
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:52:54Z"
+   "checked_at": "2026-12-30T22:18:16Z"
   }
  },
  {
