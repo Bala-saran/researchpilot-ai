@@ -13679,5 +13679,502 @@
    "input_tokens": 2729,
    "output_tokens": 5038
   }
+ },
+ "669ec143dbe1": {
+  "data": {
+   "objective": {
+    "text": " The study aimed to develop and implement a role-based mobile clinical decision support system within routine noncommunicable disease services to support task shifting for screening, assessment, management, and referral of mental health and substance use disorders.",
+    "quote": "This study developed and implemented a role-based mobile clinical decision support system (CDSS) within routine noncommunicable disease (NCD) services."
+   },
+   "problem": {
+    "text": "Mental health and substance use disorders affect a large part of the Indian population, but diagnosis and treatment are delayed by inequalities and limited resources.",
+    "quote": "Mental health and substance use disorders (MSUD) affect a considerable segment of the Indian population. Inequalities and limited resources delay diagnosis and treatment for many affected individuals."
+   },
+   "methodology": [
+    {
+     "text": "The application was developed using a human-centered design Agile approach through formative research, stakeholder consultations, and co-design meetings across seven Indian states.",
+     "quote": "The mobile CDSS was developed as part of the ICMR-MINDS (Indian Council of Medical Research Multistate Implementation Research Study on Integration of Screening and Management of Mental and Substance Use Disorders With Other Noncommunicable Diseases) program using the human-centered design (HCD) Agile approach."
+    },
+    {
+     "text": "Role-specific clinical workflows aligned with national guidelines were translated into a mobile application using the Consolidated Framework for Implementation Research determinants.",
+     "quote": "Subsequently, the workflows were translated into a mobile-based CDSS using the Consolidated Framework for Implementation Research determinants as a design stage tool with a Python back end and Flutter front end."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "541 health care workers, including 275 community health workers (ASHAs), participated in the co-design and implementation process.",
+     "quote": "A total of 541 health care workers participated in the co-design and implementation process of the ICMR-MINDS CDSS app. This included 275 ASHAs, 152 CHOs, 106 MOs, and 8 psychiatrists across all 7 study sites."
+    },
+    {
+     "text": "The application recorded 165,205 entries for 156,919 unique patients, including 24,361 entries related to mental health and substance use disorders.",
+     "quote": "From May 2025 to August 2026, the ICMR-MINDS CDSS recorded 165,205 entries for 156,919 unique patients across all participating sites."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Python back end",
+     "quote": "Python back end"
+    },
+    {
+     "text": "Flutter front end",
+     "quote": "Flutter front end"
+    },
+    {
+     "text": "Mobile clinical decision support system",
+     "quote": "mobile clinical decision support system (CDSS)"
+    }
+   ],
+   "relevance": "high"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:05:07Z",
+   "prompt_version": "1",
+   "input_tokens": 810,
+   "output_tokens": 2418
+  }
+ },
+ "9031989ca6a5": {
+  "data": {
+   "objective": {
+    "text": "The study aims to develop a cadre-led screening-to-action model in Pekalongan, Central Java, which integrates repeat blood pressure measurement, brief risk communication, referral navigation, and follow-up care.",
+    "quote": "develops a cadre-led screening-to-action model for Pekalongan, Central Java, combining repeat measurement, brief risk communication, Puskesmas referral navigation, and 7–30-day follow-up."
+   },
+   "problem": {
+    "text": "Abnormal blood-pressure screening findings require a structured system to ensure linkage to ongoing healthcare.",
+    "quote": "abnormal blood-pressure findings require structured linkage to continued care."
+   },
+   "methodology": [
+    {
+     "text": "Developing a cadre-led follow-up model combining repeat measurement, risk communication, Puskesmas referral navigation, and 7–30-day follow-up.",
+     "quote": "combining repeat measurement, brief risk communication, Puskesmas referral navigation, and 7–30-day follow-up."
+    },
+    {
+     "text": "Using a simulated dataset of 112 screened adults to demonstrate reporting procedures.",
+     "quote": "A simulated dataset of 112 screened adults is used only to demonstrate journal-compliant reporting."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "A simulated dataset comprising 112 screened adults.",
+     "quote": "A simulated dataset of 112 screened adults"
+    }
+   ],
+   "results": [
+    {
+     "text": "Within the simulation, 42 participants presented abnormal findings; 39 were contacted, 34 were referred, 28 completed the referral, and 27 completed 30-day follow-up.",
+     "quote": "In the simulation, 42 participants had abnormal findings; 39 (92.9%) were contacted, 34 were referred, 28 (82.4% of referrals) completed referral, and 27 completed 30-day follow-up."
+    },
+    {
+     "text": "Mean hypertension knowledge score increased from 60.8±12.7 to 82.6±9.5.",
+     "quote": "Mean hypertension knowledge increased from 60.8±12.7 to 82.6±9.5."
+    },
+    {
+     "text": "Mean systolic blood pressure among follow-up participants dropped from 158.6±15.9 to 147.4±14.8 mmHg, with 44.4% achieving blood pressure below 140/90 mmHg.",
+     "quote": "Among follow-up participants, mean systolic blood pressure changed from 158.6±15.9 to 147.4±14.8 mmHg, and 12 of 27 (44.4%) had blood pressure below 140/90 mmHg."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:05:44Z",
+   "prompt_version": "1",
+   "input_tokens": 435,
+   "output_tokens": 3385
+  }
+ },
+ "c1548adb0b44": {
+  "data": {
+   "objective": {
+    "text": "The study aimed to address maternal mortality delays by co-developing and implementing a web-based and mobile AI clinical decision support system named 'Oumoumati' in eight rural primary health centres in Al Haouz province, Morocco.",
+    "quote": "To address these delays, we co-developed a web-based and mobile app CDSS-AI, called “Oumoumati”, with the Ministry of Health, and implemented it in eight rural primary health centres in Al Haouz province."
+   },
+   "problem": {
+    "text": "High maternal mortality rates remain a major challenge in remote rural Morocco due to delays in seeking and receiving adequate maternal care.",
+    "quote": "In Morocco, reducing the maternal mortality ratio remains a significant challenge, particularly in remote rural areas. These high mortality rates are attributed to the first and third delays in the Three Delay Model."
+   },
+   "methodology": [
+    {
+     "text": "The authors adopted an embedded implementation research design, conducting interviews with twelve health stakeholders including midwives and health managers.",
+     "quote": "We adopted an embedded implementation design. We interviewed twelve purposefully selected stakeholders, including midwives and health managers."
+    },
+    {
+     "text": "Data analysis combined deductive coding based on realist synthesis with inductive thematic analysis using the Context-Mechanisms-Outcomes heuristic.",
+     "quote": "Data analysis employed deductive coding informed by a realist synthesis while remaining sensitive to emergent inductive findings. Thematic analysis was structured using the Context-Mechanisms-Outcomes heuristic."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Adoption of the CDSS-AI tool depends on interconnected systemic factors spanning general, health system, organizational, intervention, and individual levels.",
+     "quote": "Our study findings showed that the utilisation and adoption of CDSS-AI is conditioned by systemic intertwined multilayered factors: The general context (e.g., resources), health system context (e.g. professional recognition), organisational context (e.g. managerial support), intervention characteristics (e.g. ease of use), and individual capacities (self-confidence)."
+    },
+    {
+     "text": "Ethical and contextualized AI co-designed with frontline workers can address gender issues and unequal access to healthcare for women in underserved areas.",
+     "quote": "Our project highlighted that the ethical, responsible, and contextualised use of AI may contribute to alleviating gender issues and inequitable access to care for women residing in remote, underserved areas, provided it is co-designed with trained frontline workers and empowered local communities."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Oumoumati, a web-based and mobile app clinical decision support system driven by AI (CDSS-AI).",
+     "quote": "we co-developed a web-based and mobile app CDSS-AI, called “Oumoumati”"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:06:11Z",
+   "prompt_version": "1",
+   "input_tokens": 472,
+   "output_tokens": 2027
+  }
+ },
+ "a58378cc6f6a": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to examine research on digital self-regulation and management of digital distractions alongside gamification approaches for educational engagement.",
+    "quote": "This review examines two related themes: digital self-regulation and management of digital distractions, and gamification for educational engagement."
+   },
+   "problem": {
+    "text": "Digital distractions, procrastination, and uncontrolled device use can interfere with students' academic activities and time management.",
+    "quote": "Digital devices support communication and learning, but digital distractions, procrastination, and uncontrolled use may interfere with academic activities and time management."
+   },
+   "methodology": [
+    {
+     "text": "The review analyzed six selected studies published between 2023 and 2024 based on their objectives, methods, findings, and limitations.",
+     "quote": "Six selected studies published between 2023 and 2024 were examined according to their objectives, methods, findings, and limitations."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Effective digital self-regulation relies on awareness, self-monitoring, personalization, behavioral interventions, and responsible digital-use strategies.",
+     "quote": "The reviewed literature indicates the relevance of awareness, self-monitoring, personalization, behavioral interventions, and responsible digital-use strategies."
+    }
+   ],
+   "limitations": [],
+   "future_work": [
+    {
+     "text": "Future research should involve personalized interventions, measurable behavioral and engagement outcomes, diverse student populations, and integrated approaches to productive digital engagement.",
+     "quote": "The review proposes future research involving personalized interventions, measurable behavioral and engagement outcomes, diverse student populations, and integrated approaches to productive digital engagement."
+    }
+   ],
+   "technologies": [
+    {
+     "text": "Smartphones, social media, and digital learning technologies.",
+     "quote": "smartphones, social media, and digital learning technologies"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:08:02Z",
+   "prompt_version": "1",
+   "input_tokens": 374,
+   "output_tokens": 2811
+  }
+ },
+ "69ed15610df8": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to introduce a general framework for token space analysis alongside a modular design for progressive vision token compression in partitioned VLM deployment.",
+    "quote": "In this paper, we propose a general framework for token space analysis and a modular design for progressive token compression."
+   },
+   "problem": {
+    "text": "There is a lack of communications-oriented studies on VLM token compression for partitioned deployment scenarios that demand rate adaptation, quantization resilience, and robustness to erasure channels.",
+    "quote": "However, communications-oriented studies of VLM token compression remain limited, especially for partitioned VLM deployment scenarios that require rate adaptation, quantization resilience, and robustness to erasure channels."
+   },
+   "methodology": [
+    {
+     "text": "The authors propose a language-guided algorithm using attention scores and logits from VLMs to train semantics-aware vector quantization codebooks, as well as a run-time codec for progressive rate adaptation.",
+     "quote": "By exploiting the inherent information in VLMs such as attention scores and logits, a language-guided algorithm is proposed and shown to be particularly useful in training semantics-aware vector quantization (VQ) codebooks. Moreover, we propose a run-time codec for token compression with progressive rate adaptation."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "The proposed feature coding method achieves 7 times rate reduction compared to full image compression.",
+     "quote": "We demonstrate that the proposed feature coding method for tokens can achieve 7 times of rate reduction compared to full image compression."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Large Vision-Language Models (VLMs)",
+     "quote": "Large vision-language models (VLMs)"
+    },
+    {
+     "text": "Vector Quantization (VQ) codebooks",
+     "quote": "vector quantization (VQ) codebooks"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:09:25Z",
+   "prompt_version": "1",
+   "input_tokens": 382,
+   "output_tokens": 1783
+  }
+ },
+ "ac2a8d592f61": {
+  "data": {
+   "objective": {
+    "text": "This survey systematically reviews the technical frameworks for efficient compression and software-hardware co-deployment of large models on edge devices.",
+    "quote": "this study systematically reviews the technical system of efficient compression and software—hardware co-deployment of large models on the edge."
+   },
+   "problem": {
+    "text": "There is a major structural conflict between the expanding parameter scale of large language models and the constrained hardware resources of heterogeneous edge devices, along with latency and privacy issues from cloud-centric inference.",
+    "quote": "A considerable structural contradiction exists between the surge in the parameter scale of Large Language Models (LLMs) and the limited physical resources of edge terminals, which restricts their large-scale deployment."
+   },
+   "methodology": [
+    {
+     "text": "The paper systematically reviews three core compression techniques (quantization, pruning, knowledge distillation) in edge contexts and categorizes multi-stage hybrid compression paradigms.",
+     "quote": "First, this study analyzes the underlying mechanisms of three core compression techniques, namely model quantization, parameter pruning, and Knowledge Distillation (KD), specifically in edge scenarios."
+    }
+   ],
+   "datasets": [],
+   "results": [
+    {
+     "text": "Structured pruning offers practical energy efficiency advantages on memory-constrained edge hardware, whereas indexing overhead counteracts the high theoretical compression ratio of unstructured pruning.",
+     "quote": "This study demonstrates the practical energy efficiency advantages of structured pruning on hardware with constrained memory bandwidth, highlighting that the high theoretical compression ratio of unstructured pruning is easily offset by the indexing and addressing overhead on general-purpose edge chips."
+    }
+   ],
+   "limitations": [
+    {
+     "text": "PTQ suffers from representation collapse due to long-tail activations, QAT is constrained by edge compute limits, shallow parameter alignment causes feature loss and bias amplification, and individual compression techniques show diminishing returns under extreme hardware constraints.",
+     "quote": "Traditional shallow parameter alignment risks feature loss and bias amplification when bridging the capacity gap between teacher and edge student models."
+    }
+   ],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "Post-Training Quantization (PTQ), Quantization-Aware Training (QAT), structured pruning, unstructured pruning, Knowledge Distillation (KD), and low-rank decomposition.",
+     "quote": "namely model quantization, parameter pruning, and Knowledge Distillation (KD)"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:09:48Z",
+   "prompt_version": "1",
+   "input_tokens": 615,
+   "output_tokens": 1997
+  }
+ },
+ "cbc021956c51": {
+  "data": {
+   "objective": {
+    "text": "The objective is to present a unified multivariate statistical framework (SICAMS) for detecting, classifying, and pre-localizing anomalies in water distribution networks without requiring a calibrated hydraulic model.",
+    "quote": "This paper presents a unified framework, for the detection, classification, and preliminary localization of anomalies in water distribution networks using multivariate statistical analysis."
+   },
+   "problem": {
+    "text": "Detecting, classifying, pre-localizing, and estimating water losses from network anomalies such as leaks and sensor malfunctions.",
+    "quote": "detection, classification, and preliminary localization of anomalies in water distribution networks"
+   },
+   "methodology": [
+    {
+     "text": "Heterogeneous pressure and flow sensor measurements are processed through a whitening transformation to remove spatial correlations.",
+     "quote": "processes heterogeneous pressure and flow sensor data through a whitening transformation to eliminate spatial correlations among measurements."
+    },
+    {
+     "text": "Hotelling's T^2 statistic is constructed to formulate anomaly detection as a statistical hypothesis test of conformity to normal operating conditions.",
+     "quote": "Based on the transformed data, the Hotelling's $T^2$ statistic is constructed, enabling the formulation of anomaly detection as a statistical hypothesis test of network conformity to normal operating conditions."
+    },
+    {
+     "text": "A heuristic algorithm analyzes the T^2 time series to classify anomalies into abrupt leaks, incipient leaks, and sensor malfunctions.",
+     "quote": "A heuristic algorithm is developed to analyze the $T^2$ time series and classify detected anomalies into abrupt leaks, incipient leaks, and sensor malfunctions."
+    },
+    {
+     "text": "Coarse leak localization is performed by ranking sensors based on their statistical contribution and applying Laplacian interpolation.",
+     "quote": "Furthermore, a coarse leak localization method is proposed, which ranks sensors according to their statistical contribution and employs Laplacian interpolation to approximate the affected region within the network."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "BattLeDIM L-Town benchmark dataset",
+     "quote": "BattLeDIM L-Town benchmark dataset"
+    }
+   ],
+   "results": [
+    {
+     "text": "The framework demonstrated high sensitivity and reliability in leak detection, remaining robust even when multiple leaks occur.",
+     "quote": "Application of the proposed framework to the BattLeDIM L-Town benchmark dataset demonstrates high sensitivity and reliability in leak detection, maintaining robust performance even under multiple leaks."
+    },
+    {
+     "text": "Hotelling's T^2 statistic correlates with total leakage volume, allowing approximate estimation of water losses using a regression model.",
+     "quote": "It is shown that Hotelling's $T^2$ statistic can serve as an integral indicator of the overall \"health\" of the system, exhibiting correlation with total leakage volume, and thereby enabling approximate estimation of water losses via a regression model."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "SICAMS framework",
+     "quote": "The approach, termed SICAMS (Statistical Identification and Classification of Anomalies in Mahalanobis Space)"
+    },
+    {
+     "text": "Whitening transformation",
+     "quote": "whitening transformation"
+    },
+    {
+     "text": "Hotelling's T^2 statistic",
+     "quote": "Hotelling's $T^2$ statistic"
+    },
+    {
+     "text": "Regression model",
+     "quote": "regression model"
+    },
+    {
+     "text": "Heuristic time series classification algorithm",
+     "quote": "A heuristic algorithm is developed to analyze the $T^2$ time series"
+    },
+    {
+     "text": "Laplacian interpolation",
+     "quote": "Laplacian interpolation"
+    }
+   ],
+   "relevance": "medium"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:11:45Z",
+   "prompt_version": "1",
+   "input_tokens": 399,
+   "output_tokens": 3035
+  }
+ },
+ "047d8cfda4be": {
+  "data": {
+   "objective": {
+    "text": "The paper aims to present an AI-driven framework for energy-efficient environmental monitoring in smart cities using edge intelligence.",
+    "quote": "To resolve these issues, we present an AI-driven framework for energy-efficient environmental monitoring in smart cities utilizing edge intelligence."
+   },
+   "problem": {
+    "text": "Large-scale deployments of smart sensors suffer from excessive energy consumption, redundant data collection, and limited lifespan.",
+    "quote": "However, the large-scale deployments of the smart sensors have raised concerns on excessive energy consumption and redundant data collection as well as limited sensor lifespan."
+   },
+   "methodology": [
+    {
+     "text": "Leveraging TinyML-enabled edge devices and context-aware adaptive decision-making to dynamically activate sensors using a utility function based on spatiotemporal conditions, location, and remaining battery lifespan.",
+     "quote": "Our proposed framework leverages TinyML-enabled edge devices and context-aware adaptive decision-making in order to dynamically activate the sensors based on the spatiotemporal conditions, environmental statistics and energy constraints."
+    },
+    {
+     "text": "Designing a hierarchical Edge Intelligence architecture to support city-wide scales.",
+     "quote": "We introduce a hierarchical Edge Intelligence architecture to support deployments in city-wide scales."
+    }
+   ],
+   "datasets": [
+    {
+     "text": "Real multi-sensor environmental traces used to drive a city-scale simulation.",
+     "quote": "real multi-sensor environmental traces"
+    }
+   ],
+   "results": [
+    {
+     "text": "The proposed framework significantly reduces energy consumption and extends sensor lifespan compared to static, periodic, and UCB-based adaptive sensing strategies while maintaining high coverage.",
+     "quote": "demonstrates that the proposed mechanism significantly reduces energy consumption and extends sensor lifespan when compared to static, periodic, and UCB-based adaptive sensing strategies."
+    }
+   ],
+   "limitations": [],
+   "future_work": [],
+   "technologies": [
+    {
+     "text": "TinyML",
+     "quote": "TinyML-enabled edge devices"
+    },
+    {
+     "text": "Edge Intelligence",
+     "quote": "edge intelligence"
+    }
+   ],
+   "relevance": "low"
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:13:08Z",
+   "prompt_version": "1",
+   "input_tokens": 374,
+   "output_tokens": 1305
+  }
+ },
+ "9d143cdb0480": {
+  "data": {
+   "opportunities": [
+    {
+     "title": "Exploiting Zero-Shot LLMs in Civic NLP",
+     "not_addressed": "The potential of Large Language Models (LLMs) in zero-shot setups for civic NLP tasks remains largely untapped.",
+     "why_it_matters": "Zero-shot capabilities allow automated systems to process and route civic complaints without requiring extensive domain-specific labeled training data for every new municipality or department.",
+     "evidence": [
+      {
+       "paper_id": "PAP-131a8711009a",
+       "quote": "Key findings include the persistent challenge of multilingual support, the absence of standardized public benchmarks, the ongoing tension between interpretability and performance, and thelargelyuntappedpotentialofLLMsinzero-shotcivic NLP."
+      }
+     ]
+    },
+    {
+     "title": "Designing Fair, Transparent, and Scalable Grievance Intelligence Systems",
+     "not_addressed": "Creating grievance management architectures that explicitly balance scalability and transparency while remaining grounded in fairness and inclusivity.",
+     "why_it_matters": "Ensuring public complaint routing platforms operate fairly and transparently is essential for maintaining civic trust and preventing systematic bias in municipal resource allocation.",
+     "evidence": [
+      {
+       "paper_id": "PAP-131a8711009a",
+       "quote": "This survey identifies critical research gaps and outlines directions for building grievance intelligence systems that are scalable, transparent, and grounded in fairness and inclusivity."
+      }
+     ]
+    }
+   ],
+   "recurring_limitations": [
+    {
+     "summary": "Evaluation sensitivity and lack of standardized benchmarks in civic complaint routing models.",
+     "evidence": [
+      {
+       "paper_id": "PAP-131a8711009a",
+       "quote": "Key findings include the persistent challenge of multilingual support, the absence of standardized public benchmarks, the ongoing tension between interpretability and performance, and thelargelyuntappedpotentialofLLMsinzero-shotcivic NLP."
+      },
+      {
+       "paper_id": "PAP-bb71151afb50",
+       "quote": "Repeated-split analysis across five stratified data partitions further showed that the relative performance differences were sensitive to data partitioning."
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "summary": "Disagreement on whether graph-based representations provide significant advantages over text-only approaches for civic complaint analysis.",
+     "evidence": [
+      {
+       "paper_id": "PAP-131a8711009a",
+       "quote": "the latest graph-based and multimodal systems have further strengthened civic complaint analysis by capturing relational, spatial, and contextual signals that text-only approaches tend to miss."
+      },
+      {
+       "paper_id": "PAP-bb71151afb50",
+       "quote": "Query-level paired bootstrap confidence intervals included zero for all evaluated metrics, and paired permutation tests found no statistically significant differences, indicating that the graph-derived signal did not provide a statistically reliable retrieval advantage over the text representation."
+      }
+     ]
+    }
+   ]
+  },
+  "meta": {
+   "model": "gemini-3.5-flash",
+   "analysed_at": "2026-12-31T22:14:29Z",
+   "prompt_version": "1",
+   "input_tokens": 1776,
+   "output_tokens": 5897
+  }
  }
 }

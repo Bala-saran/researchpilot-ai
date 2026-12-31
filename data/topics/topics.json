@@ -146,8 +146,8 @@
   "problem": "Community health workers have limited decision support during home visits.",
   "priority_area": "Public services",
   "first_seen": "2026-12-08",
-  "last_searched": "2026-12-26",
-  "paper_count": 11
+  "last_searched": "2027-01-01",
+  "paper_count": 14
  },
  {
   "id": "msme-inventory",
@@ -216,8 +216,8 @@
   "problem": "Compressing models for low-end phones can silently degrade accuracy for particular groups or conditions.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-26",
-  "paper_count": 20
+  "last_searched": "2027-01-01",
+  "paper_count": 22
  },
  {
   "id": "water-leak",
@@ -226,8 +226,8 @@
   "problem": "Leaks and irregular supply waste water, and many neighbourhoods have no meters or pressure sensors.",
   "priority_area": "Environment",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-26",
-  "paper_count": 22
+  "last_searched": "2027-01-01",
+  "paper_count": 23
  },
  {
   "id": "focus-privacy",
@@ -236,8 +236,8 @@
   "problem": "Students struggle to manage phone distraction, and many tracking tools collect detailed personal data.",
   "priority_area": "Personal productivity",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-26",
-  "paper_count": 16
+  "last_searched": "2027-01-01",
+  "paper_count": 17
  },
  {
   "id": "cloud-cost",
@@ -246,7 +246,7 @@
   "problem": "Small teams can exceed free tiers or waste resources because cost behaviour is hard to predict before deployment.",
   "priority_area": "Small businesses",
   "first_seen": "2026-12-05",
-  "last_searched": "2026-12-26",
+  "last_searched": "2027-01-01",
   "paper_count": 22
  },
  {

@@ -2718,5 +2718,45 @@
   "date": "2026-12-31",
   "run_id": "DISC-2026-12-31-8693f9",
   "status": "published"
+ },
+ {
+  "id": "UPD-cdb3a3f99b64",
+  "idea_id": "IDEA-deep-compress",
+  "kind": "reference",
+  "text": "New related paper: Channel-Aware Vision Token Compression for Partitioned Large Vision-Language Models in Mobile Computing",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (deep-compress).",
+  "quote": "",
+  "source": {
+   "id": "PAP-a50a3e275a6d",
+   "title": "Channel-Aware Vision Token Compression for Partitioned Large Vision-Language Models in Mobile Computing",
+   "url": "https://doi.org/10.1109/tmc.2026.3742782",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2026-12-31T22:17:27Z",
+  "date": "2027-01-01",
+  "run_id": "DISC-2027-01-01-a98e3c",
+  "status": "published"
+ },
+ {
+  "id": "UPD-10c2a408969b",
+  "idea_id": "IDEA-water-leak",
+  "kind": "reference",
+  "text": "New related paper: A Multivariate Statistical Framework for Detection, Classification and Pre-localization of Anomalies in Water Distribution Networks",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (water-leak).",
+  "quote": "",
+  "source": {
+   "id": "PAP-5a88db0c5369",
+   "title": "A Multivariate Statistical Framework for Detection, Classification and Pre-localization of Anomalies in Water Distribution Networks",
+   "url": "https://arxiv.org/abs/2512.15685",
+   "kind": "paper",
+   "origin": "arXiv"
+  },
+  "created_at": "2026-12-31T22:17:27Z",
+  "date": "2027-01-01",
+  "run_id": "DISC-2027-01-01-a98e3c",
+  "status": "published"
  }
 ]

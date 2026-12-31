@@ -81,7 +81,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-30T22:25:46Z"
+  "analysed_at": "2026-12-31T22:13:08Z"
  },
  {
   "id": "phishing",
@@ -178,7 +178,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-30T22:26:37Z"
+  "analysed_at": "2026-12-31T22:13:08Z"
  },
  {
   "id": "open-data-quality",
@@ -303,7 +303,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-30T22:26:37Z"
+  "analysed_at": "2026-12-31T22:13:08Z"
  },
  {
   "id": "water-leak",
@@ -682,7 +682,7 @@
    ]
   },
   "model": "gemini-3.5-flash",
-  "analysed_at": "2026-12-30T22:25:46Z"
+  "analysed_at": "2026-12-31T22:13:08Z"
  },
  {
   "id": "web-a11y",
@@ -757,5 +757,56 @@
   },
   "model": "gemini-3.5-flash",
   "analysed_at": "2026-12-29T00:55:02Z"
+ },
+ {
+  "id": "grievance",
+  "name": "Routing civic complaints to the right office",
+  "papers_compared": [
+   "PAP-bb71151afb50",
+   "PAP-da340c7c9797",
+   "PAP-131a8711009a",
+   "PAP-e1cfd87c2c91",
+   "PAP-68d4f82822e8"
+  ],
+  "recurring_limitations": [
+   {
+    "summary": "Evaluation sensitivity and lack of standardized benchmarks in civic complaint routing models.",
+    "evidence": [
+     {
+      "paper_id": "PAP-131a8711009a",
+      "quote": "Key findings include the persistent challenge of multilingual support, the absence of standardized public benchmarks, the ongoing tension between interpretability and performance, and thelargelyuntappedpotentialofLLMsinzero-shotcivic NLP."
+     },
+     {
+      "paper_id": "PAP-bb71151afb50",
+      "quote": "Repeated-split analysis across five stratified data partitions further showed that the relative performance differences were sensitive to data partitioning."
+     }
+    ]
+   }
+  ],
+  "possible_conflicts": [
+   {
+    "summary": "Disagreement on whether graph-based representations provide significant advantages over text-only approaches for civic complaint analysis.",
+    "evidence": [
+     {
+      "paper_id": "PAP-131a8711009a",
+      "quote": "the latest graph-based and multimodal systems have further strengthened civic complaint analysis by capturing relational, spatial, and contextual signals that text-only approaches tend to miss."
+     },
+     {
+      "paper_id": "PAP-bb71151afb50",
+      "quote": "Query-level paired bootstrap confidence intervals included zero for all evaluated metrics, and paired permutation tests found no statistically significant differences, indicating that the graph-derived signal did not provide a statistically reliable retrieval advantage over the text representation."
+     }
+    ]
+   }
+  ],
+  "dataset_coverage": {
+   "Municipal request records collected from the iKOMEK109 service in Astana, Kazakhstan.": [
+    "PAP-bb71151afb50"
+   ],
+   "Historical grievance records used to enhance classification and routing mechanisms.": [
+    "PAP-da340c7c9797"
+   ]
+  },
+  "model": "gemini-3.5-flash",
+  "analysed_at": "2026-12-31T22:14:29Z"
  }
 ]

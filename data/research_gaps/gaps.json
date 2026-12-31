@@ -4951,8 +4951,23 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-9c3d9ecf4a5c",
+    "title": "Transforming Mental Health and Substance Use Disorder Screening and Management in India via a Clinical Decision Support System: Implementation Study",
+    "statement": "Objective: This study developed and implemented a role-based mobile clinical decision support system (CDSS) within routine noncommunicable disease (NCD) services."
+   },
+   {
     "paper_id": "PAP-616963f2a4b4",
     "title": "Use of Mobile Health (mHealth) by Community Health Workers in Supporting People with Type 2 Diabetes Mellitus: A Scoping Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-4fe736b75556",
+    "title": "From Screening To Action: Strengthening The Hypertension Care Cascade Through Community Health Worker–Led Follow-Up After Indonesia's Free Health Check Program",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-71ccae415069",
+    "title": "Unpacking the Adoption of AI Decision Support for High-Risk Pregnancy Detection by Health Workers in Morocco: Embedded implementation research",
     "statement": ""
    },
    {
@@ -4964,21 +4979,6 @@
     "paper_id": "PAP-56af27778570",
     "title": "A Mobile-Based Decision Support Tool for Preliminary Eye Anomaly Detection in Community Health Practice",
     "statement": "This study presents an integrated, offline-capable mobile decision support tool that combines Snellen visual acuity, Ishihara color, and symptom-based AI analysis into a single application."
-   },
-   {
-    "paper_id": "PAP-5442b56e5725",
-    "title": "Design Guidelines for Game-Based Refresher Training of Community Health Workers in Low-Resource Contexts",
-    "statement": "Building on a four-year design-based research program involving multiple game-based refresher training systems, including quiz-based mobile apps, physical and augmented reality games, card-based games, and location-based games, we examine which design guidelines support sustained engagement, learning transfer, and contextual appropriateness in CHW training."
-   },
-   {
-    "paper_id": "PAP-996c760d5141",
-    "title": "Lay community health worker-led care with mobile decision support for uncontrolled hypertension: a cluster-randomized trial",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-db408a0d5abb",
-    "title": "Implementation and evaluation of a community health workers-led digital integrated diseases screening system to provide healthcare for patients at community level in Rwanda",
-    "statement": "This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up."
    }
   ],
   "documented_limitations": [
@@ -4992,7 +4992,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 11 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 14 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5000,10 +5000,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 11,
+   "papers_screened": 14,
    "papers_mentioning": 1,
    "search_phrase": "community health worker explainable",
-   "openalex_matches": 3838,
+   "openalex_matches": 3198,
    "repositories": {
     "count": 9,
     "query": "community health worker explainable",
@@ -5061,19 +5061,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:51Z"
+   "checked_at": "2026-12-31T22:04:05Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-9c3d9ecf4a5c",
    "PAP-616963f2a4b4",
+   "PAP-4fe736b75556",
+   "PAP-71ccae415069",
    "PAP-c8df1dde2d6d",
-   "PAP-56af27778570",
-   "PAP-5442b56e5725",
-   "PAP-996c760d5141",
-   "PAP-db408a0d5abb"
+   "PAP-56af27778570"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-f6cb5be9a21c",
@@ -5088,8 +5088,23 @@
   "evidence_label": "Hypothesis",
   "existing_research": [
    {
+    "paper_id": "PAP-9c3d9ecf4a5c",
+    "title": "Transforming Mental Health and Substance Use Disorder Screening and Management in India via a Clinical Decision Support System: Implementation Study",
+    "statement": "Objective: This study developed and implemented a role-based mobile clinical decision support system (CDSS) within routine noncommunicable disease (NCD) services."
+   },
+   {
     "paper_id": "PAP-616963f2a4b4",
     "title": "Use of Mobile Health (mHealth) by Community Health Workers in Supporting People with Type 2 Diabetes Mellitus: A Scoping Review",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-4fe736b75556",
+    "title": "From Screening To Action: Strengthening The Hypertension Care Cascade Through Community Health Worker–Led Follow-Up After Indonesia's Free Health Check Program",
+    "statement": ""
+   },
+   {
+    "paper_id": "PAP-71ccae415069",
+    "title": "Unpacking the Adoption of AI Decision Support for High-Risk Pregnancy Detection by Health Workers in Morocco: Embedded implementation research",
     "statement": ""
    },
    {
@@ -5101,21 +5116,6 @@
     "paper_id": "PAP-56af27778570",
     "title": "A Mobile-Based Decision Support Tool for Preliminary Eye Anomaly Detection in Community Health Practice",
     "statement": "This study presents an integrated, offline-capable mobile decision support tool that combines Snellen visual acuity, Ishihara color, and symptom-based AI analysis into a single application."
-   },
-   {
-    "paper_id": "PAP-5442b56e5725",
-    "title": "Design Guidelines for Game-Based Refresher Training of Community Health Workers in Low-Resource Contexts",
-    "statement": "Building on a four-year design-based research program involving multiple game-based refresher training systems, including quiz-based mobile apps, physical and augmented reality games, card-based games, and location-based games, we examine which design guidelines support sustained engagement, learning transfer, and contextual appropriateness in CHW training."
-   },
-   {
-    "paper_id": "PAP-996c760d5141",
-    "title": "Lay community health worker-led care with mobile decision support for uncontrolled hypertension: a cluster-randomized trial",
-    "statement": ""
-   },
-   {
-    "paper_id": "PAP-db408a0d5abb",
-    "title": "Implementation and evaluation of a community health workers-led digital integrated diseases screening system to provide healthcare for patients at community level in Rwanda",
-    "statement": "This study aimed to design, integrate, and evaluate the d-IDS to support its broader national scale-up."
    }
   ],
   "documented_limitations": [
@@ -5129,7 +5129,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "1 of 11 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "1 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -5137,10 +5137,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 11,
+   "papers_screened": 14,
    "papers_mentioning": 1,
    "search_phrase": "community health worker field study",
-   "openalex_matches": 5596,
+   "openalex_matches": 5034,
    "repositories": {
     "count": 1,
     "query": "community health worker field study",
@@ -5148,7 +5148,7 @@
      {
       "name": "danderfer/Comp_Sci_Sem_2",
       "url": "https://github.com/danderfer/Comp_Sci_Sem_2",
-      "stars": 242
+      "stars": 243
      }
     ]
    },
@@ -5178,19 +5178,19 @@
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:58Z"
+   "checked_at": "2026-12-31T22:04:12Z"
   },
   "similar_projects": [],
   "references": [
+   "PAP-9c3d9ecf4a5c",
    "PAP-616963f2a4b4",
+   "PAP-4fe736b75556",
+   "PAP-71ccae415069",
    "PAP-c8df1dde2d6d",
-   "PAP-56af27778570",
-   "PAP-5442b56e5725",
-   "PAP-996c760d5141",
-   "PAP-db408a0d5abb"
+   "PAP-56af27778570"
   ],
   "first_seen": "2026-12-08",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-c29018223fc1",
@@ -6793,6 +6793,11 @@
     "statement": ""
    },
    {
+    "paper_id": "PAP-a50a3e275a6d",
+    "title": "Channel-Aware Vision Token Compression for Partitioned Large Vision-Language Models in Mobile Computing",
+    "statement": "In this paper, we propose a general framework for token space analysis and a modular design for progressive token compression."
+   },
+   {
     "paper_id": "PAP-5453bfcb3a32",
     "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
     "statement": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities."
@@ -6803,14 +6808,9 @@
     "statement": "This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy."
    },
    {
-    "paper_id": "PAP-3de9a307c7ed",
-    "title": "Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
-    "statement": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training."
-   },
-   {
-    "paper_id": "PAP-1bd95d90c874",
-    "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
-    "statement": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD)."
+    "paper_id": "PAP-f7a894063ae9",
+    "title": "Towards Efficient AI: A Survey of Model Compression Techniques on the Edge",
+    "statement": "To this end, grounded in the heterogeneous physical constraints of edge devices, this study systematically reviews the technical system of efficient compression and software—hardware co-deployment of large models on the edge."
    }
   ],
   "documented_limitations": [
@@ -6824,7 +6824,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6832,7 +6832,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "model compression quantization explainable",
    "openalex_matches": 216,
@@ -6842,7 +6842,7 @@
     "examples": []
    },
    "datasets": {
-    "count": 35,
+    "count": 34,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -6858,16 +6858,16 @@
       "url": "https://zenodo.org/records/23361332"
      },
      {
-      "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
-      "url": "https://zenodo.org/records/23540145"
+      "name": "Four-Bit Rounding Weakens Memorized Test Answers: Still Picked from a Few Options, Less Often Written Out (paper, code and scores)",
+      "url": "https://zenodo.org/records/25794929"
      },
      {
-      "name": "LittleBit on microcontroller-scale language models: code, raw results and preregistration files (stages S1 to S7)",
-      "url": "https://zenodo.org/records/24349030"
+      "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
+      "url": "https://zenodo.org/records/23540145"
      }
     ]
    },
-   "checked_at": "2026-12-25T21:28:57Z"
+   "checked_at": "2026-12-31T22:03:11Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
@@ -6875,13 +6875,13 @@
   "references": [
    "PAP-474fc56899cb",
    "PAP-d6f9122baf67",
+   "PAP-a50a3e275a6d",
    "PAP-5453bfcb3a32",
    "PAP-46e41d1218a8",
-   "PAP-3de9a307c7ed",
-   "PAP-1bd95d90c874"
+   "PAP-f7a894063ae9"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-af937a41edda",
@@ -6906,6 +6906,11 @@
     "statement": ""
    },
    {
+    "paper_id": "PAP-a50a3e275a6d",
+    "title": "Channel-Aware Vision Token Compression for Partitioned Large Vision-Language Models in Mobile Computing",
+    "statement": "In this paper, we propose a general framework for token space analysis and a modular design for progressive token compression."
+   },
+   {
     "paper_id": "PAP-5453bfcb3a32",
     "title": "ME-VLM: A Unified VLM for Embodied Cognition and Agent Coordination",
     "statement": "We introduce MachEmbodied-VLM (ME-VLM), a unified vision-language model with two variants, 4B and 35B-A3B, that brings together embodied cognition and multimodal agent capabilities."
@@ -6916,14 +6921,9 @@
     "statement": "This paper introduces a comprehensive framework that synergistically combines low-rank quantization with dynamic activation compression to alleviate these hardware constraints while preserving near-original predictive accuracy."
    },
    {
-    "paper_id": "PAP-3de9a307c7ed",
-    "title": "Research on Dynamic Pruning and Distillation Quantization for Expression Recognition Based on MobileNetV3",
-    "statement": "To address the lightweight requirements for real-time facial expression recognition in mobile and edge devices, this paper proposes a collaborative optimization method based on MobileNetV3 incorporating dynamic pruning, knowledge distillation, and quantization-aware training."
-   },
-   {
-    "paper_id": "PAP-1bd95d90c874",
-    "title": "PQCAD-DM: Progressive Quantization and Calibration-Assisted Distillation for Efficient Compression of Diffusion Models",
-    "statement": "In this paper, we propose PQCAD-DM, a hybrid compression framework that tightly integrates Progressive Quantization (PQ) and Calibration-Assisted Distillation (CAD)."
+    "paper_id": "PAP-f7a894063ae9",
+    "title": "Towards Efficient AI: A Survey of Model Compression Techniques on the Edge",
+    "statement": "To this end, grounded in the heterogeneous physical constraints of edge devices, this study systematically reviews the technical system of efficient compression and software—hardware co-deployment of large models on the edge."
    }
   ],
   "documented_limitations": [
@@ -6937,7 +6937,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -6945,17 +6945,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 20,
+   "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "model compression quantization india",
-   "openalex_matches": 10,
+   "openalex_matches": 9,
    "repositories": {
     "count": 0,
     "query": "model compression quantization india",
     "examples": []
    },
    "datasets": {
-    "count": 35,
+    "count": 34,
     "query": "model AND compression AND quantization",
     "examples": [
      {
@@ -6971,16 +6971,16 @@
       "url": "https://zenodo.org/records/23361332"
      },
      {
-      "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
-      "url": "https://zenodo.org/records/23540145"
+      "name": "Four-Bit Rounding Weakens Memorized Test Answers: Still Picked from a Few Options, Less Often Written Out (paper, code and scores)",
+      "url": "https://zenodo.org/records/25794929"
      },
      {
-      "name": "LittleBit on microcontroller-scale language models: code, raw results and preregistration files (stages S1 to S7)",
-      "url": "https://zenodo.org/records/24349030"
+      "name": "Code and results for: The Fragility of Per-Channel nf4: Scale Granularity and Effective Bits in LLM Weight and Recurrent-State Compression",
+      "url": "https://zenodo.org/records/23540145"
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:03Z"
+   "checked_at": "2026-12-31T22:03:18Z"
   },
   "similar_projects": [
    "PRJ-af937a41edda"
@@ -6988,13 +6988,13 @@
   "references": [
    "PAP-474fc56899cb",
    "PAP-d6f9122baf67",
+   "PAP-a50a3e275a6d",
    "PAP-5453bfcb3a32",
    "PAP-46e41d1218a8",
-   "PAP-3de9a307c7ed",
-   "PAP-1bd95d90c874"
+   "PAP-f7a894063ae9"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-04093876a896",
@@ -7046,7 +7046,7 @@
    }
   ],
   "limitations_relate_to_gap": true,
-  "not_addressed": "2 of 22 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "2 of 23 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7054,10 +7054,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 22,
+   "papers_screened": 23,
    "papers_mentioning": 2,
    "search_phrase": "water leak detection field study",
-   "openalex_matches": 486,
+   "openalex_matches": 477,
    "repositories": {
     "count": 0,
     "query": "water leak detection field study",
@@ -7084,12 +7084,12 @@
       "url": "https://zenodo.org/records/13225650"
      },
      {
-      "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
-      "url": "https://zenodo.org/records/17369487"
+      "name": "Supporting data for the submission to the WRR journal",
+      "url": "https://zenodo.org/records/6413965"
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:10Z"
+   "checked_at": "2026-12-31T22:03:24Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
@@ -7103,7 +7103,7 @@
    "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-a5201fb1c14e",
@@ -7163,7 +7163,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 22 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 23 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7171,10 +7171,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 22,
+   "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "water leak detection india",
-   "openalex_matches": 48,
+   "openalex_matches": 47,
    "repositories": {
     "count": 3,
     "query": "water leak detection india",
@@ -7217,12 +7217,12 @@
       "url": "https://zenodo.org/records/13225650"
      },
      {
-      "name": "Transient tests for anomaly detection at the Water Engineering Laboratory (WEL) of the University of Perugia",
-      "url": "https://zenodo.org/records/17369487"
+      "name": "Supporting data for the submission to the WRR journal",
+      "url": "https://zenodo.org/records/6413965"
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:17Z"
+   "checked_at": "2026-12-31T22:03:31Z"
   },
   "similar_projects": [
    "PRJ-a5201fb1c14e"
@@ -7236,7 +7236,7 @@
    "PAP-0d522639f287"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-64ed7635b80f",
@@ -7256,6 +7256,11 @@
     "statement": "The findings of this study help shed light on the link between digital behaviour, students' self-regulatory practices, and academic experiences."
    },
    {
+    "paper_id": "PAP-03190530c6d3",
+    "title": "Digital Self-Regulation and Gamified Learning Approaches for Enhancing Productive Digital Engagement: A Review",
+    "statement": ""
+   },
+   {
     "paper_id": "PAP-35fa4302f635",
     "title": "Smartphone Distraction in Reading Activities: An Analysis of 10 Types and 12 Contributing Factors among EFL Students",
     "statement": "This research aims to identify and analyze the types and factors of smartphone distractions among university students during reading activities."
@@ -7274,14 +7279,13 @@
     "paper_id": "PAP-a483911b2f59",
     "title": "The Effects of Smartphone Use on College Students’ Learning Competence among Bachelor of Technology and Livelihood Education Evening Program Students",
     "statement": "This research assessed the relationship between smartphone distraction experience and the digital learning competence of the BTLED Evening Program students studying in Cebu Technological University Main Campus during the school year 2024-2025."
-   },
-   {
-    "paper_id": "PAP-e4c9fe0777b1",
-    "title": "Attention Crisis in Learning: Declining Student Focus in the Digital Distraction Era",
-    "statement": "This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-03190530c6d3",
+    "quote": "Six selected studies published between 2023 and 2024 were examined according to their objectives, methods, findings, and limitations."
+   },
    {
     "paper_id": "PAP-a63d7c5964f8",
     "quote": "Limitations include cross-sectional design and self-report data, warranting future longitudinal and objective assessments."
@@ -7299,7 +7303,7 @@
    "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students explainable",
-   "openalex_matches": 47,
+   "openalex_matches": 42,
    "repositories": {
     "count": 0,
     "query": "smartphone distraction students explainable",
@@ -7319,21 +7323,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:24Z"
+   "checked_at": "2026-12-31T22:03:38Z"
   },
   "similar_projects": [
    "PRJ-64ed7635b80f"
   ],
   "references": [
    "PAP-c8fab37510a6",
+   "PAP-03190530c6d3",
    "PAP-35fa4302f635",
    "PAP-a63d7c5964f8",
    "PAP-ea69ae505580",
-   "PAP-a483911b2f59",
-   "PAP-e4c9fe0777b1"
+   "PAP-a483911b2f59"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-cd8d192eb263",
@@ -7351,6 +7355,11 @@
     "paper_id": "PAP-c8fab37510a6",
     "title": "SMARTPHONE DISTRACTION AND SELF-REGULATION AS PERCEIVED ACADEMIC DISRUPTION AMONG UNIVERSITY STUDENTS",
     "statement": "The findings of this study help shed light on the link between digital behaviour, students' self-regulatory practices, and academic experiences."
+   },
+   {
+    "paper_id": "PAP-03190530c6d3",
+    "title": "Digital Self-Regulation and Gamified Learning Approaches for Enhancing Productive Digital Engagement: A Review",
+    "statement": ""
    },
    {
     "paper_id": "PAP-35fa4302f635",
@@ -7371,14 +7380,13 @@
     "paper_id": "PAP-a483911b2f59",
     "title": "The Effects of Smartphone Use on College Students’ Learning Competence among Bachelor of Technology and Livelihood Education Evening Program Students",
     "statement": "This research assessed the relationship between smartphone distraction experience and the digital learning competence of the BTLED Evening Program students studying in Cebu Technological University Main Campus during the school year 2024-2025."
-   },
-   {
-    "paper_id": "PAP-e4c9fe0777b1",
-    "title": "Attention Crisis in Learning: Declining Student Focus in the Digital Distraction Era",
-    "statement": "This study aims to analyze the impact of digital distraction on students’ attention and learning outcomes in contemporary educational settings."
    }
   ],
   "documented_limitations": [
+   {
+    "paper_id": "PAP-03190530c6d3",
+    "quote": "Six selected studies published between 2023 and 2024 were examined according to their objectives, methods, findings, and limitations."
+   },
    {
     "paper_id": "PAP-a63d7c5964f8",
     "quote": "Limitations include cross-sectional design and self-report data, warranting future longitudinal and objective assessments."
@@ -7396,7 +7404,7 @@
    "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "smartphone distraction students field study",
-   "openalex_matches": 44,
+   "openalex_matches": 42,
    "repositories": {
     "count": 0,
     "query": "smartphone distraction students field study",
@@ -7416,21 +7424,21 @@
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:30Z"
+   "checked_at": "2026-12-31T22:03:45Z"
   },
   "similar_projects": [
    "PRJ-64ed7635b80f"
   ],
   "references": [
    "PAP-c8fab37510a6",
+   "PAP-03190530c6d3",
    "PAP-35fa4302f635",
    "PAP-a63d7c5964f8",
    "PAP-ea69ae505580",
-   "PAP-a483911b2f59",
-   "PAP-e4c9fe0777b1"
+   "PAP-a483911b2f59"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-623c8d29e61b",
@@ -7521,7 +7529,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:37Z"
+   "checked_at": "2026-12-31T22:03:51Z"
   },
   "similar_projects": [
    "PRJ-623c8d29e61b"
@@ -7535,7 +7543,7 @@
    "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-c8ce6c65857f",
@@ -7606,7 +7614,7 @@
    "papers_screened": 22,
    "papers_mentioning": 0,
    "search_phrase": "serverless cost optimization offline",
-   "openalex_matches": 8,
+   "openalex_matches": 9,
    "repositories": {
     "count": 2,
     "query": "serverless cost optimization offline",
@@ -7637,7 +7645,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-25T21:29:44Z"
+   "checked_at": "2026-12-31T22:03:58Z"
   },
   "similar_projects": [
    "PRJ-623c8d29e61b"
@@ -7651,7 +7659,7 @@
    "PAP-48640797f377"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-26"
+  "last_assessed": "2027-01-01"
  },
  {
   "id": "GAP-e674d8c7db32",

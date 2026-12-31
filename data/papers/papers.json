@@ -1,5 +1,338 @@
 [
  {
+  "title": "Transforming Mental Health and Substance Use Disorder Screening and Management in India via a Clinical Decision Support System: Implementation Study",
+  "authors": [
+   "Pulkit Verma",
+   "Yatan Pal Singh Balhara",
+   "Neha Dahiya",
+   "Ashoo Grover",
+   "Ajay Chauhan",
+   "Abhishek Ghosh",
+   "Limalemla Jamir",
+   "Anindo Majumdar",
+   "Johnson-Pradeep R.",
+   "Arpit Jashwantbhai Parmar",
+   "Neeraj Kumar",
+   "Vinamra Jaiswal",
+   "Sudeepti Kulshrestha",
+   "Garima Jain",
+   "Gunjan Singh",
+   "Rudra Pratap Das",
+   "Deepshikha Prasad",
+   "B. Ramakrishna Goud",
+   "Debadatta Mohapatra",
+   "Chirag D. Parmar",
+   "Sharad Philip",
+   "Renjith R. Pillai",
+   "Siddharth Sarkar",
+   "Roshan Fakirchand Sutar",
+   "ICMR-MINDS Study Group"
+  ],
+  "publication_date": "2026-12-29",
+  "abstract": "Background: Mental health and substance use disorders (MSUD) affect a considerable segment of the Indian population. Inequalities and limited resources delay diagnosis and treatment for many affected individuals. Objective: This study developed and implemented a role-based mobile clinical decision support system (CDSS) within routine noncommunicable disease (NCD) services. The CDSS supported task shifting for MSUD screening, assessment, management, and referral. Methods: The mobile CDSS was developed as part of the ICMR-MINDS (Indian Council of Medical Research Multistate Implementation Research Study on Integration of Screening and Management of Mental and Substance Use Disorders With Other Noncommunicable Diseases) program using the human-centered design (HCD) Agile approach. Formative research, stakeholder consultations, and co-design meetings were conducted across 7 Indian states: Assam, Gujarat, Haryana, Karnataka, Madhya Pradesh, Odisha, and Punjab. Stakeholders comprised medical cadres (including accredited social health activists [ASHAs], community health officers [CHOs], medical officers [MOs], psychiatrists, and psychologists), public health experts, NCD care experts, mental health experts, addiction experts, digital technology experts, implementation science experts, program administrators, and community representatives. Multiple levels of health care facilities were included to enable participation of both urban and rural settings. These included Ayushman Arogya Mandir subcenters (AAM-SCs), Ayushman Arogya Mandir primary health centers (AAM-PHCs), community health centers (CHCs), district hospitals, and tertiary care facilities. Custom role-specific clinical workflows aligned with evidence-based medical national guidelines were developed for medical cadres. Subsequently, the workflows were translated into a mobile-based CDSS using the Consolidated Framework for Implementation Research determinants as a design stage tool with a Python back end and Flutter front end. Stakeholder feedback guided workflow and app refinements, which were incorporated iteratively. Results: A total of 541 health care workers participated in the co-design and implementation process of the ICMR-MINDS CDSS app. This included 275 ASHAs, 152 CHOs, 106 MOs, and 8 psychiatrists across all 7 study sites. Across the 7 states, 97 dated stakeholder engagement events were documented during co-design and implementation. From May 2025 to August 2026, the ICMR-MINDS CDSS recorded 165,205 entries for 156,919 unique patients across all participating sites. These comprised AAM-SCs (n=135,230, 81.9%), AAM-PHCs (n=24,314, 14.7%), CHCs (n=4217, 2.5%), district hospitals (n=1121, 0.7%), and tertiary facilities (n=323, 0.2%). The totals included repeated screenings conducted during referral, follow-up, or backward referrals. The CDSS recorded 24,361 entries corresponding to MSUD, with 13,205 (54.2%) referrals and 11,156 (45.8%) same-facility management cases. Health care workers u",
+  "doi": "10.2196/100374",
+  "url": "https://doi.org/10.2196/100374",
+  "venue": "JMIR Mental Health",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9c3d9ecf4a5c",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "Objective: This study developed and implemented a role-based mobile clinical decision support system (CDSS) within routine noncommunicable disease (NCD) services.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-31T22:02:32Z"
+  }
+ },
+ {
+  "title": "From Screening To Action: Strengthening The Hypertension Care Cascade Through Community Health Worker–Led Follow-Up After Indonesia's Free Health Check Program",
+  "authors": [
+   "Muhammad Sobri Maulana",
+   "Dwitia Pratiwi",
+   "Arditya Prayogi"
+  ],
+  "publication_date": "2026-12-01",
+  "abstract": "Indonesia's Free Health Check (Cek Kesehatan Gratis/CKG) has expanded early detection, but abnormal blood-pressure findings require structured linkage to continued care. This community-service manuscript develops a cadre-led screening-to-action model for Pekalongan, Central Java, combining repeat measurement, brief risk communication, Puskesmas referral navigation, and 7–30-day follow-up. A simulated dataset of 112 screened adults is used only to demonstrate journal-compliant reporting. In the simulation, 42 participants had abnormal findings; 39 (92.9%) were contacted, 34 were referred, 28 (82.4% of referrals) completed referral, and 27 completed 30-day follow-up. Mean hypertension knowledge increased from 60.8±12.7 to 82.6±9.5. Among follow-up participants, mean systolic blood pressure changed from 158.6±15.9 to 147.4±14.8 mmHg, and 12 of 27 (44.4%) had blood pressure below 140/90 mmHg. The model creates a measurable continuity mechanism, makes loss-to-care visible, and assigns cadres a supervised navigation role while clinical decisions remain with licensed professionals. It supports Sustainable Development Goal 3, especially targets 3.4 and 3.8.",
+  "doi": "10.24815/jpba.v3i4.3394",
+  "url": "https://doi.org/10.24815/jpba.v3i4.3394",
+  "venue": "Jurnal Pengabdian Bakti Akademisi",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-4fe736b75556",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [
+   "simulation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-31T22:02:40Z"
+  }
+ },
+ {
+  "title": "Unpacking the Adoption of AI Decision Support for High-Risk Pregnancy Detection by Health Workers in Morocco: Embedded implementation research",
+  "authors": [
+   "Zakaria Belrhiti",
+   "Imad El Badisy",
+   "Brahim Ariani",
+   "Malika Asbayou",
+   "Djibrine Diallo",
+   "Mohamed Ait Moh",
+   "Souad El Hassani",
+   "Nour El Arnaout",
+   "Radouane Belouali",
+   "Bouchra Assarag"
+  ],
+  "publication_date": "2026-11-13",
+  "abstract": "Artificial intelligence (AI) Clinical decision support systems (CDSS-AI) have proven useful for early screening, detection, and rapid diagnosis of maternal and perinatal morbidity and mortality, as well as for timely referrals of high-risk maternal cases. Only a few CDSS-AI have been implemented in maternal and neonatal health (MNH) in the Middle East and North Africa (MENA) region. In Morocco, reducing the maternal mortality ratio remains a significant challenge, particularly in remote rural areas. These high mortality rates are attributed to the first and third delays in the Three Delay Model. To address these delays, we co-developed a web-based and mobile app CDSS-AI, called “Oumoumati”, with the Ministry of Health, and implemented it in eight rural primary health centres in Al Haouz province. We adopted an embedded implementation design. We interviewed twelve purposefully selected stakeholders, including midwives and health managers. Data analysis employed deductive coding informed by a realist synthesis while remaining sensitive to emergent inductive findings. Thematic analysis was structured using the Context-Mechanisms-Outcomes heuristic. Our study findings showed that the utilisation and adoption of CDSS-AI is conditioned by systemic intertwined multilayered factors: The general context (e.g., resources), health system context (e.g. professional recognition), organisational context (e.g. managerial support), intervention characteristics (e.g. ease of use), and individual capacities (self-confidence). Our project highlighted that the ethical, responsible, and contextualised use of AI may contribute to alleviating gender issues and inequitable access to care for women residing in remote, underserved areas, provided it is co-designed with trained frontline workers and empowered local communities.",
+  "doi": "10.1093/oodh/oqag014",
+  "url": "https://doi.org/10.1093/oodh/oqag014",
+  "venue": "Oxford Open Digital Health",
+  "domain": "Healthcare Technology",
+  "topic_ids": [
+   "rural-triage"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-71ccae415069",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-31T22:02:33Z"
+  }
+ },
+ {
+  "title": "Digital Self-Regulation and Gamified Learning Approaches for Enhancing Productive Digital Engagement: A Review",
+  "authors": [
+   "Leena Patil",
+   "Arya Khandekar",
+   "Avinash Mandlik",
+   "Gargee Nagolkar",
+   "Nikita Vikrant Chavan"
+  ],
+  "publication_date": "2026-10-30",
+  "abstract": "The increasing use of smartphones, social media, and digital learning technologies has created both opportunities and challenges for students. Digital devices support communication and learning, but digital distractions, procrastination, and uncontrolled use may interfere with academic activities and time management. At the same time, gamification has been explored as an approach for supporting motivation, participation, and engagement in educational settings. This review examines two related themes: digital self-regulation and management of digital distractions, and gamification for educational engagement. Six selected studies published between 2023 and 2024 were examined according to their objectives, methods, findings, and limitations. The reviewed literature indicates the relevance of awareness, self-monitoring, personalization, behavioral interventions, and responsible digital-use strategies. The gamification literature indicates that engagement outcomes depend on how game elements are designed and aligned with educational objectives and learner characteristics. The comparison identifies a research gap in the limited integration of digital self-regulation with meaningful educational engagement. The review proposes future research involving personalized interventions, measurable behavioral and engagement outcomes, diverse student populations, and integrated approaches to productive digital engagement. Keywords— Digital self-regulation, digital distraction, smartphone use, gamification, student engagement, productive digital engagement.",
+  "doi": "10.55041/isjem08677",
+  "url": "https://doi.org/10.55041/isjem08677",
+  "venue": "International Scientific Journal of Engineering and Management",
+  "domain": "UI/UX and HCI",
+  "topic_ids": [
+   "focus-privacy"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-03190530c6d3",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "",
+  "methodology": [],
+  "limitations": [
+   "Six selected studies published between 2023 and 2024 were examined according to their objectives, methods, findings, and limitations.",
+   "The review proposes future research involving personalized interventions, measurable behavioral and engagement outcomes, diverse student populations, and integrated approaches to productive digital engagement."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-31T22:02:32Z"
+  }
+ },
+ {
+  "title": "Channel-Aware Vision Token Compression for Partitioned Large Vision-Language Models in Mobile Computing",
+  "authors": [
+   "Wenhui Hua",
+   "Dezhao Chen",
+   "Jianyang Zhou",
+   "Lingyu Chen",
+   "Xuemin Hong",
+   "Xiang Cheng"
+  ],
+  "publication_date": "2026-10-13",
+  "abstract": "Large vision-language models (VLMs) can leverage the rich semantic information of natural language to improve the accuracy and generalization capabilities of various computer vision (CV) tasks. Offloading the computationally demanding modules to the cellular network edge is indispensable for mobile VLM service provision. This brings the unique challenge of performing lossy compression on vision tokens. The feature space of vision encoders in VLM, also called token space, is known to be redundant and notoriously difficult to parse and interpret. Existing works of “token pruning” can probe the token space from the perspective of computing. However, communications-oriented studies of VLM token compression remain limited, especially for partitioned VLM deployment scenarios that require rate adaptation, quantization resilience, and robustness to erasure channels. In this paper, we propose a general framework for token space analysis and a modular design for progressive token compression. By exploiting the inherent information in VLMs such as attention scores and logits, a language-guided algorithm is proposed and shown to be particularly useful in training semantics-aware vector quantization (VQ) codebooks. Moreover, we propose a run-time codec for token compression with progressive rate adaptation. We demonstrate that the proposed feature coding method for tokens can achieve 7 times of rate reduction compared to full image compression.",
+  "doi": "10.1109/tmc.2026.3742782",
+  "url": "https://doi.org/10.1109/tmc.2026.3742782",
+  "venue": "IEEE Transactions on Mobile Computing",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-a50a3e275a6d",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we propose a general framework for token space analysis and a modular design for progressive token compression.",
+  "methodology": [
+   "quantization"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-31T22:02:31Z"
+  }
+ },
+ {
+  "title": "Towards Efficient AI: A Survey of Model Compression Techniques on the Edge",
+  "authors": [
+   "FAN Xinggang",
+   "Xuegang Shi",
+   "Siteng Liao",
+   "ZHAO Yiyi",
+   "LIANG Yuzhu",
+   "WANG Tian"
+  ],
+  "publication_date": "2026-07-01",
+  "abstract": "A considerable structural contradiction exists between the surge in the parameter scale of Large Language Models (LLMs) and the limited physical resources of edge terminals, which restricts their large-scale deployment. Traditional cloud-centric inference relies heavily on network transmission and suffers from high communication latency, making it difficult to meet the dual demands of ultra-low latency and strict data privacy protection in scenarios such as autonomous driving and intelligent healthcare. Meanwhile, edge physical hardware, ranging from microcontrollers to edge gateways, exhibits significant heterogeneity, making it difficult to transfer of general cloud-side compression schemes directly. To this end, grounded in the heterogeneous physical constraints of edge devices, this study systematically reviews the technical system of efficient compression and software—hardware co-deployment of large models on the edge. First, this study analyzes the underlying mechanisms of three core compression techniques, namely model quantization, parameter pruning, and Knowledge Distillation (KD), specifically in edge scenarios. Although Post-Training Quantization (PTQ) offers deployment agility, it faces the challenge of representation collapse caused by abnormal long-tail activations in large language models. While more robust, Quantization-Aware Training (QAT) is constrained by the scarcity of retrained computations at the edge. This study demonstrates the practical energy efficiency advantages of structured pruning on hardware with constrained memory bandwidth, highlighting that the high theoretical compression ratio of unstructured pruning is easily offset by the indexing and addressing overhead on general-purpose edge chips. Traditional shallow parameter alignment risks feature loss and bias amplification when bridging the capacity gap between teacher and edge student models. In summary, the single-compression techniques exhibit clear diminishing returns under extreme constraints. Second, to alleviate the performance bottlenecks of individual techniques, this study generalizes a multi-stage hybrid compression paradigm driven jointly by model architecture and physical scenarios. The three core optimization pipelines are systematically categorized as follows: 1) a serial pipeline strategy that pursues a high physical compression rate and suits real-time inference on edge gateways; 2) a deeply coupled joint optimization flow that strictly balances energy efficiency and accuracy by integrating quantization, pruning, and low-rank decomposition within a single framework for synchronous updates, which is suitable for power-constrained mobile terminals; and 3) a distillation-driven mechanism for deploying large-parameter models that uses teacher priors to guide structural reshaping and quantization. This multi-stage paradigm effectively expands the multi-dimensional trade-off space among model scale, computational power consumption, and fidelity. Furtherm",
+  "doi": "10.19678/j.issn.1000-3428.0260431",
+  "url": "https://doaj.org/article/e791d5711d5d4335bc1045b489b0642f",
+  "venue": "Jisuanji gongcheng",
+  "domain": "Deep Learning",
+  "topic_ids": [
+   "deep-compress"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-f7a894063ae9",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "To this end, grounded in the heterogeneous physical constraints of edge devices, this study systematically reviews the technical system of efficient compression and software—hardware co-deployment of large models on the edge.",
+  "methodology": [
+   "large language model",
+   "quantization",
+   "knowledge distillation"
+  ],
+  "limitations": [],
+  "verification": {
+   "status": "Partially verified",
+   "confidence": "Medium",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": null
+   },
+   "checked_at": "2026-12-31T22:02:31Z"
+  }
+ },
+ {
+  "title": "A Multivariate Statistical Framework for Detection, Classification and Pre-localization of Anomalies in Water Distribution Networks",
+  "authors": [
+   "Oleg Melnikov",
+   "Yurii Dorofieiev",
+   "Yurii Shakhnovskiy",
+   "Huy Truong",
+   "Victoria Degeler"
+  ],
+  "publication_date": "2025-12-17",
+  "abstract": "This paper presents a unified framework, for the detection, classification, and preliminary localization of anomalies in water distribution networks using multivariate statistical analysis. The approach, termed SICAMS (Statistical Identification and Classification of Anomalies in Mahalanobis Space), processes heterogeneous pressure and flow sensor data through a whitening transformation to eliminate spatial correlations among measurements. Based on the transformed data, the Hotelling's $T^2$ statistic is constructed, enabling the formulation of anomaly detection as a statistical hypothesis test of network conformity to normal operating conditions. It is shown that Hotelling's $T^2$ statistic can serve as an integral indicator of the overall \"health\" of the system, exhibiting correlation with total leakage volume, and thereby enabling approximate estimation of water losses via a regression model. A heuristic algorithm is developed to analyze the $T^2$ time series and classify detected anomalies into abrupt leaks, incipient leaks, and sensor malfunctions. Furthermore, a coarse leak localization method is proposed, which ranks sensors according to their statistical contribution and employs Laplacian interpolation to approximate the affected region within the network. Application of the proposed framework to the BattLeDIM L-Town benchmark dataset demonstrates high sensitivity and reliability in leak detection, maintaining robust performance even under multiple leaks. These capabilities make the method applicable to real-world operational environments without the need for a calibrated hydraulic model.",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2512.15685",
+  "venue": "arXiv preprint",
+  "domain": "AI/ML",
+  "topic_ids": [
+   "water-leak"
+  ],
+  "sources": [
+   "arXiv"
+  ],
+  "arxiv_id": "2512.15685",
+  "id": "PAP-5a88db0c5369",
+  "first_seen": "2027-01-01",
+  "analysis_basis": "abstract-only",
+  "objective": "This paper presents a unified framework, for the detection, classification, and preliminary localization of anomalies in water distribution networks using multivariate statistical analysis.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Preprint: metadata check does not imply peer review"
+   ],
+   "method": "arXiv record re-queried by identifier",
+   "checks": {
+    "url": true,
+    "doi": null,
+    "registry_match": true
+   },
+   "checked_at": "2026-12-31T22:02:31Z"
+  }
+ },
+ {
   "title": "Towards Low-Cost Artificial Intelligence-Driven Road Condition Monitoring: Pothole Mapping from Consumer Dashcam Video in Zambia",
   "authors": [
    "Lighton Phiri",
@@ -503,7 +836,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:21Z"
+   "checked_at": "2026-12-31T22:02:44Z"
   }
  },
  {
@@ -543,7 +876,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-29T00:43:24Z"
+   "checked_at": "2026-12-31T22:02:45Z"
   }
  },
  {
@@ -586,7 +919,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:21Z"
+   "checked_at": "2026-12-31T22:02:45Z"
   }
  },
  {
@@ -999,7 +1332,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:24Z"
+   "checked_at": "2026-12-31T22:02:45Z"
   }
  },
  {
@@ -4936,7 +5269,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:34Z"
+   "checked_at": "2026-12-31T22:02:57Z"
   }
  },
  {
@@ -5388,7 +5721,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:33Z"
+   "checked_at": "2026-12-31T22:02:55Z"
   }
  },
  {
@@ -9233,7 +9566,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-29T00:43:43Z"
+   "checked_at": "2026-12-31T22:03:07Z"
   }
  },
  {
@@ -9275,7 +9608,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:44Z"
+   "checked_at": "2026-12-31T22:03:08Z"
   }
  },
  {
@@ -12432,7 +12765,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:27Z"
+   "checked_at": "2026-12-31T22:02:48Z"
   }
  },
  {
@@ -13089,7 +13422,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-27T20:53:09Z"
+   "checked_at": "2026-12-31T22:02:42Z"
   }
  },
  {
@@ -13296,7 +13629,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:26Z"
+   "checked_at": "2026-12-31T22:02:47Z"
   }
  },
  {
@@ -13803,7 +14136,7 @@
     "doi": true,
     "registry_match": true
    },
-   "checked_at": "2026-12-27T20:53:09Z"
+   "checked_at": "2026-12-31T22:02:43Z"
   }
  },
  {
@@ -13924,7 +14257,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:30Z"
+   "checked_at": "2026-12-31T22:02:52Z"
   }
  },
  {
@@ -14010,7 +14343,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:29Z"
+   "checked_at": "2026-12-31T22:02:50Z"
   }
  },
  {
@@ -14955,7 +15288,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:35Z"
+   "checked_at": "2026-12-31T22:02:58Z"
   }
  },
  {
@@ -15168,7 +15501,7 @@
     "doi": null,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:32Z"
+   "checked_at": "2026-12-31T22:02:55Z"
   }
  },
  {
@@ -16125,7 +16458,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:38Z"
+   "checked_at": "2026-12-31T22:03:01Z"
   }
  },
  {
@@ -16880,7 +17213,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:37Z"
+   "checked_at": "2026-12-31T22:02:59Z"
   }
  },
  {
@@ -21583,7 +21916,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:41Z"
+   "checked_at": "2026-12-31T22:03:05Z"
   }
  },
  {
@@ -22206,7 +22539,7 @@
     "doi": true,
     "registry_match": null
    },
-   "checked_at": "2026-12-29T00:43:40Z"
+   "checked_at": "2026-12-31T22:03:03Z"
   }
  },
  {
