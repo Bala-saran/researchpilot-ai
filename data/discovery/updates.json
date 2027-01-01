@@ -2758,5 +2758,25 @@
   "date": "2027-01-01",
   "run_id": "DISC-2027-01-01-a98e3c",
   "status": "published"
+ },
+ {
+  "id": "UPD-a26807edbadb",
+  "idea_id": "IDEA-open-data-quality",
+  "kind": "reference",
+  "text": "New related paper: Software Architecture for a Transparency Assessment Platform in E-Government Systems",
+  "origin": "rule-matched",
+  "reason": "The evidence is tagged to this project's problem area (open-data-quality).",
+  "quote": "",
+  "source": {
+   "id": "PAP-3288a70642e1",
+   "title": "Software Architecture for a Transparency Assessment Platform in E-Government Systems",
+   "url": "https://doi.org/10.3390/app16147197",
+   "kind": "paper",
+   "origin": "OpenAlex"
+  },
+  "created_at": "2027-01-01T22:27:12Z",
+  "date": "2027-01-02",
+  "run_id": "DISC-2027-01-02-a8909d",
+  "status": "published"
  }
 ]

@@ -1,5 +1,151 @@
 [
  {
+  "id": "PRJ-86500067700e",
+  "topic_id": "pwa-campus",
+  "aspect_id": "explain",
+  "gap_id": "GAP-86500067700e",
+  "first_seen": "2027-01-02",
+  "generation_method": "Curated blueprint combined with rule-based literature screening (no LLM)",
+  "origin": "template",
+  "title": "Offline-capable campus information web app (focus: explanations and uncertainty shown to users)",
+  "objectives": [
+   "Reproduce a baseline for offline-capable campus services",
+   "Address explanations and uncertainty shown to users",
+   "Evaluate with the stated metrics and report failures"
+  ],
+  "methodology": [
+   "Review full texts",
+   "Collect and document data",
+   "Build a baseline",
+   "Add the design focus and compare",
+   "Evaluate with users or field data"
+  ],
+  "domain": "Cloud Computing",
+  "priority_area": "Personal productivity",
+  "problem": "Campus information is slow or unavailable on weak networks.",
+  "target_users": [
+   "Students",
+   "College staff"
+  ],
+  "existing_approaches": [
+   "College websites",
+   "Chat groups"
+  ],
+  "research_gap": "Hypothesis. 0 of 17 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "novelty_assessment": "Hypothesis requiring further validation",
+  "proposed_solution": "A progressive web app that caches timetables and notices and shows how old each item is.",
+  "key_innovation": "Every output carries a calibrated confidence and a reason, with an explicit 'not sure' path. This is a design focus to validate, not a claim of novelty.",
+  "architecture": [
+   "Content editor",
+   "Service worker cache",
+   "Sync with staleness labels",
+   "Search"
+  ],
+  "technology_stack": [
+   "TypeScript",
+   "React",
+   "Service workers"
+  ],
+  "dataset_requirements": [
+   "Campus notices and timetables with permission"
+  ],
+  "dataset_search_results": [
+   {
+    "name": "DIFFERENTIATED APPROACHES TO TEACHING PASSING AND RECEIVING TECHNIQUES IN VOLLEYBALL",
+    "url": "https://zenodo.org/records/25723753"
+   },
+   {
+    "name": "Rock-magnetic, paleomagnetic and paleointensity data from a lava flow erupted on 4 December 2021 in La Palma (Canary Islands, Spain)",
+    "url": "https://zenodo.org/records/12764107"
+   },
+   {
+    "name": "Annotated database of nominalization pairs in English",
+    "url": "https://zenodo.org/records/15869959"
+   },
+   {
+    "name": "Dataset for Analysing Model-Driven Engineering Research",
+    "url": "https://zenodo.org/records/4745147"
+   },
+   {
+    "name": "From Data to Context: Interoperable Datasets for Assessing, Reconstructing, and Valorising the Landscape and Tangible Cultural Heritage of Southern Umbria - Deliverable of the Spoke 8 Project \"Sustainability and Resilience of Tangible Cultural Heritage\"",
+    "url": "https://zenodo.org/records/17444629"
+   }
+  ],
+  "data_collection": "Obtain permission from the department and use published notices.",
+  "hardware": "Existing laptops and phones; no special hardware.",
+  "team": [
+   {
+    "member": "Member 1",
+    "responsibility": "Content model"
+   },
+   {
+    "member": "Member 2",
+    "responsibility": "Offline caching"
+   },
+   {
+    "member": "Member 3",
+    "responsibility": "Interface"
+   },
+   {
+    "member": "Member 4",
+    "responsibility": "Performance testing and documentation"
+   }
+  ],
+  "roadmap": [
+   {
+    "month": 1,
+    "milestone": "Literature review of full texts, user interviews, ethics and data permissions"
+   },
+   {
+    "month": 2,
+    "milestone": "Data collection, baseline reproduction and evaluation plan frozen"
+   },
+   {
+    "month": 3,
+    "milestone": "First end-to-end prototype with the baseline method"
+   },
+   {
+    "month": 4,
+    "milestone": "Implement the key innovation and compare against the baseline"
+   },
+   {
+    "month": 5,
+    "milestone": "Field or user evaluation, error analysis and fixes"
+   },
+   {
+    "month": 6,
+    "milestone": "Final evaluation, documentation, report and demonstration"
+   }
+  ],
+  "evaluation_metrics": [
+   "Load time on a throttled network",
+   "Cache hit rate",
+   "Expected calibration error and user agreement with explanations"
+  ],
+  "expected_outcome": "A working prototype for offline-capable campus services with a measured evaluation of explanations and uncertainty shown to users.",
+  "risks": [
+   "Stale information",
+   "Low adoption",
+   "The gap may disappear once full texts and more databases are reviewed."
+  ],
+  "estimated_cost": "INR 0–3,000 (planning estimate, not a quotation)",
+  "feasibility": "High",
+  "references": [
+   "PAP-62da25d47971",
+   "PAP-c1e9342fbf28",
+   "PAP-7c79bb0a781a",
+   "PAP-43a7ecac3657",
+   "PAP-9332447e139c",
+   "PAP-d6fb27d9fc1e"
+  ],
+  "quality": {
+   "verdict": "needs_manual_review",
+   "issues": [
+    "Research gap is a hypothesis"
+   ]
+  }
+ },
+ {
   "id": "PRJ-ab8085389310",
   "topic_id": "lecture-captions",
   "aspect_id": "field",

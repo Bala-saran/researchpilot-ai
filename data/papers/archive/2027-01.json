@@ -1,5 +1,132 @@
 [
  {
+  "title": "Implementation Of A Profile Matching Based Decision Support System For Selecting Eligible Candidates Of Kip College Scholarships At Sam Ratulangi University",
+  "authors": [
+   "Hierro Deandro Frederik Dannari",
+   "Benny Pinontoan",
+   "Mahardika I. Takaendenga"
+  ],
+  "publication_date": "2026-09-01",
+  "abstract": "The implementation of the KIP Kuliah scholarship program at Sam Ratulangi University (UNSRAT) faces challenges in ensuring objective, transparent, and accurate recipient selection due to limitations in the verification process. This study aims to develop and implement a web-based Decision Support System (DSS) using the Profile Matching method to support the selection of eligible KIP Kuliah scholarship recipients. The system was developed using the Waterfall methodology, including requirements analysis, system design, implementation, testing, and deployment, and was implemented using PHP, MySQL, and HTML/CSS. The evaluation employed six assessment criteria consisting of three Core Factors (parental income, family asset ownership, and number of family dependents) weighted at 60% and three Secondary Factors (academic performance, parents' employment status, and living condition) weighted at 40%. The Profile Matching algorithm calculates the GAP between applicant profiles and the ideal profile to generate recommendation rankings. Functional evaluation using Black-box Testing confirmed that all system modules operated according to their specifications. Validation using simulated applicant data demonstrated that the proposed system generated objective and consistent recommendation results based on the predefined criteria. The developed DSS improves the efficiency, transparency, and objectivity of the KIP Kuliah scholarship selection process at Sam Ratulangi University.",
+  "doi": "10.55227/ijhet.v5i3.1115",
+  "url": "https://doi.org/10.55227/ijhet.v5i3.1115",
+  "venue": "International Journal of Health Engineering and Technology",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "scholarship-finder"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-1fb699b42568",
+  "first_seen": "2027-01-02",
+  "analysis_basis": "abstract-only",
+  "objective": "This study aims to develop and implement a web-based Decision Support System (DSS) using the Profile Matching method to support the selection of eligible KIP Kuliah scholarship recipients.",
+  "methodology": [],
+  "limitations": [
+   "The implementation of the KIP Kuliah scholarship program at Sam Ratulangi University (UNSRAT) faces challenges in ensuring objective, transparent, and accurate recipient selection due to limitations in the verification process."
+  ],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": true,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2027-01-01T22:24:17Z"
+  }
+ },
+ {
+  "title": "Software Architecture for a Transparency Assessment Platform in E-Government Systems",
+  "authors": [
+   "Jorge Hochstetter-Diez",
+   "Marlene Negrier-Seguel",
+   "Fernanda Gutiérrez-Gutiérrez",
+   "Juan Lagos-Obando",
+   "Claudio Espinoza-Navas",
+   "Yuliana Vanesa Puerta Cruz"
+  ],
+  "publication_date": "2026-07-18",
+  "abstract": "One of the factors that has steadily eroded the legitimacy of public institutions is the recurrence of corruption and irregularities in state management, especially in procurement processes, budget allocation, and public appointments. These phenomena have intensified public mistrust and highlight the urgent need for tools to strengthen transparency in the digital sphere. In this context, e-government platforms have become key mechanisms for promoting openness and accountability in public administration. However, ensuring transparency in electronic procedures remains challenging due to the lack of standardized auditing mechanisms and system interoperability. The objective of this study is to design, implement, and technically evaluate a software architecture for an electronic platform that operationalizes a maturity-based diagnostic model to assess transparency in electronic procedures within public organizations. The proposed platform enables real-time monitoring, centralized data management, automated reporting, and evidence-based transparency assessment. The architecture follows a structured design process aligned with ISO 25010 quality attributes, incorporating microservices, database replication, and load balancing to enhance system performance and security. Performance tests identified bottlenecks in authentication, query processing, and concurrent user load, leading to optimizations such as query indexing, caching, and message queue implementation. The results indicate that a well-structured software architecture enhances government transparency by ensuring auditable, traceable, and secure public data access. The platform provides a self-diagnostic tool for institutions to assess their transparency maturity based on open government principles.",
+  "doi": "10.3390/app16147197",
+  "url": "https://doi.org/10.3390/app16147197",
+  "venue": "Applied Sciences",
+  "domain": "Data Science",
+  "topic_ids": [
+   "open-data-quality"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-3288a70642e1",
+  "first_seen": "2027-01-02",
+  "analysis_basis": "abstract-only",
+  "objective": "The objective of this study is to design, implement, and technically evaluate a software architecture for an electronic platform that operationalizes a maturity-based diagnostic model to assess transparency in electronic procedures within public organizations.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2027-01-01T22:24:15Z"
+  }
+ },
+ {
+  "title": "Test Flimsiness: Characterizing Flakiness Induced by Mutation to the Code Under Test",
+  "authors": [
+   "Owain Parry",
+   "Gregory M. Kapfhammer",
+   "Michael L. Hilton",
+   "Phil McMinn"
+  ],
+  "publication_date": "2026-04-12",
+  "abstract": "Flaky tests, which fail non-deterministically against the same version of code, pose a well-established challenge to software developers. In this paper, we characterize the overlooked phenomenon of test FLIM siness: FL akiness I nduced by M utations to the code under test. These mutations are generated by the same operators found in standard mutation testing tools. Flimsiness has profound implications for software testing researchers. Previous studies quantified the impact of pre-existing flaky tests on mutation testing, but we reveal that mutations themselves can induce flakiness, exposing a previously neglected threat. This has serious effects beyond mutation testing, calling into question the reliability of any technique that relies on deterministic test outcomes in response to mutations. On the other hand, flimsiness presents an opportunity to surface potential flakiness that may otherwise remain hidden. Prior work perturbed the execution environment to augment rerunning-based detection and the test code to support benchmarking. We advance these efforts by perturbing a third major source of flakiness: the code under test. We conducted an empirical study on over half a million test suite executions across 28 Python projects. Our statistical analysis on over 30 million mutant-test pairs unveiled flimsiness in 54% of projects. We found that extending the standard rerunning flaky test detection strategy with code-under-test mutations detects a substantially larger number of flaky tests (median 740 vs. 163) and uncovers many that the standard strategy is unlikely to detect.",
+  "doi": "10.1145/3744916.3773125",
+  "url": "https://doi.org/10.1145/3744916.3773125",
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "domain": "Interdisciplinary",
+  "topic_ids": [
+   "flaky-tests"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "arxiv_id": "",
+  "id": "PAP-9b86d150b5d2",
+  "first_seen": "2027-01-02",
+  "analysis_basis": "abstract-only",
+  "objective": "In this paper, we characterize the overlooked phenomenon of test FLIM siness: FL akiness I nduced by M utations to the code under test.",
+  "methodology": [],
+  "limitations": [],
+  "verification": {
+   "status": "Verified metadata",
+   "confidence": "High",
+   "flags": [
+    "Source URL could not be checked automatically"
+   ],
+   "method": "DOI lookup and URL request",
+   "checks": {
+    "url": null,
+    "doi": true,
+    "registry_match": true
+   },
+   "checked_at": "2027-01-01T22:24:15Z"
+  }
+ },
+ {
   "title": "Transforming Mental Health and Substance Use Disorder Screening and Management in India via a Clinical Decision Support System: Implementation Study",
   "authors": [
    "Pulkit Verma",

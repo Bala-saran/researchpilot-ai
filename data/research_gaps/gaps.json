@@ -838,7 +838,7 @@
    "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "payment fraud detection privacy",
-   "openalex_matches": 632,
+   "openalex_matches": 636,
    "repositories": {
     "count": 20,
     "query": "payment fraud detection privacy",
@@ -896,7 +896,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-26T20:17:55Z"
+   "checked_at": "2027-01-01T22:25:04Z"
   },
   "similar_projects": [
    "PRJ-c1e9516169c0",
@@ -911,7 +911,7 @@
    "PAP-60c79e2bdb83"
   ],
   "first_seen": "2026-12-15",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-5231fd511966",
@@ -4044,9 +4044,9 @@
    "papers_screened": 23,
    "papers_mentioning": 0,
    "search_phrase": "payment fraud detection india",
-   "openalex_matches": 323,
+   "openalex_matches": 325,
    "repositories": {
-    "count": 24,
+    "count": 25,
     "query": "payment fraud detection india",
     "examples": [
      {
@@ -4070,9 +4070,9 @@
       "stars": 0
      },
      {
-      "name": "Devanshmutreja10/India-Payments-Fraud-Dashboard",
-      "url": "https://github.com/Devanshmutreja10/India-Payments-Fraud-Dashboard",
-      "stars": 0
+      "name": "hellov2j/upi-fraud-detection",
+      "url": "https://github.com/hellov2j/upi-fraud-detection",
+      "stars": 2
      }
     ]
    },
@@ -4102,7 +4102,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-26T20:17:48Z"
+   "checked_at": "2027-01-01T22:24:57Z"
   },
   "similar_projects": [
    "PRJ-c1e9516169c0",
@@ -4117,7 +4117,7 @@
    "PAP-60c79e2bdb83"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-2b2026feaa20",
@@ -4301,7 +4301,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4309,10 +4309,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "flaky test detection field study",
-   "openalex_matches": 13,
+   "openalex_matches": 12,
    "repositories": {
     "count": 0,
     "query": "flaky test detection field study",
@@ -4344,7 +4344,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-26T20:18:02Z"
+   "checked_at": "2027-01-01T22:25:10Z"
   },
   "similar_projects": [
    "PRJ-7ea0fc54bef3"
@@ -4358,7 +4358,7 @@
    "PAP-0e12de2d7bf6"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-23c3288be012",
@@ -4414,7 +4414,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 19 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 20 screened abstracts mention Indian languages and Indian context. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Results obtained elsewhere may not transfer to Indian languages, conditions and users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4422,7 +4422,7 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 19,
+   "papers_screened": 20,
    "papers_mentioning": 0,
    "search_phrase": "flaky test detection india",
    "openalex_matches": 1,
@@ -4457,7 +4457,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-26T20:18:09Z"
+   "checked_at": "2027-01-01T22:25:17Z"
   },
   "similar_projects": [
    "PRJ-7ea0fc54bef3"
@@ -4471,7 +4471,7 @@
    "PAP-0e12de2d7bf6"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-cd3f46b42c1f",
@@ -4511,9 +4511,9 @@
     "statement": "This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation."
    },
    {
-    "paper_id": "PAP-55240e8e8766",
-    "title": "Eduscholar AI - Ai-powered Scholarship Recommendation System",
-    "statement": ""
+    "paper_id": "PAP-1fb699b42568",
+    "title": "Implementation Of A Profile Matching Based Decision Support System For Selecting Eligible Candidates Of Kip College Scholarships At Sam Ratulangi University",
+    "statement": "This study aims to develop and implement a web-based Decision Support System (DSS) using the Profile Matching method to support the selection of eligible KIP Kuliah scholarship recipients."
    }
   ],
   "documented_limitations": [
@@ -4522,12 +4522,16 @@
     "quote": "The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services."
    },
    {
+    "paper_id": "PAP-1fb699b42568",
+    "quote": "The implementation of the KIP Kuliah scholarship program at Sam Ratulangi University (UNSRAT) faces challenges in ensuring objective, transparent, and accurate recipient selection due to limitations in the verification process."
+   },
+   {
     "paper_id": "PAP-2aa489acd172",
     "quote": "This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4535,10 +4539,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "scholarship eligibility recommendation field study",
-   "openalex_matches": 58,
+   "openalex_matches": 33,
    "repositories": {
     "count": 1,
     "query": "scholarship eligibility recommendation field study",
@@ -4564,7 +4568,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-26T20:18:19Z"
+   "checked_at": "2027-01-01T22:25:24Z"
   },
   "similar_projects": [
    "PRJ-cd3f46b42c1f"
@@ -4575,10 +4579,10 @@
    "PAP-b01f17429cc6",
    "PAP-2eb50acfa561",
    "PAP-79e34dccf84c",
-   "PAP-55240e8e8766"
+   "PAP-1fb699b42568"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-eced8f1f9b67",
@@ -4618,9 +4622,9 @@
     "statement": "This paper presents SIS-AI, a web-based Student Information System (SIS) that extends a conventional three-tier, normalized relational database architecture with an integrated machine learning module for scholarship recommendation."
    },
    {
-    "paper_id": "PAP-55240e8e8766",
-    "title": "Eduscholar AI - Ai-powered Scholarship Recommendation System",
-    "statement": ""
+    "paper_id": "PAP-1fb699b42568",
+    "title": "Implementation Of A Profile Matching Based Decision Support System For Selecting Eligible Candidates Of Kip College Scholarships At Sam Ratulangi University",
+    "statement": "This study aims to develop and implement a web-based Decision Support System (DSS) using the Profile Matching method to support the selection of eligible KIP Kuliah scholarship recipients."
    }
   ],
   "documented_limitations": [
@@ -4629,12 +4633,16 @@
     "quote": "The paper outlines the proposed approach, potential applications, limitations, and future enhancements for developing accessible and citizen-centric digital public services."
    },
    {
+    "paper_id": "PAP-1fb699b42568",
+    "quote": "The implementation of the KIP Kuliah scholarship program at Sam Ratulangi University (UNSRAT) faces challenges in ensuring objective, transparent, and accurate recipient selection due to limitations in the verification process."
+   },
+   {
     "paper_id": "PAP-2aa489acd172",
     "quote": "This limitation is evident in Kerala, where students often struggle to interpret the numerous complex rules governing scholarships."
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 14 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 15 screened abstracts mention low-cost or resource-constrained use. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Cost and device capability decide whether the intended users can adopt a solution.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -4642,10 +4650,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 14,
+   "papers_screened": 15,
    "papers_mentioning": 0,
    "search_phrase": "scholarship eligibility recommendation low-cost",
-   "openalex_matches": 17,
+   "openalex_matches": 7,
    "repositories": {
     "count": 0,
     "query": "scholarship eligibility recommendation low-cost",
@@ -4665,7 +4673,7 @@
      }
     ]
    },
-   "checked_at": "2026-12-26T20:18:26Z"
+   "checked_at": "2027-01-01T22:25:31Z"
   },
   "similar_projects": [
    "PRJ-cd3f46b42c1f"
@@ -4676,10 +4684,10 @@
    "PAP-b01f17429cc6",
    "PAP-2eb50acfa561",
    "PAP-79e34dccf84c",
-   "PAP-55240e8e8766"
+   "PAP-1fb699b42568"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-86500067700e",
@@ -4687,7 +4695,7 @@
   "aspect_id": "explain",
   "domain": "Cloud Computing",
   "title": "Offline-capable campus services: limited attention to explanations and uncertainty shown to users",
-  "classification": "Existing research is crowded",
+  "classification": "Hypothesis requiring further validation",
   "origin": "rules",
   "confidence": "Low",
   "validation_status": "Not manually validated",
@@ -4750,7 +4758,7 @@
    "papers_screened": 17,
    "papers_mentioning": 0,
    "search_phrase": "progressive web application explainable",
-   "openalex_matches": 222,
+   "openalex_matches": 182,
    "repositories": {
     "count": 4,
     "query": "progressive web application explainable",
@@ -4778,9 +4786,13 @@
     ]
    },
    "datasets": {
-    "count": 6,
+    "count": 7,
     "query": "progressive AND web AND application",
     "examples": [
+     {
+      "name": "DIFFERENTIATED APPROACHES TO TEACHING PASSING AND RECEIVING TECHNIQUES IN VOLLEYBALL",
+      "url": "https://zenodo.org/records/25723753"
+     },
      {
       "name": "Rock-magnetic, paleomagnetic and paleointensity data from a lava flow erupted on 4 December 2021 in La Palma (Canary Islands, Spain)",
       "url": "https://zenodo.org/records/12764107"
@@ -4796,14 +4808,10 @@
      {
       "name": "From Data to Context: Interoperable Datasets for Assessing, Reconstructing, and Valorising the Landscape and Tangible Cultural Heritage of Southern Umbria - Deliverable of the Spoke 8 Project \"Sustainability and Resilience of Tangible Cultural Heritage\"",
       "url": "https://zenodo.org/records/17444629"
-     },
-     {
-      "name": "Exhaustive Forensic Analysis of the Aegis Dossier v1: Epistemological Paradoxes in Intellectual Property Exfiltration",
-      "url": "https://zenodo.org/records/19568733"
      }
     ]
    },
-   "checked_at": "2026-12-26T20:18:33Z"
+   "checked_at": "2027-01-01T22:25:37Z"
   },
   "similar_projects": [],
   "references": [
@@ -4815,7 +4823,7 @@
    "PAP-d6fb27d9fc1e"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-ef825169cba3",
@@ -4886,7 +4894,7 @@
    "papers_screened": 17,
    "papers_mentioning": 0,
    "search_phrase": "progressive web application field study",
-   "openalex_matches": 429,
+   "openalex_matches": 373,
    "repositories": {
     "count": 1,
     "query": "progressive web application field study",
@@ -4899,9 +4907,13 @@
     ]
    },
    "datasets": {
-    "count": 6,
+    "count": 7,
     "query": "progressive AND web AND application",
     "examples": [
+     {
+      "name": "DIFFERENTIATED APPROACHES TO TEACHING PASSING AND RECEIVING TECHNIQUES IN VOLLEYBALL",
+      "url": "https://zenodo.org/records/25723753"
+     },
      {
       "name": "Rock-magnetic, paleomagnetic and paleointensity data from a lava flow erupted on 4 December 2021 in La Palma (Canary Islands, Spain)",
       "url": "https://zenodo.org/records/12764107"
@@ -4917,14 +4929,10 @@
      {
       "name": "From Data to Context: Interoperable Datasets for Assessing, Reconstructing, and Valorising the Landscape and Tangible Cultural Heritage of Southern Umbria - Deliverable of the Spoke 8 Project \"Sustainability and Resilience of Tangible Cultural Heritage\"",
       "url": "https://zenodo.org/records/17444629"
-     },
-     {
-      "name": "Exhaustive Forensic Analysis of the Aegis Dossier v1: Epistemological Paradoxes in Intellectual Property Exfiltration",
-      "url": "https://zenodo.org/records/19568733"
      }
     ]
    },
-   "checked_at": "2026-12-26T20:18:40Z"
+   "checked_at": "2027-01-01T22:25:44Z"
   },
   "similar_projects": [],
   "references": [
@@ -4936,7 +4944,7 @@
    "PAP-d6fb27d9fc1e"
   ],
   "first_seen": "2026-12-09",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-f5c005bf9f3c",
@@ -7711,7 +7719,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 15 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 16 screened abstracts mention explanations and uncertainty shown to users. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Users need to know when to distrust an automated output, especially when a mistake is costly.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7719,10 +7727,10 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 15,
+   "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "open government data explainable",
-   "openalex_matches": 4182,
+   "openalex_matches": 3489,
    "repositories": {
     "count": 15,
     "query": "open government data explainable",
@@ -7755,7 +7763,7 @@
     ]
    },
    "datasets": {
-    "count": 1572,
+    "count": 1624,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -7775,12 +7783,12 @@
       "url": "https://zenodo.org/records/7747171"
      },
      {
-      "name": "Open surface water gauging stations, Queensland",
-      "url": "https://zenodo.org/records/23678875"
+      "name": "Mafoko Companion Dataset for Mafoko Open Multilingual Terminologies Paper",
+      "url": "https://zenodo.org/records/17484992"
      }
     ]
    },
-   "checked_at": "2026-12-26T20:17:35Z"
+   "checked_at": "2027-01-01T22:24:43Z"
   },
   "similar_projects": [],
   "references": [
@@ -7792,7 +7800,7 @@
    "PAP-cd70ece19f3b"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-d5d606c95ffa",
@@ -7844,7 +7852,7 @@
    }
   ],
   "limitations_relate_to_gap": false,
-  "not_addressed": "0 of 15 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
+  "not_addressed": "0 of 16 screened abstracts mention real-world field evaluation. A missing mention in an abstract does not show the full paper ignores it.",
   "why_it_matters": "Benchmark accuracy does not show that a system works for its intended users.",
   "further_research": [
    "Read the full text of the closest papers.",
@@ -7852,17 +7860,17 @@
    "Confirm the need with intended users before building."
   ],
   "evidence": {
-   "papers_screened": 15,
+   "papers_screened": 16,
    "papers_mentioning": 0,
    "search_phrase": "open government data field study",
-   "openalex_matches": 5447,
+   "openalex_matches": 4738,
    "repositories": {
     "count": 0,
     "query": "open government data field study",
     "examples": []
    },
    "datasets": {
-    "count": 1572,
+    "count": 1624,
     "query": "open AND government AND data",
     "examples": [
      {
@@ -7882,12 +7890,12 @@
       "url": "https://zenodo.org/records/7747171"
      },
      {
-      "name": "Open surface water gauging stations, Queensland",
-      "url": "https://zenodo.org/records/23678875"
+      "name": "Mafoko Companion Dataset for Mafoko Open Multilingual Terminologies Paper",
+      "url": "https://zenodo.org/records/17484992"
      }
     ]
    },
-   "checked_at": "2026-12-26T20:17:41Z"
+   "checked_at": "2027-01-01T22:24:50Z"
   },
   "similar_projects": [],
   "references": [
@@ -7899,7 +7907,7 @@
    "PAP-cd70ece19f3b"
   ],
   "first_seen": "2026-12-05",
-  "last_assessed": "2026-12-27"
+  "last_assessed": "2027-01-02"
  },
  {
   "id": "GAP-e1c25aea5cea",

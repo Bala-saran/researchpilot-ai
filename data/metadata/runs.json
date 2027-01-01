@@ -1548,5 +1548,57 @@
    "status": "Per-run request limit reached",
    "pending": 386
   }
+ },
+ {
+  "id": "RUN-2027-01-01T22:23:54Z-81f2f2",
+  "date": "2027-01-02",
+  "started_at": "2027-01-01T22:23:54Z",
+  "status": "success",
+  "errors": [],
+  "topics": [
+   "open-data-quality",
+   "txn-anomaly",
+   "flaky-tests",
+   "scholarship-finder",
+   "pwa-campus"
+  ],
+  "sources": {
+   "arxiv": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "openalex": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "crossref": {
+    "ok": 5,
+    "failed": 0,
+    "last_error": ""
+   },
+   "semantic_scholar": {
+    "ok": 0,
+    "failed": 5,
+    "last_error": "Semantic Scholar: unreachable or rate limited"
+   }
+  },
+  "finished_at": "2027-01-01T22:25:44Z",
+  "new_papers": 3,
+  "duplicates_skipped": 85,
+  "new_gaps": 0,
+  "new_projects": 1,
+  "report": "reports/daily/2027-01-02.md",
+  "ai": {
+   "enabled": true,
+   "model": "gemini-3.5-flash",
+   "analysed": 0,
+   "rejected": 0,
+   "gaps": 0,
+   "projects": 0,
+   "status": "Gemini unavailable",
+   "pending": 389
+  }
  }
 ]
